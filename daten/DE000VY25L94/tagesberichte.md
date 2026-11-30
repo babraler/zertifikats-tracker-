@@ -2,6 +2,86 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 30.11.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNem9wYWxra0g0X1NJaVdZRE9vYlVvTUlfY3k4ck5ZSVBsd0dPeWhwNkYtYl9oTy1MaFI5NzdMSVRaUGlVZDZFTS12cV9GMFQyaG9ydVE1b0JzNUR2Ynp0VVlMTTJiOEI4Q2ZwelpzU3dwcnc4N2l6dnEzcFJTRGVoaVlINEFuVHNfbnp6c2k0Z25pSmhNV3ZLT0Jpam04UlNpVGg4Yk95akR5bnRKVlI4RWZ5WUtyTWpHQ09MRHgzUXo2Z3RobFRlVEJwWjFRUVhPUGRqUzNuRUVabmdBZFFUajJxTkRQR19zcDJwUEFBZk9aelRJ?oc=5) (Manager Magazin, 30.11. 07:00, Personalie)
+- [Beiersdorf Aktie: Starke Woche, schwacher Freitag – Bernstein bleibt bei Outperform](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFctdTVlZFRnYWxrSk5JR0NIWGM5M0FkNVBPMURDYWtXd1o0OWZzX2ZCSmR0U2dVUlJDOGdFcEs0b2VlckFfUXFkMnJ5aHNTR0JzdTktbXdWLU82OHNDZjJ1NmU5Tncta2xTSklOajJQMEhIRGkwdG1YaGxYVk4zYWtQc2FMeHpVY180MUdGa3NVS0lvMjcwMUV5Q213WV9waXNxeGtlcFZtMG53ckpF?oc=5) (AktienCheck.de, 29.11. 11:11, Analyst/Kursziel)
+- [Beiersdorf Aktie: Nivea schrumpft langsamer – reicht das für die Wende beim Hautpflegekonzern?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDUybXZSNDMwRG9SeVMyMGxfTW5pLThsdDZjZ3RaUGs1WnRDUUdxRmFWbHpUM2hDbVlmU1lJU01uWDZ3Q24xNjZwTEg5SHh3RFE5MkxUTE1lTUtIc2plYl9PN2ItY3lrSFRKUWFpbkFpSXZ5QTc5UXBDT1B4S2gzXzhDZ0NCbVd4c3lOWW1QV29NT3RBa3FJdjVxMEFSY0dQaEM4bkplSQ?oc=5) (AktienCheck.de, 30.11. 08:13, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWUtpRUNscWNYanEwM0p0ZHFrN0hMUXBuVFF5X1p0YzRwak1MeEpPVkp2VUZlNjJ3MXFORHlWVURBd2dfNGpLLXhjSGVOOFNoTlRHamFseFd5Q00tM0h2cWhNdmlPNVJZZEljZjhCZi0yaHd4aTJ3eTlLYlU3LVZIX3BRVmxXQzZlcDgzZ1BnNDNUNm9ZUDAzVVE4bmIyaG43SG1JV3E4QjRpOTVrSU9VS2lWYlZnclU0SzJmOW8xcw?oc=5) (Investing.com Deutsch, 30.11. 08:34, Makro)
+- [Industrie-Jobs: 94.100 Stellen weniger in Metall und Elektro, ifo-Barometer bei 94,7 – wie lange belastet der Stellenabbau den DAX?](https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3l2QVNjSm1IQmF3b3VKZ2oteXMwdENyc0JfQWtQTmMxNERaLW41cTI1OHozdy1lcjZOTnBxVVBfaFBza0phX0ZQbkh6d2xLSFNXOURZWk84cml0aC1ramJ4Ykp1Wm1vd2hJY3BOU1hiRmluZlBLZUs4REZCSHdlTEVqMi03d3ZTcHdBUVJtYnRiWGdPX3llQVBoODFrWlJzbmxsaWVoWS1uYnhkMGVNNQ?oc=5) (AktienCheck.de, 30.11. 08:13, Makro)
+- [Börse heute: DAX – Inflationsdaten testen die Weihnachtsrally](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWXJJY2ZlNlhsd3lXTU4wREthenlqNVZPblZhN0lZYmx0WXJFZlcza2dhZV9laXlqbW91NXFVcmZBQkYwMURBWUo3dmY1ZDN0Z2gyRTk1dnkza3JNdjBCdGFEdGZDRFZ1UWQ1T3JQUjdFYjl5OHpLVTVQYmRCWXlCaVdKWEpXUkp1SEhtcDk1M3Znc3BDMzdZMmhWeWVPOVpjMnhTZ1Q2emZraVl3eUhSM1BiTGRuUQ?oc=5) (Investing.com Deutsch, 30.11. 08:04, Makro)
+
+## Freitag, 27.11.2026
+
+Zertifikat −0,26 % (−0,20 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Bernstein Research: Beiersdorf-Aktie erhält Outperform](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazFnNDZBTWJiWEMwLW1WTzNYMUJBVHBGc05FYTBrQTBQVTI0cjNaUkRETExITTVSZHRXbWZ6STdmTlBYdmtyVHp6Z2QxRFJvdk1WUkR4WlktYXlLU3AwWGxISHQ4S1pDV2UydWpfTVNVQkctbVh2QUpGRlZsZWZlVkV4UUJDMUduNnI1c1RTblBubFJCNF9XbDVtWFl0TnRJUFg4a1F4MHA4Slk?oc=5) (finanzen.at, 27.11. 16:22, Analyst/Kursziel)
+- [Outperform-Note für Beiersdorf-Aktie: Neue Analyse von Bernstein Research](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMTRxZUc2LU9oN2pMcVBSbnlMS1ZTLTlQeFB4dFQ4NGVEZUVUQnJjajQxcVI2aFFyckc0WWVsLVhWdjdYUC1rXzZvemVBVVVhXzAtcDlKUTN2cjVTLWNwWVRqUkFyQUU4ZXJIUnZFS1lFVk0zdWYxdjdSVGJwRmtrWG1ENTBkeTRnRnJ4NUc3algtOHE4X3pncEQ0bXJpS3FiZlYxZkw0QnQySVpRUmtLSVFIV1hQOGpya2ViTFFmbExSY1l0WEE?oc=5) (finanzen.ch, 27.11. 16:22, Analyst/Kursziel)
+- [Beiersdorf Aktie: Kursziel halbiert, Nivea schrumpft – wie lange dauert die Wende in Hamburg?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOTdmb0Q2N2o2RXg2em9EdXM2NWZ4dUF6VkhCUVEyalhEcGhPMWhrMGlQY2o0V0hubjh1cDlndzJKdkNqUm5kcjZWRUJtdTdnaU1LLTFna0M0eV9nUHlyWU1VV0UyVWRidWRWQUhVNk9kMWVsM2FhWkNNZXFrVVZKa056ZEFnQ1htVmhJTWVPNi11WTJBX1NER2lpT2ZSTTJFOXB3RElNTG5iWWhBTkM1Vw?oc=5) (AktienCheck.de, 27.11. 16:11, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXpzM2NrdmVtM3FNcVJVb0N4WWdTZ3hJeXN1WGMtMEZCUWVXeWwxS3JGcUt0T3BmOXNydmdKbHRKeUJMZ2E5MS1KSEV3Vng2WjNrTHhVa2syd05PY2ppODhNN0JIU19yeTRyVDl0U0pqaEJJMnIzcDFIYzNpNE90ajF5bDBfNlgwUWtHNElhNjlSY3p4YWRlX2pTRjJVSDRPMXJmWkdvaElHZTM5STRqdDMyZnpVLVBhSHc?oc=5) (WirtschaftsWoche, 27.11. 14:47, Makro)
+- [DAX-Prognose: Höher, Gold legt zu – SAP, Commerzbank, Rheinmetall, Adidas, Siemens Energy im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNFZTWVFTY3dhSWNzUEc2a3E0UkR2bGJYMERnRGVtbXRBb19wWlhkNzVrN0lHbUZzcG1ldms4cmR3NUlVOFVSR2xRM0N1ZVhhMmJuTVJpNFEwZkJqUzhSZDhHczFPWWtRTmNWdGFvMXYtbHMyamJ3SGZtRUVNM2RyQWtCR3Znai1tVmxxNEJaajA1TEY4WlBfN2RmVGtaa0wyVnpMbFgydjFvNkVZS1VIYl9OSFlqQ3pZLTFpWnNld0lzM3lobkVWOTYzZ2hsWG4xaTI5TTZQZXYyTHV1NjdyYlN3cw?oc=5) (Der Aktionär, 27.11. 06:52, Prognose, eher positiv)
+- [Der Börsen-Tag: Schwindende Zollangst verleiht dem Dax Flügel](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUNwNEtyWXY2SGtYaEV4LW9raFo4Y1MwVkFtYXB0ZVFWbl9pMWh4YnBLb2ZWcE1MX1RkdFJYaHJGQXczYWlwaEdLQWJFM2trY1dWQVJKMGZHbTN5azFVcnlvTmZUczdrVzBQS2MxZkdoRzRPZmozZmROSWFLbk1PdXBwUmZTZVFPVGszOGlYV3hfYl9VNEZUT0JuT3J6RWVpTXc1Y3hIM1F5ZnF4UUE?oc=5) (n-tv.de, 26.11. 17:36, Makro)
+
+## Donnerstag, 26.11.2026
+
+Zertifikat +0,07 % (+0,05 €), Beiersdorf-Aktie +1,31 %, DAX +2,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmRRZ2xfYXlzTndVUld4YW9JMmtBc1Z0ZGRQWVBOUnJ0OEgya3Y0dW9YRjVFcV9IMk5DM2tOUWgzRUhRdk91NU9rTDV6ZUR0TVk0SWRhRXZObjh6UnFaVzI5WHFLZDdUdHV4dVIwalJoY3oyRU95ZGxWZXVjeTVYOENWRVdqQ2hOV3RqUXZocmtSRUE4Q3JMd3pjVkE0Rkl2bkFScl9nanI2ZHF3QnY2VXpxTVR1OXdtZng3YlY5eFl4TUpl?oc=5) (ad-hoc-news.de, 26.11. 15:24, Analyst/Kursziel)
+- [Beiersdorf-Aktie: Zweiter Tag in Folge Gewinne](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVlZNEhUZ3ozb1V4eVJ0SXdvVkJ0c0JISGRMU3V3bjIxRTFmU0VVOUdnX1otVTNrcHZyeGZQNTMzelJaTENTQmNPeGNUQXRnM2V3YlgwbHo3cVQwTEJEaXMzaWU4VVVUbENJS1dtZVJLTGZKbFhQeFBIZ0llazd1WWdNNFB6cF96YUd0MEpDN01pdC01Qmg4SkVEUHlDUmN1RzIybHdDNFBpOFFIZWtBLUJ3TDlfek9VQmc?oc=5) (WELT, 26.11. 11:02, Sonstiges)
+- [Beiersdorf-Aktie über 100-Tage-Linie](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzN2T29lbDdFcTFCOThHaVJEdXphTXk4YXh0STBwcmpwUDdJemM4N045QkhJb0sxUE1sT0EyRUt6RTVIWjZ1LW40YzZrQy01RjZKN1UyUF9tY0xLX2kxeGRNX2hMcENaUXlxM3NfeHA1ZENZV2VDUFFoX2hLeGMyUlRpMnI2MTQ?oc=5) (boerse.de, 26.11. 08:10, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VUNHU1YtcmVFOGZRZzl4Vy01SlhlOWRkRnlmQXpXOHVSSHJQVmVuX05lWktxOE43SWZsdGNXYkhHVGhwUDVlWFJOcWVVMWRhODRpb3gzN3pxQUxkMlVjMkFXQUtINERQTHVDVFlR?oc=5) (tagesschau.de, 26.11. 06:15, Prognose, eher positiv)
+- [DAX auf Viermonatstief: Infineon im freien Fall, Autobauer trumpfen auf](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaDQ4eTIzOWJweklBT0RTa091WHJPS212Q2ZLTVFwQnh5ZW4wTmpYejVWVzhNSHh2d1dpWk5Cb2ttWXRqeFFGT0FldmxuSGM4a1Jnak9xSmRpQlZjb2hHTnFHVDBYZ0kyanVUaWI0OXVvVm8xMXlJZGstTGxuT25rLXdhUnVKNUZJVGMyX0h2LV9YODV0Ylo5QnJDRmctZ2FPNWhkQzBLbk1oNmRpOU9MVWVCRHVndVZzQXU0OEhMejU4TXRPWVYyLTU2V3htbzYzRTlPcWJqNA?oc=5) (Der Aktionär, 25.11. 18:30, Makro)
+- [Börse 17.45 Uhr: Tagesfazit mit Schluss-Dax/Zoll- und KI-Sorgen](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLUthN05VYUZ1eUwtai1KSmUxT3ZuZGR5QzFpTWg2UjJrMF9QNFhJS0xWOWZwcHlPLU13blI1RUd3bEdTTC1fbG9FeTVJMFZXX2F5cXFMX1ZTbWJoVHo4VndMNkpJOWpmbDVNbkJ3?oc=5) (tagesschau.de, 25.11. 17:49, Makro)
+
+## Mittwoch, 25.11.2026
+
+Zertifikat +1,02 % (+0,78 €), Beiersdorf-Aktie +2,23 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages“ (FinanzNachrichten.de, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYjBPYWFIRVNWcEVpYkNuYVkyQmZ1dmxrS1J3dE5MRXN3VGZfLXp6dW9TanJrRWp3cEZkZFAwdkxGU0tyaThyejRPSVJQdzBmU0JYVUV0clk3Mmh6VXdPaDZqaTl0SWhEOHk5Rm83ek10a1pvdlROZm5YeVNRYnFWTjhUM1pWbnlJMG5BdkNHMWxWZEh2T3k2blJIX29IWHl6TTNWVkV0OTNjY0JreGtIRUhGaUpmbDUyUkFLYlZZRUFEM2R3Mkh0NndETDI3TWJKbmttUHJFMUZIM1R0cy1SdHFuMmNuMjJfajF0WnlFOUU?oc=5) (FinanzNachrichten.de, 25.11. 12:23, Analyst/Kursziel)
+- [Beiersdorf Outperform (Bernstein Research) 25.11.2026 \| Analyse](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWVyZGtnamtsdldvN2JEOUNhaGc0QnR2RlhWN1dEbUVZLTE3MUVEWEw3QnNoQ3JVaE50MWRMUHZ2cFVncVVoczQtOGtETU9FM1RxaGtHN0RtWWNPZ0w5bTc2RE9GM0JaNWVvRWEtaUg4ODczZlE5UUkwbUNWRjhYQTNwbC02TmJ4?oc=5) (Finanzen.net, 25.11. 08:52, Analyst/Kursziel)
+- [Beiersdorf Aktie: Nivea schrumpft, die Marge sinkt, der Rückkauf läuft – findet der DAX-Verlierer jetzt seinen Boden?](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXU1NXNGb0dJdGlqcldBa0lTMDlUMVZTSm41Mk51alNPOEVHV1R1a3pEMGNfMHNkdllKZEhFZTN2eHBGbHI2UzJPTldoRDRxbmhIOUpoSGhfOGdWRHdibHFubFdGUGtlRXAzeWxGeUIteWJFX0ZzelJLSHYzUnBqOVRzbXFwOEdPdjN6bU9R?oc=5) (AktienCheck.de, 25.11. 07:57, Dividende/Rückkauf)
+
+**Schlagzeilen zum Markt**
+
+- [Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbVI3aERmZ3BTSmVYZ2phYml2WUR4X2d0c1dhcFBTLUg4R0cxdmsyQnlYNG1YQnNRNEZXWG5xOW9xVzZFU21DQTdiVTg3cWRxNzZ6cFpjQi1iZ0Y4aVdzaFZ1a2h0aTZHbkc5N0ZRS2s3QlpBQU5YSkZFRDJFYTQ2ZHB0aDRjbE5tdVA4TjEycWd2Umk5YmxEdDE0cEVIWDdXMmhZSFFtTUVLdVZWRnpZNktyR2dXNGlnNjFfdzgtOUc2R3gwMTU3LUxfRmM3THctTVE?oc=5) (Finanzen.net, 25.11. 14:30, Makro)
+- [Märkte am Morgen: Chip-Beben in Asien, Zollsorgen, PCE-Daten - DAX trotzt Tech-Beben vorbörslich](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ19vRlExbUx5dnRwd3NWRlZLWDhSUXAzemN4WFJ0QUJDcjhVcHVfVGlUN25rTnZIZ2dYM0hvV2JmYVdTZTRCZTNEM3htLUJ2aDZoUUxNNjdfVFVFVWNiTno4TzhtU094UUxrRTFQZTRJakhoU0FPNk9MaGpWMWFpYnc4Q01vV1docDNTRk9PczdMSktDbnE3TjktTXlIaEZRYXNWM3VsTThFUFREUkdxRE9vOVFHandxUGJPMUtLM01wenJBX2JMamZ0MzZWWHJSRE56YkJJa3BiY3R1WFA0bnh3cl9OUkhfZ2l4NHI5bk5JSVcxc3c?oc=5) (FinanzNachrichten.de, 25.11. 08:23, Makro)
+- [DAX-Prognose: Stabil, Bitcoin und Gold schwach – Telekom, SAP, Infineon, Siemens Energy im Fokus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa0czbTlGa0VLQV9XblF2VzVtSENjSEJUNllzY0VSSmUzc1Qybml3TXJwaU9aSmhNSzNtVEMxdHJDRGFDeUhUdlgwV09VRDN3ZFh5bnhZcTNxNUxQVWd0N3dpN0pZMjNBYjFObktaWGxQanNQdDhtMFB1czVJU2VhaTRjc2hHYk1pam5RaWVOb0Q5M2pFTFVTT0sxaVI0RzUzWWNEeGduNmpWdWcxbHgzTGhZU2xPOXlUUW4zSVFXNkhNSXAzWmFxX0taZUh1LTFZUTZJRHZTclRhTW1qSXplWA?oc=5) (Der Aktionär, 25.11. 06:59, Prognose, eher negativ)
+
+## Dienstag, 24.11.2026
+
+Zertifikat +1,10 % (+0,82 €), Beiersdorf-Aktie +2,20 %, DAX +0,55 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Zweiter Tag ohne Veränderung“ (WELT). Gesamtmarkt: „DAX: Starke Gegenreaktion - UBS“ (4investors.de, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: Zweiter Tag ohne Veränderung](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLS1HZmpxS3pTVkhhTjdPbWVweGJEVm1kc21rZ1R2cFVLd2FJakIxSkdJQ255V2NvbmJWYllRMDdwdEF3OXNiVmt1VlJrZ2NSci1vYUIzUmtEVE1jWl9qNUx3RkhMUGp0WVZCQjBwYXdMSlIzcm1yZm5zaS1NNXFkLWhuRlBDQ2duY2hxUXE5YUlGUlp5WUc3WXl1NS1IeUVqZkJWLXRLNWdMaVVjZU1nLUp0V2NDMk5GU0Ew?oc=5) (WELT, 24.11. 11:03, Sonstiges)
+- [Beiersdorf-Aktie unter 100-Tage-Linie](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFdWX09kbGFyZFV1ZUVDSkRJQ0xETzhEUW5UZDltNkd3OWd3ZDFKOGxTTGtBeUoycFNlZHA0eWhCbEIxXzBZTXRZTE9tU1kyYWtBeVQzWTBvZlhuck1ORGYwaFR0MF9tdGJpcmJoNElIRzRHcVE1c2NNSDhxT0tsQjV0aVMxeXM?oc=5) (boerse.de, 24.11. 08:01, Sonstiges)
+- [Beiersdorf Aktie DAX Verlierer: Nur minus 0,23 % an einem DAX-Tag mit plus 2,2 % – was hält den Konsumwert zurück?](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjBUNHY0UFRVR1lVMWlGdDFrR3Zkbk5uNDFrSlB1TVZQbHFYZThPSkp1QklWREJrQnd1dmdxdXdZNW5rMlZrTFRKRmg3eXRwaDNSLXpSNktQSEV1ZHFlbzNLaTRaRDNxWE9LMnJkdGRwS2I1N1lhNTc0N3RXVmFmV2hJVjJ1ZEpOYXRvS1Frczl4OUNSbDVYLXNxY0NFdnYtVTZiTFE3VlZ4THlQ?oc=5) (AktienCheck.de, 23.11. 18:15, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [DAX: Starke Gegenreaktion - UBS](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yOVFoLXpfc0dsb2p1SFd4NThjVXd5ZDJzZDNMNjVLSnNDdnFnUUxtN1B3cWxNeWpPMGVnSW5mTkFRZHVYNDlkWnJCcFQ0Ymd0T1NWTms3d3ZXNWZ2ZWZUbzdiU1dSX2JCeGZ3NnR0cmlLaEczQXFOR2hxcU4?oc=5) (4investors.de, 24.11. 09:00, Sonstiges, eher positiv)
+- [Börse heute: DAX – Nvidia-Comeback bringt 2 % Plus, Ifo im Blick](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlVWLTlHQmM1OHkyYmxVQnBqY3NaU2o0bUo4RnVVamR1akg2cE94UVVzbXVrZllKdlBudTJrWnljVE1tcmV4ZExGVExFdlpLWUtfbk42d2YwUmpITHF3SGs0RGsyb1I3TnVTZERnb3dsZlBFSUY5c0VZLTQ5d0J0a3I4V3pIdUt6cUFjRUR2dEt0MUVnWWxBR1dzX29pTjgxTi1qek0yZjAtZzRCandhaw?oc=5) (Investing.com Deutsch, 24.11. 08:04, Makro)
+- [Minuszeichen in Frankfurt: So bewegt sich der DAX am Dienstagnachmittag](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1AwaXROM3ZXZmFfdl9FWnhHRl9iY0YyeW5OM082QUQzVTBhQnd6T0Y4UlJRT1lfVEpPdHV4a3BSNTJBSDU3dkRmTGpMQklOWXFURzBkcWNxOXZKdVlHa0ZLZEZHZktUVXk5UlAzX1hHSlN4cVZ6cVhZUF9VV1h4TE9odlNXVHU5djF1SU1XV2xoUTdBODk2eXlDOWNSSmVobDJmeEQ2Z3BkN3dvUWJiMFZNTW1aTmVjbkd3cm9B?oc=5) (Finanzen.net, 24.11. 15:57, Sonstiges)
+
 ## Montag, 23.11.2026
 
 Zertifikat +0,21 % (+0,15 €), Beiersdorf-Aktie −0,33 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf: Die Charttechnik meldet "Sekt oder Selters"“ (FinanzNachrichten.de). Gesamtmarkt: „EZB-Zinserhöhung im Dezember: Lagarde deutet Anhebung an, Inflation bei 4,0 Prozent – Protokoll am Donnerstag – Was heißt das für Deutsche Bank Aktie, Bankaktien und den DAX?“ (AktienCheck.de, Makro).
