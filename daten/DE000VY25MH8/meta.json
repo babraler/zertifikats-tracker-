@@ -1,0 +1,24 @@
+{
+  "produkt": {
+    "isin": "DE000VY25MH8",
+    "wkn": "VY25MH",
+    "name": "DISCOUNT ZERTIFIKAT AUF BEIERSDORF",
+    "emittent": "Vontobel",
+    "cap": 75.0,
+    "bezug": 1.0,
+    "faellig": "2027-03-19",
+    "basis_name": "Beiersdorf",
+    "basis_isin": "DE0005200000"
+  },
+  "kennzahlen": {
+    "max_ertrag_eur": 2.09,
+    "max_ertrag_pct": 2.86654779866,
+    "discount_pct": 11.8685037467
+  },
+  "abruf": {
+    "datum": "2026-11-30",
+    "handelstag": "2026-11-30",
+    "zeit": "2026-11-30T09:09:50+01:00"
+  },
+  "quelle": "onvista.de"
+}
