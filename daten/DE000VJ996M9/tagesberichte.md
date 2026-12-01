@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 30.11.2026
+
+Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert“ (Manager Magazin, Personalie). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNem9wYWxra0g0X1NJaVdZRE9vYlVvTUlfY3k4ck5ZSVBsd0dPeWhwNkYtYl9oTy1MaFI5NzdMSVRaUGlVZDZFTS12cV9GMFQyaG9ydVE1b0JzNUR2Ynp0VVlMTTJiOEI4Q2ZwelpzU3dwcnc4N2l6dnEzcFJTRGVoaVlINEFuVHNfbnp6c2k0Z25pSmhNV3ZLT0Jpam04UlNpVGg4Yk95akR5bnRKVlI4RWZ5WUtyTWpHQ09MRHgzUXo2Z3RobFRlVEJwWjFRUVhPUGRqUzNuRUVabmdBZFFUajJxTkRQR19zcDJwUEFBZk9aelRJ?oc=5) (Manager Magazin, 30.11. 15:44, Personalie)
+- [Beiersdorf Aktie: Starke Woche, schwacher Freitag – Bernstein bleibt bei Outperform](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFctdTVlZFRnYWxrSk5JR0NIWGM5M0FkNVBPMURDYWtXd1o0OWZzX2ZCSmR0U2dVUlJDOGdFcEs0b2VlckFfUXFkMnJ5aHNTR0JzdTktbXdWLU82OHNDZjJ1NmU5Tncta2xTSklOajJQMEhIRGkwdG1YaGxYVk4zYWtQc2FMeHpVY180MUdGa3NVS0lvMjcwMUV5Q213WV9waXNxeGtlcFZtMG53ckpF?oc=5) (AktienCheck.de, 29.11. 11:11, Analyst/Kursziel)
+- [EQS-CMS: Beiersdorf Aktiengesellschaft: Bekanntmachung gemäß Art. 5 Abs. 1 lit. b) der Verordnung (EU) Nr. 596/2014 und Art. 2 Abs. 2 und 3 der Delegierten Verordnung (EU) Nr. 2016/1052](https://news.google.com/rss/articles/CBMivAJBVV95cUxNaGdaTlF5TEhiNWRNVDdHNWNUaFJJT0QwbFFJcHZUQmtJN0ROS1k3NUdKeEFKM3ZjVlNHOERVUFhvU0JwUng4VEdjU1oxclI3cXV5alR1V2hoWkMxaFBJVHg4d2NFZ21YUTBrMXpvQ3N5ZExYcWR4dy0zenA1Qk1hNWg1MzRtMllpd2ZvUjZaRnFhbl9kczJBdWhlRlNWbldHWGdtc3BkdS10UzRLVmlEWHR1UUxQbkFsM29ldlZoRjVQdm94UndUeW1JN2piUG9hSXdrYVJhOWdpQlJRaTVWd1M2QTZyRTVmeEdodlB5MXpzaUFpczBtV1Vua2VYU1RHSjFaZjlwWmNFcTdJbEgydkdkZW9sT2tQVlZYOXFhanBuemlKZTRlcnJxbXo2blcwNDZxbFVzaUJBWHVQ0gHCAkFVX3lxTE1jd3lWV3RBMEhONUhvUzJvVHJCdEtJZXoxRGVldFpyYzFQVVFkbVpzMi1ySFp0c0VZTFpWTVdtWlhNRVpTSHV0VkFRS3owOHd4LTZnUmpQNFNEMVh4NkN6bW9td0dLbkh5MVZScU1xQUtZTTA1SmNrUXM2UGo3Xy02WlZCdURIZEZIQXo2cFRxOWU1MmE3aGY5ZDVHTkROei1KY0ZqSnpXODNPZEpRcWxMTXNkakxoSGktRHFuZmpaZzJwaG5BdEJJZ2xhTFdZVkx4RXFSUkNiVmZhWUpqRC1DTVhGajdNQklDaEpGNmg3M2V0TTNqbkFENmtGX3hWWUVTV2hGdVN0T2FSRjJiYXZpUWZHeFg3OURUdDc1dlpVWmV2aHJzVk5WTHNBRHI2bl9Gc0hBYzhtd1U4V1lQOUQ5UVE?oc=5) (boerse.de, 30.11. 11:17, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmFmRjI3ZGE1WXRPdG1zNS1IdG9pMm4tbVdYZEZqUURxNTZLZDEzYTZySEI4dG1HRXg2dVVPSXBIVE9xeHZmR1dvTERhMmF2QjBhY2d3LW5SQ044U1JoTEY5cTBaRHBNSllncklhQWh3R2hOa2xlbFdlX0V0Wk90bEMwVWxFbzRGb3NBXzJYQUtFWEtLcEZiQVMzd3dWVmdvYnRTaUF5MjlZcEVvQ0FaS0kwZWp2OTZXR0c3aV9QbDNRQQ?oc=5) (n-tv.de, 30.11. 14:25, Makro)
+- [Aktien und Börse: Dax erholt sich weiter – Zinsen, Dollar und Nvidia bremsen](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmYyYmVrXzVjZm1NWnNCeWs3RjdKZG1hOEJVakoyQmx5eVFWQTRrY0JQUE9Qa0hJU21TQ2NuUWsyVTFBaGt1bHdPYTMwSDVjbGlSZkltSmY3bXdfaDIxaUE3SC0xaUxoZUdkLWlGYkp2UkJrSmtUV3dndGZlVExvYkI2aHlnZHhpcXp0am9CUGJSOFpCZE11dkR4NEhxWUdxX1VfbzR5ZER2RWdjYkI2QVRDUW9HeU40NEZOeGRXeG5JQQ?oc=5) (WirtschaftsWoche, 30.11. 10:51, Makro)
+- [Chrupalla nennt nicht, welche Konzerne mit der AfD sprachen – Fratzscher fordert von Dax-Chefs klare Kante](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTdEUXN6MUFxLWlFZ0NYLWNldjFSX1FDREFZT09HSUlvWmFLRzNZVUpPQmlLSGVuN0xua3VwS1VXSUNpaWlfdkJZZTU2UTB4RTFIc0RpWlctUVBLN21TMnZrQUVMOGZBSS1ISHQ3aXF0T1RLYVZWaDJMbmswSWw2RDlVQmZoSVpmQll6Y0xWeDZZS3F3OElOa1ZNcUpHVUpUcE5uYVo0aDlSRVU?oc=5) (Frankfurter Rundschau, 30.11. 17:24, Sonstiges)
+
 ## Freitag, 27.11.2026
 
 Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).

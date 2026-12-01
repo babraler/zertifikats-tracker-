@@ -2,6 +2,38 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 01.12.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ). Gesamtmarkt: „DAX-Index fällt, deutsche Inflation lässt nach“ (MarketScreener Deutschland, Makro, eher negativ).
+
+**Schlagzeilen zu SAP**
+
+- [1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzVPenRXTWlMMndtWjJiWmNGZWdsM2kxUmxnVVJ4eVZqUGVxeHZzX2lPU3M3MUhiNV9DMmZ5Y1Y0LWNGb3BVUndBNGNhU2s2UE9EQmUyWWI2dVpJVU1sYW5sb0oxUFlkcW9zR2V3Mi12NDZEaXBsNGdNdXAwNkRBeGdYU0haVVk2TUYxVS1MTFJyVDVpMWVpMlJCNGlucmUweEpsWW13dHB1VzVM?oc=5) (AktienCheck.de, 30.11. 18:14, Quartalszahlen, eher negativ)
+- [JPMORGAN stuft SAP SE auf 'Overweight'](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1Fwc1N0NGFxZW1FX0pySGFrSVpKMmFWXzNRd2I5OVN2R2RzRTkxOFFXMS1POVI4MXZNMWJIMzEyclk3THlMeFhrVFdWV1R5X2tzTHdtY0o1c0kweGJvY1pLMnhud3RJV1NMMnF4WFAyOGZXcU5FVjJyQm5jN292UXAxVG5KemhTRk9RRHp1ckEyVE1iZjQydFF2ekZVTnE1MFlFV190VjM3Zw?oc=5) (FinanzNachrichten.de, 01.12. 07:54, Analyst/Kursziel)
+- [DAX-Prognose: Höher – SAP, Ottobock, Infineon, Siemens Energy, Rheinmetall, Nvidia, Marvell im Fokus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcUhNRVhiTVVEN1pHdWQxc0dhYmZYSnk0SUFQS1ZjQjhXTUR6dnhhTndGS2xmeWp2UjJmclVjQWpOWGpEU2d1RXNHRTlNVE9jcVFIMHBYN0htMjZ0UHY0b2VKd2xpTUpLMkp5QUlPLS02cG1GSkRQNVpud0M2WHA0V21kS0J3blN4M0hfSWNMcW8yVXBtZ0dIY1ZsSmhRUGgzOGw0QmdNcW54NGIzOVJncVh6WC1GLU5kekhUa2pLcnZpVl9OR3Q0NGFHbTJJd3VJMkNOLXZPc0YxanZIVnV6SU9RWUs?oc=5) (Der Aktionär, 01.12. 06:53, Prognose)
+
+**Schlagzeilen zum Markt**
+
+- [DAX-Index fällt, deutsche Inflation lässt nach](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5) (MarketScreener Deutschland, 30.11. 17:50, Makro, eher negativ)
+- [Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVU5SUU51aktLVko4Nzg1clBCdUZoMGZFeWZPWFhaR2dwVUlJMzVvMXlKRGx4YUwyRmRpT0traEFFZUpfdGlMWUZqelNZanNLTE5zb2stLS1FR1JybHNFSjEtc0VzZ2k3Y1NTcUNaLVFpQkUtNGlyekxZV1lkdk9JZU9XMmpZaUF3aGxSdVVlV1dfbEUtQkZKZTNaMGdhblhDZ1BxOUZ1Yjd1TTNsV2hwaWRmNDZiQQ?oc=5) (Investing.com Deutsch, 01.12. 08:01, Makro)
+- [Dax höher erwartet - Inflation in Euro-Zone im Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHpUUmtBUm5Vck5vWlc2UFRTM2F4dmktaTdrUUpBZ3Rmd2dlRFVMNGtqb2hxRVJuejZDdy0zSWUwYXlYcG41SnR6TzdobDd6b0NxS1Fnd3lWbXo0Q29fVHI2eG9XNGluNUN6WGdSOXhmNVpELWx2VzdlUVVQRno2UkpOaTEwbmpUTFo1dFRkMlg1RnBMZWNDRHV0ZGFxUFpfQ21POUpWN3VKX2hJcXFnQU5lMlkwSUlR?oc=5) (MarketScreener Schweiz, 01.12. 07:30, Makro)
+
+## Montag, 30.11.2026
+
+Zertifikat −0,09 % (−0,12 €), SAP-Aktie −1,68 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVNxay1zVE1rWUE2LWt3TXBRRTIyMWVVZHRIVnZ2N3kyMVpiTUlKcldVSGpydFBRY1JnM1RRY2Jfd0RBRlE0bFUwSnlPRDZkV3lURFB5dThZcHd5akl2TE84ZENyVUVfdjhsMURkZEQ5ZXFnYTd1UHJVZVYwcnRTbjFPTFJfZTBzRjdFajFpLXNOcWVpOEI1Z1RieEtkZkJSV0dMTG5EdXF3Ui1vSzRXVEVabENqRENP?oc=5) (ad-hoc-news.de, 30.11. 12:10, Analyst/Kursziel)
+- [SAP Aktie Prognose: JPMorgan rechnet mit 750 Mio. Euro mehr Ebit durch 10.000 gestrichene Stellen - Wird der KI-Umbau zum Kurstreiber?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXVya1QyTU9oUHRVZ0F0OFFSVjlzMU8zcmNyZ2ZmRjlsTlVqUnAtWm5uQVF1d2tyYTFWRGNkWmFEakt6LTdJZ2t5dzN3YW1iR0I2cm1FcDFrVVlEWEp4b0Voc0Y1OUtOV05UdjFQaDNaaFV4ZVlwTE1BNnE5Z1JwQVEwdnJCRXpsblVoLWtUTW5yNTNyUElCczBySm1KTU03NDR1cFFhTHc?oc=5) (AktienCheck.de, 30.11. 09:48, Prognose)
+- [SAP Aktie: Cloud-Umsatz klettert um 26 %](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMldNamdfU1FTV3Q1d0g3LTNRWlRWMXc3bGNvblVRZWRSRUdqQXdXd3lXay1KTlJtblA2NzRqbWJWOV9wQWpCcGxYYUs5OFBNNWM4OUNfc3RsdE9PakZwa0VINFd2eHB5UDVkbUJYc0x4WHNRb04tQlZaWQ?oc=5) (Finanztrends, 30.11. 09:39, Quartalszahlen)
+
+**Schlagzeilen zum Markt**
+
+- [Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmFmRjI3ZGE1WXRPdG1zNS1IdG9pMm4tbVdYZEZqUURxNTZLZDEzYTZySEI4dG1HRXg2dVVPSXBIVE9xeHZmR1dvTERhMmF2QjBhY2d3LW5SQ044U1JoTEY5cTBaRHBNSllncklhQWh3R2hOa2xlbFdlX0V0Wk90bEMwVWxFbzRGb3NBXzJYQUtFWEtLcEZiQVMzd3dWVmdvYnRTaUF5MjlZcEVvQ0FaS0kwZWp2OTZXR0c3aV9QbDNRQQ?oc=5) (n-tv.de, 30.11. 14:25, Makro)
+- [Aktien und Börse: Dax erholt sich weiter – Zinsen, Dollar und Nvidia bremsen](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmYyYmVrXzVjZm1NWnNCeWs3RjdKZG1hOEJVakoyQmx5eVFWQTRrY0JQUE9Qa0hJU21TQ2NuUWsyVTFBaGt1bHdPYTMwSDVjbGlSZkltSmY3bXdfaDIxaUE3SC0xaUxoZUdkLWlGYkp2UkJrSmtUV3dndGZlVExvYkI2aHlnZHhpcXp0am9CUGJSOFpCZE11dkR4NEhxWUdxX1VfbzR5ZER2RWdjYkI2QVRDUW9HeU40NEZOeGRXeG5JQQ?oc=5) (WirtschaftsWoche, 30.11. 10:51, Makro)
+- [Trotz Dividendenerhöhung: DAX-Aktie schmiert nach dieser Nachricht ab](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGtqUlU4RGROZ3I4WUZjYmJWX2EzVkQxeUlZQURocENtNl9tSXliT0hhNjdFMHFsRXExb0J1TWpoSVluVkhneHJBbjN0dmQ0UHFOMlFEUXF4NEpya3VFVGNhN1NleGdvbGJQT1RwSlNpQ3hTOGVBSGdBcElvZlRIWVFobTAtUHRnSnVDVUpUVzNsbkV3MFlrNTY4NWZmM2xmaTJnN3FHd1k4TEtpV2tJclhXdGNWSVZESHpmWEZIT0VUVHA2UUhUQlN3WQ?oc=5) (Börse Online, 30.11. 14:15, Dividende/Rückkauf)
+
 ## Freitag, 27.11.2026
 
 Zertifikat +0,13 % (+0,18 €), SAP-Aktie +0,77 %, DAX +0,90 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „DAX-Prognose: Höher, Gold legt zu – SAP, Commerzbank, Rheinmetall, Adidas, Siemens Energy im Fokus“ (Der Aktionär, Prognose, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.

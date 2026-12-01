@@ -4,7 +4,7 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Montag, 30.11.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
+Zertifikat −0,14 % (−0,10 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
 
 **Schlagzeilen zu Beiersdorf**
 
