@@ -1,22 +1,22 @@
-# Tagesberichte: DISCOUNT-ZERTIFIKAT AUF SAP SE (DE000UN3TQH3)
+# Tagesberichte: DISCOUNT ZERTIFIKAT AUF SAP SE (DE000UN3TQH3)
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Dienstag, 01.12.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ). Gesamtmarkt: „DAX-Index fällt, deutsche Inflation lässt nach“ (MarketScreener Deutschland, Makro, eher negativ).
+Zertifikat +0,15 % (+0,23 €), SAP-Aktie −1,57 %, DAX +0,69 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).
 
 **Schlagzeilen zu SAP**
 
 - [1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzVPenRXTWlMMndtWjJiWmNGZWdsM2kxUmxnVVJ4eVZqUGVxeHZzX2lPU3M3MUhiNV9DMmZ5Y1Y0LWNGb3BVUndBNGNhU2s2UE9EQmUyWWI2dVpJVU1sYW5sb0oxUFlkcW9zR2V3Mi12NDZEaXBsNGdNdXAwNkRBeGdYU0haVVk2TUYxVS1MTFJyVDVpMWVpMlJCNGlucmUweEpsWW13dHB1VzVM?oc=5) (AktienCheck.de, 30.11. 18:14, Quartalszahlen, eher negativ)
+- [SAP Aktie: DAX Verlierer am Abend – Software unter Druck, Stellenabbau-Berichte belasten, verliert Europas wertvollster Konzern den Anschluss an die KI-Rally?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU5YV1FwZVlYV28xZW5xckdOaGJKZTVPZndxU245d0s2dV92N0hfTjlxRDhvdjZXU3pMaXBzSXBWaEs1LXNjT3R5Y1FsRHdaemdxV2J0cEU3LVppMTIwV0J1VWxQQjRVclhyZXdmdTBiejZPMVNYUHhLQnRFZlFXUmViNVBYUXBnRlNYbENKVi1hem5EeXpJT3ZzQTRKTGR2TTZYYlZOdndsQQ?oc=5) (AktienCheck.de, 30.11. 18:02, Sonstiges, eher negativ)
 - [JPMORGAN stuft SAP SE auf 'Overweight'](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1Fwc1N0NGFxZW1FX0pySGFrSVpKMmFWXzNRd2I5OVN2R2RzRTkxOFFXMS1POVI4MXZNMWJIMzEyclk3THlMeFhrVFdWV1R5X2tzTHdtY0o1c0kweGJvY1pLMnhud3RJV1NMMnF4WFAyOGZXcU5FVjJyQm5jN292UXAxVG5KemhTRk9RRHp1ckEyVE1iZjQydFF2ekZVTnE1MFlFV190VjM3Zw?oc=5) (FinanzNachrichten.de, 01.12. 07:54, Analyst/Kursziel)
-- [DAX-Prognose: Höher – SAP, Ottobock, Infineon, Siemens Energy, Rheinmetall, Nvidia, Marvell im Fokus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcUhNRVhiTVVEN1pHdWQxc0dhYmZYSnk0SUFQS1ZjQjhXTUR6dnhhTndGS2xmeWp2UjJmclVjQWpOWGpEU2d1RXNHRTlNVE9jcVFIMHBYN0htMjZ0UHY0b2VKd2xpTUpLMkp5QUlPLS02cG1GSkRQNVpud0M2WHA0V21kS0J3blN4M0hfSWNMcW8yVXBtZ0dIY1ZsSmhRUGgzOGw0QmdNcW54NGIzOVJncVh6WC1GLU5kekhUa2pLcnZpVl9OR3Q0NGFHbTJJd3VJMkNOLXZPc0YxanZIVnV6SU9RWUs?oc=5) (Der Aktionär, 01.12. 06:53, Prognose)
 
 **Schlagzeilen zum Markt**
 
-- [DAX-Index fällt, deutsche Inflation lässt nach](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5) (MarketScreener Deutschland, 30.11. 17:50, Makro, eher negativ)
 - [Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVU5SUU51aktLVko4Nzg1clBCdUZoMGZFeWZPWFhaR2dwVUlJMzVvMXlKRGx4YUwyRmRpT0traEFFZUpfdGlMWUZqelNZanNLTE5zb2stLS1FR1JybHNFSjEtc0VzZ2k3Y1NTcUNaLVFpQkUtNGlyekxZV1lkdk9JZU9XMmpZaUF3aGxSdVVlV1dfbEUtQkZKZTNaMGdhblhDZ1BxOUZ1Yjd1TTNsV2hwaWRmNDZiQQ?oc=5) (Investing.com Deutsch, 01.12. 08:01, Makro)
 - [Dax höher erwartet - Inflation in Euro-Zone im Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHpUUmtBUm5Vck5vWlc2UFRTM2F4dmktaTdrUUpBZ3Rmd2dlRFVMNGtqb2hxRVJuejZDdy0zSWUwYXlYcG41SnR6TzdobDd6b0NxS1Fnd3lWbXo0Q29fVHI2eG9XNGluNUN6WGdSOXhmNVpELWx2VzdlUVVQRno2UkpOaTEwbmpUTFo1dFRkMlg1RnBMZWNDRHV0ZGFxUFpfQ21POUpWN3VKX2hJcXFnQU5lMlkwSUlR?oc=5) (MarketScreener Schweiz, 01.12. 07:30, Makro)
+- [DAX-Index fällt, deutsche Inflation lässt nach](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5) (MarketScreener Deutschland, 30.11. 17:50, Makro, eher negativ)
 
 ## Montag, 30.11.2026
 

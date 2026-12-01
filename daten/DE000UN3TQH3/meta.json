@@ -2,7 +2,7 @@
   "produkt": {
     "isin": "DE000UN3TQH3",
     "wkn": "UN3TQH",
-    "name": "DISCOUNT-ZERTIFIKAT AUF SAP SE",
+    "name": "DISCOUNT ZERTIFIKAT AUF SAP SE",
     "emittent": "UniCredit",
     "cap": 160.0,
     "bezug": 1.0,
@@ -11,14 +11,14 @@
     "basis_isin": "DE0007164600"
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.89,
-    "max_ertrag_pct": 2.49183268208,
-    "discount_pct": 18.7954876274
+    "max_ertrag_eur": 3.8301,
+    "max_ertrag_pct": 2.4525212605,
+    "discount_pct": 17.539625132
   },
   "abruf": {
     "datum": "2026-12-01",
     "handelstag": "2026-12-01",
-    "zeit": "2026-12-01T08:20:11+01:00"
+    "zeit": "2026-12-01T10:35:24+01:00"
   },
   "quelle": "onvista.de"
 }

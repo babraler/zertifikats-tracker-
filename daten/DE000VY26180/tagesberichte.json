@@ -1278,18 +1278,18 @@
  "2026-12-01": {
   "datum": "2026-12-01",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ). Gesamtmarkt: „DAX-Index fällt, deutsche Inflation lässt nach“ (MarketScreener Deutschland, Makro, eher negativ).",
+  "zusammenfassung": "Zertifikat −0,04 % (−0,07 €), SAP-Aktie −1,57 %, DAX +0,70 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).",
   "kurse": {
    "z_geld": 146.52,
-   "basis": null,
-   "dax": null,
-   "z_pct": null,
-   "basis_pct": null,
-   "dax_pct": null,
-   "dz": null,
-   "haupttreiber": null,
-   "verdikt": null,
-   "auffaellig": null
+   "basis": 189.34,
+   "dax": 25550.82,
+   "z_pct": -0.044343,
+   "basis_pct": -1.569973,
+   "dax_pct": 0.698125,
+   "dz": -0.065,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
   },
   "spruenge": [],
   "nachrichten_unternehmen": [
@@ -1300,7 +1300,16 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzVPenRXTWlMMndtWjJiWmNGZWdsM2kxUmxnVVJ4eVZqUGVxeHZzX2lPU3M3MUhiNV9DMmZ5Y1Y0LWNGb3BVUndBNGNhU2s2UE9EQmUyWWI2dVpJVU1sYW5sb0oxUFlkcW9zR2V3Mi12NDZEaXBsNGdNdXAwNkRBeGdYU0haVVk2TUYxVS1MTFJyVDVpMWVpMlJCNGlucmUweEpsWW13dHB1VzVM?oc=5",
     "kategorie": "Quartalszahlen",
     "richtung": "negativ",
-    "passt": null
+    "passt": true
+   },
+   {
+    "titel": "SAP Aktie: DAX Verlierer am Abend – Software unter Druck, Stellenabbau-Berichte belasten, verliert Europas wertvollster Konzern den Anschluss an die KI-Rally?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-11-30T18:02:34+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU5YV1FwZVlYV28xZW5xckdOaGJKZTVPZndxU245d0s2dV92N0hfTjlxRDhvdjZXU3pMaXBzSXBWaEs1LXNjT3R5Y1FsRHdaemdxV2J0cEU3LVppMTIwV0J1VWxQQjRVclhyZXdmdTBiejZPMVNYUHhLQnRFZlFXUmViNVBYUXBnRlNYbENKVi1hem5EeXpJT3ZzQTRKTGR2TTZYYlZOdndsQQ?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": true
    },
    {
     "titel": "JPMORGAN stuft SAP SE auf 'Overweight'",
@@ -1310,27 +1319,9 @@
     "kategorie": "Analyst/Kursziel",
     "richtung": "neutral",
     "passt": null
-   },
-   {
-    "titel": "DAX-Prognose: Höher – SAP, Ottobock, Infineon, Siemens Energy, Rheinmetall, Nvidia, Marvell im Fokus",
-    "quelle": "Der Aktionär",
-    "zeit": "2026-12-01T06:53:00+01:00",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcUhNRVhiTVVEN1pHdWQxc0dhYmZYSnk0SUFQS1ZjQjhXTUR6dnhhTndGS2xmeWp2UjJmclVjQWpOWGpEU2d1RXNHRTlNVE9jcVFIMHBYN0htMjZ0UHY0b2VKd2xpTUpLMkp5QUlPLS02cG1GSkRQNVpud0M2WHA0V21kS0J3blN4M0hfSWNMcW8yVXBtZ0dIY1ZsSmhRUGgzOGw0QmdNcW54NGIzOVJncVh6WC1GLU5kekhUa2pLcnZpVl9OR3Q0NGFHbTJJd3VJMkNOLXZPc0YxanZIVnV6SU9RWUs?oc=5",
-    "kategorie": "Prognose",
-    "richtung": "neutral",
-    "passt": null
    }
   ],
   "nachrichten_markt": [
-   {
-    "titel": "DAX-Index fällt, deutsche Inflation lässt nach",
-    "quelle": "MarketScreener Deutschland",
-    "zeit": "2026-11-30T17:50:22+01:00",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5",
-    "kategorie": "Makro",
-    "richtung": "negativ",
-    "passt": null
-   },
    {
     "titel": "Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten",
     "quelle": "Investing.com Deutsch",
@@ -1348,6 +1339,15 @@
     "kategorie": "Makro",
     "richtung": "neutral",
     "passt": null
+   },
+   {
+    "titel": "DAX-Index fällt, deutsche Inflation lässt nach",
+    "quelle": "MarketScreener Deutschland",
+    "zeit": "2026-11-30T17:50:22+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5",
+    "kategorie": "Makro",
+    "richtung": "negativ",
+    "passt": false
    }
   ],
   "nachrichten_gesamt": 30,
