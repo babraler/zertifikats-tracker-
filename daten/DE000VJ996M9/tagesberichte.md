@@ -2,6 +2,14 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 02.12.2026
+
+Zertifikat +0,08 % (+0,07 €), Beiersdorf-Aktie +2,04 %, DAX +0,76 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
+## Dienstag, 01.12.2026
+
+Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Montag, 30.11.2026
 
 Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert“ (Manager Magazin, Personalie). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).

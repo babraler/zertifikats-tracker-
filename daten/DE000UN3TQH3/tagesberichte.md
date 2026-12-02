@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 02.12.2026
+
+Zertifikat +0,05 % (+0,08 €), SAP-Aktie −0,16 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!](https://news.google.com/rss/articles/CBMiggFBVV95cUxOel95a1hhcjFTNkYyVXZzd3ZyQzBVR091SnNCcDQ4SHBRZzY0alU1WEQ5Nzc2UzFXUXc5ZThoMXZPdkNCQlhTOXBDRGhqUGdHbTdFcXJJdGhucWN5Skpva1VtQzlGR3JGNHBLbXJkWlpwaXVBZllXZ3Z5OUdIby1SZkRR?oc=5) (sharedeals.de, 02.12. 09:04, Personalie)
+- [DAX-Prognose: Stabil, Buffett ist tot – Siemens Energy, Bayer, SAP, MTU, Salesforce, Nvidia im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5kVGZ2SV9LbUVpeE56SmM1Q1BaY2ZDZ2h2ZjlrNzlVQWJ4d3czS3NBZlNRQ2NON1RJUzI1THVwa3hnWnpEQTFrYXlscDJfMGFEVUZSaUpDNlhOcHFIbmQwSWlzTDdtZEpaZGJfU2dLUmlXWjgxck4ybC0tQ2pxM1cyQndJMFdYanhiRXlmZUVOU0pETngybFNCLWpQMU9ua2tTVTQ2WHFvVFgxOWUtVUdidUtYUGhrY24yN09wRVlyUE0zYlNoRjRuRFB2bkZhd05haXd6dzJSTUdIX0ZPX09ocw?oc=5) (Der Aktionär, 02.12. 06:57, Prognose)
+- [SAP Aktie Prognose: Analysten sehen im Schnitt rund 240 Euro – reicht die Cloud-Beschleunigung gegen den KI-Zweifel?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVWbW1Ra204eDctdnM4VnRoSzFGQjI4NlVLSE1zSWJOck1jWHNUSHExbW1kcmlNOUgzR09XSkM2cEM3b0x4UmZBZDdVNE96TWxDbFRPNHgyMkhacEV4eWlzSXNwbFVtaG1JUWxGczlXZllnMEFyVHRnLVVuU1llM0hMbmJCUEVtQkttYXRpMFYwWE1JY0xWalJMLW9fZEJ6QVFYX1REOXEzWkE?oc=5) (AktienCheck.de, 01.12. 21:56, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Dax steigt leicht trotz Inflationsängsten](https://news.google.com/rss/articles/CBMiekFVX3lxTE95bDhlVnhJUVVaS1RpZHU5TGdtd0czZ1ZGWEJ6SHo2UVJGTmpNXzM3ME95a2FoMV93eVdWeUVTbFk4azl4aS1sSUxRa2dsaU1wZnhkZldRSW9Qb3E2QldBeWJEbnJtVXFuRHBuN2VVNzhYNVJMUmJyTFhR?oc=5) (Hasepost, 02.12. 12:52, Makro, eher positiv)
+- [Hannover Rück Aktie: DAX Verlierer am Mittag - Goldman streicht die Kaufempfehlung, trotz höherem Zielwert von 308 Euro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3J3R2tFWS1mY2I3a2NGSGtVbmpvUTRqeUZOSlJRV3ZhcFF6NkZjNFpqOWZwVUZNMElxZGp3UUlVbW9JUFRQSUFubWxFOVJkU183Y1FYNjVvZWVrZkxYd0F2REV0a0ZKTWdLV1VWOHNfSUo4czdwOEZ1NXVtTHpwYlZlck5HLUhkcm5mV1dsV0s2eEV4eC1OWjZBUkNpd1lSWnFrMXpTbzA4RXhtdTdPUQ?oc=5) (AktienCheck.de, 02.12. 12:22, Analyst/Kursziel)
+- [DAX Prognose für Mittwoch, 02.12.26 - Aktuelle Einschätzung und Chartanalyse](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGRvUnd4Y0dOS1NEQ21xR3lTYXZzQzA3XzR4a1FmWkZPQUJEM3AyeDZxQVk5LUFDdWVrVktxWlB3bXYzOVBBN2JxOVktN3BNdTRRRi1LTUViOGNtUC10RUNzeUVWcmdWZUV6aWFjTHJzcnlQaktqSjRabW8xbVhpXzExaFJHMk9qOGJ1bVRRekpfR2xhSnR1NW9TN3dYbTMtX19mY3NjSm9qOXlMdzhGRlBnTGJVRzNVZGhJV09KMi1PNEhEamNoRUtIZDZVb2JmU1RqSlBxM1o0ZEZUTEE?oc=5) (FinanzNachrichten.de, 02.12. 11:02, Prognose)
+
 ## Dienstag, 01.12.2026
 
 Zertifikat +0,15 % (+0,23 €), SAP-Aktie −1,57 %, DAX +0,69 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).

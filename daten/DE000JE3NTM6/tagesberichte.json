@@ -2017,5 +2017,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-02": {
+  "datum": "2026-12-02",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +0,08 % (+0,11 €), SAP-Aktie −0,18 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).",
+  "kurse": {
+   "z_geld": 139.78,
+   "basis": 189.0,
+   "dax": 25755.49,
+   "z_pct": 0.078757,
+   "basis_pct": -0.179571,
+   "dax_pct": 0.803556,
+   "dz": 0.11,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!",
+    "quelle": "sharedeals.de",
+    "zeit": "2026-12-02T09:04:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOel95a1hhcjFTNkYyVXZzd3ZyQzBVR091SnNCcDQ4SHBRZzY0alU1WEQ5Nzc2UzFXUXc5ZThoMXZPdkNCQlhTOXBDRGhqUGdHbTdFcXJJdGhucWN5Skpva1VtQzlGR3JGNHBLbXJkWlpwaXVBZllXZ3Z5OUdIby1SZkRR?oc=5",
+    "kategorie": "Personalie",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX-Prognose: Stabil, Buffett ist tot – Siemens Energy, Bayer, SAP, MTU, Salesforce, Nvidia im Fokus",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-02T06:57:34+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5kVGZ2SV9LbUVpeE56SmM1Q1BaY2ZDZ2h2ZjlrNzlVQWJ4d3czS3NBZlNRQ2NON1RJUzI1THVwa3hnWnpEQTFrYXlscDJfMGFEVUZSaUpDNlhOcHFIbmQwSWlzTDdtZEpaZGJfU2dLUmlXWjgxck4ybC0tQ2pxM1cyQndJMFdYanhiRXlmZUVOU0pETngybFNCLWpQMU9ua2tTVTQ2WHFvVFgxOWUtVUdidUtYUGhrY24yN09wRVlyUE0zYlNoRjRuRFB2bkZhd05haXd6dzJSTUdIX0ZPX09ocw?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie Prognose: Analysten sehen im Schnitt rund 240 Euro – reicht die Cloud-Beschleunigung gegen den KI-Zweifel?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-01T21:56:23+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVWbW1Ra204eDctdnM4VnRoSzFGQjI4NlVLSE1zSWJOck1jWHNUSHExbW1kcmlNOUgzR09XSkM2cEM3b0x4UmZBZDdVNE96TWxDbFRPNHgyMkhacEV4eWlzSXNwbFVtaG1JUWxGczlXZllnMEFyVHRnLVVuU1llM0hMbmJCUEVtQkttYXRpMFYwWE1JY0xWalJMLW9fZEJ6QVFYX1REOXEzWkE?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Dax steigt leicht trotz Inflationsängsten",
+    "quelle": "Hasepost",
+    "zeit": "2026-12-02T12:52:07+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95bDhlVnhJUVVaS1RpZHU5TGdtd0czZ1ZGWEJ6SHo2UVJGTmpNXzM3ME95a2FoMV93eVdWeUVTbFk4azl4aS1sSUxRa2dsaU1wZnhkZldRSW9Qb3E2QldBeWJEbnJtVXFuRHBuN2VVNzhYNVJMUmJyTFhR?oc=5",
+    "kategorie": "Makro",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Hannover Rück Aktie: DAX Verlierer am Mittag - Goldman streicht die Kaufempfehlung, trotz höherem Zielwert von 308 Euro",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-02T12:22:29+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3J3R2tFWS1mY2I3a2NGSGtVbmpvUTRqeUZOSlJRV3ZhcFF6NkZjNFpqOWZwVUZNMElxZGp3UUlVbW9JUFRQSUFubWxFOVJkU183Y1FYNjVvZWVrZkxYd0F2REV0a0ZKTWdLV1VWOHNfSUo4czdwOEZ1NXVtTHpwYlZlck5HLUhkcm5mV1dsV0s2eEV4eC1OWjZBUkNpd1lSWnFrMXpTbzA4RXhtdTdPUQ?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX Prognose für Mittwoch, 02.12.26 - Aktuelle Einschätzung und Chartanalyse",
+    "quelle": "FinanzNachrichten.de",
+    "zeit": "2026-12-02T11:02:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGRvUnd4Y0dOS1NEQ21xR3lTYXZzQzA3XzR4a1FmWkZPQUJEM3AyeDZxQVk5LUFDdWVrVktxWlB3bXYzOVBBN2JxOVktN3BNdTRRRi1LTUViOGNtUC10RUNzeUVWcmdWZUV6aWFjTHJzcnlQaktqSjRabW8xbVhpXzExaFJHMk9qOGJ1bVRRekpfR2xhSnR1NW9TN3dYbTMtX19mY3NjSm9qOXlMdzhGRlBnTGJVRzNVZGhJV09KMi1PNEhEamNoRUtIZDZVb2JmU1RqSlBxM1o0ZEZUTEE?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

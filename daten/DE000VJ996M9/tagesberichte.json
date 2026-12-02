@@ -1128,5 +1128,49 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-01": {
+  "datum": "2026-12-01",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 76.805,
+   "basis": 80.54,
+   "dax": 25558.8,
+   "z_pct": -0.117043,
+   "basis_pct": -0.6415,
+   "dax_pct": 0.729575,
+   "dz": -0.09,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-02": {
+  "datum": "2026-12-02",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +0,08 % (+0,07 €), Beiersdorf-Aktie +2,04 %, DAX +0,76 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 76.87,
+   "basis": 82.18,
+   "dax": 25752.85,
+   "z_pct": 0.08463,
+   "basis_pct": 2.036255,
+   "dax_pct": 0.75923,
+   "dz": 0.065,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

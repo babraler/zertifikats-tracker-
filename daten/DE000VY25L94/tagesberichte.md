@@ -2,6 +2,38 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 02.12.2026
+
+Zertifikat +0,83 % (+0,62 €), Beiersdorf-Aktie +2,04 %, DAX +0,77 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3Z1MEtDN082TWNwUG5QU3c4cHVuWjBGSFZJbW0yQ09KWDlRblAtOXEydklIZl9qZkF2LVctaG9OT0xVYnZQbGNWUzllQ2hYYUkteG11VFJtVmF6WlZVVUNQMlU0ajUzNGl5eDU2ZDdTeHg2QTAwcm5SUmwzQ3VoR0ZRQzR0VVp1aUVxVHJIMkV1VXFZU1pYVC1RRzIxN0dvdDdKUFFLN2kzVmsyOGZQQw?oc=5) (AktienCheck.de, 01.12. 19:22, Analyst/Kursziel)
+- [Beiersdorf-Aktie: Unternehmen erholt sich](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmozY1VleTNwRjF3RUdtOGZvLTRyRkNJZTJ3dW5JZ3dyLXpHODdTUVZ2NUF0dC1QN3N5RXp0UjY3c0hzd3RPMDE0bk9LcmpUcjg5YnpDOGo4RHdxX0VqZjZCZGdESkdHNU5heWhQOV9sSmVYazNjZWIxNjRCZGNTZDBveWZpNGw1WnlyZ3YtaW9ZeldxU1c5QXMyNTh0OENrV2pGVUo3b0QwWFVxaEV4SXIxSQ?oc=5) (WELT, 02.12. 11:04, Sonstiges)
+- [Beiersdorf-Aktie unter 38-Tage-Linie](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFBJbkNqaVJoNzhOa2loVlIwb1VHcHdZQ194NllmNkE2LVhBNzI5Y0tTZ0lZOUh2dDluX2dGVHRBVFpNMDdJQmNIeE5nTU5uem1CMUxEOXpHZ0ljR092TlFVWG8yYkR3YkhQSzNkbEtQdlZPZEMwWGNfd3g4OHRweXBrb2Zjdw?oc=5) (boerse.de, 02.12. 08:11, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Dax steigt leicht trotz Inflationsängsten](https://news.google.com/rss/articles/CBMiekFVX3lxTE95bDhlVnhJUVVaS1RpZHU5TGdtd0czZ1ZGWEJ6SHo2UVJGTmpNXzM3ME95a2FoMV93eVdWeUVTbFk4azl4aS1sSUxRa2dsaU1wZnhkZldRSW9Qb3E2QldBeWJEbnJtVXFuRHBuN2VVNzhYNVJMUmJyTFhR?oc=5) (Hasepost, 02.12. 12:52, Makro, eher positiv)
+- [5 Prozent Plus – Citis DAX-Favorit für 2027 steigt schon heute kräftig](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWm5uRk9rWHI0TGJDWjZodkNKLUhTeWpoLUlWWXJlQnc3c2g2blo5cmhnd0ZJV18tYWx0MkRQU1JFMDBCWUkwYjN5OVJzVE1rUGZxZmlicnJ3aTFGWi1BTFZZVnphX3BabFk3bWFrYi12XzZYQzBlbldha1lQWklvM25yZFZVQ3dfT3V3MU01ZFBSS0RxUHY5eURKYWIzdzVLY2FRMEU3VzhzcTJ6a3VNVWJRQ0MydkpoZTlwaXBIN3VTczFySUE?oc=5) (Der Aktionär, 02.12. 14:34, Sonstiges, eher positiv)
+- [DAX Analyse am Mittag - Stark, aber auch stark genug?](https://news.google.com/rss/articles/CBMiigFBVV95cUxPejNDbmlZNmVYUXlpbTdwSWk4bVJjTmlPQTdpUmZGbFR6UFJwbTc4b0tjTUVIMTB2Y2xlRGV0OEQ3UjFlN0kzb0Jwc2JheVJqWmZiQkpBNnZGZ05wbjc5ckhHb0JvMzdRMDUzSHJlTG9OSHVITkxzNDdvMHhhYUhQRmg0OUc0YjN2TVE?oc=5) (stock3, 02.12. 13:35, Sonstiges, eher positiv)
+
+## Dienstag, 01.12.2026
+
+Zertifikat −0,75 % (−0,57 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0dqU3pOUVV3czdkNklHUUF2UEhNYlVGamdpS1kwSmExUnk5YUpYb1psUzl4M0FWMVRlRWlRZnAxRUZEQlBZXzhyQ0ZxMTNDbUFyaVZGTS1kemhSMGYxM0g0QmQxZENTX2tXazQzX3hMazU0bi1rbEtOUEF3S3FGQ3U4ckdLVGFVZGljelY5WEduSVRRSndwOFlncjJKSlZhTTBuV1ItNUE?oc=5) (AktienCheck.de, 30.11. 18:02, Sonstiges, eher negativ)
+- [(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQXZkczV5RlFNT2hpMHJKQjBzWVJxS2hZLTVndW52ckY5R2lUcVIzNXFLTHM3RnFtUnRDWERORnFabWhPN25QOVVMOU16VzZ6NWUydHFXNl9GeUM5bnBfM1JTWWVkN2RZVU9yRjVLWmZqTDJUd3hjeExRdkxGZVdFclgxb2tjS3dSaDBfSVdrU3h2eTQ4SDRmUGxtNVQ0dGlUUDVBcFdLQmJVUkx5dkczYWpvaE1Yb1ZQcDNGMHZLZEROVEM1dlRvdElsNmI5dGNCemFPbmZxNEVBd3FOZDV3cGxYTDY?oc=5) (Manager Magazin, 01.12. 11:59, Personalie)
+- [Beiersdorf Aktie kaufen oder verkaufen: Analystenbewertungen im November \`26](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzk3MlI2M0prcG5OMzVuUnkwVm1lMzZVZWJFRURiRkQ0TXl5eXdITDRobEg3dW5UQnROd3RPRnZBemlWMFA3R2FXbU5FbXhCQnc2aVpyLV9CSzRWaWZvX1h3VjFFNEJBYWY4WUtGUno1dUtWRkNJMUJSMXFzMDlPZGNwWHFVQ0tsbXBSSEhya2JjNkpZeC16N2lYOUV6el9OaEpILTdyWjEyOGdZS0ppVHZZbmtvT2xFN1daRnpvUUVRUHVfM0l0RXkybXFYV1hublhtZVRQYmQ?oc=5) (wallstreetONLINE, 01.12. 08:00, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMklMaWxLVzE4RF9WYTJzakJjSWE0ZTBSMDNNeUVpSmhzTHgyMVhWTXRVbEpxZ1VXOXhCeUJVU1JEazhLdGlWTzM2RW1VTWtPZU03NGFrNFVVMGg2VktLVUJsME80TF9leTlSSTRiQlhzN3BaWWMyLWhuT2VqV2RZRFRJd1p5ejRWRTI5TXYtbUFBTFB4NDhEWWdOMkdUNVRtQXVra0dwX0tBeVZ2Sk5F?oc=5) (Finanzen.net, 01.12. 12:25, Sonstiges, eher positiv)
+- [DAX nimmt Erholungskurs auf: Anleger blicken auf Konjunkturdaten](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXdJT0l1N3VnZ0xyU2FZb2xhSW5yRVBzYm94YXptMUl3N2pWV1h4VXotWVVhQnA1MDBRT2Q2Qjh0YndHTUJVWFdsb3J1ZWtEcVZ4cFRTYy1QWUNOZjZxTVpERENpekdIMEFDdDljWEpCVXhCM0c0T0ExYlZjT0U0S19nN210bHZwTG5SYmRtTk0yRWVUYWh3Q3lwUmFNdDFDYWFHLWJOSERMMHFEQ2xUbmRYWVF6OFpXdXBn?oc=5) (Finanzen.net, 01.12. 09:46, Makro)
+- [DAX-Start: Inflation Eurozone, Hohe Zinsen belasten Aktienmarkt](https://news.google.com/rss/articles/CBMibkFVX3lxTE1YVjV1QTlnMnk4a21JT2hOUTV2SGlfQjBNV1Rsa0lNeTR6RWprRmN1QUg5NnBLbVhYckdiMHZOQ1dzUW9BMXZURm03WFJuRE5tU0d0VWN3amdkZDAwak5Ra1BuWTFxd19OUklWM3Fn?oc=5) (tagesschau.de, 01.12. 09:27, Makro)
+
 ## Montag, 30.11.2026
 
 Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
