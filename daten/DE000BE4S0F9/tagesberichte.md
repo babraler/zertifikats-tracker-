@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 03.12.2026
+
+Zertifikat −0,97 % (−1,85 €), SAP-Aktie −1,61 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Rivale verliert zweistellig nach Quartalszahlen“ (Börse Online, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Jeder dritte Dax-Finanzchef ist jetzt eine Frau“ (Börsen-Zeitung, Personalie).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Rivale verliert zweistellig nach Quartalszahlen](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDlxSjAyUDAzeUtXNGlNZGZmRkNyMWgzUVdEY2pNc3dTTWthbzZfNkRKYV83VnlxcUdmOGRIckZsZS1iMkFVVTEzYk5nOEZ6R2dWWGQxWnVUR3Q0cFZrdVVXQWhlalNmZGxZUG9MRjd4b1lRTVM2YjhxdWJYYmxNV0Y4UWxlZ0NKcldlZFhtYm5vTDNqSGhfbzJkYXNmQjB0ajlEZERBWVJKZkFGVmo0UHVKQQ?oc=5) (Börse Online, 03.12. 13:58, Quartalszahlen, eher negativ)
+- [Salesforce verliert – ist das die Chance für SAP?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVpRN2ZNQ2E1NWVYZm1CNHllZzF4N1B5Y25sUlhmcmZRVHowVThSX3JRVlRKS0dGSGMyWTdzVF9vYzdIQmFzQ1hoWWllX3k1bC03LV82N2hKN3A0YlRqWlpHajcxRllTaDlxM1gxazVKdWs1TmJhMW9rNF9GSmhyY2dES0FEMkdZWWs5dUVJZW9FMjZNWkZpREx6Rm1FWGNNc3ZWRmVTbTZ0Z2Z6d1E?oc=5) (Börse Online, 03.12. 14:00, Sonstiges, eher negativ)
+- [SAP SE Aktie News: SAP SE verliert am Vormittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDE3cVlwcmJxM2FmdDdwRGdxejBFV1RzR0dxV2JfcFJpSUN0ZVFERFhIWmE1d2t3V3VIT1YzVE1XWndsZi1sZTBfVklEem04XzhTb1EyOEZUUXNfZ2N3RmZ2ZVVGNDB1UlZ6ZXJqLW13SUZFSkxLcmFtN19hYVpWdzVTSlA2MGY0S2xuQ25tNzQ?oc=5) (finanzen.ch, 03.12. 09:29, Sonstiges, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Jeder dritte Dax-Finanzchef ist jetzt eine Frau](https://news.google.com/rss/articles/CBMikgFBVV95cUxORlZKRllDZEJYUjl5dW1FUUhnLXU5dHRsQW5LYUl4ZDNGZThwVG43dEoyZV9jd3hpbTk1ck55TGsyajd4WDVqZUF3a3pjTGIzZE85c1FtWUdXWTkyMTU4LUFCRjN6aUpTWjluLS1PeUdXbEptNFZXT0UzSmVDWnh4YkoweVNta2JfZU1mUmVrcXVkUQ?oc=5) (Börsen-Zeitung, 03.12. 13:16, Personalie)
+- [AfD-Chef Chrupalla behauptet Treffen mit Dax-Managern – doch niemand will es gewesen sein](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHVWXzgtckFRS0NWVmtvaFN3V0w2b29sYTN6bXY2Wlp3QmFMNDh0Ym9pR3YtVE1YTXUzTGpJdGk4R3d2Zm43UkNjLUtHeXdMTDF0STVmNjk0am9CQ0pZOEJVdkFSMlRYYkJBOXRKNXJiVUJhak55Y0xJSmtab284ekRETlE2SjRqWk1qcWZSVlptWEFweEN3SjZsa1lFX1dNOEE?oc=5) (SZ.de, 03.12. 13:05, Personalie)
+- [DAX könnte Jahresendrallye jetzt starten: Infineon nach Mega-Comeback – Dieses Kursziel überrascht](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYjU5S29TRS1EeHgxRVZTZ2oxT2RZMGZqTVNnSnM1MG9jSURMNHZFQkl2cnVXaUZwbVRoc1NkdFdhQVJfeUs3Nm9Wc0pfd2RiU0ZSZ2ZFQkVWRE1nbWM0cXBtS1RhaTlSQ3A0eGVUX0t2c0JCMEVoQXFUcF9wem5YdDNwcFRBSl9BcS1rUTVWRHpLNTRYSUROelYxZXpodzBTWENoM1dnMFBYU1J5dXViU3JodDhLMm1EdUFXVVowM0p4RjZQWG91cy1PNThIZ1p2bjBOdVBocDJQWjVTTURULU40Wmlzb3Q2Vmx3Ty05SXV4LUM3blpyQg?oc=5) (BörsenNEWS.de, 03.12. 12:04, Analyst/Kursziel)
+
 ## Mittwoch, 02.12.2026
 
 Zertifikat −0,96 % (−1,86 €), SAP-Aktie −0,15 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).

@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 03.12.2026
+
+Zertifikat −0,21 % (−0,29 €), SAP-Aktie −1,58 %, DAX +0,22 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Mittwoch, 02.12.2026
 
 Zertifikat +0,08 % (+0,11 €), SAP-Aktie −0,18 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).

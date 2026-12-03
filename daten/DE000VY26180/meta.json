@@ -11,14 +11,14 @@
     "basis_isin": "DE0007164600"
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.43,
-    "max_ertrag_pct": 2.34017875418,
-    "discount_pct": 22.3211446741
+    "max_ertrag_eur": 3.67,
+    "max_ertrag_pct": 2.50802979567,
+    "discount_pct": 21.2584668315
   },
   "abruf": {
-    "datum": "2026-12-02",
-    "handelstag": "2026-12-02",
-    "zeit": "2026-12-02T15:11:18+01:00"
+    "datum": "2026-12-03",
+    "handelstag": "2026-12-03",
+    "zeit": "2026-12-03T19:30:52+01:00"
   },
   "quelle": "onvista.de"
 }

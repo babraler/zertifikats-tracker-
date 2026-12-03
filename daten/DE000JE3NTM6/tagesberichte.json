@@ -2095,5 +2095,27 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-03": {
+  "datum": "2026-12-03",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,21 % (−0,29 €), SAP-Aktie −1,58 %, DAX +0,22 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 139.49,
+   "basis": 186.02,
+   "dax": 25812.68,
+   "z_pct": -0.207469,
+   "basis_pct": -1.57672,
+   "dax_pct": 0.22205,
+   "dz": -0.29,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

@@ -1293,5 +1293,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-03": {
+  "datum": "2026-12-03",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,20 % (−0,15 €), Beiersdorf-Aktie −0,85 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef“ (Manager Magazin, Personalie). Gesamtmarkt: „DAX ausgebremst – Börse zwischen Konjunkturoptimismus und Zinspessimismus“ (wallstreetONLINE, Makro).",
+  "kurse": {
+   "z_geld": 76.18,
+   "basis": 81.48,
+   "dax": 25812.68,
+   "z_pct": -0.196515,
+   "basis_pct": -0.851789,
+   "dax_pct": 0.225786,
+   "dz": -0.15,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef",
+    "quelle": "Manager Magazin",
+    "zeit": "2026-12-03T12:01:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHdjYnprYWx0dGlPdzIweGFMZUlUTUUzVENQZ01KTVdZLW55djdraGV2X2daNTRCX1FNYXRtVVlQZUt2UFpyX3hPeldVeHJWOE5ad01SU2w0MTBvT1d1V3ZybmZQOE9PYlk1UE5LbVlZMlJTV0tSYkRQUjJBYk1vSXFzd1ZkcVNNV2FJM1RRV1ZZZ1JxSmRoaE9HR2tKcEM3Nlo4cjFUNU1wQzc5S2VsSHYwQ0xORC1rSG00RG04b0M2aWNqRE16MHNuR3RLOGR0bHJUNjZTXzk?oc=5",
+    "kategorie": "Personalie",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf ernennt neuen Leiter für die Region Deutschland/Schweiz",
+    "quelle": "MarketScreener Schweiz",
+    "zeit": "2026-12-03T11:46:16+01:00",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEwxMEhpVXBteHd1V1ltVGF2TnlyYzE2c0daeFJuWlNSbG9PTUdMRnU0TXJhTHM2aW1hLUFvYWNTTkd3NWZQV1pkeFV1N1VmR29TU3Y1V3BwM1ZMZ3dyd2FzRWY5a0twajduQmo5a0F2OTBGaVBiUU1GcnpoWjZMdnh3OVY4dzlvaVZhdVpNN0xNUjhKVzZBbFREV1BsWlI3SkxiSHNXZUkwTWtrUkZmeXpPbTNPZ1ZhUEVrWkZtWW1MYUM5Nnc5TkdjZEhadw?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Aktie DAX Gewinner des Tages: NIVEA-Konzern zieht an – Comeback des Defensiv-Klassikers?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-02T17:58:42+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnJ1UTczRklqSElGakhLeFMzSFM3dG9YVkpVUXZleF8zLTRPNEE5ZDFxc2Y4MHFDbUlKMzNxckRyN3IybWZWLXNHUUtlMWRoRnF5SXRsTloxZjczRm9QUlRnY2pKZFg2ckpWUnpSMDU5WlF3NnhVTFVUdlFZZU94UzNUcFZBUkhGRDRvQlQxYVVTMHRVSkpjZG83RTNjcXVEdTh0NmRXWW9PUQ?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "DAX ausgebremst – Börse zwischen Konjunkturoptimismus und Zinspessimismus",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-03T16:59:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObmphYkwyVlN2UHp4NlR5VVBFdHRPVy1OekdvVFFlakxrdjJvaUVCOHlJU2s3M0JKem9TTE1LRTVuVlNoNnNVXzhMcF9yam8zajJ0SDBWT2FYVXBRZnp3RFlqWTNFU2FxVWJDZUZoc0FUUWw3aUdwc2tsdTk5RHp2ZzROU1Y4Ukh5d1EzeWJ4dmVtM1NEQ0l2ZUVyWDYxTDZZQU9COGNCa1plekZTeVJVLXRMWjA4MWRkZHMyNlhaN0YwSjVwSnRkNWU1NmY5VnBtcnc?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Lufthansa vor DAX-Entscheid: Analysten uneins über das Kursziel",
+    "quelle": "Investor-Verlag",
+    "zeit": "2026-12-03T16:48:25+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzJ5amVHcGoxTkFEUV9yLThObmZNTmFuemRkYmRFNUdEaGV2WURXN0RydmJKMUtRcUYzTDhySXJIZWd0eHlpbHhkdHJNdjkyUkltQVZNS0IyQ0VzbTRJZXg1MWVOTjM0QlFZUzVyVEtSRmVRVklKTEl6R2hEUlZDdnVmNnFaRkFCdnJaSEdrbUd0eHFZaWx1dU5zTkhmcGhQSWFVX21Bc3NoYzhSTnJxdGhkb1N4aTJHMHJURlRrQVF5Ul9YLU9iN1hVd2JHMFVpcEs3Rk1ERVVsMzlFLXZDMA?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Börsen-Check: DAX, KI und Bitcoin – was bringt 2027?",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-03T16:11:57+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3hkdk9Cdm0zRTNleVJWNWNCUGdoSkZteGp4OVBoRnBqc1FfaDdqTnBTVWliUjY3aVJtOTBKcXVITDhEZ3JLUmR1aW1UaEpiVV9UM3JtR01mLTBXMWd1ZExmQUNWWTFlM0R1YzZ0TlI5enJXTDMyYkhSaF9XT1lsT1czM2hyZ2ZOUkxONnZDQWVqTjk4ZTFpaDktNDV3ZXdlZlFWU09uNVRjdnhOc1E?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
