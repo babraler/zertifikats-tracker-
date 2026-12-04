@@ -4,6 +4,7 @@ Es wird nichts umgangen: ehrlicher User-Agent, bei 403/429 sofort Abbruch.
 """
 import json
 import math
+import re
 import time
 import urllib.error
 import urllib.request
@@ -22,6 +23,7 @@ DAX_ISIN = "DE0008469008"
 # eod_history liefert ab startDate vorwärts; Länge je range (geprüft am 09.11.2026: M1/M3/M6/Y1).
 RANGES = (("M1", 28), ("M3", 85), ("M6", 175), ("Y1", 360))
 PFADE = {"STOCK": "stocks", "INDEX": "indices"}
+ISIN_MUSTER = re.compile(r"[A-Z]{2}[A-Z0-9]{9}[0-9]")   # nur für fullmatch; Prüfziffer prüft konfig.py
 
 
 class AbrufFehler(Exception):
@@ -70,13 +72,13 @@ def _sperr_meldung(e):
     wert = (getattr(e, "headers", None) or {}).get("Retry-After")
     wert = "".join(c for c in str(wert or "") if c.isprintable())[:40].strip()
     zusatz = f", erneut versuchen nach {wert}{' s' if wert.isdigit() else ''}" if wert else ""
-    return f"Der Dienst hat den Abruf abgelehnt (HTTP {e.code}{zusatz}). Kein Umgehen, Lauf wird beendet."
+    return f"Der Dienst hat den Abruf abgelehnt (HTTP {e.code}{zusatz}). Kein Umgehen, der nächste Lauf fragt wieder."
 
 
 def hole_json(url, **kw):
     try:
         return json.loads(hole_bytes(url, **kw))
-    except ValueError:
+    except (ValueError, RecursionError):
         raise DatenFehler("Antwort ist kein gültiges JSON.") from None
 
 
@@ -187,6 +189,8 @@ def historie_url(art, entity, notation, start, ende):
 
 
 def snapshot_url(art, isin):
+    if not isinstance(isin, str) or not ISIN_MUSTER.fullmatch(isin):
+        raise DatenFehler("Ungültige ISIN für den Abruf.")   # z. B. Basiswert-ISIN aus einer fremden Quelle
     pfad = "derivatives" if art == "DERIVATIVE" else PFADE[art]
     return f"{BASIS_URL}/{pfad}/ISIN:{isin}/snapshot"
 
@@ -195,18 +199,27 @@ def lade_historie(art, entity, notation, start, ende, **kw):
     return parse_historie(hole_json(historie_url(art, entity, notation, start, ende), **kw))
 
 
-def lade_alles(isin, start, heute, **kw):
-    """Snapshots (Zertifikat, Basiswert, DAX) und Historien ab start. Rückgabe: ein Dict."""
+def lade_zertifikat(isin, start, heute, **kw):
+    """Snapshot und Historie eines Zertifikats ab start (2 Anfragen). Rückgabe (zertifikat, historie)."""
     z = parse_zertifikat(hole_json(snapshot_url("DERIVATIVE", isin), **kw))
-    art = z["basis_art"] if z["basis_art"] in PFADE else "STOCK"
-    basis = parse_xetra(hole_json(snapshot_url(art, z["basis_isin"]), **kw), art)
-    dax = parse_xetra(hole_json(snapshot_url("INDEX", DAX_ISIN), **kw), "INDEX")
-    hist = {
-        "z": lade_historie("DERIVATIVE", z["entity"], z["notation"], start, heute, **kw),
-        "basis": lade_historie(art, z["basis_entity"], z["basis_notation"], start, heute, **kw),
-        "dax": lade_historie("INDEX", dax["entity"], dax["notation"], start, heute, **kw),
-    }
-    return {"zertifikat": z, "basis": basis, "dax": dax, "historie": hist, "basis_art": art}
+    z["basis_art"] = z["basis_art"] if z["basis_art"] in PFADE else "STOCK"
+    return z, lade_historie("DERIVATIVE", z["entity"], z["notation"], start, heute, **kw)
+
+
+def lade_wert(art, isin, start, heute, **kw):
+    """Xetra-Snapshot und Historie einer Aktie (STOCK) oder eines Index (INDEX) ab start (2 Anfragen)."""
+    snap = parse_xetra(hole_json(snapshot_url(art, isin), **kw), art)
+    return snap, lade_historie(art, snap["entity"], snap["notation"], start, heute, **kw)
+
+
+def lade_alles(isin, start, heute, **kw):
+    """Zertifikat, Basiswert und DAX mit Historien ab start (6 Anfragen). Rückgabe: ein Dict."""
+    z, hist_z = lade_zertifikat(isin, start, heute, **kw)
+    art = z["basis_art"]
+    basis, hist_basis = lade_wert(art, z["basis_isin"], start, heute, **kw)
+    dax, hist_dax = lade_wert("INDEX", DAX_ISIN, start, heute, **kw)
+    return {"zertifikat": z, "basis": basis, "dax": dax, "basis_art": art,
+            "historie": {"z": hist_z, "basis": hist_basis, "dax": hist_dax}}
 
 
 def historie_start(laufstart, heute):
@@ -215,4 +228,5 @@ def historie_start(laufstart, heute):
 
 
 __all__ = ["AbrufFehler", "GesperrtFehler", "DatenFehler", "hole_bytes", "hole_json", "parse_zertifikat",
-           "parse_xetra", "parse_historie", "range_fuer", "historie_url", "lade_alles", "historie_start"]
+           "parse_xetra", "parse_historie", "range_fuer", "historie_url", "lade_zertifikat", "lade_wert", "lade_alles",
+           "historie_start"]

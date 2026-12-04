@@ -33,7 +33,7 @@ class Basis(unittest.TestCase):
     def schreibe(self, ordner, name, text):
         p = ordner / ISIN / name
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text, encoding="utf-8")
+        p.write_bytes(text.encode("utf-8"))   # LF wie speicher.py, auch unter Windows
 
     def lies(self, ordner, name):
         return (ordner / ISIN / name).read_text(encoding="utf-8")

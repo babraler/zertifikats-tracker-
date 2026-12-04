@@ -58,7 +58,7 @@ class TestUnerwarteteFehler(Basis):
         return json.loads(self.pfad("ausgabe", "status.json").read_text(encoding="utf-8"))
 
     def test_fehler_im_abruf_landet_im_status(self):
-        with mock.patch("lauf.onvista.lade_alles", side_effect=KeyError("x")):
+        with mock.patch("lauf.onvista.lade_zertifikat", side_effect=KeyError("x")):
             self.assertEqual(self.lauf(Router()), 1)
         self.assertFalse(self.status()["ok"])
         self.assertIn("KeyError", self.status()["meldung"])

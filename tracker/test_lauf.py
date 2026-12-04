@@ -17,6 +17,7 @@ CONFIG = {"isin": "DE000JE3NTM6", "demo": True, "start": "2026-11-10", "wochen":
 RSS = ("<?xml version='1.0'?><rss><channel><item><title>SAP hebt Prognose an - Handelsblatt</title>"
        "<link>https://news.google.com/a</link><pubDate>Mon, 09 Nov 2026 13:09:00 GMT</pubDate>"
        "<source>Handelsblatt</source></item></channel></rss>").encode("utf-8")
+VONTOBEL_ISIN = "DE000VY26180"
 VORLAGE = "<html><script>const DATEN = /*__DATEN__*/null;</script></html>"
 
 
@@ -35,10 +36,24 @@ class FakeAntwort:
 
 
 class Router:
-    """Ersetzt urlopen: liefert Fixtures je Adresse und zählt die Abrufe."""
+    """Ersetzt urlopen: liefert Fixtures je Adresse und zählt die Abrufe.
+
+    Vontobel kennt nur VONTOBEL_ISIN (Testdaten vom 04.12.2026); für andere ISINs antwortet es leer (HTTP 204).
+    """
 
     def __init__(self, fehler=None, news=RSS):
         self.urls, self.fehler, self.news = [], fehler or {}, news
+
+    def vontobel(self, url):
+        if VONTOBEL_ISIN not in url:
+            return b""
+        if "/prices/" in url:
+            return (DATEN / "vontobel_preis.json").read_bytes()
+        if "/detail/4" in url:
+            return (DATEN / "vontobel_tage.json").read_bytes()
+        if "/detail/1" in url:
+            return (DATEN / "vontobel_intraday.json").read_bytes()
+        return (DATEN / "vontobel_produkt.html").read_bytes()
 
     def antwort(self, url):
         for teil, code in self.fehler.items():
@@ -46,6 +61,8 @@ class Router:
                 raise urllib.error.HTTPError(url, code, "x", {}, io.BytesIO(b""))
         if "news.google.com" in url:
             return self.news
+        if url.startswith("https://markets.vontobel.com/"):
+            return self.vontobel(url)
         tabelle = [("/derivatives/", "zertifikat_snapshot.json"), ("/stocks/", "aktie_snapshot.json"),
                    ("/indices/", "dax_snapshot.json"), ("/DERIVATIVE/", "hist_zertifikat.json"),
                    ("/STOCK/", "hist_aktie.json"), ("/INDEX/", "hist_dax.json")]
@@ -130,7 +147,8 @@ class TestErsterLauf(Basis):
     def test_nur_erlaubte_adressen_und_ehrlicher_agent(self):
         r = Router()
         self.lauf(r)
-        self.assertTrue(all(u.startswith(("https://api.onvista.de/", "https://news.google.com/")) for u in r.urls))
+        erlaubt = ("https://api.onvista.de/", "https://markets.vontobel.com/", "https://news.google.com/")
+        self.assertTrue(all(u.startswith(erlaubt) for u in r.urls))
         self.assertEqual(sum("eod_history" in u for u in r.urls), 3)
 
 
@@ -287,10 +305,12 @@ class TestMehrere(Basis):
         self.assertFalse(z2["status"]["ok"])
         self.assertEqual(z2["tage"], [])
 
-    def test_sperre_beim_ersten_fragt_die_anderen_nicht_mehr_an(self):
+    def test_sperre_gilt_je_quelle_und_wird_dort_nicht_wiederholt(self):
         r = Router(fehler={"DE000JE3NTM6": 429})
         self.assertEqual(self.lauf(r), 1)
-        self.assertEqual(len(r.urls), 1)                        # nur die eine abgelehnte Anfrage
+        # je Quelle nur die eine abgelehnte Anfrage: Vontobel (Emittent noch unbekannt), danach onvista
+        self.assertEqual(len(r.urls), 2)
+        self.assertEqual(sum("markets.vontobel.com" in u for u in r.urls), 1)
         status = json.loads(self.pfad("ausgabe", "status.json").read_text(encoding="utf-8"))
         for isin in ("DE000JE3NTM6", ZWEITE):
             self.assertFalse(status["je_zertifikat"][isin]["ok"])

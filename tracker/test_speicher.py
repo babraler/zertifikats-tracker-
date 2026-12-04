@@ -89,6 +89,37 @@ class TestZusammenfuehren(unittest.TestCase):
         self.assertTrue(speicher.ist_vollstaendig(voll))
         self.assertFalse(speicher.ist_vollstaendig(dict(voll, dax=None)))
         self.assertFalse(speicher.ist_vollstaendig(None))
+        self.assertTrue(speicher.ist_vollstaendig(dict(voll, z_quelle="emittent")))
+        self.assertFalse(speicher.ist_vollstaendig(dict(voll, z_quelle="historie")))
+
+
+class TestEmittent(unittest.TestCase):
+    """Schlusskurse des Emittenten (Geldkurs 17:30) sind die maßgebliche Reihe und ersetzen onvista-Werte."""
+
+    def test_ersetzt_historie_und_snapshot_behaelt_den_rest(self):
+        rows = {"2026-12-02": zeile("2026-12-02", z_geld=146.61, z_brief=146.9, z_quelle="snapshot", basis=189.0,
+                                    dax=25755.49, delta=0.1),
+                "2026-11-30": zeile("2026-11-30", z_geld=146.585, z_quelle="historie", basis=192.36)}
+        neu = speicher.uebernehme_emittent(rows, {"2026-11-30": 146.38, "2026-12-02": 146.48, "2026-12-03": 146.27})
+        self.assertEqual(neu["2026-12-02"], zeile("2026-12-02", z_geld=146.48, z_brief=146.9, z_quelle="emittent",
+                                                  basis=189.0, dax=25755.49, delta=0.1))
+        self.assertEqual((neu["2026-11-30"]["z_geld"], neu["2026-11-30"]["z_quelle"]), (146.38, "emittent"))
+        self.assertEqual(neu["2026-12-03"], zeile("2026-12-03", z_geld=146.27, z_quelle="emittent"))
+        self.assertEqual(rows["2026-11-30"]["z_geld"], 146.585)     # Eingabe bleibt unverändert
+
+    def test_ab_datum(self):
+        neu = speicher.uebernehme_emittent({}, {"2026-08-01": 1.0, "2026-09-01": 2.0}, ab="2026-08-15")
+        self.assertEqual(list(neu), ["2026-09-01"])
+
+    def test_ungueltiges_wird_ignoriert(self):
+        neu = speicher.uebernehme_emittent({}, {"2026-09-01": None, "kein-datum": 1.0, "2026-09-02": -1.0})
+        self.assertEqual(neu, {})
+
+    def test_spaeterer_snapshot_aendert_den_emittentenkurs_nicht(self):
+        rows = speicher.uebernehme_emittent({}, {"2026-12-04": 146.72})
+        neu = speicher.fuelle_snapshot(rows, "2026-12-04", {"z_geld": 146.75, "z_brief": 147.04})
+        self.assertEqual((neu["2026-12-04"]["z_geld"], neu["2026-12-04"]["z_brief"]), (146.72, 147.04))
+        self.assertEqual(neu["2026-12-04"]["z_quelle"], "emittent")
 
 
 class TestWochen(unittest.TestCase):

@@ -9,7 +9,9 @@ Wechsel des Zertifikats: nur `config.json` ändern. Daten liegen je ISIN getrenn
 ```
 config.json            {"isin": "DE000JE3NTM6", "demo": true, "start": "2026-11-10", "wochen": 10, "basis_suchbegriff": null}
 lauf.py                Einstieg: python lauf.py [--neu-bauen]  (--neu-bauen: ohne Netz, nur Auswertung/Ausgabe neu)
-tracker/onvista.py     Abruf und Umwandlung in Datensätze
+tracker/onvista.py     Abruf und Umwandlung in Datensätze (onvista)
+tracker/vontobel.py    Kurse und Stammdaten der Vontobel-Zertifikate direkt beim Emittenten
+tracker/quellen.py     Quellenwahl je Zertifikat, Sperren je Quelle, Basiswert/DAX einmal je Lauf
 tracker/speicher.py    CSV/JSONL lesen, zusammenführen; Wochenschnitte
 tracker/analyse.py     Beta, Zerlegung in Effekte, Auffälligkeit, Erklärungstext
 tracker/nachrichten.py Google-News-RSS: Abruf, Einordnung, Zuordnung zum Handelstag
@@ -24,6 +26,12 @@ ausgabe/index.html, ausgabe/kurse.xlsx, ausgabe/daten.json, ausgabe/status.json
 .github/workflows/taeglich.yml, .github/workflows/seite.yml, requirements.txt, oeffnen.bat, .gitignore, README.md
 ```
 Tests neben dem Modul: `tracker/test_<modul>.py`, `unittest`, Netz immer gemockt (Fixtures unter `tracker/testdaten/`). TDD: Test rot, dann grün. Ziel 80 % Kernlogik. Dateien 200–400 Zeilen, Funktionen < 50 Zeilen. Konstanten oben mit Quelle.
+
+## Datenquelle Vontobel (seit 04.12.2026)
+
+onvista lehnt seit 04.12.2026 alle Zertifikatsabrufe mit HTTP 429 ab. Plan B (Entscheidungslog 09.11.2026): Kurse beim Emittenten. Vontobel-Zertifikate kommen von `https://markets.vontobel.com/api/v1` (robots.txt erlaubt alles, ohne Anmeldung, geprüft 04.12.2026): `prices/{ISIN}/latest` (Geld/Brief jetzt; 204 leer = kein Vontobel-Produkt), `charts/products/{ISIN}/detail/4` (ein Geldkurs je Tag = Balken vor 17:30 Berlin), `.../detail/1` (5-Minuten-Balken heute und Vortag; daraus der Schluss von heute, erst ab 17:30 und nur wenn ein Balken ab 17:30 existiert). Ein Tagespunkt von heute zählt nie. Stammdaten einmalig aus der Produktseite (`__NEXT_DATA__`), geprüft (ISIN, WKN, Länge, Bezug). Diese Kurse ersetzen vorhandene onvista-Werte (`z_quelle` = `emittent`): eine einheitliche Reihe zum selben Zeitpunkt. Brief = letzter Briefkurs beim Abruf (Vontobel liefert keinen von 17:30). Delta, Theta, IV liefert Vontobel nicht.
+
+Quellenwahl je Zertifikat (`quellen.py`): Emittent laut meta.json Vontobel → Vontobel; anderer Emittent → onvista; unbekannt → erst Vontobel fragen, sonst onvista. Basiswert und DAX kommen weiter von onvista (Xetra), je Wert eine Anfrage für alle Zertifikate des Laufs. 403/429 sperrt nur die eine Quelle für den Rest des Laufs (Vontobel, onvista Zertifikate, onvista Basiswert/DAX, Google News). Was ankam, wird gespeichert; fehlt ein Teil, ist der Status rot und `meta.abruf` bleibt alt, damit der nächste Lauf es erneut versucht.
 
 ## Datenquelle onvista (Abruf getestet am 09.11.2026)
 
@@ -45,7 +53,7 @@ Abfolge eines Laufs: Snapshot Zertifikat → Historie Zertifikat/Basiswert/DAX a
 
 Spalten, ein Handelstag je Zeile, sortiert, Punkt als Dezimaltrenner:
 `datum,z_geld,z_brief,z_quelle,basis,dax,delta,theta_tag,iv`
-`z_quelle` = `snapshot` oder `historie`. Bei `historie` ist `z_geld` der Schlusswert der Emittenten-Notierung, `z_brief`, `delta`, `theta_tag`, `iv` bleiben leer. Bestehende Werte nie überschreiben, nur Leeres füllen. Fehlt ein Wert: Feld leer, Zeile trotzdem speichern.
+`z_quelle` = `snapshot`, `historie` oder `emittent`. Bei `historie` ist `z_geld` der Schlusswert der Emittenten-Notierung, `z_brief`, `delta`, `theta_tag`, `iv` bleiben leer. Bei `emittent` ist `z_geld` der Geldkurs 17:30 beim Emittenten (Vontobel); nur diese Werte ersetzen Vorhandenes, sonst nur Leeres füllen. Fehlt ein Wert: Feld leer, Zeile trotzdem speichern.
 
 ## Analyse (analyse.py, reine Funktionen)
 

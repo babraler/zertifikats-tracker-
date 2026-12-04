@@ -192,6 +192,15 @@ class TestXetra(unittest.TestCase):
         self.assertEqual(onvista.parse_xetra(d, "INDEX")["datum_berlin"], date(2026, 11, 10))
 
 
+class TestAdresse(unittest.TestCase):
+    def test_ungueltige_isin_kommt_nicht_in_die_adresse(self):
+        # z. B. eine Basiswert-ISIN aus einer fremden Quelle oder einer alten meta.json
+        for kaputt in ("x/../../y?z", "DE0007164600 ", "de0007164600", None):
+            with self.assertRaises(onvista.DatenFehler, msg=kaputt):
+                onvista.snapshot_url("STOCK", kaputt)
+        self.assertTrue(onvista.snapshot_url("STOCK", "DE0007164600").endswith("/stocks/ISIN:DE0007164600/snapshot"))
+
+
 class TestHistorie(unittest.TestCase):
     def test_parallele_listen_werden_datum_schlusskurs(self):
         h = onvista.parse_historie(lade("hist_zertifikat.json"))

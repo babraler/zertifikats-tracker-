@@ -11,6 +11,10 @@ from pathlib import Path
 SPALTEN = ("datum", "z_geld", "z_brief", "z_quelle", "basis", "dax", "delta", "theta_tag", "iv")
 ZAHLEN = ("z_geld", "z_brief", "basis", "dax", "delta", "theta_tag", "iv")
 VOLLSTAENDIG_FELDER = ("z_geld", "z_brief", "basis", "dax")
+# z_quelle: "snapshot" (onvista am Abend), "historie" (onvista-Tagesschluss, Mittelkurs am Abend),
+# "emittent" (Geldkurs 17:30 Uhr laut Emittent, z. B. Vontobel; maßgeblich, ersetzt onvista-Werte).
+EMITTENT = "emittent"
+TAGESQUELLEN = ("snapshot", EMITTENT)
 # Eine ISO-Kalenderwoche mit weniger Handelstagen gilt als unvollständig (Feiertage, Start mitten in der Woche).
 VOLLE_WOCHE_TAGE = 5
 
@@ -88,7 +92,8 @@ def schreibe_kurse(pfad, rows):
 
 
 def ist_vollstaendig(z):
-    return bool(z) and z.get("z_quelle") == "snapshot" and all(z.get(c) is not None for c in VOLLSTAENDIG_FELDER)
+    """Abgeschlossener Tag: Kurs aus Snapshot oder vom Emittenten, dazu Brief, Basiswert und DAX."""
+    return bool(z) and z.get("z_quelle") in TAGESQUELLEN and all(z.get(c) is not None for c in VOLLSTAENDIG_FELDER)
 
 
 def _kopie(rows):
@@ -111,6 +116,23 @@ def fuelle_historie(rows, hist):
                 z[feld] = kurs
                 if feld == "z_geld":
                     z["z_quelle"] = "historie"
+    return neu
+
+
+def uebernehme_emittent(rows, kurse, ab=None):
+    """Schlusskurse des Emittenten {Datum: Geldkurs 17:30} als z_geld eintragen, ab Datum ab (ISO).
+
+    Anders als die onvista-Historie ersetzen sie vorhandene Zertifikatskurse: eine einheitliche Reihe
+    (gleicher Zeitpunkt, gleiche Kursart) statt Mittelkurs am Abend gemischt mit Geldkurs zur Abrufzeit.
+    Alle übrigen Werte der Zeile bleiben. Alte Werte stehen in der Git-Historie und im Branch kurse-backup.
+    """
+    neu = _kopie(rows)
+    for d, kurs in kurse.items():
+        k = _kurs(kurs)
+        if k is None or not _datum_ok(d) or (ab is not None and d < ab):
+            continue
+        z = neu.setdefault(d, _leer_zeile(d))
+        z["z_geld"], z["z_quelle"] = k, EMITTENT
     return neu
 
 

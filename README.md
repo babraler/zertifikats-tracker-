@@ -75,7 +75,7 @@ Statt des Branches geht auch der entpackte Ordner `daten` aus `kurse-backup.zip`
 
 ## Hinweise
 
-- Datenquelle onvista mit ehrlichem User-Agent. Bei 403/429 bricht der Lauf mit klarer Meldung ab, nichts wird umgangen; die übrigen Zertifikate werden in diesem Lauf nicht mehr angefragt (jede Anfrage würde die Sperre verlängern). Nennt onvista eine Wartezeit (`Retry-After`), steht sie in der Meldung. Die Schlusskurse verpasster Tage holt der nächste erfolgreiche Lauf aus der Historie nach.
+- Datenquellen mit ehrlichem User-Agent: Vontobel-Zertifikate direkt beim Emittenten (markets.vontobel.com, Geldkurs 17:30), übrige Zertifikate sowie Basiswert und DAX bei onvista. Seit 04.12.2026 lehnt onvista Zertifikatsabrufe mit 429 ab. Bei 403/429 wird nichts umgangen: Die eine Quelle wird in diesem Lauf nicht mehr angefragt (jede Anfrage würde die Sperre verlängern), die anderen laufen weiter, und was ankam, wird gespeichert. Nennt onvista eine Wartezeit (`Retry-After`), steht sie in der Meldung. Die Schlusskurse verpasster Tage holt der nächste erfolgreiche Lauf aus der Historie nach.
 - Schlagzeilen (Google News RSS) zeigen einen zeitlichen Zusammenhang, keinen Beweis. Je Tag werden höchstens 30 gespeichert.
 - Nach dem Xetra-Schluss ist der Aktienkurs im Snapshot ein Nachbörsenwert; gespeichert wird dann der Schlusskurs aus der Historie.
 - Messfehler an der Nahtstelle: Tage vor dem ersten Abruf und nachgefüllte Tage nutzen den Schlusskurs der Historie, abgerufene Tage den Geldkurs. Beim Übergang landet die Differenz in „Sonstiges“.

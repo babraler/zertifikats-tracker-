@@ -1,9 +1,11 @@
 """Einstieg: python lauf.py [--neu-bauen] [--isin ISIN]
 
-Je Zertifikat aus config.json: Snapshot → Historien (Lücken füllen) → heutige Zeile → Nachrichten.
+Je Zertifikat aus config.json: Kurse (Emittent Vontobel, sonst onvista) → Basiswert und DAX (onvista)
+→ heutige Zeile → Nachrichten. Quellenwahl, Sperren je Quelle und Marktdaten-Zwischenspeicher: tracker/quellen.py.
 Danach entsteht die Ausgabe für alle Zertifikate aus den gespeicherten Daten.
 --neu-bauen: ohne Netz, nur Auswertung und Ausgabe.  --isin: nur dieses Zertifikat abrufen.
-Ein Fehler bei einem Zertifikat hält die anderen nicht auf (Exit 1, wenn eines fehlschlug).
+Ein Fehler bei einem Zertifikat oder einer Quelle hält die anderen nicht auf; was ankam, wird gespeichert
+(Exit 1, wenn etwas fehlte).
 Alle Pfade liegen relativ zur Projektwurzel (läuft so auch auf dem GitHub-Runner).
 """
 import argparse
@@ -16,13 +18,13 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tracker import daten as daten_modul
-from tracker import excel, konfig, nachrichten, onvista, seite, speicher, tagesbericht
+from tracker import excel, konfig, nachrichten, onvista, quellen, seite, speicher, tagesbericht, vontobel
 from tracker.konfig import ConfigFehler
 
 WURZEL = Path(__file__).resolve().parent
 BERLIN = ZoneInfo("Europe/Berlin")
 NEWS_PAUSE_S = 1.5
-ZERT_PAUSE_S = 3.0   # Abstand zwischen zwei Zertifikaten, schont onvista
+ZERT_PAUSE_S = 3.0   # Abstand zwischen zwei Zertifikaten, schont die Quellen
 EXIT_OK, EXIT_ABRUF, EXIT_CONFIG = 0, 1, 2
 # Xetra-Schluss 17:35 Berlin (Quelle: SPEC, Nachrichtenfenster). Vorher ist der Kurs von heute noch kein Schlusskurs.
 # GitHub startet geplante Läufe teils Stunden zu spät (Nov./Dez. 2026: nachts oder am nächsten Vormittag).
@@ -46,53 +48,114 @@ def _zeit_letzter_abruf(meta):
     return zeit if zeit.tzinfo else None
 
 
-def _meta_neu(z, heute, handelstag, jetzt):
-    keys = ("isin", "wkn", "name", "emittent", "cap", "bezug", "faellig", "basis_name", "basis_isin")
-    return {
-        "produkt": {k: z[k] for k in keys},
-        "kennzahlen": {k: z[k] for k in ("max_ertrag_eur", "max_ertrag_pct", "discount_pct")},
-        "abruf": {"datum": heute.isoformat(), "handelstag": handelstag.isoformat() if handelstag else None,
-                  "zeit": jetzt.isoformat(timespec="seconds")},
-        "quelle": "onvista.de",
-    }
+PRODUKT_FELDER = ("isin", "wkn", "name", "emittent", "cap", "bezug", "faellig", "basis_name", "basis_isin", "basis_art")
+KENNZAHLEN = ("max_ertrag_eur", "max_ertrag_pct", "discount_pct")
 
 
-def _snapshot_werte(r, handelstag):
-    z, b, d = r["zertifikat"], r["basis"], r["dax"]
+def _meta_neu(meta, zert, produkt, rows, abruf_neu):
+    """meta.json nach dem Abruf. abruf_neu nur bei einem Lauf ohne Probleme (sonst versucht es der nächste Lauf)."""
+    if zert is None:
+        quelle, kennzahlen = meta.get("quelle", quellen.QUELLE_ONVISTA), meta.get("kennzahlen", {})
+    else:
+        quelle, kennzahlen = zert["quelle"], _kennzahlen(zert, rows)
+    p = {k: produkt.get(k) for k in PRODUKT_FELDER}
+    p["basis_art"] = p["basis_art"] if p["basis_art"] in onvista.PFADE else None   # unbekannt bleibt offen
+    neu = {"produkt": p, "kennzahlen": kennzahlen}
+    abruf_meta = abruf_neu or meta.get("abruf")
+    if abruf_meta:
+        neu["abruf"] = abruf_meta
+    neu["quelle"] = quelle
+    return neu
+
+
+def _snapshot_werte(zert, markt, handelstag, zeile):
+    """Werte von jetzt für die Zeile des Handelstags. zeile: deren bisheriger Stand (oder None)."""
     werte = {}
-    if z["datum_berlin"] == handelstag:
-        werte.update({k: z[k] for k in ("z_geld", "z_brief", "delta", "theta_tag", "iv")})
-    # Nach Xetra-Schluss ist "last" ein Nachbörsenwert (prePostTrading): dann zählt der Schlusskurs der Historie.
-    if not b["prepost"] and b["datum_berlin"] == handelstag:
-        werte["basis"] = b["last"]
-    if not d["prepost"] and d["datum_berlin"] == handelstag:
-        werte["dax"] = d["last"]
+    if zert and zert["quelle"] == quellen.QUELLE_ONVISTA and zert["snapshot"]["datum_berlin"] == handelstag:
+        werte.update({k: zert["snapshot"][k] for k in ("z_geld", "z_brief", "delta", "theta_tag", "iv")})
+    vontobel_heute = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and \
+        zert["preis"]["zeit"].astimezone(BERLIN).date() == handelstag
+    if vontobel_heute and zeile and zeile.get("z_geld") is not None:
+        # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte (Zeit des Abrufs),
+        # wie früher beim onvista-Snapshot; Vontobel liefert keinen Briefkurs von 17:30.
+        werte["z_brief"] = zert["preis"]["z_brief"]
+    if markt:
+        b, d = markt["basis"], markt["dax"]
+        # Nach Xetra-Schluss ist "last" ein Nachbörsenwert (prePostTrading): dann zählt der Schlusskurs der Historie.
+        if not b["prepost"] and b["datum_berlin"] == handelstag:
+            werte["basis"] = b["last"]
+        if not d["prepost"] and d["datum_berlin"] == handelstag:
+            werte["dax"] = d["last"]
     return werte
 
 
-def abruf(config, rows, jetzt, **kw):
-    """Netzabruf. Rückgabe (rows, meta, hinweis)."""
-    heute = jetzt.date()
+def _kurse_eintragen(rows, zert, markt, start, jetzt):
+    heute = jetzt.date().isoformat()
+    if zert and zert["quelle"] == quellen.QUELLE_VONTOBEL:
+        # Vor Xetra-Schluss wäre ein Wert von heute noch kein Schlusskurs; Tage nach heute gibt es nicht.
+        kurse = {d: k for d, k in zert["kurse"].items() if d < heute or (d == heute and not vor_schluss(jetzt))}
+        rows = speicher.uebernehme_emittent(rows, kurse, ab=start.isoformat())
+    elif zert:
+        rows = speicher.fuelle_historie(rows, {"z": zert["historie"]})
+    if markt:
+        rows = speicher.fuelle_historie(rows, markt["historie"])
+    return rows
+
+
+def _kennzahlen(zert, rows):
+    if zert["quelle"] == quellen.QUELLE_VONTOBEL:
+        # Maximalertrag zum letzten Zertifikatskurs; Discount zum letzten Tag, an dem auch der Basiswert da ist
+        mit_kurs = [rows[d] for d in sorted(rows, reverse=True) if rows[d]["z_geld"] is not None]
+        k = vontobel.kennzahlen(zert["produkt"], mit_kurs[0] if mit_kurs else {})
+        mit_basis = next((z for z in mit_kurs if z["basis"] is not None), {})
+        return {**k, "discount_pct": vontobel.kennzahlen(zert["produkt"], mit_basis)["discount_pct"]}
+    return {k: zert["snapshot"][k] for k in KENNZAHLEN}
+
+
+def _teil(probleme, abruf, *args):
+    """Ein Teil des Abrufs. Abruffehler landen in probleme, die übrigen Teile laufen weiter."""
+    try:
+        return abruf(*args)
+    except onvista.AbrufFehler as e:
+        probleme.append(str(e))
+        return None
+
+
+def abruf(config, rows, meta, jetzt, sitzung):
+    """Netzabruf eines Zertifikats. Was ankommt, wird übernommen, auch wenn ein anderer Teil fehlschlägt.
+
+    Rückgabe (rows, meta, hinweis, probleme); meta ist None, wenn gar nichts ankam.
+    """
+    heute, probleme = jetzt.date(), []
     start = onvista.historie_start(daten_modul.lauf_start(config), heute)
-    r = onvista.lade_alles(config["isin"], start, heute, **kw)
-    rows = speicher.fuelle_historie(rows, r["historie"])
-    handelstag, hinweis = _handelstag(r, heute), ""
+    zert = _teil(probleme, quellen.lade_zertifikat, sitzung, config["isin"], meta, start)
+    produkt = zert["produkt"] if zert else meta.get("produkt")
+    markt = None
+    if produkt and produkt.get("basis_isin"):
+        markt = _teil(probleme, quellen.lade_markt, sitzung, produkt.get("basis_art"), produkt["basis_isin"], start)
+    if zert is None and markt is None:
+        return rows, None, "", probleme
+    rows = _kurse_eintragen(rows, zert, markt, start, jetzt)
+    handelstag, hinweis = (_handelstag(markt, heute) if markt else None), ""
     if vor_schluss(jetzt):
         # Verspäteter oder früher Lauf: nur Schlusskurse der Vortage. Ein Snapshot jetzt wäre ein Zwischenkurs
         # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
         hinweis = "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     elif handelstag == heute:
-        rows = speicher.fuelle_snapshot(rows, heute.isoformat(), _snapshot_werte(r, handelstag))
+        werte = _snapshot_werte(zert, markt, handelstag, rows.get(heute.isoformat()))
+        rows = speicher.fuelle_snapshot(rows, heute.isoformat(), werte)
     elif handelstag is None:
         hinweis = "Handelstag nicht erkennbar, der nächste Lauf versucht es erneut."
     else:
         hinweis = f"Heute ({heute.isoformat()}) kein Handelstag, letzter Handelstag {handelstag}."
-    return rows, _meta_neu(r["zertifikat"], heute, handelstag, jetzt), hinweis
+    abruf_neu = None if probleme else {"datum": heute.isoformat(), "handelstag": handelstag.isoformat() if handelstag
+                                       else None, "zeit": jetzt.isoformat(timespec="seconds")}
+    return rows, _meta_neu(meta, zert, produkt, rows, abruf_neu), hinweis, probleme
 
 
-def _handelstag(r, heute):
+def _handelstag(markt, heute):
     """Heute, wenn Aktie oder DAX heute notieren. Feiertag nur, wenn beide denselben früheren Tag zeigen; sonst None."""
-    b, d = r["basis"]["datum_berlin"], r["dax"]["datum_berlin"]
+    b, d = markt["basis"]["datum_berlin"], markt["dax"]["datum_berlin"]
     if heute in (b, d):
         return heute
     return b if b is not None and b == d else None
@@ -136,10 +199,10 @@ def _lies_status(ordner):
     return bool(s.get("ok", True)), str(s.get("meldung") or "")
 
 
-def verarbeite(z, wurzel, jetzt, kw, schlafen, sperre=None):
-    """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen", "gesperrt" oder "fehler".
+def verarbeite(z, wurzel, jetzt, sitzung, schlafen):
+    """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen" oder "fehler".
 
-    sperre: Meldung, wenn onvista in diesem Lauf schon mit 403/429 abgelehnt hat. Dann keine Anfrage mehr.
+    "fehler" heißt: mindestens ein Teil fehlte. Was ankam, ist trotzdem gespeichert.
     """
     heute, ordner = jetzt.date(), _ordner(wurzel, z)
     rows, meta = speicher.lies_kurse(ordner / "kurse.csv"), speicher.lies_meta(ordner / "meta.json")
@@ -149,34 +212,27 @@ def verarbeite(z, wurzel, jetzt, kw, schlafen, sperre=None):
     if schon_erledigt(rows, meta, jetzt):
         print(f"{z['isin']}: heute schon abgerufen.")
         return "erledigt"
-    if sperre:
-        print(f"{z['isin']}: nicht abgerufen, onvista sperrt gerade.")
-        ok, meldung, ergebnis = False, sperre, "fehler"
-    else:
-        ok, meldung, ergebnis = _abruf_speichern(z, ordner, rows, jetzt, kw, schlafen)
+    ok, meldung = _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen)
     speicher.schreibe_json(ordner / "status.json",
                            {"ok": ok, "meldung": meldung, "letzter_lauf": jetzt.isoformat(timespec="seconds")})
-    return ergebnis
+    return "abgerufen" if ok else "fehler"
 
 
-def _abruf_speichern(z, ordner, rows, jetzt, kw, schlafen):
-    """Netzabruf und Speichern eines Zertifikats. Rückgabe (ok, meldung, ergebnis)."""
-    heute, ok, ergebnis = jetzt.date(), True, "abgerufen"
+def _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen):
+    """Netzabruf und Speichern eines Zertifikats. Rückgabe (ok, meldung)."""
     try:
-        rows, meta, meldung = abruf(z, rows, jetzt, **kw)
-        speicher.schreibe_kurse(ordner / "kurse.csv", rows)
-        speicher.schreibe_meta(ordner / "meta.json", meta)
-        fetch = lambda url: onvista.hole_bytes(url, max_bytes=nachrichten.MAX_RSS_BYTES, **kw)  # noqa: E731
-        hole_nachrichten(z, meta, rows, ordner / "nachrichten.jsonl", heute, fetch, schlafen)
-    except onvista.GesperrtFehler as e:
-        ok, meldung, ergebnis = False, str(e), "gesperrt"
-    except onvista.AbrufFehler as e:
-        ok, meldung, ergebnis = False, str(e), "fehler"
+        rows, meta, hinweis, probleme = abruf(z, rows, meta, jetzt, sitzung)
+        if meta is not None:
+            speicher.schreibe_kurse(ordner / "kurse.csv", rows)
+            speicher.schreibe_meta(ordner / "meta.json", meta)
+            fetch = lambda url: sitzung.hole(quellen.NACHRICHTEN, onvista.hole_bytes, url,  # noqa: E731
+                                             max_bytes=nachrichten.MAX_RSS_BYTES)
+            hole_nachrichten(z, meta, rows, ordner / "nachrichten.jsonl", jetzt.date(), fetch, schlafen)
     except Exception as e:  # bewusst breit: Das Dashboard darf nie "alles gut" zeigen, wenn der Lauf kaputt ist
-        ok, meldung, ergebnis = False, f"Unerwarteter Fehler beim Abruf ({type(e).__name__}).", "fehler"
-    if not ok:
-        print(f"{z['isin']}: Fehler beim Abruf: {meldung}")
-    return ok, meldung, ergebnis
+        probleme, hinweis = [f"Unerwarteter Fehler beim Abruf ({type(e).__name__})."], ""
+    if probleme:
+        print(f"{z['isin']}: Probleme beim Abruf: {'; '.join(probleme)}")
+    return not probleme, "; ".join(probleme) or hinweis
 
 
 def _daten_je_zertifikat(z, wurzel, jetzt):
@@ -227,15 +283,14 @@ def _ausgabe_passt(wurzel, cfg):
 
 
 def _abrufen(ziele, wurzel, jetzt, kw, schlafen):
-    """Alle Ziele nacheinander. Nach einer Sperre (403/429) keine weitere Anfrage: jede würde sie nur verlängern."""
-    ergebnisse, sperre = [], None
+    """Alle Ziele nacheinander, mit einer gemeinsamen Sitzung (Sperren je Quelle, Marktdaten einmal je Lauf)."""
+    heute = jetzt.date()
+    start = min(onvista.historie_start(daten_modul.lauf_start(z), heute) for z in ziele)
+    sitzung, ergebnisse = quellen.Sitzung(start, jetzt, **kw), []
     for z in ziele:
-        if sperre is None and ("abgerufen" in ergebnisse or "fehler" in ergebnisse):
+        if "abgerufen" in ergebnisse or "fehler" in ergebnisse:
             schlafen(ZERT_PAUSE_S)
-        e = verarbeite(z, wurzel, jetzt, kw, schlafen, sperre)
-        if e == "gesperrt":
-            sperre, e = _lies_status(_ordner(wurzel, z))[1], "fehler"
-        ergebnisse.append(e)
+        ergebnisse.append(verarbeite(z, wurzel, jetzt, sitzung, schlafen))
     return ergebnisse
 
 
