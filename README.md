@@ -11,7 +11,7 @@ py -3 -m venv .venv
 
 ## Benutzen
 
-- `.venv\Scripts\python lauf.py` ruft heute alle Zertifikate ab (je Zertifikat höchstens ein erfolgreicher Abruf pro Tag), wertet aus und baut `ausgabe/`. `--isin <ISIN>` ruft nur eines ab.
+- `.venv\Scripts\python lauf.py` ruft heute alle Zertifikate ab (je Zertifikat höchstens ein erfolgreicher Abruf pro Tag), wertet aus und baut `ausgabe/`. `--isin <ISIN>` ruft nur eines ab. Vor Xetra-Schluss (17:35) speichert ein Lauf nur die Schlusskurse der Vortage; die Kurse von heute holt erst ein Lauf ab 17:35.
 - `.venv\Scripts\python lauf.py --neu-bauen` baut ohne Netz nur Auswertung und Ausgabe neu.
 - `oeffnen.bat` baut neu und öffnet `ausgabe/index.html`.
 - Tests: `.venv\Scripts\python -m unittest discover -s tracker -t .` und `node --test tracker/app/logik.test.mjs`
@@ -49,7 +49,27 @@ Lokal testen: `python -m http.server 4420 --directory ausgabe`, dann http://loca
 
 ## GitHub Actions
 
-`.github/workflows/taeglich.yml` läuft werktags um 17:50 und 21:40 Uhr Berlin (Winterzeit; zweiter Lauf als Sicherung). Es ruft ab, committet `daten` und `ausgabe` nur bei Änderung und führt danach die Tests aus, damit ein roter Test keine Tagesdaten kostet. Schlägt der Abruf fehl, wird `status.json` mit der Meldung trotzdem committet und der Job wird rot. Hinweis: Im Sommer (MESZ) verschieben sich die UTC-Zeiten um eine Stunde nach vorn, die Cron-Zeiten müssen dann auf 15:50 und 19:40 UTC stehen. Nach dem Laufende ruft das Skript nichts mehr ab; den Workflow dann unter Actions deaktivieren.
+`.github/workflows/taeglich.yml` läuft werktags um 17:50, 19:10, 20:30 und 21:40 Uhr Berlin (Winterzeit; die späteren Läufe sind Sicherungen). GitHub startet geplante Läufe teils Stunden zu spät, im Nov./Dez. 2026 oft erst nachts oder am nächsten Vormittag. Ein solcher Lauf vor 17:35 speichert nur Schlusskurse der Vortage und sperrt den Abend nicht; ein schon erledigter Tag kostet keinen Abruf bei onvista. Der Workflow ruft ab, committet `daten` und `ausgabe` nur bei Änderung, sichert die Kurse (siehe „Backup der Kurse“) und führt danach die Tests aus, damit ein roter Test keine Tagesdaten kostet. Schlägt der Abruf oder das Backup fehl, wird der Job rot (GitHub schickt dann eine Mail). Hinweis: Im Sommer (MESZ) verschieben sich die UTC-Zeiten um eine Stunde nach vorn, die Cron-Zeiten dann je eine Stunde früher eintragen. Nach dem Laufende ruft das Skript nichts mehr ab; den Workflow dann unter Actions deaktivieren.
+
+`seite.yml` veröffentlicht die App. GitHub findet das eben hochgeladene Paket manchmal erst nach einigen Sekunden („No artifacts named github-pages were found“, so am 03.12.2026); darum wartet der Job kurz und versucht es bis zu dreimal. Bleibt er trotzdem rot: unter Actions „App veröffentlichen“ → „Run workflow“ (oder „Re-run jobs“).
+
+## Backup der Kurse
+
+Die Kurse liegen doppelt, zusätzlich zu `daten/` in `main`:
+
+1. Branch `kurse-backup`: Kopie von `daten/` und `config.json` mit eigener Historie. Wird nach jedem Lauf nur ergänzt, nie gekürzt; Tage oder Werte, die in `main` verloren gehen, bleiben dort stehen.
+2. Release „kurse-backup“: dieselben Dateien als `kurse-backup.zip` (Repo-Seite → Releases), auch am Handy herunterladbar.
+
+Fehlen in `daten/` Kurse, die das Backup noch hat, wird der Job rot mit dem Hinweis „In daten/ fehlen Kurse“. Zurückholen (ergänzt nur Fehlendes, ändert nichts Vorhandenes):
+
+```
+git fetch origin kurse-backup
+git worktree add ../kurse-backup FETCH_HEAD
+.venv\Scripts\python -m tracker.backup wiederherstellen ../kurse-backup/daten daten
+.venv\Scripts\python lauf.py --neu-bauen
+```
+
+Statt des Branches geht auch der entpackte Ordner `daten` aus `kurse-backup.zip`. Danach `daten` committen und pushen.
 
 ## Hinweise
 
