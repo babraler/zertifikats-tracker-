@@ -1,0 +1,24 @@
+{
+  "produkt": {
+    "isin": "DE000BE4S0F9",
+    "wkn": "BE4S0F",
+    "name": "PROTECT PRO DISCOUNT ZERTIFIKAT AUF SAP SE",
+    "emittent": "Vontobel",
+    "cap": 219.81,
+    "bezug": 1.0,
+    "faellig": "2027-02-18",
+    "basis_name": "SAP",
+    "basis_isin": "DE0007164600"
+  },
+  "kennzahlen": {
+    "max_ertrag_eur": 30.53,
+    "max_ertrag_pct": 16.1295435334,
+    "discount_pct": -1.94333942587
+  },
+  "abruf": {
+    "datum": "2026-12-03",
+    "handelstag": "2026-12-03",
+    "zeit": "2026-12-03T19:30:52+01:00"
+  },
+  "quelle": "onvista.de"
+}

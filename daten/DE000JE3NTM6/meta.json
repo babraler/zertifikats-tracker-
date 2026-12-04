@@ -1,0 +1,24 @@
+{
+  "produkt": {
+    "isin": "DE000JE3NTM6",
+    "wkn": "JE3NTM",
+    "name": "DISCOUNT CERTIFICATE AUF SAP SE",
+    "emittent": "J.P. Morgan",
+    "cap": 142.5,
+    "bezug": 1.0,
+    "faellig": "2027-03-19",
+    "basis_name": "SAP",
+    "basis_isin": "DE0007164600"
+  },
+  "kennzahlen": {
+    "max_ertrag_eur": 3.0,
+    "max_ertrag_pct": 2.15053763441,
+    "discount_pct": 24.9274271584
+  },
+  "abruf": {
+    "datum": "2026-12-03",
+    "handelstag": "2026-12-03",
+    "zeit": "2026-12-03T19:30:52+01:00"
+  },
+  "quelle": "onvista.de"
+}

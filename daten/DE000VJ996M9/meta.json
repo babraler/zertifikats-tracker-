@@ -1,0 +1,24 @@
+{
+  "produkt": {
+    "isin": "DE000VJ996M9",
+    "wkn": "VJ996M",
+    "name": "PROTECT PRO DISCOUNT ZERTIFIKAT AUF BEIERSDORF",
+    "emittent": "Vontobel",
+    "cap": 79.0,
+    "bezug": 1.0,
+    "faellig": "2027-03-19",
+    "basis_name": "Beiersdorf",
+    "basis_isin": "DE0005200000"
+  },
+  "kennzahlen": {
+    "max_ertrag_eur": 2.19,
+    "max_ertrag_pct": 2.85119125114,
+    "discount_pct": 5.5412371134
+  },
+  "abruf": {
+    "datum": "2026-12-03",
+    "handelstag": "2026-12-03",
+    "zeit": "2026-12-03T19:30:52+01:00"
+  },
+  "quelle": "onvista.de"
+}

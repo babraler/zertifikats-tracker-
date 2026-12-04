@@ -1,0 +1,311 @@
+# Tagesberichte: DISCOUNT ZERTIFIKAT AUF SAP SE (DE000VY26180)
+
+Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
+
+## Donnerstag, 03.12.2026
+
+Zertifikat −0,20 % (−0,29 €), SAP-Aktie −1,60 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Rivale verliert zweistellig nach Quartalszahlen“ (Börse Online, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Jeder dritte Dax-Finanzchef ist jetzt eine Frau“ (Börsen-Zeitung, Personalie).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Rivale verliert zweistellig nach Quartalszahlen](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDlxSjAyUDAzeUtXNGlNZGZmRkNyMWgzUVdEY2pNc3dTTWthbzZfNkRKYV83VnlxcUdmOGRIckZsZS1iMkFVVTEzYk5nOEZ6R2dWWGQxWnVUR3Q0cFZrdVVXQWhlalNmZGxZUG9MRjd4b1lRTVM2YjhxdWJYYmxNV0Y4UWxlZ0NKcldlZFhtYm5vTDNqSGhfbzJkYXNmQjB0ajlEZERBWVJKZkFGVmo0UHVKQQ?oc=5) (Börse Online, 03.12. 13:58, Quartalszahlen, eher negativ)
+- [Salesforce verliert – ist das die Chance für SAP?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVpRN2ZNQ2E1NWVYZm1CNHllZzF4N1B5Y25sUlhmcmZRVHowVThSX3JRVlRKS0dGSGMyWTdzVF9vYzdIQmFzQ1hoWWllX3k1bC03LV82N2hKN3A0YlRqWlpHajcxRllTaDlxM1gxazVKdWs1TmJhMW9rNF9GSmhyY2dES0FEMkdZWWs5dUVJZW9FMjZNWkZpREx6Rm1FWGNNc3ZWRmVTbTZ0Z2Z6d1E?oc=5) (Börse Online, 03.12. 14:00, Sonstiges, eher negativ)
+- [SAP SE Aktie News: SAP SE verliert am Vormittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDE3cVlwcmJxM2FmdDdwRGdxejBFV1RzR0dxV2JfcFJpSUN0ZVFERFhIWmE1d2t3V3VIT1YzVE1XWndsZi1sZTBfVklEem04XzhTb1EyOEZUUXNfZ2N3RmZ2ZVVGNDB1UlZ6ZXJqLW13SUZFSkxLcmFtN19hYVpWdzVTSlA2MGY0S2xuQ25tNzQ?oc=5) (finanzen.ch, 03.12. 09:29, Sonstiges, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Jeder dritte Dax-Finanzchef ist jetzt eine Frau](https://news.google.com/rss/articles/CBMikgFBVV95cUxORlZKRllDZEJYUjl5dW1FUUhnLXU5dHRsQW5LYUl4ZDNGZThwVG43dEoyZV9jd3hpbTk1ck55TGsyajd4WDVqZUF3a3pjTGIzZE85c1FtWUdXWTkyMTU4LUFCRjN6aUpTWjluLS1PeUdXbEptNFZXT0UzSmVDWnh4YkoweVNta2JfZU1mUmVrcXVkUQ?oc=5) (Börsen-Zeitung, 03.12. 13:16, Personalie)
+- [AfD-Chef Chrupalla behauptet Treffen mit Dax-Managern – doch niemand will es gewesen sein](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHVWXzgtckFRS0NWVmtvaFN3V0w2b29sYTN6bXY2Wlp3QmFMNDh0Ym9pR3YtVE1YTXUzTGpJdGk4R3d2Zm43UkNjLUtHeXdMTDF0STVmNjk0am9CQ0pZOEJVdkFSMlRYYkJBOXRKNXJiVUJhak55Y0xJSmtab284ekRETlE2SjRqWk1qcWZSVlptWEFweEN3SjZsa1lFX1dNOEE?oc=5) (SZ.de, 03.12. 13:05, Personalie)
+- [DAX könnte Jahresendrallye jetzt starten: Infineon nach Mega-Comeback – Dieses Kursziel überrascht](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYjU5S29TRS1EeHgxRVZTZ2oxT2RZMGZqTVNnSnM1MG9jSURMNHZFQkl2cnVXaUZwbVRoc1NkdFdhQVJfeUs3Nm9Wc0pfd2RiU0ZSZ2ZFQkVWRE1nbWM0cXBtS1RhaTlSQ3A0eGVUX0t2c0JCMEVoQXFUcF9wem5YdDNwcFRBSl9BcS1rUTVWRHpLNTRYSUROelYxZXpodzBTWENoM1dnMFBYU1J5dXViU3JodDhLMm1EdUFXVVowM0p4RjZQWG91cy1PNThIZ1p2bjBOdVBocDJQWjVTTURULU40Wmlzb3Q2Vmx3Ty05SXV4LUM3blpyQg?oc=5) (BörsenNEWS.de, 03.12. 12:04, Analyst/Kursziel)
+
+## Mittwoch, 02.12.2026
+
+Zertifikat +0,06 % (+0,09 €), SAP-Aktie −0,15 %, DAX +0,79 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!](https://news.google.com/rss/articles/CBMiggFBVV95cUxOel95a1hhcjFTNkYyVXZzd3ZyQzBVR091SnNCcDQ4SHBRZzY0alU1WEQ5Nzc2UzFXUXc5ZThoMXZPdkNCQlhTOXBDRGhqUGdHbTdFcXJJdGhucWN5Skpva1VtQzlGR3JGNHBLbXJkWlpwaXVBZllXZ3Z5OUdIby1SZkRR?oc=5) (sharedeals.de, 02.12. 09:04, Personalie)
+- [DAX-Prognose: Stabil, Buffett ist tot – Siemens Energy, Bayer, SAP, MTU, Salesforce, Nvidia im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5kVGZ2SV9LbUVpeE56SmM1Q1BaY2ZDZ2h2ZjlrNzlVQWJ4d3czS3NBZlNRQ2NON1RJUzI1THVwa3hnWnpEQTFrYXlscDJfMGFEVUZSaUpDNlhOcHFIbmQwSWlzTDdtZEpaZGJfU2dLUmlXWjgxck4ybC0tQ2pxM1cyQndJMFdYanhiRXlmZUVOU0pETngybFNCLWpQMU9ua2tTVTQ2WHFvVFgxOWUtVUdidUtYUGhrY24yN09wRVlyUE0zYlNoRjRuRFB2bkZhd05haXd6dzJSTUdIX0ZPX09ocw?oc=5) (Der Aktionär, 02.12. 06:57, Prognose)
+- [SAP Aktie Prognose: Analysten sehen im Schnitt rund 240 Euro – reicht die Cloud-Beschleunigung gegen den KI-Zweifel?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVWbW1Ra204eDctdnM4VnRoSzFGQjI4NlVLSE1zSWJOck1jWHNUSHExbW1kcmlNOUgzR09XSkM2cEM3b0x4UmZBZDdVNE96TWxDbFRPNHgyMkhacEV4eWlzSXNwbFVtaG1JUWxGczlXZllnMEFyVHRnLVVuU1llM0hMbmJCUEVtQkttYXRpMFYwWE1JY0xWalJMLW9fZEJ6QVFYX1REOXEzWkE?oc=5) (AktienCheck.de, 01.12. 21:56, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Dax steigt leicht trotz Inflationsängsten](https://news.google.com/rss/articles/CBMiekFVX3lxTE95bDhlVnhJUVVaS1RpZHU5TGdtd0czZ1ZGWEJ6SHo2UVJGTmpNXzM3ME95a2FoMV93eVdWeUVTbFk4azl4aS1sSUxRa2dsaU1wZnhkZldRSW9Qb3E2QldBeWJEbnJtVXFuRHBuN2VVNzhYNVJMUmJyTFhR?oc=5) (Hasepost, 02.12. 12:52, Makro, eher positiv)
+- [Hannover Rück Aktie: DAX Verlierer am Mittag - Goldman streicht die Kaufempfehlung, trotz höherem Zielwert von 308 Euro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3J3R2tFWS1mY2I3a2NGSGtVbmpvUTRqeUZOSlJRV3ZhcFF6NkZjNFpqOWZwVUZNMElxZGp3UUlVbW9JUFRQSUFubWxFOVJkU183Y1FYNjVvZWVrZkxYd0F2REV0a0ZKTWdLV1VWOHNfSUo4czdwOEZ1NXVtTHpwYlZlck5HLUhkcm5mV1dsV0s2eEV4eC1OWjZBUkNpd1lSWnFrMXpTbzA4RXhtdTdPUQ?oc=5) (AktienCheck.de, 02.12. 12:22, Analyst/Kursziel)
+- [DAX Prognose für Mittwoch, 02.12.26 - Aktuelle Einschätzung und Chartanalyse](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGRvUnd4Y0dOS1NEQ21xR3lTYXZzQzA3XzR4a1FmWkZPQUJEM3AyeDZxQVk5LUFDdWVrVktxWlB3bXYzOVBBN2JxOVktN3BNdTRRRi1LTUViOGNtUC10RUNzeUVWcmdWZUV6aWFjTHJzcnlQaktqSjRabW8xbVhpXzExaFJHMk9qOGJ1bVRRekpfR2xhSnR1NW9TN3dYbTMtX19mY3NjSm9qOXlMdzhGRlBnTGJVRzNVZGhJV09KMi1PNEhEamNoRUtIZDZVb2JmU1RqSlBxM1o0ZEZUTEE?oc=5) (FinanzNachrichten.de, 02.12. 11:02, Prognose)
+
+## Dienstag, 01.12.2026
+
+Zertifikat −0,04 % (−0,07 €), SAP-Aktie −1,57 %, DAX +0,70 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzVPenRXTWlMMndtWjJiWmNGZWdsM2kxUmxnVVJ4eVZqUGVxeHZzX2lPU3M3MUhiNV9DMmZ5Y1Y0LWNGb3BVUndBNGNhU2s2UE9EQmUyWWI2dVpJVU1sYW5sb0oxUFlkcW9zR2V3Mi12NDZEaXBsNGdNdXAwNkRBeGdYU0haVVk2TUYxVS1MTFJyVDVpMWVpMlJCNGlucmUweEpsWW13dHB1VzVM?oc=5) (AktienCheck.de, 30.11. 18:14, Quartalszahlen, eher negativ)
+- [SAP Aktie: DAX Verlierer am Abend – Software unter Druck, Stellenabbau-Berichte belasten, verliert Europas wertvollster Konzern den Anschluss an die KI-Rally?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU5YV1FwZVlYV28xZW5xckdOaGJKZTVPZndxU245d0s2dV92N0hfTjlxRDhvdjZXU3pMaXBzSXBWaEs1LXNjT3R5Y1FsRHdaemdxV2J0cEU3LVppMTIwV0J1VWxQQjRVclhyZXdmdTBiejZPMVNYUHhLQnRFZlFXUmViNVBYUXBnRlNYbENKVi1hem5EeXpJT3ZzQTRKTGR2TTZYYlZOdndsQQ?oc=5) (AktienCheck.de, 30.11. 18:02, Sonstiges, eher negativ)
+- [JPMORGAN stuft SAP SE auf 'Overweight'](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1Fwc1N0NGFxZW1FX0pySGFrSVpKMmFWXzNRd2I5OVN2R2RzRTkxOFFXMS1POVI4MXZNMWJIMzEyclk3THlMeFhrVFdWV1R5X2tzTHdtY0o1c0kweGJvY1pLMnhud3RJV1NMMnF4WFAyOGZXcU5FVjJyQm5jN292UXAxVG5KemhTRk9RRHp1ckEyVE1iZjQydFF2ekZVTnE1MFlFV190VjM3Zw?oc=5) (FinanzNachrichten.de, 01.12. 07:54, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVU5SUU51aktLVko4Nzg1clBCdUZoMGZFeWZPWFhaR2dwVUlJMzVvMXlKRGx4YUwyRmRpT0traEFFZUpfdGlMWUZqelNZanNLTE5zb2stLS1FR1JybHNFSjEtc0VzZ2k3Y1NTcUNaLVFpQkUtNGlyekxZV1lkdk9JZU9XMmpZaUF3aGxSdVVlV1dfbEUtQkZKZTNaMGdhblhDZ1BxOUZ1Yjd1TTNsV2hwaWRmNDZiQQ?oc=5) (Investing.com Deutsch, 01.12. 08:01, Makro)
+- [Dax höher erwartet - Inflation in Euro-Zone im Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHpUUmtBUm5Vck5vWlc2UFRTM2F4dmktaTdrUUpBZ3Rmd2dlRFVMNGtqb2hxRVJuejZDdy0zSWUwYXlYcG41SnR6TzdobDd6b0NxS1Fnd3lWbXo0Q29fVHI2eG9XNGluNUN6WGdSOXhmNVpELWx2VzdlUVVQRno2UkpOaTEwbmpUTFo1dFRkMlg1RnBMZWNDRHV0ZGFxUFpfQ21POUpWN3VKX2hJcXFnQU5lMlkwSUlR?oc=5) (MarketScreener Schweiz, 01.12. 07:30, Makro)
+- [DAX-Index fällt, deutsche Inflation lässt nach](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFKakJTZEJqbVlWOUM0NTVoam5GSzljLWJsNVBMNEZDeDJKOEkxeFR0NmZBMmdjblB1QUYxbElLNzZKZlN6akhWQWVtOVpQMlZTVGJVRkFTaDJQa3RZTmFzQVBOMTZEanVtb3FWODNld2dCaEhNbC1xNHBtMUdLSVozZy1ZNDFzNzZINXZDRXA2OXdFd2NjUFhnRmNtaTRwRDlxeXV1RFJTRnFORXpsOHZCTQ?oc=5) (MarketScreener Deutschland, 30.11. 17:50, Makro, eher negativ)
+
+## Montag, 30.11.2026
+
+Zertifikat −0,09 % (−0,12 €), SAP-Aktie −1,68 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVNxay1zVE1rWUE2LWt3TXBRRTIyMWVVZHRIVnZ2N3kyMVpiTUlKcldVSGpydFBRY1JnM1RRY2Jfd0RBRlE0bFUwSnlPRDZkV3lURFB5dThZcHd5akl2TE84ZENyVUVfdjhsMURkZEQ5ZXFnYTd1UHJVZVYwcnRTbjFPTFJfZTBzRjdFajFpLXNOcWVpOEI1Z1RieEtkZkJSV0dMTG5EdXF3Ui1vSzRXVEVabENqRENP?oc=5) (ad-hoc-news.de, 30.11. 12:10, Analyst/Kursziel)
+- [SAP Aktie Prognose: JPMorgan rechnet mit 750 Mio. Euro mehr Ebit durch 10.000 gestrichene Stellen - Wird der KI-Umbau zum Kurstreiber?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXVya1QyTU9oUHRVZ0F0OFFSVjlzMU8zcmNyZ2ZmRjlsTlVqUnAtWm5uQVF1d2tyYTFWRGNkWmFEakt6LTdJZ2t5dzN3YW1iR0I2cm1FcDFrVVlEWEp4b0Voc0Y1OUtOV05UdjFQaDNaaFV4ZVlwTE1BNnE5Z1JwQVEwdnJCRXpsblVoLWtUTW5yNTNyUElCczBySm1KTU03NDR1cFFhTHc?oc=5) (AktienCheck.de, 30.11. 09:48, Prognose)
+- [SAP Aktie: Cloud-Umsatz klettert um 26 %](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMldNamdfU1FTV3Q1d0g3LTNRWlRWMXc3bGNvblVRZWRSRUdqQXdXd3lXay1KTlJtblA2NzRqbWJWOV9wQWpCcGxYYUs5OFBNNWM4OUNfc3RsdE9PakZwa0VINFd2eHB5UDVkbUJYc0x4WHNRb04tQlZaWQ?oc=5) (Finanztrends, 30.11. 09:39, Quartalszahlen)
+
+**Schlagzeilen zum Markt**
+
+- [Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmFmRjI3ZGE1WXRPdG1zNS1IdG9pMm4tbVdYZEZqUURxNTZLZDEzYTZySEI4dG1HRXg2dVVPSXBIVE9xeHZmR1dvTERhMmF2QjBhY2d3LW5SQ044U1JoTEY5cTBaRHBNSllncklhQWh3R2hOa2xlbFdlX0V0Wk90bEMwVWxFbzRGb3NBXzJYQUtFWEtLcEZiQVMzd3dWVmdvYnRTaUF5MjlZcEVvQ0FaS0kwZWp2OTZXR0c3aV9QbDNRQQ?oc=5) (n-tv.de, 30.11. 14:25, Makro)
+- [Aktien und Börse: Dax erholt sich weiter – Zinsen, Dollar und Nvidia bremsen](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmYyYmVrXzVjZm1NWnNCeWs3RjdKZG1hOEJVakoyQmx5eVFWQTRrY0JQUE9Qa0hJU21TQ2NuUWsyVTFBaGt1bHdPYTMwSDVjbGlSZkltSmY3bXdfaDIxaUE3SC0xaUxoZUdkLWlGYkp2UkJrSmtUV3dndGZlVExvYkI2aHlnZHhpcXp0am9CUGJSOFpCZE11dkR4NEhxWUdxX1VfbzR5ZER2RWdjYkI2QVRDUW9HeU40NEZOeGRXeG5JQQ?oc=5) (WirtschaftsWoche, 30.11. 10:51, Makro)
+- [Trotz Dividendenerhöhung: DAX-Aktie schmiert nach dieser Nachricht ab](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGtqUlU4RGROZ3I4WUZjYmJWX2EzVkQxeUlZQURocENtNl9tSXliT0hhNjdFMHFsRXExb0J1TWpoSVluVkhneHJBbjN0dmQ0UHFOMlFEUXF4NEpya3VFVGNhN1NleGdvbGJQT1RwSlNpQ3hTOGVBSGdBcElvZlRIWVFobTAtUHRnSnVDVUpUVzNsbkV3MFlrNTY4NWZmM2xmaTJnN3FHd1k4TEtpV2tJclhXdGNWSVZESHpmWEZIT0VUVHA2UUhUQlN3WQ?oc=5) (Börse Online, 30.11. 14:15, Dividende/Rückkauf)
+
+## Freitag, 27.11.2026
+
+Zertifikat +0,13 % (+0,18 €), SAP-Aktie +0,77 %, DAX +0,90 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „DAX-Prognose: Höher, Gold legt zu – SAP, Commerzbank, Rheinmetall, Adidas, Siemens Energy im Fokus“ (Der Aktionär, Prognose, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [DAX-Prognose: Höher, Gold legt zu – SAP, Commerzbank, Rheinmetall, Adidas, Siemens Energy im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNFZTWVFTY3dhSWNzUEc2a3E0UkR2bGJYMERnRGVtbXRBb19wWlhkNzVrN0lHbUZzcG1ldms4cmR3NUlVOFVSR2xRM0N1ZVhhMmJuTVJpNFEwZkJqUzhSZDhHczFPWWtRTmNWdGFvMXYtbHMyamJ3SGZtRUVNM2RyQWtCR3Znai1tVmxxNEJaajA1TEY4WlBfN2RmVGtaa0wyVnpMbFgydjFvNkVZS1VIYl9OSFlqQ3pZLTFpWnNld0lzM3lobkVWOTYzZ2hsWG4xaTI5TTZQZXYyTHV1NjdyYlN3cw?oc=5) (Der Aktionär, 27.11. 06:54, Prognose, eher positiv)
+- [SAP-Aktie steigt: 10.000 Jobs in Gefahr – und eine Vorständin kauft für 229.000 Euro Aktien](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOTVxdEhFUmNfX1pYN0lUd3FLSUNOMXVoV0ZSOUhISTVERWtCUjFkbjRIdlFvbXlBTHVkSjlCRGRvRzQ1LXRtRzFCdFFWZlV6VUhybzkxcW9sWUNVc3pXVU5ibXlWNU9nMmhxV0ZuR3RpQTdyd0lxSlJ0dFoyLW5aa1BxRHZRR3d5U2JuakJaTXZKQjlRWUNkNjd4TEVBLWFIZUhJelhadmREU25vdVVsQnl1TnE5REo0WnNOQldDLXU5ZXYweUNGY1dtMnctSDVXLTFSTm5CbTNWUXQ5TUd0aXlpdTMtRDRPNlNSdlVLTQ?oc=5) (BörsenNEWS.de, 26.11. 19:13, Übernahme/Beteiligung, eher positiv)
+- [Börse – Dax steigt, SAP-Aktie gerät unter Druck](https://news.google.com/rss/articles/CBMikgFBVV95cUxNblA0NF9FN245dENET3cwUGJKdXFYUTREZHZ0N0owY285S0o1bWhqY2xJaE9lOXFwUHFlc3M1b0MtM214V1h5Q09Qa3h2YTN2UjRrV1hOeEVEbXZsNlBDdFpUQUhDa2VSNzdLOWNrOW40bXFtVU5zWkd0REZRcUJYWjRfWU9sdVpwZEp1TEtTTC1KQQ?oc=5) (Nau, 27.11. 13:01, Sonstiges, eher positiv)
+
+## Donnerstag, 26.11.2026
+
+Zertifikat +0,24 % (+0,35 €), SAP-Aktie +2,28 %, DAX +2,08 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP erhöht Aktienrückkäufe plötzlich um mehr als 3.700 Prozent: Was weiß das Management?“ (Börse Online, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP erhöht Aktienrückkäufe plötzlich um mehr als 3.700 Prozent: Was weiß das Management?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUMzdm9lS3ZRV2Q0NEFULWJhaWxRcTVIS212Q29sbTJLZUJ1cGlrX3FfeWl1X2c2ZVo5SktkV2RhcXE2Z1NRNzNaYl9sdVU3cjliamlTX3prUmplb3lJWWxzVmxZRjB6bkw2Rm1yYk4ycGNYMWVjbmxUSmoyWjVWYzh0d2hGTFR6MGNmY3lTblR4WkJTQXBWTC1zS093UWFNYmhkM2lVZUs3aDAzWnF1RDdSZlc4cEFabkNldDg2LWVkeHpCbThnVXBwc0tma1BwUmdoMXE3UjVNTUpZdnNiSzJWRmk4VVk?oc=5) (Börse Online, 26.11. 17:03, Sonstiges, eher positiv)
+- [SAP Aktie: Saueressig will den Vorstand verlassen](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSEZNYkUwTTRjdVdIUnRmYVN4VFpxcGZDQmRmUjZwQmppY09INElfRUxUVHVfb0ZzVkVhdzVJa1dUbUp0cDZwTUlXUi14b01qLVhINGRfd01jdzNaamZYaW5WMVpDb2NSaGVJN1piVnloRWZoWlpYTEZVai14QmxOWVJGUUUxdE54Y0ZtNA?oc=5) (Börse Global, 26.11. 10:07, Personalie)
+- [SAP Aktie: 14 Prozent in einer Woche verloren – reicht ein 10-Milliarden-Rückkauf gegen die KI-Angst?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2dIcDV2X2NDUDVON2FudkwtUEw2ODAtLUxPNEMzRHpueFdQWFd5TloyMEh3V1NrM040X1JJTHdYeWh1aV9DRTN1b011d1AxbEJ3dnlMektzZHNGYUN4NjQ4Rk43MVhrZ2RTaGQzZTd5NllRbDI5NmQtU1BEYVlaWXVtTGtXb3A2MjJ1QlcwVlk?oc=5) (AktienCheck.de, 26.11. 09:50, Dividende/Rückkauf)
+
+**Schlagzeilen zum Markt**
+
+- [Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VUNHU1YtcmVFOGZRZzl4Vy01SlhlOWRkRnlmQXpXOHVSSHJQVmVuX05lWktxOE43SWZsdGNXYkhHVGhwUDVlWFJOcWVVMWRhODRpb3gzN3pxQUxkMlVjMkFXQUtINERQTHVDVFlR?oc=5) (tagesschau.de, 26.11. 06:15, Prognose, eher positiv)
+- [„28.800 Punkte“ – Deutsche-Bank-Stratege wagt seine DAX-Prognose für 2027](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVNzU0VQaEwzb2htZ0ZnY1RGX2UyWUo4S0VuTTZJODZFaXFmX240dmhzbHhVaXdUV3l2dk5WRnlfcl8yb3p4OGs1aVBoTzh0eV9CZlRnbW85U09xdjVFcEhka0hRc2lfS3hVOWhXeVJNa2FyT0xISlB4MWRQVGlad2NhdG9lOC15SWJxb0NGU2dNc1d3ckdlZ3NkTHdQWDBKVHRVNHh3Zk9BT0lTTmNxMmVTVUgzaVZDT2l4QktySzZ5NDQtUmQ5ZTl3MGVlUDJhQnRJ?oc=5) (WELT, 26.11. 14:18, Prognose)
+- [DAX-Prognose: Höher, kein US-Handel – Rheinmetall, Bayer, Infineon, Siemens Energy, Nvidia im Fokus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ3o4NUEwVDlXWUQzM1pWMFlaVnE0UV9YVmJJTzNvQ2xfTU5kZVZ6TlZLeTBLb3kxNm92RG8zLXBZRUZ6MnB3U0lFbF82bGd5N0t3Q0JST04zdjlJOW5pdVJsd05CSVdwOGhfTXFQRHlqMXpkcFJycGxWZzZydjIyZVZpU3JHd1VBRVJ0ZFBLbTRlbkktcVpfZWViMjVOa3ZZbmh5SHlpZ0swZElKRjVubEV1WEJGOW11TEJrRERFZldJV0Z3eUtUbFBfemNSX2gzX1BMUUdkenlTTUVlZXZ2eGRSZ2c?oc=5) (Der Aktionär, 26.11. 06:59, Prognose)
+
+## Mittwoch, 25.11.2026
+
+Zertifikat −0,03 % (−0,05 €), SAP-Aktie −0,14 %, DAX −1,26 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie unter 190 Euro: Warum Analysten 244 Euro sehen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie unter 190 Euro: Warum Analysten 244 Euro sehen](https://news.google.com/rss/articles/CBMizgFBVV95cUxNck82OU9IYmIwcTBPMERpcXhIRVNYNWtfTHdkWEY1b3VIVy1EOXlKV1ZTbWMzVmlFTXlZMXY5dDJKZWJxeGg2SUNGWnJqemtIZlkwSTRyaHNubjBQQThxekMtRW9sdjcxVWpaU1hCbjI0bkdZdGJKc0xKWlB3ek9NM1UzRDJ3M2RYQm1sMVJJX0JaeU0ySXVyOFlfX1JGTmd6ZUEyYkowLTNzNV9Yc2RaVzQyT0tKSnlEUFVucUdwbERJTk9qUDlnQWU2SWhHQQ?oc=5) (Investor-Verlag, 25.11. 14:17, Analyst/Kursziel)
+- [SAP Aktie Prognose: Analysten-Konsens bei 244 Euro, Kurs bei 189 – reicht der 10-Milliarden-Rückkauf gegen die KI-Angst?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWjkxWmttZTV1S0YtaFFUVnQ1dGFxc2sxbXJrVjd0M21TRVE2bVQ3Wjg4bmdudVcxMUduODFfMUFjLTBpUGhyT1FwbHFVVk9XcFlFeFQwbW1zTnU4YWEyQkFuNnFyM0ZqT3FuWW9Zb1dmNWwwQjJCMklLbVV0WGs0MThaMS1qSnNBTkRjekF6TnZBbXAyLTNrcHR1NlpKWVc4VlRjT0hrckg4YjA?oc=5) (AktienCheck.de, 25.11. 11:23, Analyst/Kursziel)
+- [SAP Aktienanalyse: Rückkäufe, Vorstandswechsel und Workday-Warnsignal – wie viel KI-Angst steckt noch im Kurs?](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUtwWDRUeVBISzJENXhXOGlYYVgzMWN2VEkzc2JvUnZDRUNKck1Da1FUN1RidldqdzYxYTJtRmhlNU43NlRlUmhnNU5XOHE5WjR0cVNXUmFDV2dvOTN5SkVHNnJUSThvRjZ0Z2NubWR3MnJsQkxab1BzS1I1X1FFd0tJMkJEX0Q4eGVzYzFoSzNrUzdkTDJfakt1QXY0eXJsS21JWnFUV056QmRrdWc?oc=5) (AktienCheck.de, 25.11. 11:23, Personalie)
+
+**Schlagzeilen zum Markt**
+
+- [Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbVI3aERmZ3BTSmVYZ2phYml2WUR4X2d0c1dhcFBTLUg4R0cxdmsyQnlYNG1YQnNRNEZXWG5xOW9xVzZFU21DQTdiVTg3cWRxNzZ6cFpjQi1iZ0Y4aVdzaFZ1a2h0aTZHbkc5N0ZRS2s3QlpBQU5YSkZFRDJFYTQ2ZHB0aDRjbE5tdVA4TjEycWd2Umk5YmxEdDE0cEVIWDdXMmhZSFFtTUVLdVZWRnpZNktyR2dXNGlnNjFfdzgtOUc2R3gwMTU3LUxfRmM3THctTVE?oc=5) (Finanzen.net, 25.11. 14:30, Makro)
+- [US-Strafzölle: Erneute Zollsorgen treiben Dax-Anleger um](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDFPbUFEZEtsT0s5T3FzSm9JVkp2U1VZeDN2a2VVWXBWMjJtU0U5aEI2TEFoTmwyX3MzdmU3dGNzV0lDazhNTlhobTA3VWNfa2g0WDBGNDFwcTk1REtwOW9SVmktdFlpdHFUMVZPTE82eEdsdzEwbzZyMXk3cXdKYVRrZ3JydksyaURuLVNWY3Y1b1FwNEZraVgya1YtZFVpQ1dyTXg2V3VfUjg?oc=5) (WirtschaftsWoche, 25.11. 13:04, Makro)
+- [Dax am Mittag kaum verändert – BIP-Daten sorgen für Dämpfer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODJqQXdEZkdwUTBxQlA5RlV0RC1IWDZWMkI3RV9xb09XbUhLMVBiVGJmMkVFdWNxaUdVc0hxa1pDd0Q2NHVLcS1RZGFGRHE0Q1dEQmtYLUlZa01pcW51UnpsXzBLNzFFQUtOSjBzUGo1VDNEd1FCNS1ZY2JyQ3pFR0ZMNGMzV3g0dmtFSlVWLUhtbi11bzUySks2OHZFalZ1WlZEdzI0U0hoVTZjNkNXd2tybHZzS1NZbkZidDd5Yjloa2c?oc=5) (Oldenburger Online Zeitung, 25.11. 12:45, Makro)
+
+## Dienstag, 24.11.2026
+
+Zertifikat +0,28 % (+0,41 €), SAP-Aktie +2,01 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: Der Rückkauf rollt weiter“ (Börse Express, Dividende/Rückkauf). Gesamtmarkt: „Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: Der Rückkauf rollt weiter](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeWIxb1BUQTRHLW4ydUJJZ0M0aEZsYWZ5YjUtWnhKdlFSekQ3aFI4MUF6cldNdGxqWllSUVpRVDg2Z1NSOElETnNpNzdIVEsyempyY0JoNkxxdHN4cEY3b2JRcEUya25wUUJjQ1dvdUwzY2ZEMkd4emw4cnQ1NFphcjFZR3Z2S0h6dUVtbUl4WXd2QQ?oc=5) (Börse Express, 24.11. 14:16, Dividende/Rückkauf)
+- [IONOS Aktie: TecDAX Gewinner – neuer Chef von SAP und bestätigte Prognose](https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2RYTTRyLVkydzB4ZzV4VC1SQkIxNVBSNzZMZGVNRlhYb09MeWpGZm5aMVA0N1MzMlVEMTdiZ0dvaWNQUjJDeXlDV3FWRnFNWjk0QklVdER0VjRtNnlSRGFtdkRWYTdZcjByZkVheXpxY2Q1REREQWcwRnFaazdzbXVuMHQxNVY5eGpodk84OGdLT0l4S1pja2hLNXZFYnFwR1Nqdg?oc=5) (AktienCheck.de, 24.11. 12:54, Prognose)
+- [SAP Aktie: JPMorgan hat auf Overweight gedreht](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWd1VzBEaVRsRDlmNmdWYk1rQW5PY0tRaWVuUDhQaFFtLW9jWmNuV21FQWVtb1N4NVAzRUJSemJwTlJqS2lFR2lsRTJmMlVJbDhYZlgzN1RQaE1JcUtLYnpMaG8yNDgxTFE5Q3NGNmZoZjBtQnMyY3MtWmp4UC11bU5wUlljVFBh?oc=5) (Börse Global, 24.11. 10:09, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDZZNXUwNm9yTVZBLTJ0bXh2ZW5TbUNMc0RnXzh1M0N0X2VUenppS0dqNDVoVUE4WkcwOFFvRnJ4ZElDZFZoS3Q0Uzh0eWpOUjlDTld6allaMUQ1a2thZ00tanloT3Ewa0pOZHRwdFlab1pPN19VNy01LW5qRGphdFpCbFVhV3pWd05RSUxYMTJCUnUxUmVTRE5CUVhzUUVSWHlGMWg0Zkl6Y19UeVhuN0F4QVkyU21wcWVPSHBMaw?oc=5) (Finanzen.net, 24.11. 15:59, Sonstiges, eher negativ)
+- [Schwache Performance in Frankfurt: LUS-DAX schwächelt zum Start des Dienstagshandels](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdFVkLTVYMVFXMUZMRFNLSW5RWVVaSlNUS19kYXVrb1JYekVOZTBncnJLMFB2V3RzX09kQlZmeVlQQlFCR1NqbXZ3MVBaUVJhcDFILS1WRkoyN0Q3ZmJYaUtqbENUNTJlRVl2dVU1UlFzVWhfWnVzQXVFdVBOSjdITEYwTFZKR0pTR3VKS05SaThEa1FYZFJVQjNiZGlWOWJ1SjNsc3FQMkJnSU9ST2VrQ0YzMEE5VnEteWlaUXZDY0Vna1hhTDd2d3hOM2ctQi10?oc=5) (Finanzen.net, 24.11. 09:27, Sonstiges, eher negativ)
+- [Börse heute: DAX – Nvidia-Comeback bringt 2 % Plus, Ifo im Blick](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlVWLTlHQmM1OHkyYmxVQnBqY3NaU2o0bUo4RnVVamR1akg2cE94UVVzbXVrZllKdlBudTJrWnljVE1tcmV4ZExGVExFdlpLWUtfbk42d2YwUmpITHF3SGs0RGsyb1I3TnVTZERnb3dsZlBFSUY5c0VZLTQ5d0J0a3I4V3pIdUt6cUFjRUR2dEt0MUVnWWxBR1dzX29pTjgxTi1qek0yZjAtZzRCandhaw?oc=5) (Investing.com Deutsch, 24.11. 08:04, Makro)
+
+## Montag, 23.11.2026
+
+Zertifikat +0,36 % (+0,53 €), SAP-Aktie +0,92 %, DAX +1,34 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP im freien Fall: Aktie verliert fast 14 Prozent in fünf Tagen“ (BörsenNEWS.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX Aktuell & Prognose (23.11.2026) \| Analyse Jens Klatt“ (XTB.com, Prognose).
+
+**Schlagzeilen zu SAP**
+
+- [SAP im freien Fall: Aktie verliert fast 14 Prozent in fünf Tagen](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLTlCYUYxTmJWUFlobTR3dVY2UW1CZTZyWEhXR2pnYzhjcTdCakhOUS14Q3ZjckFxTjkwLVE4UmVqdjZMT1JqTVBmSTJPNzUzNl93cEVnY2t1VmhkUTBWRlZoMzFmcmlvdEZwTTlmRjRpVU1uSnpYWWNmaW9hWVRpWnU3QWVXSjlScS1rYUNfTy1GSkFkLXZxdWRwTFVaSTBCazVvWWwxS1pQbjloSGI0XzVhbENfaF9QTkg2REJ4NlBVajJkR2VORmZNOTg?oc=5) (BörsenNEWS.de, 23.11. 14:02, Sonstiges, eher negativ)
+- [SAP Aktie: TechWolf-Übernahme ist unter Dach und Fach](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUtJaUM2N0lJd1R3VnhrZThHbGl6SFR6NU8tQlRkcVpUbWtHeGVtZTFsa3ZuR3pOOEprR0VJM2NXODRmMUlNazVJQl95UFloaERTTTBnZ0hyNmVKYXhHeENUY2t3X3VBd0E1dnRJcWRIdGJvVHdmM0ZuWi01czdZYnV1X0luZw?oc=5) (Finanztrends, 23.11. 12:11, Übernahme/Beteiligung)
+- [Auch SAP weiter unter Druck: Für diese deutsche Software-Aktie wurde das Kursziel jetzt brutal gekürzt!](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZ0Y3WkR1NVNKY0duU21PZXZmZnZUSnUzSldLU0lpVnpVZ0ltOFpBSHFtdm5OOHh6MVl5cF9SSjVLTUFRZmpyUFJuQ2JmVHgxZlI0RjVRampVRXpKdjRDTFBPbGt5MmtfT0pkS0RzaEtWSmxlcXpqWXZ5dlc2YzZNOEdfZTI3VkZYNE9NanYxZVhBX2hKSWZmRWNQeUt6QXo1RmRkUEdHRjUtMTVBSzE1QkdxV2l5MktWWFRNem03SThobkJtZ09sMVZEY2l1a3JnQU5wVE1XMzRHaEJEQVZJOWRfU05vdmlIQkJ6LXk3djd0MDMySGV6cERkWUZIdXlQc2gw?oc=5) (FinanzNachrichten.de, 23.11. 11:53, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [DAX Aktuell & Prognose (23.11.2026) \| Analyse Jens Klatt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanA2T0VmTk15U3VHSTdPbG82VnBkcFVLNGlqdi1MMFBld1RDY2JlQlZ6S2YxMmdUX3phaEI5YjdfOVYtREJEMVlFTDBub1hUaE85MDlrTnZBaWVKeWZCbGZXRGlDUGd0Z0RibWhLVkRPbk5VVUtuMHBnUngzbjVISjJ0UmVfNU96dHpDTWZUbm5rcHpjNzNoUFVXNGR6TGdOQk05dXkwR0Nkek83ZF9ybF80ZjdpU1c4N0JJUVBJZFk?oc=5) (XTB.com, 23.11. 09:47, Prognose)
+- [DAX-Ausblick, Anleger hoffen auf Erholungsrally](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EeUszenhfWUl3TFhCcWhFdEE4UzE4a1AyTnJhS1BPY2dEYWNWOXhNOW5aUWluVmUyeGlHZkFpVGZMdUxfcnBNOHFTRm50SmV4VE5keGVKSmw1Q2JxSmlDRW8zbzlpZTJXMG5BeTJ3?oc=5) (tagesschau.de, 23.11. 06:22, Prognose)
+- [DAX AKTUELL: Größter Wochenverlust des Jahres! DAX Prognose \| Jens Chrzanowski](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEY2OXJSaks2YnNLN3I0cDBKWjdFMUhSQlJnOGpCSU0xRmFMNGotM1k1TEt0R1JmazBBZFI3VjJMZExfelgyQVByQ3g3em9ZMjI2eU5STl9PRVNTQS0xS2tHMlByR2lFeHlvN2hvaTlJckc3eXJiS3Fpb0lDU1FmWmFjZ0k1YVlwNlpKU3hRWUs0VUVvbDdRLVdKWE1reFNwOFBFOGFJaHlHNVhNVzVUazh0SGVxYUJQS296dllCSEY4clk?oc=5) (XTB.com, 22.11. 11:23, Prognose)
+
+## Freitag, 20.11.2026
+
+Zertifikat −0,23 % (−0,34 €), SAP-Aktie −1,27 %, DAX −1,82 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „DAX-Prognose: Verluste, Asien tiefrot, Gold rutscht ab – Dt. Bank, Infineon, SAP, Anthropic im Fokus“ (Der Aktionär, Prognose). Gesamtmarkt: „Im Sog der Weltbörsen: DAX fällt unter 25.000-Punkte-Marke - sechster Verlusttag“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [DAX-Prognose: Verluste, Asien tiefrot, Gold rutscht ab – Dt. Bank, Infineon, SAP, Anthropic im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTzJkd0ltZ0pQTDlxVXcxaEdIRTczQVhnci16V2dQU29DR3JRYWF2dzJrNzhwWVZTOUVOaVNJaVlKOTI5ZHhFQnlzaEtpWXg3ZkNGN0ItWWJSN3ZlWEh6OWR6aGZPSy1OZ2FnS3BDVG1NbUVFWHB3NkdLR2pEYkxPWmV1S3lMWVczZ3YzSkR1MDY5SFFOVXhGRk5iZ3l1V0sxVVFyY0s1VU1GaURlTkhza3lqT24zOURCMWVaSUZyaVhWOG9zcnBNUl94bTg0MjBlRV9hUjNvTWhfM1BGazc5QnhoTQ?oc=5) (Der Aktionär, 20.11. 09:41, Prognose)
+- [SAP Aktie Prognose: Analysten sehen im Schnitt 243 Euro Kursziel – reicht das Cloud-Wachstum gegen die KI-Angst bei Software?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXh2eW5hT1pBbDJQb3NRZHIwXzY4d0pHa1U2WFJ6OUhRQm81QnFLTnN6OW9hek9aUFEtd092ckxsMVM2bF90NENRQ2w4TnU1OWtvRFg4S2VEaFMyeFRnTmZRNW5ad1o2QXJ6VzhxbmFqX3J0Q0oydEo1QjFxWVVQVGZEM0o2WnFqTmFSNG5NS2dHU0tnUlE1c3lMWi1jaFhKYlpLZERSRHpvdzdkc3BLZQ?oc=5) (AktienCheck.de, 19.11. 20:50, Analyst/Kursziel)
+- [SAP SE Aktie News: Investoren trennen sich am Nachmittag vermehrt von SAP SE](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUttVDg0TW8tbHdaVGJKUTczakdWVV82aFdrNktkcUtpbldsQnhfT1VQRS1RTzVmMlhtN1I2QzJ5MFJ2MXgtLVVpTmZYdS12aVQ4VnBkRlZQY0pKSXMxWDlJOXJvMzNRTUowbENfUkNxTWQ1eUVxVHh1V1pPWVA0ZGNWcl9wemNIRTBMTk5DTFU?oc=5) (Finanzen.ch, 20.11. 16:29, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Im Sog der Weltbörsen: DAX fällt unter 25.000-Punkte-Marke - sechster Verlusttag](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSW51QkZVVXRtNnFRa0NXbW1DdGw4dUtDTkg3dTVmWWRxTzhSV0ZRQzBwamRhb0Z0U3NpeWpVbTNRUjAtNjVBTWh0MnVVLVhPVm5RTF94UnJVdTVuRk5mQjhhTE1DdFRvQ0pGNDFNTUMzdnk2bjZHZnNSSlBhd1RXZWhUSE00dFRzMzRkbERqVlNkelR0Vnl6dmI1N1k3YlM2aGdqRlM3VWc5MFZuR1ViR2l3aTlHWURDZkF5MXNucXVwcDRQZWMtbUUyanBHTGpwYmdrNnc0dTQwUQ?oc=5) (Finanzen.net, 20.11. 13:20, Sonstiges, eher negativ)
+- [Schwacher Handel in Frankfurt: TecDAX zum Ende des Donnerstagshandels schwächer](https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTl4Q1ZLN2t0bmVWUG0temhyS2VPaFR1cXZwX0hMdExiUEEtM2tvQWU4YUg5Y01hek0tTFFmSTBUZ0E0alYwOWFYNjFJbUZMS0dpUEtDR3F6bFRhSnBmRWZCRFdFV2tMYm53OXBVcFpVbld6UzEwX2F4Szdxa0E0UXJtdzRMcGV6REJxNG9HQm0xRTQ4S0ctT2wySXA0eUxBUFh0dDhkUWxpT09MY3d3RGNFT2tsT3loZXlCaHZSWDgwYVZuZGZ2a2hB?oc=5) (Finanzen.net, 19.11. 17:57, Sonstiges, eher negativ)
+- [WOCHENAUSBLICK: Getrübte Aussicht auf Jahresendrally beim Dax](https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2VkdmRwRjEySWJwZGo0T21fOUJyekVmTDdqSGQtQm9DSjVhMVdoY2JIMmhSSldwQjRnYnA0Umt4bTZHWEtIWjFLNUxLMURWWm42dlI3Nmd6SnM3STlXSTgwbm5PZURuVEMzcGlCT2w1UG5nTlFJcEFCWW44dlVfOV9vYWhMS2p3QWYzTlZKeHVvSFROVFBRYmYwV3JLM0lFUUo5UEp1MVUtYmUwQ0Q5RUxDODdTa095R3phZGpjSm1YT1pM?oc=5) (T-Online, 20.11. 15:29, Prognose)
+
+## Donnerstag, 19.11.2026
+
+Zertifikat −0,50 % (−0,72 €), SAP-Aktie −3,56 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0tLTExwYjJJQU1WYVRlbE9ZVVlrTk9DMVpUMzZZNllvcHhTVFpOSEZWZkNyQy1jVm01akRmTVk3cktQSzVDbmVHVDVMakxnVmR2RG5ycmw1c0M2ZGJPYTFvSTN3ejdUaVpMWWt4c24xYUpRdjFKZjdJcndmNk1LbnFsYm9tWWc2djFWTV9BQkNKY1l5VllMaGVNUmZEM3Q5Wk5jT0FMdlRNS09XbTlBeQ?oc=5) (AktienCheck.de, 19.11. 09:36, Analyst/Kursziel, eher negativ)
+- [DAX-Prognose: Fest, Gold schwach – Anthropic, Nvidia, Zalando, Siemens Energy, SAP, Walmart im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYjJvS3ZEMWN6QUh6MXlSUUhmWktZdUx2Mi13SWpzVU1PTzFhUk1YcXA4SEFBRG1tRVRYcTBndmJwT294c2JObkNyWmlrMzk1WVNLU2lfazVDYTV5MGx2LURoa015bURrem1ORFIxdkllMm1uZnVsODhYb0NNSjlHWXFLTTZPbUtFcGM1bHdJb2hSQlRMa2lXc1hHZ0FDQ1V5aS1VS0lCQmF0cUF4LTExQy1lbWp3NGVlbGFmVHdfQmFlM2FxZGtiaGhfOTNFRGpSV1RiOWRLN0tNcjJFdmpoZU5xVQ?oc=5) (Der Aktionär, 19.11. 06:56, Prognose, eher negativ)
+- [SAP-Aktie verliert durch KI-Sorgen und Anthropic-Börsengang](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tMTl4a1lEdlpQYmlQWFhwdnZMTDlLYWdkWGdrX0w0Rkp2dU1vZ1RWS0xwY3lxV0pWS0VkWVVlbUd2aFBVQ1BZRW8wZmp6Z2NXUzZGZ0xXVFczT21IYkRMcTZCcjVidmN3MWhrZkNhUkxXeEE?oc=5) (SuaraGarut.ID, 19.11. 14:35, Sonstiges, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Vorstandsvergütung im DAX: Der Durchschnitt steigt 2025 um 4,0 Prozent, der Median sinkt – Jahresbonus-Ziele im Schnitt zu 123 Prozent erreicht](https://news.google.com/rss/articles/CBMitAJBVV95cUxQU0s1YVE4MnF0aUVwTnhZcFVybC1TeFlOR1FJVGhOZHJoSzc2OXVtVzVZSXo4cS1IY2Zfc0Rubm9aa3NHUWdMT0NhTHU5N2VpYm1RSm1OYUp1amtiU3YtM0p5QUJjZENhVGhZSkZweEttYjhnX3hnREdBekhXbXc1dXU5Zkx6X1hqTENic0RZV0lNcnRLYXh5MHplNVZpSlpxalcweTJNc0VaUnZRcFhNdjhQYWpEZGdTQnlXa3VObGxMQ0dZM1lPWklXNHFmVGlTcUJ2N3RTTG5ySURNb2wwbzUxSkJadmZ0ekRtZ3FoNXdjd3ljaHZ2QjRlM0ozOGJNenlBRXB5d2taak1QVjMzaGYxNElGSDYxUnVJLVkzTV9Ib1FkWHBWeklod21LQXFudVZhVQ?oc=5) (PresseBox, 19.11. 17:00, Personalie, eher positiv)
+- [Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEQxTlYtM3JSbk9TLUNDbWx2X2hOVUM4MnpPa2NMdEg1QTlyX2MwMHdhRjdlX1R0c2llamxwWG9iV211WWZzN1BsbjNRdmtMV1MtbHA2bnZobWxhMWlObDg0QkZvMndkZHNpbXlDWElaSFByYkVNTUs1RTlaVmpSNE0zdUU2NzR2VlBDbUhjZEc0VHNzYnJMTGR1VVpPcjU2LTV5QzBTMkowUDVYTk8xMllQTnR2QQ?oc=5) (Merkur, 19.11. 15:50, Personalie)
+- [Zalando Aktie: DAX-Gewinner mit Kursziel 34 € \| Aktien News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVExWnlzaEJxaW9COC1yVTUxdTl3eU5QbVV5ak9FX0ZPV3FycmJIcncyNkFkYWdVUHd4N0VJWGkySFRnNy11LVp5T243Q1l1U1pwZ0VKSlppRG51VHFHRmE3eGRDN0IyUG82MlJTNmN4R19NUU1kM2NIVjhJSEQ2YllSU3hqRDAwdUNqMzc4SEJqLWZHcGFERXpySQ?oc=5) (XTB.com, 19.11. 12:06, Analyst/Kursziel)
+
+## Mittwoch, 18.11.2026
+
+Zertifikat −0,52 % (−0,77 €), SAP-Aktie −3,76 %, DAX −1,19 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu SAP: „SAP-Aktie fällt auf Vierwochentief – doch Analysten sehen 243 Euro“ (Investing.com Deutsch, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie fällt auf Vierwochentief – doch Analysten sehen 243 Euro](https://news.google.com/rss/articles/CBMivAFBVV95cUxORkxfZTZXVHBzU2p5Q1JrdENVTWRCN3d1MWtIU3ZZN0xJOVRNRER0RU5lNVdLN0hwR2ZXcVJ6MldHVE8tTmZIVVRUdTlZRmFqV0hwZW1rcTR6ckN0TkVPX1NESjhQMEFLeVkxMzdJNGZwd3ZfZWRiY1NhMWFEa1VudkVfUXlfTXlMQ3RlZzF2UXNyMU5JM1pLTVBmWDRiUWVFNWxjQjM2RXRNSndFbGNhYWpzUEVLYmhXdTNVeg?oc=5) (Investing.com Deutsch, 18.11. 08:32, Analyst/Kursziel, eher negativ)
+- [SAP Aktie Prognose: Absturz an die 200-Euro-Marke, JPMorgan sieht 275 Euro – wie viel KI-Angst ist schon eingepreist?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm1yT3JYSFkxREhxNVJiUkJkelFkRE5pcnZQQ1BtVk9xdnpVeTNrSURYbGl4cDRQaVRwQ1hWcHF1RWpodjkzdi1Lcjk4clJIYzJLcXlycjFTQTB6NmVPVEZrTHhCM29OYTM2T3BGRXJEM1d5S09KYXk2R0JKeTFad0c0QWo2bk50cGQ2RzJzcFJvSkd5NlZCMC1iaVZWbFU4b3NBSF9HYWNySUU?oc=5) (AktienCheck.de, 18.11. 07:39, Prognose, eher negativ)
+- [DAX-Prognose: Stabil, Gold fällt – Nvidia, Fed, Dt. Bank, SAP, Siemens Energy, Anthropic im Fokus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbWZyZld0SnlxYkI0MUl0TTRNVGxuUk1nZHhDc3B6RUZkS2FRMWxTMnFOV3ZyMlJRd3dzWVZVSHpvN05lNkFfa1VkdzVfbDNXaTFnOUNxRGFQUXREUE90RU5RUDJNX0xJZTN2MlduM1RFaEljczliY1I2Nkx0VU1Vdk5IT2Yzdlhtby1UcDQwdmo5YkJ0QmN5Y3V4RDVSNWEyN19QREVQam1FMUxsb0RYTFk3NkwxMU9Vc0Z6eVRFRTZQUzVKUlRQNW0xOUFPRHRpM2NMRkxmczZ2alc3aDgw?oc=5) (Der Aktionär, 18.11. 07:02, Prognose, eher negativ)
+
+## Dienstag, 17.11.2026
+
+Zertifikat −0,38 % (−0,56 €), SAP-Aktie −5,58 %, DAX −2,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang; Kurssprung: SAP −5,58 %. Zu SAP: „Die SAP-Aktie (XTRA:SAP) könnte trotz der Meldung über einen Rücktritt aus dem Vorstand um 33 % unterbewertet sein“ (Simply Wall St, Personalie). Gesamtmarkt: „DAX-Aktie fällt weiter: Jetzt verkaufen, rät Analyst“ (Börse Online, Analyst/Kursziel, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [Die SAP-Aktie (XTRA:SAP) könnte trotz der Meldung über einen Rücktritt aus dem Vorstand um 33 % unterbewertet sein](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWt1Q1BMblpob0hEc0tLakQyT2FvZDFSQ1M4TnNlajhkRFR6MUxDdDlXYjNJNi1aUkU5Z3JabUx3MlU1TTJQV0duYnphNEVTTmZuSVdvZzZtQnBqU25yWkhjNS10RF9rQ01wb2YzVDhWR2Rob2RwR1BKaTBoazlDVVFnMDg3THZ2V282aFhGdml5V01JVFMzS0VWNkljdWV3RkJRU2w2U005WEVTYkkySU5NMTk2NkhlYUFXOTZlVTRoZWgwcVHSAcsBQVVfeXFMTzR0S3g5cWZSSmhlTnliQnVZVHRLLWswTnJwR3ctS0pHMXJ4UlFRNHpDWnU5MGx4MTB0RVotUVpaZzhPMFpiLVN2RjE2YnZSRTJnNWNXQzZYZHIwUzBMVF9IaUtNckdaczhPOXhMbHlNekppZGg4ellBMlN1dkZMaklRcmVHNkx0cmQxblp3aGpQWGZsc1paMFU3UlRUX1hNbmJJbzZtT3ZWd3NxWENiOTlmdHNMWjdrMWZ0NDk5Z0hLUEJvYkFzcDk2aGM?oc=5) (Simply Wall St, 17.11. 17:12, Personalie)
+- [SAP-Vorstand Thomas Saueressig wechselt als CEO zu IONOS - Aktien im Minus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUHYxMmxLM3lEZm1SVUlpd1FXYlJ5RkF2bWRhVl81Y3pzbGlCSmpfV0lhZmVIbld4TXdWdXRzUkxHd0c1UjJXclFKdzNhN0pveWdUUGlGV01uMklFNWZmNUlxZEFSN2pzUV93VDR1V3lyTnhVZWFyNEp1NTl3dE9EQ3h5a0RNVmJ0bG1TTGlYRHU3MVlfNVpaRDlWdzBCQTRlTXB5akhZb0NfcU1nMklCTFNpR0JncDdJdlVIczhrcTVPYnZMRkt5d3VoSjFmRmVPMmpqVFBjUmRKUnpYQVE?oc=5) (Finanzen.net, 17.11. 16:03, Personalie)
+- [Chefwechsel bei IONOS: Was der Wechsel von SAP-Vorstand Thomas Saueressig für die Aktien bedeutet](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQThqV2hoT0JoaGV1QlBJT095SUF6TUJaUUNQQ3FaZmhtRkktMDVzN3k1QjVROS1xRU05d3FTbTY0NWxKWU93b2phTG9YbnI5TnJ0dnNNMFhtOXdnWnJqVlVDM1BwZk1mN1hQb1ljUFZTSHB5Q3o2amFFNVRETVdYSVo2UmJCM3Rib3o5UU9pdWpZZUZ0TWI5RVM3V0ZjNU02SENLM252aWVVTmF2a0lhcHozdjhKVHZPcnlIVWR4bm1LVTkwMUdkNk8tV0VGVFMwTXcycTcwdkZ2akh5U0Q3Z1BNRFNnZw?oc=5) (finanzen.ch, 17.11. 16:03, Personalie)
+
+**Schlagzeilen zum Markt**
+
+- [DAX-Aktie fällt weiter: Jetzt verkaufen, rät Analyst](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVFNa1BMTUVpcGpVbmFjdlg5UnhXaHFTeUtTMkZTT1V3dGUydHVURlJIb1ptNnV5NEFvcndYTzRKNHhGdkE4TFNnRmFXNDUtazM4UTR6NGo2YThZWXJzQVNUQjJybVJMRk5GWDhEQlVPcG1pSFl3WV9VV0NFYlYtZlBYci1FLUV4dGNGMy0wenY5dmczNHlPMnlDbHFMZTBncU93bjB5RW50cklLc0tEeFNxcXc?oc=5) (Börse Online, 17.11. 17:03, Analyst/Kursziel, eher negativ)
+- [Zalando trotzt dem DAX-Abverkauf: BlackRock erhöht Beteiligung](https://news.google.com/rss/articles/CBMiygFBVV95cUxPMTd2QlFJYl9PVXlCeFFEYzNFZTdXRE83SmZzQzk0cjJkS3B6NlFJcnktclRjQ0RJdnhfOFVJNEJNMHYzTGFnN095ckMzdWlaTUJjY2dsYzgwQ2ZTQ2hpdkk1WGk4cGlvTjh3dktMU0RiUDA3MUtzeDBOcHJta09WZHFaSU5tZENQdzB1NDdaaWRnTUczdGNqX2lad0d4OEZtWUNLRzNDNjdwVHFqX2ZYLXM2VklLYnk3XzNwcTJIdlBkN01tcHFLVE93?oc=5) (BörsenNEWS.de, 17.11. 14:45, Übernahme/Beteiligung, eher positiv)
+- [Vorwürfe gegen Dax-Konzern: Deutsche-Bank-Aufsichtsratschef stellt sich hinter Sewing](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2NsVENId2x6YUgtdWN0TDFHV3pQWF9OUVdTZDFxenJpcVFzWnd3djR2VDZnQ01FODVWdUZXUHBzdEptMkplMDlWUHBELVNpUkU2MEdMV3FTZGJtWEctb1M4dUhWLWNiaGdXRk9kX1lNMFVYc2pYOWZJOWY4WWgtaFFrd2loNTBucGNYTjdMQTVZMWx3Q2lQQg?oc=5) (DIE ZEIT, 17.11. 12:22, Personalie)
+
+## Montag, 16.11.2026
+
+Zertifikat +0,02 % (+0,03 €), SAP-Aktie −0,02 %, DAX −0,57 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: UBS hebt Kursziel auf 215 Euro](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQkJTZVVZVmdncHlqbEI5ZHRxYWpVZVBRdjZ1OC02aFZrcjZ5VEtMWFo0V3dCdDVZYnNXSDBsMlNNNzRNTkktd3BmWENfYnJuVE5ZekdNb2xwOTh6VFVoVnJISWV4dnVZdUF2aG01NkM1YVdnb3FYRjg1aXNZYjhHWExQZWxiYVBMT2x0TFhZQ20wQnJmYjdZbHhzRVdwMkVESTBXeGpHSFptVEFQWDRGOVZR?oc=5) (ad-hoc-news.de, 16.11. 15:34, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie: Ohne Veränderung](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDNzcnZkN1dWQ24waFNGS1hIcFVROW1LRWYwVHc3Rmc3MVRkV2RYQzkwYko3WmxaQnFBcVMwelhObXNIbThoV1dXam5NM3I4bjhIRW5vbDk3RWN2eGQzSHljT0hMQTlOWUdyeUxLY1oyRHpUemxXaHg5S3NxNzNDMmx5REhWWmhHaTlEd1BhSUJ1NmIyTDAtYUo0MFdIRWlvdmc?oc=5) (WELT, 16.11. 17:28, Sonstiges)
+- [SAP Aktie: JPMorgan sieht Oracle-Warnsignal](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkhLbkNyQXppSFg0RnJna2RQM2lqYXZxQlhzaGJRUVc3VjZVOHRldWh0alg4X0dHaUY0Wl82c2xORGw4Q2tzWlYxYXhfc0d2bElDOWFxOFNtSXdiTmxoY1dWNmFzc1EybS1wVFNlNEppOTFlbVUzU1BXVjMyWGZRdVNqNzluWC00LUNMSEtQOW1vNUNRSVE?oc=5) (AktienCheck.de, 16.11. 13:56, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Schwacher Handel: DAX verbucht am Montagnachmittag Verluste](https://news.google.com/rss/articles/CBMirgFBVV95cUxPclRZVkRxaFNxMkwwclpBejV3MUUwb3RzSkVOb3RuTXV3ckFDZDkzN3ZiWFBLc1dSQzl1VTE1MGd0WE0zOXlQVXlrdzdCOEVMOGxLLUYxdjR2RDZBU3ZBQnR5MlEwV0NheFBZV2tCM0tMNkVGY05sRzBtamYzT1RiS0dVMEY3ZGlMMWVLcXI5TnVuOEZZUWZmY2VOSFVVcWtTdnNnNUVZVHd0dkJCVnc?oc=5) (Finanzen.net, 16.11. 15:57, Sonstiges, eher negativ)
+- [Schwacher Handel in Frankfurt: DAX zum Start mit Abgaben](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ25OQTZ4RkMzOEpoelYwZkNMV0dvQUNwTGFPVDlVWklobVZyVjhGVjJJdVZLVFdQX1czYUFLc1k5OUFVOVd1UENVUXp0Z0lHSy0wMkhmcnlRTXBJaXlaM0tpbmx3ZGlhMUFEMlJKMWgxTGRCdmpuWTVnRzRIUXJkN2NuazB1ZXZaWWRJZ21yOG14QV91ODVJTDBLZV9maFd6M3pCZHZuMF9nZw?oc=5) (Finanzen.net, 16.11. 09:29, Sonstiges, eher negativ)
+- [So startet der DAX in die Woche - Gold, Bitcoin, Nvidia, Trump, Amazon, SpaceX, Toyota](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1RUSUFod1dPRktYOHZmTXNkZHZ5UWt2QmdtNmVaWGdZVndoT3A2UU1fX0UtZnBBaVJsLU1zSGw4cFQwYkpkZlpNbUdBVXo2V0xLWGk2WERLYWcwbVRMNkNnMlMyQ1h4UWxvSkFONE40VzBxcDA4aXBoSGxlUmpqMndBTWI3X3hITTFKdklzOGhPbFVrUGI3Vkk2bUl5SXl5REZqT0tXS3JZOVk3bXB3cHlGaTZ6RXFLbTVkZkl5MWJXS0luZ2xYam1SMWRTeTk5TXhfTHhjYw?oc=5) (Börse Online, 16.11. 08:30, Makro)
+
+## Freitag, 13.11.2026
+
+Zertifikat +0,07 % (+0,11 €), SAP-Aktie +0,42 %, DAX −0,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Aktie: Kurs erholt sich“ (WELT). Gesamtmarkt: „Jahresendrally ja oder nein? DAX fällt nach Sprung über 27.000er-Marke wieder zurück und schließt moderat im Plus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Kurs erholt sich](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDdXeWxrQTF1ZEdFLXhXQ002djRjdTNQWTVuay1sMTJxd0szU096YWFDV296QjhuT3dNcU5YNU1Cd01zb0NhZzcwYU5SWEw2V3FWUEpvSkF2bTRZMXJrb2J1TVlFblVYNFpSaFhVNXdwZ0ljY1ZETFI2SUFzMmR1X2xoTHA4WHFHSk16djdHUUEzYUNFYTNqUEtfa0YzekdH?oc=5) (WELT, 13.11. 17:06, Sonstiges)
+- [SAP SE Aktie News: SAP SE präsentiert sich am Freitagnachmittag fester](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnhUZXZuX2lMVkNQNGpCSXR5UXdUNXpvS3NVdnZKQTBmbU00clhYUW5IMURLVGh4Z3YxWlJZTGZIdXl1Q3oxbnVwR0ZlQjI0THNnd3VtbUs1WG83WXZLTHk2ZFN2c0NmWTNkR3hYUE5aQzgtT3dCMjNGbHVzVEx3eVZ6Ny1zS1duWFhmWlJqSHg?oc=5) (finanzen.ch, 13.11. 16:29, Sonstiges)
+- [SAP Aktie: Cloud-Geschäft legt 26 % drauf](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWExNSnRoVmlzYUZzbTdISDNFYms3c3dObWNzQ0JxeHM2eUZtdVJtTS1iYTBRZkp0eUlKa2FFbWdvWGNwUXhwNW00MVMyNE85SWJvVEFSOUhwVmpIN09WUVBCc1pCc1I1RHNrSzREdnB3ZUVILXpxNE9COG9Vb2JpcXZXWDVwaEt2dnF1c1RlMGNCUUVKelE?oc=5) (Börse Express, 13.11. 13:07, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Jahresendrally ja oder nein? DAX fällt nach Sprung über 27.000er-Marke wieder zurück und schließt moderat im Plus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMHFPRF9pMjJUVUtQdU9SakVYVDg0dXdsekUxVG40eG9QZlZZcUFudV9hN0xMRzY3NEh0UWQ1NW5FZ1V1XzE0UHl0azNmdFhURjVsWldmcnJKTFBramtLb29ETGJJSVJTRVY1dWRxRVNtREFPNHBQV3h5SDd4VHVUc29tTzYyZ0JQcGpwcndrOGc0VlM5QlhYS2hSTk5xUVdEa2F3OUVPYTYxLXRtcVEyQUxtbzQ3ZmFERHRGQk5FSU5BQjRYcUdkemFsMXFwdUROTmRob3BBczJPUHB6OUNOMVFzUWZ5azRXQTNPTm81VmRSWGdQT1l3TU5YNkEyZjZUVkFYa2VZNEJ2azg?oc=5) (Finanzen.net, 12.11. 20:46, Sonstiges, eher negativ)
+- [XETRA-Handel TecDAX fällt zum Start](https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXA1OHZBXzExdGJJUUx1LUxQYkpuMHg2cG1QeG1ZNnFTVGtDYjdxYzMwV1dnZDNMSEYwNlJydG1URkE3WXRHLWhzdVA2TElkY05pdTZBSkc1LWJIeXFTcHZTa3dQT3VPZGFscnJTZDZIUGVfZk5oeWhTc0tIVlRJSUgtZ3pCOUZtSFhjVEdQbFQ?oc=5) (Finanzen.net, 13.11. 09:27, Sonstiges, eher negativ)
+- [KI-Boom als Wachstumstreiber für Rheinmetall, Siemens Energy & Co.: Diese DAX-Aktien profitieren besonders](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNkJaNGF5blBqMU9UNXNvVjlhaVRwUW5MemVXLTdGSW1UbkI1d1V1a2hVVVFfNXFWbDFxeWp0Zm9oRWh4M1gwYmtiT0lPbEdWRkZmQk1vVFQxVFprOFFlbHVsTGdrampDTDJILVVyNm55WnMtc21GNWcwU2lqcWlRdy1CbF83REdDVkozR0QySm9OZDBFRUFiRTRkbG16R25WYnZ3QS0xTGQzNVdXSGpRV1RhOGlZN3QwQXFRVnBNQl9GMzBrUzEtNDU3NEk4U19wSVZ4TTVlYkZqQ0RtSW50LXJSZnV0TE04M2hnRW40QzFoRHZ2Qmc?oc=5) (Finanzen.net, 13.11. 16:10, Sonstiges)
+
+## Donnerstag, 12.11.2026
+
+Zertifikat −0,02 % (−0,03 €), SAP-Aktie +0,76 %, DAX +0,41 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Rückkauf-Maschine läuft weiter!“ (Kapitalmarktexperten, Dividende/Rückkauf). Gesamtmarkt: „Woher kommt die Rekordlaune beim DAX?“ (tagesschau.de, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: Rückkauf-Maschine läuft weiter!](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNklyelhKV1ZPWTNKeG1kLWhqMWU4WXFwZEhGbkxkRGdjTlBXdXE3UUtGSHc5Qm1VbTVvWHQzbjR6alpsSE40NE1nM0R2bkF5UTZCSTloZkhrVHFtd1dRQzVGWmpBdDJRRG4yQ1Z5OGdIakNhZFpsWjhRWUlNQ29JZG1Jemh5Zw?oc=5) (Kapitalmarktexperten, 12.11. 10:38, Dividende/Rückkauf)
+- [SAP Aktie: Qi Lu räumt seinen Platz im Aufsichtsrat](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZExRN3FxSDJBekNla1JMWnBXX1hEU0YwWkVjSDRUbWpwUVR1MUx3eUhfQ09hRVd2cTcyWXBjQ296ajRVRWhLWnltZ0VESG5xaGJOTnRTcjBMVFJFOU1RWDRFallVRGl4Q0FsTHljdkFDM1QtZk5mZUxGZktmSXZqNnNFVEp1VW1OSTJRdGVzcGpOcHVHbHBIOVg0cE5PbGpDbEpVZWJ3?oc=5) (Börse Express, 12.11. 08:45, Personalie)
+- [SAP Aktie: Gericht in Delhi besteht auf dem Support](https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1ZGN096NUNiSS1LZDNjQ1NlWXk0YVpZeEFTd3dJS3RIZjlHdHJUWDF1ZHd1bHF6cGg0clRuc194b2xxRTZPVEhVcFIzU2hLM1BUYkJiYkRKVVlpMzBiNDZfZU9KS044UGhobWhoazZGTzFydlVrbTdWMkVtUldubko0ZlptbXN0SFlGaDM4Um95dl9JSm4zSXEzdEsyVEVNUW9nQw?oc=5) (Börse Express, 11.11. 20:28, Recht/Regulierung)
+
+**Schlagzeilen zum Markt**
+
+- [Woher kommt die Rekordlaune beim DAX?](https://news.google.com/rss/articles/CBMibkFVX3lxTE9SSlA1YUxxc3djR1E3WElmU0dYdEpDWEtKbm5NeVVEZkJjYjFaWFVJREU0QmxmeVRNUEp0b3VhVXZLRThjMGxJVW44OWxPMG5QS1NFMnliakJIRE43dDR1U05CMHc0QmtBdXgwODJ3?oc=5) (tagesschau.de, 12.11. 12:54, Sonstiges, eher positiv)
+- [Dax erreicht neues Rekordhoch – und übersteigt 27.000 Punkte](https://news.google.com/rss/articles/CBMitwFBVV95cUxPcFlwZUQ2SDY1a2lpR0ZpREpZMHgwVFJ5eHU1VUtxNHJDY2lZTFI5NzA1a19ucG1sN2pHbWVWTF9jTTI4RTJrWmhnVUxTTTZscDNuYnY3RWJIVkJ1YXBpcEdoekRWdXZ1YXN3QmVrZGJpWmx1bmZpSTBtYlpkSW1CbjV6NGhOZFI2c240ckg1LVpxZXBkdGZmS2xhbGlHa3VWRE9LUHI4SW5mRl80b3lXM0ZBVGJHZ2M?oc=5) (FAZ, 12.11. 11:00, Sonstiges, eher positiv)
+- [DAX-Start, DAX-Rekord, Nvidia, Siemens, Allianz](https://news.google.com/rss/articles/CBMibkFVX3lxTE52TE40bzJ3OGN2dFFGRE5tTUdINXJMX3kzemd2MUtSOGFYdjJsYzJ5MlpPSDdaSEVXdHpLUmV0bVBncUV4YlVtYi1kdWpMXzR1dGdoWi1YS1g4ZmZpVDYtempTQVczbWtGcnZfN1Rn?oc=5) (tagesschau.de, 12.11. 09:28, Sonstiges, eher positiv)
+
+## Mittwoch, 11.11.2026
+
+Zertifikat +0,07 % (+0,10 €), SAP-Aktie +0,48 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurs erholt sich“ (WELT). Gesamtmarkt: „US-Inflationsdaten können DAX nicht stoppen: Steht die Rheinmetall-Aktie vor dem nächsten Abverkauf?“ (BörsenNEWS.de, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: JPMorgan erhöht Kursziel auf 275 Euro](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0ZfeFV5OExEZG1wdUh4RTBjdTE2SHdRdmh4eFgyaHNNdmx2cjY0dGVmNHFBSEQ0ZERyVHM4ZjE5cmxCZmhkbGM4ZGF5WlA3bGUwdDFXRTRkWXlndXVxdDdUbEhSMlN3aldOY3I4dVRZalRJTXhhN01xTHNaVTRNeUZvN1M5eXdDNjBuYnpOb3E3MFZBVW53T0Z6UXpub3F2c3F2SU1FX0VlQ05PYkczRg?oc=5) (ad-hoc-news.de, 11.11. 12:26, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie: Kurs erholt sich](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDdSSUROb3pidzZodE90aDA3c0Fvd1NUUW50c3Nib2h5ZmhTSGpfc19nb2ZnYVdvWHB5OG9CVzkzZ3owWm4yY2pzMTVWdjZ5XzU5aEY3Rm5BR19iQWVKaEMxQ1VURFBublhxUnJocG4xVFd5Z1BTY3hPaWYyWUVLNUFva1BOT1Q5RWxPN05uWkNvTElHMlRSUnNhbHlxVllN?oc=5) (WELT, 11.11. 17:22, Sonstiges)
+- [Siemens und SAP als Token: Warum der DAX jetzt auf die Blockchain wandert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3I0YXVkQ1VlV2gxQjNibkVQUFFqd3QxMzVaTW5hZmNmSDFtZFlwVUFnT09hYmMxUXBwcW5yV0xiYmJOZDFkZ2FIR1NCVXpObEVVem85amprTmRrZXhscmc0ME41ZVkyM3M5Tml1aWJINkpXT0hWNWV1ck13ekJCVC14WUUyNi1JSnl1UkYzX2FNdE1MdldZUUcyREpZb3YtZ1ZwZ0wxamk?oc=5) (BTC-ECHO, 11.11. 14:40, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [US-Inflationsdaten können DAX nicht stoppen: Steht die Rheinmetall-Aktie vor dem nächsten Abverkauf?](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMkxiTEtoMjVacmgxNFZnYWVBQi04X3VGRXhmY0poUE9wSEhOSTliV1hxT1EwUmJ1SEduaElJajZKSDRhRWZFbGtjZ04ya3NYdm9XVURwQjY3bDd3Q0FfY2NfanV2cU11aDFyTE53S1FMei02cmZKdGFrODczWUw1MXd1WE9INlcyQk9jdHJpTmRPMnFQaVctVWthcEdfWER0RFVQazhpcEZ3NXdIb2U2SjFSR3VjZnkyaHRpRWxlem01blJESXplTU9rdkdjaGlUR2tJeHg3dlpwYjNibVlGdXlKUWVJOGZ5RTNER3Y4SFN1cGtsbzF0NTZ2LWU?oc=5) (BörsenNEWS.de, 11.11. 13:20, Makro)
+- [iShares Core DAX® ETF steigt](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXlaRC00TW1yUHowVGpKM2tNeEw5QWJnenZIWExpOGlXQm0wa2p3YTJEZXgwMkdNN25zTXNodldiTlRRT1B5MUhNcEJObm9OWjZLRjlyVHlWaE05c1Z6aGNKbkp6b1QzbDNMNmlzbEpqNVBscVFqQUl1SFRWYlRsdGVaUE1pZlRpalU3TGZFVlBVLXIwakI4?oc=5) (Finanzen.net, 11.11. 09:09, Sonstiges, eher positiv)
+- [DAX mit nächstem Anlauf aufs Rekordhoch? Siemens Energy mit Top-Ausblick](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR3EwbHcwd0hFRHk3b3lKdi1kaG56Zm9rRzlWOHd0THR2TlJCd2ZkWG9NeEE3UTBBNDBINTJ4ZU5TZDZqMHZkbWtmUkJLdEJ3cVdDYVJJUUJSX3JEalFwelVOUXZRUXBJSlNBbmR2aF8wdkVJb3ZEYkhQcW5WOE1vazdfZ3BZeHpWaE9MRHdyalhIT09EcXE1OVpwSlZsVEZ0T0xFZW5SWTZCUlpNbUZMakdJUXZWTVEyVzFIVXNnMEV1WlZBaEJvME04Ynk2RlVtV0hla0RjVXBGaU5v?oc=5) (Der Aktionär, 11.11. 09:00, Prognose, eher positiv)
+
+## Dienstag, 10.11.2026
+
+Zertifikat +0,01 % (+0,01 €), SAP-Aktie −0,80 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: JPMorgan hievt das Kursziel auf 275 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „DAX aktuell: Enge Spanne nach Kurssprung – Ausbruch voraus?“ (IG, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: JPMorgan hebt Kursziel auf 275 Euro](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWtTeDZ5RnR0bVNKWXFUaDNsTXNxR0FOWHgtM1dFdWNrc1g4TWZWeHF2MW54QzhsWklocVpzSkMxT3BZdmhjazdZZUZZNG50ZU96TmZFbFQtTXdDS09zQkJMSnNrQ2cwRkg0TFRkWU81a3AxN3IxZ1ozOW4zQ3VqR1Ztc21LbS1wZEVwWF9VZVRVbTd4WFVjVlRjbVpsRzAtdjAwZll4dkdDSDJQ?oc=5) (ad-hoc-news.de, 10.11. 17:01, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie: JPMorgan erhöht Kursziel um 100 € – jetzt +31%?](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVY4R09rd2JFUktwWjJubGw0cGtnZnpmRzVPSE5xOTJQeDEwWXNjRF9JeFcxNGZQcmZmQlpEWlB1Tk5Pb2lsV3MtQlMwaU41RnN5bzllMG4xQVQwOTh2aWowOGhqM2tEbHJNTXg5SWl5QllVbS1COEV3dFl1NDhXbVJ2YU95YzA?oc=5) (sharedeals.de, 10.11. 09:00, Analyst/Kursziel, eher positiv)
+- [SAP Aktie: JPMorgan hievt das Kursziel auf 275 Euro](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkdIb25TZDVmZU1tYTYtTml5NlZWU1lTdGRrWXRzQktSLXYxQnNHM0IzcGNYMFRlUVIwZXRYWHlKLXd2QXJuYnNBb3hVaEJwYW40TG1JZWhtZUJHOFJiSDZPZmlCMkFtZFZzV29QM3dxUGQ1RXNaMmFWZzdiUzBVa0lXWnlVa2c?oc=5) (Finanztrends, 10.11. 09:00, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [DAX aktuell: Enge Spanne nach Kurssprung – Ausbruch voraus?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODVpYkt3NXhyS0VsTzMyeWM0RWpTWk5ubnFTX0cxTVhEVTZSSm5SSl9YZmREcUhURnBOMWZyUzhCUFZWeWtnejViYlQtX0pmM2Z4U3ZsNFFLaVFhR3BRSTF5TlFrWHZpN1FGYWpHWTRZQVBtbWFsT0xDMkhjbzV3cllWN1FzTnRoWkhUaXZOMUNDQ1RZdjBGMzF4cmlIMUZZT2RXQXdELVVnR2lrTTJZ?oc=5) (IG, 10.11. 11:56, Sonstiges, eher positiv)
+- [Dax auf Rekordjagd: Sinkender Ölpreis und KI-Comeback treiben Kurse](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSy1TVWFOSFVtam81bzExRHo0dEJidGZyVjBaWkMwVWxsdjVESXU1WTktdFJwSmowMnJvejREUmJBaElPRE5rUFZmRGExRnFwN2tWMkliLVNuUlN6dlg1UFBhR1ZNUF9YUjg3VGQ0ZmZRNWl6SkNrUHh1THdYZzVzZXE5U2lJT1psbUhMT1dYeHNqSnBLRXlENWZmcDRVWEZNeElFTE1iYXZhTFlPamJWMGFfZlJnZTJhdlhGT0w4Y2M0T2xtNlN0TXI2Z0d4QWdnNFE?oc=5) (FAZ, 10.11. 09:00, Sonstiges, eher positiv)
+- [DAX-Schluss: Positive Vorzeichen - Infineon stark, Henkel auf Jahreshoch](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVFXTHlDdWF5M1N6dVZLazRRZm1MSkd4clhGYXA4aklqMUpLYm5UNVFvS0twb2E5a1Vya2pDdE00cjlaYlYxRlRMVFJVRjFPamU0aFpfZXpQc3psNHdUcVhSc3F2VGhiZnhsZGlsVVNSM08tSTBuMTJNWFFidW9NNVgzRFd4eF9YaFJjUE1LMlRwZ2dNZGRSdElpQlNTVzRKa19uMnFoV0N4elZzYWFtSlZsZnhNYnVGRk1OM25aU2NfVzky?oc=5) (Der Aktionär, 10.11. 09:00, Sonstiges, eher positiv)
+
+## Montag, 09.11.2026
+
+Zertifikat +0,10 % (+0,14 €), SAP-Aktie +0,43 %, DAX +1,73 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: JPMorgan setzt auf produktive KI und hebt Kursziel an“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, läuft gegen die Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Was diese Woche wichtig wird“ (tagesschau.de, Prognose).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: JPMorgan setzt auf produktive KI und hebt Kursziel an](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWJ1VGdlMGVCMnF0X3hoalJxcWFnSk9CRjN0QjQ1UVpRYXFEWXE2Z18zX21YQVBVTFJ0MTFEUWJnSmNVYnF0VUlGb3RfMERYdTdpNkFOaV9uOUdoZVFoZkZUejBwTDlIVU9FelhWOGtmeXkzcHRqSkdKWjVEYTlnZUtXX1BwMENxWWs1RmJTcFhEU0Fxc3ZfZlFyOVRlZUU4aGZRamZIVUZEM3AxZVFod2wzaFRaXzBSd2JQZ0xBMXJsbHpB?oc=5) (ad-hoc-news.de, 09.11. 17:15, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie steigt 2,1 %: JPMorgan hebt Kursziel auf 275 Euro](https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1ZXZENFdkkzOXJzUmlMdnY3MGhRc2Z3WWQwRDE3cDJrSk0yX21Td1VSMllWdDZ3SHEyRFJxbzlEZkpWUkVzd3B0QjEtbDN2SUlzYzROX2tsNFo3bFJoQ2dDd0lwSU9yTWpZM0J1ZXhFVS1mYnJMU2JnM1IxSDFkUXMwOTEzeWJWdWduS2IyZjd2R1ZxdE4yb1Z4X3p5NWE3VU9fcDE0R2MtMTFZYy0zemtuM3NRWjRaTzNZMFA2MGhyaHZDdzRDX3NB?oc=5) (Investing.com Deutsch, 09.11. 10:14, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie reagiert mit Kurssprung: JPMorgan wird optimistischer und erhöht das Kursziel deutlich](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcjdFaGRDak5vaDVvZENoNG1SZ0FETXJfNWQteTBCeGRadm5BMFp5bkpNOWY1dGMyQ1R6MmdfbWpWSHVGV2tIZWJJRTZnZlBKRUpINVh4Qy14QWpnVi1tY2lhMVpSUFBaT0x2R1pvVGxfZTNwSDlfeGcxX08yOGFSSFowLVlhbWt5b0g4RDctSjdzZ0lmeXpYYTFlQVJ2RzNoc3hmVGdiNTMxY2hRMkw1RXdmY0ZkZGZJOXlMcWpFbGVUVjVMR3VnczB5ZE5FdVB6OE1FWkVJQmo4aTJsRjBka0hBdVVJT1FlWGl5OVE4MF96elRO?oc=5) (Finanzen.net, 09.11. 09:00, Analyst/Kursziel, eher positiv)
+
+**Schlagzeilen zum Markt**
+
+- [Börse: DAX-Ausblick, Was diese Woche wichtig wird](https://news.google.com/rss/articles/CBMibkFVX3lxTE5MQXZQZ0JkSVA2SFl1ZEVEVnVDTnlwT0VFcldLOHR4RVBRTDl6RFBXdUFBX0p1Rk5IWHhZUEZCVlFwMld3NDVWODJQQnM0UFdrX0dtbjlQMHRyUHFNa2lXZEIxdFJZbTZVM0ZwbHlB?oc=5) (tagesschau.de, 09.11. 09:00, Prognose)
+- [DAX Prognose heute: DAX aktuell vor Richtungsentscheid](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXJHbEl3WkUwMW45TVBQa3FjZFVNRURoSDZhVk1HbWJCWEwtaFA5WE8wVGJxaVJpeTY2Y0lMd3ZQTmV1WHQ1dVpVMHNTa2xlQk5CYlh4cndXZmFrZ3AycmQ5alVXMFZEbHZXOFRmd1JtRUdIX2tCalhiM1BEblBxaHFkSmYtT3JwZFlKQmo0WUtBR2VzNzVoSWtLcjlES3B6VEdQX0RHdHNiU3RZWWdQMTlrOTEzdUUxU2JSQ0k0NVU?oc=5) (XTB.com, 09.11. 09:00, Prognose)
+- ["Suchen noch die Richtung im DAX", Tim Oechsner, Steubing AG, mit Ausblick nach Kursrutsch an Börsen](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZSHk5RjJmUDNOTFRvSWJjQlBXcGJTSE5tYzFKZWxZcXRYc1JfRndmMkJxWloyY0lLWHhFa1AxRlQ5d0ZrUHpYbW1MN212YkYyeDN6MWtSZHBPVFJPTmlV?oc=5) (tagesschau.de, 09.11. 09:00, Prognose)
+
+## Freitag, 06.11.2026
+
+Zertifikat −0,27 % (−0,40 €), SAP-Aktie −2,32 %, DAX −1,92 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „SAP Aktie Prognose 2026 & Kursziel von Analysten“ (Börse Express, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Wall Street bricht ein“ (tagesschau.de, Prognose, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie Prognose 2026 & Kursziel von Analysten](https://news.google.com/rss/articles/CBMiekFVX3lxTE9GcjI0bVExbzZUSG95eUFqMFdOM0FreVVKRVVrRkJPYjYzaWVMNWlfbTVLeGEzMm5oWmRxWGZ2RmZvcDY3d3UwX0p6YWp1SkJDNHZMdFhQNmFlMXljMWYzY0R0dnF1TF9lczM2eFpJQWpteUlZM0xwdExR?oc=5) (Börse Express, 06.11. 09:00, Analyst/Kursziel)
+- [SAP Aktie: TeamViewer-Prognose drückt auch hier](https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1YzX25TbHZSOW1nMlFISmg1SWVseGFBMTE1RDlGZjJCdWJzbS1DWEI2Ync4MXVkNzREbUNSeHQtVUZnZFBYX0dzd3U4Ukk1ZjRaSUZRQTZKUHk1TFZoY3hQT1UzSVZXMGtyQUxsbEZ5YW1oVlJpaXZzby1QV3lPcUlhQy05MUxHZVdyS0lSMVoxOEtRSUxsbGk1aTlVaXh0?oc=5) (Börse Express, 06.11. 09:00, Prognose)
+- [SAP Aktie: Souveräne Cloud für niederländisches Verteidigungsministerium vereinbart](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdlJianhRUThGLVlMRzdFSldqM2NUakVzTkxwX1BCbldwVjZPeHpkV3BGSmJIX0xlVDNxU2FSbTU0emV4ZmRqVjF0M1I2MW1MRzNjN21yYXE5MTlkYV9fWXkxUjBKbFV0YzMteG1ySTF0LTI2ZlBvQm1YZkxWM3g2WkpDTnV3amlKX1UyS3BOMFBiUk16YlRWQkFmdm9pRExvdHkxbXFYdnFPRlJ4TnhJUy1peW1sYjh5YmJIVHNRVUhFVndPdHJqZjZpTWwxYmZhN2V0NGlrRHp1S2tBNDEwTFNrNHBwTzlWOGtVaVNn?oc=5) (ad-hoc-news.de, 06.11. 16:04, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Börse: DAX-Ausblick, Wall Street bricht ein](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwMGlkTjVuQzZUR2JIR2ZVeXc3VlV2T19nd09WcW1XVnV2UmdvSjRWZVZ3TThIb2J6OWFsV2JIVzdGdDNVVURXTzVkenJyQ1FzMzVjNmxlSTliRlRFaFQtbU1CYXJMbmpFcHdMdWJn?oc=5) (tagesschau.de, 06.11. 09:00, Prognose, eher negativ)
+- [Dax: Dax fällt tief, US-Börsen erholen sich](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVhGTy02UHl4NTBCRHhIZDZQdG1XdmRYSGZ1ZmMydlVRYVg1MlZkcU10WG5nMktudFByM1BYcUdKaktrVWlDNjBsdVNOOGhvU0YtaHVmelc2Y0hOSkh4R1YwREM3TUhjRk1tS0c0R0tDREpHaVg4c3E0NERVN0t5bHBicjlNZ25mX04zbUo0dldxREE?oc=5) (DIE ZEIT, 06.11. 09:00, Sonstiges, eher negativ)
+- [Dax startet mit 1,7 Prozent Minus nach Nasdaq-Einbruch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGNwMWFwR0dDdVdOQjFUTWVFS0htT1VEcWM2cjNKY2NxeDBrWlp1dkc2RXlHUmZoTzc1X18zSDhFWGx2QU9SakJDbGZ0OVQ3XzNIRUxuWEVsZnBOb1YzZkp1ZkpRRmFxSDJtWXp2R3lzSS0zQzlJU2dUdzNDMlgzQW82UXpBNzh5VF9rT2tLTW1aTzlGdEFORC1HelVxeXEtM19VQ3cwaU5QZGNiVWN0eXdtVFU0OTBBSDIwQnMzN3Y?oc=5) (FAZ, 06.11. 09:00, Sonstiges, eher negativ)
