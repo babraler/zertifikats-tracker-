@@ -16,6 +16,7 @@ tracker/nachrichten.py Google-News-RSS: Abruf, Einordnung, Zuordnung zum Handels
 tracker/tagesbericht.py Zusammenfassung je Handelstag (Kurse, Einordnung, Schlagzeilen zu Aktie und Markt), speichern
 tracker/excel.py       ausgabe/kurse.xlsx
 tracker/seite.py       setzt daten in tracker/vorlage.html ein → ausgabe/index.html
+tracker/backup.py      Zweitkopie von daten/ zusammenführen ohne Verlust (sichern, wiederherstellen)
 tracker/vorlage.html   Dashboard (Agent Design), installierbar als App
 tracker/app/           manifest.webmanifest, sw.js, Icons (seite.py kopiert sie neben index.html); icons_erzeugen.py erzeugt die PNGs
 daten/<ISIN>/kurse.csv, nachrichten.jsonl, meta.json, tagesberichte.json, tagesberichte.md
@@ -38,7 +39,7 @@ Basis: `https://api.onvista.de/api/v1`
 - DAX: `GET /indices/ISIN:DE0008469008/snapshot`, Xetra-Eintrag aus `quoteList.list` (`market.name == "Xetra"`, idNotation 20735, entityValue 20735)
 - Historie: `GET /instruments/{STOCK|INDEX|DERIVATIVE}/{entityValue}/eod_history?idNotation={n}&range=M1&startDate=YYYY-MM-DD`. Antwort: parallele Listen `datetimeLast` (Unix-Sekunden, 12:00 UTC), `first`, `last`, `high`, `low`. Längere `range`-Werte (M3, M6, Y1) einmal prüfen, sonst mehrere M1-Abrufe. Zertifikats-Historie endet einen Tag früher als Aktien-Historie.
 
-Abfolge eines Laufs: Snapshot Zertifikat → Historie Zertifikat/Basiswert/DAX ab `start − 90 Tage` (Lücken füllen, auch verpasste Tage) → heutige Zeile aus Snapshots → Nachrichten → Auswertung → Ausgabe. Handelstag = Datum (Europe/Berlin) des Xetra-`datetimeLast` des Basiswerts; ist es nicht heute: keine heutige Zeile (Feiertag). Nach Laufende (`start + wochen*7 − 1`, also 18.01.2027): Meldung, keine Abrufe, Exit 0.
+Abfolge eines Laufs: Snapshot Zertifikat → Historie Zertifikat/Basiswert/DAX ab `start − 90 Tage` (Lücken füllen, auch verpasste Tage) → heutige Zeile aus Snapshots → Nachrichten → Auswertung → Ausgabe. Handelstag = Datum (Europe/Berlin) des Xetra-`datetimeLast` des Basiswerts; ist es nicht heute: keine heutige Zeile (Feiertag). Vor Xetra-Schluss (17:35 Berlin) keine heutige Zeile: der Lauf füllt nur die Historie, und weder Zwischenkurs noch „kein Handelstag“ sperren einen späteren Lauf desselben Tages (GitHub startet geplante Läufe teils Stunden zu spät). „Kein Handelstag“ gilt erst ab einem Lauf nach 17:35 als erledigt. Nach Laufende (`start + wochen*7 − 1`, also 18.01.2027): Meldung, keine Abrufe, Exit 0.
 
 ## kurse.csv
 
@@ -128,7 +129,7 @@ Gesamtdatei (`schreibe_gesamt`): „Übersicht“ (eine Spalte je Zertifikat: St
 
 ## App (GitHub Pages)
 
-`seite.yml` lädt `ausgabe/` als Pages-Seite hoch: nach jedem Lauf von „Kurse abrufen“ (`workflow_run`, auch bei rotem Lauf, dann zeigt die Seite die Störung), bei Pushes auf `ausgabe/**` und von Hand. Voraussetzung: Repo öffentlich, unter Settings → Pages die Quelle „GitHub Actions“. Service Worker: zuerst Netz, ohne Netz der zuletzt geladene Stand; neue Fassung über `CACHE` in `sw.js`.
+`seite.yml` lädt `ausgabe/` als Pages-Seite hoch: nach jedem Lauf von „Kurse abrufen“ (`workflow_run`, auch bei rotem Lauf, dann zeigt die Seite die Störung), bei Pushes auf `ausgabe/**` und von Hand. Paketname `github-pages-<run_attempt>` (ein „Re-run“ fände sonst zwei Pakete), 15 s warten, `deploy-pages` bis zu dreimal (Pause 45 s, dann 120 s), weil GitHub ein frisch hochgeladenes Paket teils erst verzögert findet. Voraussetzung: Repo öffentlich, unter Settings → Pages die Quelle „GitHub Actions“. Service Worker: zuerst Netz, ohne Netz der zuletzt geladene Stand; neue Fassung über `CACHE` in `sw.js`.
 
 Seite: Menü oben (je Zertifikat ein Eintrag, Suchen), Hash-Routen `#/z/<ISIN>`, `#/suche`; `#/` oder unbekannte ISIN → Startzertifikat (zuletzt gewähltes, `localStorage` `discount-tracker-start`, sonst das erste). Jede Ansicht zeigt genau ein Zertifikat, keine Vergleichstabelle. „Link teilen“ teilt `…/#/z/<ISIN>` (Teilen-Menü, sonst Zwischenablage, sonst Textfeld). Suche filtert die verfolgten Zertifikate; eine gültige WKN/ISIN fragt auf Knopfdruck den onvista-Snapshot direkt aus dem Browser ab (CORS erlaubt). „Hinzufügen anfragen“ teilt WKN und ISIN als Nachricht an den Betreiber; „Über GitHub hinzufügen (Betreiber)“ öffnet das vorbereitete Issue (nur Issues des Repo-Besitzers wirken). Skripte: `tracker/app/logik.js` (reine Logik, `node --test`), `ansicht.js` (Detailansicht), `app.js` (Menü, Routen, Teilen, Suche); `seite.py` bettet sie ein. Content-Security-Policy als Meta-Tag: Netz nur zur eigenen Seite und `api.onvista.de`.
 
@@ -138,4 +139,6 @@ Seite: Menü oben (je Zertifikat ein Eintrag, Suchen), Hash-Routen `#/z/<ISIN>`,
 
 ## Workflow
 
-Cron `50 16 * * 1-5` und `40 20 * * 1-5` (UTC, also 17:50 und 21:40 Berlin im Winter; zweiter Lauf ist Sicherung), dazu `workflow_dispatch`. `permissions: contents: write`, `actions/checkout@v4`, `actions/setup-python@v5` mit Python 3.12. `git add daten ausgabe`, Commit nur bei Änderung mit `daten: Kurse <datum>`, Autor github-actions[bot]. Fehlgeschlagener Abruf ⇒ `status.json` mit Meldung wird trotzdem committet, dann Job rot.
+Cron `50 16`, `10 18`, `30 19` und `40 20 * * 1-5` (UTC, also 17:50, 19:10, 20:30 und 21:40 Berlin im Winter; die späteren sind Sicherungen gegen verspätete Starts), dazu `workflow_dispatch`. `permissions: contents: write`, `actions/checkout@v4`, `actions/setup-python@v5` mit Python 3.12. `git add daten ausgabe`, Commit nur bei Änderung mit `daten: Kurse <datum>`, Autor github-actions[bot]. Fehlgeschlagener Abruf ⇒ `status.json` mit Meldung wird trotzdem committet, dann Job rot.
+
+Backup nach dem Commit (auch nach rotem Abruf): `python -m tracker.backup sichern daten <worktree>/daten` in einen Worktree des Branches `kurse-backup` (verwaist angelegt, falls er fehlt), dazu `config.json` und `LIESMICH.md`, Commit `backup: Kurse <datum>` nur bei Änderung; danach `kurse-backup.zip` als Asset des Releases `kurse-backup` (`--clobber`). Zusammenführen: `kurse.csv` je Datum und Feld, Wert aus `daten/` geht vor, Leeres füllt das Backup; `nachrichten.jsonl` Zeilen vereinigt; `tagesberichte.json` je Datum vereinigt; übrige Dateien neuester Stand. Nichts wird gelöscht. Exit 3, wenn das Backup Tage oder Werte kennt, die `daten/` fehlen ⇒ Job rot. `wiederherstellen <backup>/daten daten` ergänzt `daten/` auf dieselbe Weise.

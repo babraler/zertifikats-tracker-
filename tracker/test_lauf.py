@@ -152,6 +152,34 @@ class TestZweiterLauf(Basis):
         self.assertEqual(r2.urls, [])
 
 
+class TestVerspaeteterLauf(Basis):
+    """GitHub startet geplante Läufe teils Stunden zu spät. Vor Xetra-Schluss darf kein Lauf den Tag abschließen."""
+
+    def zeile(self, datum):
+        for z in self.csv().read_text(encoding="utf-8").splitlines():
+            if z.startswith(datum + ","):
+                return z.split(",")
+        return None
+
+    def test_lauf_vor_schluss_nimmt_keinen_zwischenkurs_und_sperrt_den_abend_nicht(self):
+        self.assertEqual(self.lauf(Router(), jetzt=datetime(2026, 11, 9, 10, 35, tzinfo=BERLIN)), 0)
+        z = self.zeile("2026-11-09")
+        self.assertTrue(z is None or z[3] != "snapshot")
+        r2 = Router()
+        self.lauf(r2, jetzt=datetime(2026, 11, 9, 18, 40, tzinfo=BERLIN))
+        self.assertTrue(r2.urls)
+        self.assertEqual(self.zeile("2026-11-09")[3], "snapshot")
+
+    def test_nachtlauf_sperrt_den_abendlauf_nicht(self):
+        self.lauf(Router(), jetzt=datetime(2026, 11, 10, 1, 40, tzinfo=BERLIN))   # Fixtures zeigen den 09.11.
+        r2 = Router()
+        self.lauf(r2, jetzt=datetime(2026, 11, 10, 18, 40, tzinfo=BERLIN))
+        self.assertTrue(r2.urls)
+        r3 = Router()
+        self.lauf(r3, jetzt=datetime(2026, 11, 10, 21, 40, tzinfo=BERLIN))     # nach Schluss: Feiertag steht fest
+        self.assertEqual(r3.urls, [])
+
+
 class TestSonderfaelle(Basis):
     def test_neu_bauen_ohne_netz(self):
         self.lauf(Router())

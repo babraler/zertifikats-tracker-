@@ -3,8 +3,12 @@ name: Kurse abrufen
 on:
   schedule:
     # UTC: 16:50 = 17:50 Berlin im Winter (kurz nach Xetra-Schluss 17:35, Zertifikatskurs nah am Schlusskurs);
-    # zweiter Lauf 20:40 UTC = 21:40 Berlin ist die Sicherung und füllt fehlende Schlusskurse nach
+    # 19:10, 20:30 und 21:40 Berlin sind Sicherungen. GitHub startet geplante Läufe teils Stunden zu spät;
+    # je mehr Termine, desto eher liegt einer am Abend. Bereits erledigte Tage kosten keinen Abruf bei onvista,
+    # und ein Lauf vor 17:35 (verspätet in der Nacht oder am Morgen) speichert nur Schlusskurse der Vortage.
     - cron: "50 16 * * 1-5"
+    - cron: "10 18 * * 1-5"
+    - cron: "30 19 * * 1-5"
     - cron: "40 20 * * 1-5"
   workflow_dispatch:
 
@@ -50,14 +54,79 @@ jobs:
             git push
           fi
 
+      # Zweite Kopie an einem anderen Ort, damit keine Kurse verloren gehen:
+      # 1) Branch "kurse-backup" mit eigener Historie: wird nur ergänzt, nie gekürzt (tracker/backup.py)
+      # 2) Release "kurse-backup" mit kurse-backup.zip: außerhalb der Branches, Download auch am Handy
+      # Läuft auch nach rotem Abruf. Ein Fehler hier kostet keine Tagesdaten, die liegen schon in main.
+      - name: Backup der Kurse
+        id: backup
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          B="$RUNNER_TEMP/kurse-backup"
+          if git fetch --depth=1 origin kurse-backup; then
+            git worktree add --detach "$B" FETCH_HEAD
+          else
+            echo "Branch kurse-backup gibt es noch nicht, lege ihn an."
+            git worktree add --detach "$B" HEAD
+            git -C "$B" checkout -q --orphan kurse-backup-neu
+            git -C "$B" rm -rf -q .
+          fi
+          luecke=0
+          python -m tracker.backup sichern daten "$B/daten" || luecke=$?
+          if [ "$luecke" != 0 ] && [ "$luecke" != 3 ]; then exit "$luecke"; fi
+          echo "luecke=$luecke" >> "$GITHUB_OUTPUT"
+          cp config.json "$B/config.json"
+          cat > "$B/LIESMICH.md" <<'EOF'
+          # Kurse-Backup
+
+          Automatische Zweitkopie von `daten/` und `config.json` aus `main`, nach jedem Lauf von „Kurse abrufen“.
+          Wird nur ergänzt: Tage oder Werte, die in `main` fehlen, bleiben hier stehen. Jeder frühere Stand
+          liegt in der Historie dieses Branches. Dieselben Dateien liegen als `kurse-backup.zip` im Release
+          „kurse-backup“.
+
+          Wiederherstellen (im Repo-Ordner auf `main`), ergänzt nur Fehlendes, ändert nichts Vorhandenes:
+
+              git fetch origin kurse-backup
+              git worktree add ../kurse-backup FETCH_HEAD
+              python -m tracker.backup wiederherstellen ../kurse-backup/daten daten
+              python lauf.py --neu-bauen
+          EOF
+          git -C "$B" add -A
+          if git -C "$B" diff --cached --quiet; then
+            echo "Backup-Branch unverändert."
+          else
+            git -C "$B" commit -q -m "backup: Kurse $(TZ=Europe/Berlin date +%F)"
+            git -C "$B" push origin HEAD:refs/heads/kurse-backup
+          fi
+          (cd "$B" && python -m zipfile -c "$RUNNER_TEMP/kurse-backup.zip" daten config.json LIESMICH.md)
+          if ! gh release view kurse-backup >/dev/null 2>&1; then
+            gh release create kurse-backup --target main --title "Kurse-Backup" \
+              --notes "Automatisches Backup aller Kurse (daten/ und config.json), wird nach jedem Lauf ersetzt. Wiederherstellen: siehe LIESMICH.md in der ZIP-Datei."
+          fi
+          gh release upload kurse-backup "$RUNNER_TEMP/kurse-backup.zip" --clobber
+          echo "Backup fertig: Branch kurse-backup und Release kurse-backup."
+
       # Absichtlich nach dem Commit: Ein roter Test darf keinen Tag an Kursen kosten.
       - name: Tests
         run: |
           python -m unittest discover -s tracker -t .
           node --test tracker/app/logik.test.mjs
 
-      - name: Job rot machen, wenn der Abruf fehlgeschlagen ist
-        if: steps.lauf.outcome == 'failure'
+      - name: Job rot machen, wenn Abruf oder Backup fehlgeschlagen ist
+        if: steps.lauf.outcome == 'failure' || steps.backup.outcome == 'failure' || steps.backup.outputs.luecke == '3'
+        env:
+          LAUF: ${{ steps.lauf.outcome }}
+          BACKUP: ${{ steps.backup.outcome }}
+          LUECKE: ${{ steps.backup.outputs.luecke }}
         run: |
-          echo "Abruf fehlgeschlagen, siehe ausgabe/status.json"
+          [ "$LAUF" != failure ] || echo "Abruf fehlgeschlagen, siehe ausgabe/status.json"
+          [ "$BACKUP" != failure ] || echo "Backup fehlgeschlagen, siehe Schritt 'Backup der Kurse'. Die Kurse in main sind gespeichert."
+          [ "$LUECKE" != 3 ] || echo "In daten/ fehlen Kurse, die das Backup noch hat. Zurückholen: siehe LIESMICH.md im Branch kurse-backup."
           exit 1

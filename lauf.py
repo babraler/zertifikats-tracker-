@@ -11,7 +11,7 @@ import hashlib
 import json
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, time as uhrzeit
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -24,10 +24,18 @@ BERLIN = ZoneInfo("Europe/Berlin")
 NEWS_PAUSE_S = 1.5
 ZERT_PAUSE_S = 3.0   # Abstand zwischen zwei Zertifikaten, schont onvista
 EXIT_OK, EXIT_ABRUF, EXIT_CONFIG = 0, 1, 2
+# Xetra-Schluss 17:35 Berlin (Quelle: SPEC, Nachrichtenfenster). Vorher ist der Kurs von heute noch kein Schlusskurs.
+# GitHub startet geplante Läufe teils Stunden zu spät (Nov./Dez. 2026: nachts oder am nächsten Vormittag).
+XETRA_SCHLUSS = uhrzeit(17, 35)
 
 
 def lade_config(pfad):
     return konfig.lade_config(pfad)
+
+
+def vor_schluss(zeit):
+    """True vor 17:35 Berlin. Dann zählt ein Lauf nicht als Tagesabruf (kein Snapshot, keine Sperre)."""
+    return zeit.astimezone(BERLIN).time() < XETRA_SCHLUSS
 
 
 def _zeit_letzter_abruf(meta):
@@ -69,7 +77,11 @@ def abruf(config, rows, jetzt, **kw):
     r = onvista.lade_alles(config["isin"], start, heute, **kw)
     rows = speicher.fuelle_historie(rows, r["historie"])
     handelstag, hinweis = _handelstag(r, heute), ""
-    if handelstag == heute:
+    if vor_schluss(jetzt):
+        # Verspäteter oder früher Lauf: nur Schlusskurse der Vortage. Ein Snapshot jetzt wäre ein Zwischenkurs
+        # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
+        hinweis = "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
+    elif handelstag == heute:
         rows = speicher.fuelle_snapshot(rows, heute.isoformat(), _snapshot_werte(r, handelstag))
     elif handelstag is None:
         hinweis = "Handelstag nicht erkennbar, der nächste Lauf versucht es erneut."
@@ -89,8 +101,11 @@ def _handelstag(r, heute):
 def schon_erledigt(rows, meta, heute):
     if speicher.ist_vollstaendig(rows.get(heute.isoformat())):
         return True
-    a = meta.get("abruf", {})
-    return a.get("datum") == heute.isoformat() and a.get("handelstag") not in (None, heute.isoformat())
+    a, zeit = meta.get("abruf", {}), _zeit_letzter_abruf(meta)
+    # "Kein Handelstag" ist erst nach Xetra-Schluss sicher. Ein Lauf in der Nacht oder am Morgen sieht nur den
+    # Vortag und darf den Abendlauf nicht sperren (sonst fehlen Brief, Delta, Theta, IV dieses Tages für immer).
+    return (a.get("datum") == heute.isoformat() and a.get("handelstag") not in (None, heute.isoformat())
+            and zeit is not None and not vor_schluss(zeit))
 
 
 def hole_nachrichten(config, meta, rows, pfad, heute, fetch, schlafen):
