@@ -8,17 +8,18 @@
     "bezug": 1.0,
     "faellig": "2027-03-19",
     "basis_name": "Beiersdorf",
-    "basis_isin": "DE0005200000"
+    "basis_isin": "DE0005200000",
+    "basis_art": "STOCK"
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.82,
-    "max_ertrag_pct": 5.01443948543,
-    "discount_pct": 6.48625429553
+    "max_ertrag_eur": 3.46,
+    "max_ertrag_pct": 4.520512150509529,
+    "discount_pct": 6.467844869906736
   },
   "abruf": {
     "datum": "2026-12-03",
     "handelstag": "2026-12-03",
     "zeit": "2026-12-03T19:30:52+01:00"
   },
-  "quelle": "onvista.de"
+  "quelle": "vontobel"
 }

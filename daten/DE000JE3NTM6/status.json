@@ -1,5 +1,5 @@
 {
   "ok": false,
-  "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet.",
-  "letzter_lauf": "2026-12-04T17:39:19+01:00"
+  "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+  "letzter_lauf": "2026-12-04T18:12:23+01:00"
 }

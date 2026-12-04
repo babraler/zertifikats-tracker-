@@ -1,35 +1,35 @@
 {
   "ok": false,
-  "meldung": "DE000JE3NTM6: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000BE4S0F9: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000UN3TQH3: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY26180: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VJ996M9: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY25L94: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY25MH8: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet.",
+  "meldung": "DE000JE3NTM6: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000BE4S0F9: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY26180: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VJ996M9: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25L94: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25MH8: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
   "letzter_lauf": "2026-12-03T19:30:52+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000BE4S0F9": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000UN3TQH3": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VY26180": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VJ996M9": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VY25L94": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VY25MH8": {
       "ok": false,
-      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
+      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     }
   }
 }

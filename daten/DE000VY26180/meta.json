@@ -8,17 +8,18 @@
     "bezug": 1.0,
     "faellig": "2027-03-19",
     "basis_name": "SAP",
-    "basis_isin": "DE0007164600"
+    "basis_isin": "DE0007164600",
+    "basis_art": "STOCK"
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.67,
-    "max_ertrag_pct": 2.50802979567,
-    "discount_pct": 21.2584668315
+    "max_ertrag_eur": 3.28,
+    "max_ertrag_pct": 2.235550708833152,
+    "discount_pct": 21.185893989893557
   },
   "abruf": {
     "datum": "2026-12-03",
     "handelstag": "2026-12-03",
     "zeit": "2026-12-03T19:30:52+01:00"
   },
-  "quelle": "onvista.de"
+  "quelle": "vontobel"
 }
