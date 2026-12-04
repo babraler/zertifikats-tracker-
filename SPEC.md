@@ -27,7 +27,7 @@ Tests neben dem Modul: `tracker/test_<modul>.py`, `unittest`, Netz immer gemockt
 
 ## Datenquelle onvista (Abruf getestet am 09.11.2026)
 
-User-Agent ehrlich: `discount-tracker/1.0 (privat)`. Kein Umgehen von Sperren, keine Proxys, kein Browser-Vortäuschen. Bei 403/429: Abbruch mit klarer Meldung. Timeout 20 s, 2 Wiederholungen bei 5xx/Netzfehler. Höchstens ein erfolgreicher Tagesabruf: liegt die Zeile für heute schon vollständig vor, ohne Netz beenden.
+User-Agent ehrlich: `discount-tracker/1.0 (privat)`. Kein Umgehen von Sperren, keine Proxys, kein Browser-Vortäuschen. Bei 403/429: Abbruch mit klarer Meldung (mit `Retry-After`, falls genannt), danach in diesem Lauf keine Anfrage für weitere Zertifikate. Timeout 20 s, 2 Wiederholungen bei 5xx/Netzfehler. Höchstens ein erfolgreicher Tagesabruf: liegt die Zeile für heute schon vollständig vor, ohne Netz beenden.
 
 Basis: `https://api.onvista.de/api/v1`
 - Zertifikat: `GET /derivatives/ISIN:{isin}/snapshot`

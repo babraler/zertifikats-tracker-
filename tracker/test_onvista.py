@@ -46,8 +46,8 @@ def skript(*schritte):
     return oeffnen
 
 
-def http_fehler(code):
-    return urllib.error.HTTPError("http://x", code, "x", {}, io.BytesIO(b""))
+def http_fehler(code, kopf=None):
+    return urllib.error.HTTPError("http://x", code, "x", kopf or {}, io.BytesIO(b""))
 
 
 def kein_warten(sekunden):
@@ -85,6 +85,19 @@ class TestAbruf(unittest.TestCase):
                 onvista.hole_json("https://api.onvista.de/x", oeffnen=o, schlafen=kein_warten)
             self.assertEqual(len(o.aufrufe), 1)
             self.assertIn(str(code), str(cm.exception))
+
+    def test_sperre_nennt_die_wartezeit_des_dienstes(self):
+        for kopf, erwartet in (({"Retry-After": "3600"}, "3600 s"),
+                               ({"Retry-After": "Fri, 04 Dec 2026 13:00:00 GMT"}, "Fri, 04 Dec 2026 13:00:00 GMT")):
+            o = skript(http_fehler(429, kopf))
+            with self.assertRaises(onvista.GesperrtFehler) as cm:
+                onvista.hole_json("https://api.onvista.de/x", oeffnen=o, schlafen=kein_warten)
+            self.assertIn(erwartet, str(cm.exception))
+        o = skript(http_fehler(429, {"Retry-After": "\x1b[31m" + "9" * 80}))
+        with self.assertRaises(onvista.GesperrtFehler) as cm:
+            onvista.hole_json("https://api.onvista.de/x", oeffnen=o, schlafen=kein_warten)
+        self.assertNotIn("\x1b", str(cm.exception))
+        self.assertLess(len(str(cm.exception)), 160)
 
     def test_ungueltiges_json(self):
         o = skript(b"<html>")

@@ -51,7 +51,7 @@ def hole_bytes(url, *, oeffnen=None, schlafen=time.sleep, max_bytes=MAX_BYTES):
                 inhalt = antwort.read(max_bytes + 1)
         except urllib.error.HTTPError as e:
             if e.code in (403, 429):
-                raise GesperrtFehler(f"Der Dienst hat den Abruf abgelehnt (HTTP {e.code}). Kein Umgehen, Lauf wird beendet.") from None
+                raise GesperrtFehler(_sperr_meldung(e)) from None
             if e.code < 500:
                 raise AbrufFehler(f"HTTP {e.code} beim Abruf.") from None
             letzter = f"HTTP {e.code}"
@@ -63,6 +63,14 @@ def hole_bytes(url, *, oeffnen=None, schlafen=time.sleep, max_bytes=MAX_BYTES):
             raise AbrufFehler("Antwort ist größer als erlaubt.")
         return inhalt
     raise AbrufFehler(f"Abruf fehlgeschlagen nach {WIEDERHOLUNGEN + 1} Versuchen: {letzter}.")
+
+
+def _sperr_meldung(e):
+    """Meldung zu 403/429, mit der Wartezeit aus Retry-After, falls der Dienst eine nennt (Sekunden oder Datum)."""
+    wert = (getattr(e, "headers", None) or {}).get("Retry-After")
+    wert = "".join(c for c in str(wert or "") if c.isprintable())[:40].strip()
+    zusatz = f", erneut versuchen nach {wert}{' s' if wert.isdigit() else ''}" if wert else ""
+    return f"Der Dienst hat den Abruf abgelehnt (HTTP {e.code}{zusatz}). Kein Umgehen, Lauf wird beendet."
 
 
 def hole_json(url, **kw):
