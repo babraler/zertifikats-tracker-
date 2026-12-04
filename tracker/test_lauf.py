@@ -287,6 +287,18 @@ class TestMehrere(Basis):
         self.assertFalse(z2["status"]["ok"])
         self.assertEqual(z2["tage"], [])
 
+    def test_sperre_beim_ersten_fragt_die_anderen_nicht_mehr_an(self):
+        r = Router(fehler={"DE000JE3NTM6": 429})
+        self.assertEqual(self.lauf(r), 1)
+        self.assertEqual(len(r.urls), 1)                        # nur die eine abgelehnte Anfrage
+        status = json.loads(self.pfad("ausgabe", "status.json").read_text(encoding="utf-8"))
+        for isin in ("DE000JE3NTM6", ZWEITE):
+            self.assertFalse(status["je_zertifikat"][isin]["ok"])
+            self.assertIn("429", status["je_zertifikat"][isin]["meldung"])
+        r2 = Router()
+        self.assertEqual(self.lauf(r2), 0, self.out)            # nächster Lauf versucht beide wieder
+        self.assertEqual(len(self.snapshots(r2)), 2)
+
     def test_geaenderte_config_baut_ausgabe_neu_ohne_abruf(self):
         self.assertEqual(self.lauf(Router()), 0)
         c = dict(MEHRERE, repo="a/b")

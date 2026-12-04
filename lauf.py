@@ -136,8 +136,11 @@ def _lies_status(ordner):
     return bool(s.get("ok", True)), str(s.get("meldung") or "")
 
 
-def verarbeite(z, wurzel, jetzt, kw, schlafen):
-    """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen" oder "fehler"."""
+def verarbeite(z, wurzel, jetzt, kw, schlafen, sperre=None):
+    """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen", "gesperrt" oder "fehler".
+
+    sperre: Meldung, wenn onvista in diesem Lauf schon mit 403/429 abgelehnt hat. Dann keine Anfrage mehr.
+    """
     heute, ordner = jetzt.date(), _ordner(wurzel, z)
     rows, meta = speicher.lies_kurse(ordner / "kurse.csv"), speicher.lies_meta(ordner / "meta.json")
     if heute > daten_modul.lauf_ende(z):
@@ -146,22 +149,34 @@ def verarbeite(z, wurzel, jetzt, kw, schlafen):
     if schon_erledigt(rows, meta, jetzt):
         print(f"{z['isin']}: heute schon abgerufen.")
         return "erledigt"
-    ok, meldung = True, ""
+    if sperre:
+        print(f"{z['isin']}: nicht abgerufen, onvista sperrt gerade.")
+        ok, meldung, ergebnis = False, sperre, "fehler"
+    else:
+        ok, meldung, ergebnis = _abruf_speichern(z, ordner, rows, jetzt, kw, schlafen)
+    speicher.schreibe_json(ordner / "status.json",
+                           {"ok": ok, "meldung": meldung, "letzter_lauf": jetzt.isoformat(timespec="seconds")})
+    return ergebnis
+
+
+def _abruf_speichern(z, ordner, rows, jetzt, kw, schlafen):
+    """Netzabruf und Speichern eines Zertifikats. Rückgabe (ok, meldung, ergebnis)."""
+    heute, ok, ergebnis = jetzt.date(), True, "abgerufen"
     try:
         rows, meta, meldung = abruf(z, rows, jetzt, **kw)
         speicher.schreibe_kurse(ordner / "kurse.csv", rows)
         speicher.schreibe_meta(ordner / "meta.json", meta)
         fetch = lambda url: onvista.hole_bytes(url, max_bytes=nachrichten.MAX_RSS_BYTES, **kw)  # noqa: E731
         hole_nachrichten(z, meta, rows, ordner / "nachrichten.jsonl", heute, fetch, schlafen)
+    except onvista.GesperrtFehler as e:
+        ok, meldung, ergebnis = False, str(e), "gesperrt"
     except onvista.AbrufFehler as e:
-        ok, meldung = False, str(e)
+        ok, meldung, ergebnis = False, str(e), "fehler"
     except Exception as e:  # bewusst breit: Das Dashboard darf nie "alles gut" zeigen, wenn der Lauf kaputt ist
-        ok, meldung = False, f"Unerwarteter Fehler beim Abruf ({type(e).__name__})."
+        ok, meldung, ergebnis = False, f"Unerwarteter Fehler beim Abruf ({type(e).__name__}).", "fehler"
     if not ok:
         print(f"{z['isin']}: Fehler beim Abruf: {meldung}")
-    speicher.schreibe_json(ordner / "status.json",
-                           {"ok": ok, "meldung": meldung, "letzter_lauf": jetzt.isoformat(timespec="seconds")})
-    return "abgerufen" if ok else "fehler"
+    return ok, meldung, ergebnis
 
 
 def _daten_je_zertifikat(z, wurzel, jetzt):
@@ -212,11 +227,15 @@ def _ausgabe_passt(wurzel, cfg):
 
 
 def _abrufen(ziele, wurzel, jetzt, kw, schlafen):
-    ergebnisse = []
+    """Alle Ziele nacheinander. Nach einer Sperre (403/429) keine weitere Anfrage: jede würde sie nur verlängern."""
+    ergebnisse, sperre = [], None
     for z in ziele:
-        if "abgerufen" in ergebnisse or "fehler" in ergebnisse:
+        if sperre is None and ("abgerufen" in ergebnisse or "fehler" in ergebnisse):
             schlafen(ZERT_PAUSE_S)
-        ergebnisse.append(verarbeite(z, wurzel, jetzt, kw, schlafen))
+        e = verarbeite(z, wurzel, jetzt, kw, schlafen, sperre)
+        if e == "gesperrt":
+            sperre, e = _lies_status(_ordner(wurzel, z))[1], "fehler"
+        ergebnisse.append(e)
     return ergebnisse
 
 

@@ -75,7 +75,7 @@ Statt des Branches geht auch der entpackte Ordner `daten` aus `kurse-backup.zip`
 
 ## Hinweise
 
-- Datenquelle onvista mit ehrlichem User-Agent. Bei 403/429 bricht der Lauf mit klarer Meldung ab, nichts wird umgangen.
+- Datenquelle onvista mit ehrlichem User-Agent. Bei 403/429 bricht der Lauf mit klarer Meldung ab, nichts wird umgangen; die übrigen Zertifikate werden in diesem Lauf nicht mehr angefragt (jede Anfrage würde die Sperre verlängern). Nennt onvista eine Wartezeit (`Retry-After`), steht sie in der Meldung. Die Schlusskurse verpasster Tage holt der nächste erfolgreiche Lauf aus der Historie nach.
 - Schlagzeilen (Google News RSS) zeigen einen zeitlichen Zusammenhang, keinen Beweis. Je Tag werden höchstens 30 gespeichert.
 - Nach dem Xetra-Schluss ist der Aktienkurs im Snapshot ein Nachbörsenwert; gespeichert wird dann der Schlusskurs aus der Historie.
 - Messfehler an der Nahtstelle: Tage vor dem ersten Abruf und nachgefüllte Tage nutzen den Schlusskurs der Historie, abgerufene Tage den Geldkurs. Beim Übergang landet die Differenz in „Sonstiges“.
