@@ -39,7 +39,7 @@
         }
       },
       "fortschritt": {
-        "tag": 25,
+        "tag": 26,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -2275,7 +2275,7 @@
         }
       },
       "fortschritt": {
-        "tag": 15,
+        "tag": 16,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -3808,7 +3808,7 @@
         }
       },
       "fortschritt": {
-        "tag": 15,
+        "tag": 16,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -5549,23 +5549,23 @@
         }
       },
       "aktuell": {
-        "z_geld": 146.72,
+        "z_geld": 146.73,
         "z_brief": null,
-        "max_ertrag_eur": 3.28,
-        "max_ertrag_pct": 2.235550708833152,
+        "max_ertrag_eur": 3.27,
+        "max_ertrag_pct": 2.228583111838077,
         "delta": null,
         "discount_pct": 21.185893989893557,
         "cap_abstand_pct": null,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 0.99,
-          "z_pct": 0.679339,
+          "z_eur": 1.0,
+          "z_pct": 0.686201,
           "basis_pct": -0.534702,
           "dax_pct": 1.370062
         }
       },
       "fortschritt": {
-        "tag": 15,
+        "tag": 16,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -7227,7 +7227,7 @@
         {
           "datum": "2026-12-04",
           "phase": "lauf",
-          "z_geld": 146.72,
+          "z_geld": 146.73,
           "z_brief": null,
           "z_quelle": "emittent",
           "basis": null,
@@ -7300,12 +7300,12 @@
           "bis": "2026-12-04",
           "tage": 5,
           "unvollstaendig": false,
-          "z_schnitt": 146.462,
+          "z_schnitt": 146.464,
           "basis_schnitt": 189.1925,
           "dax_schnitt": 25622.5075,
-          "z_vorwoche_pct": 0.280722,
-          "z_schluss": 146.72,
-          "z_woche_pct": 0.116001,
+          "z_vorwoche_pct": 0.282091,
+          "z_schluss": 146.73,
+          "z_woche_pct": 0.122825,
           "basis_schluss": 186.02,
           "basis_woche_pct": -4.917195,
           "dax_schluss": 25812.68,
@@ -7356,7 +7356,7 @@
         }
       },
       "fortschritt": {
-        "tag": 12,
+        "tag": 13,
         "tage_gesamt": 70,
         "woche": 2
       },
@@ -8994,7 +8994,7 @@
         }
       },
       "fortschritt": {
-        "tag": 5,
+        "tag": 6,
         "tage_gesamt": 70,
         "woche": 1
       },
@@ -10445,7 +10445,7 @@
         }
       },
       "fortschritt": {
-        "tag": 5,
+        "tag": 6,
         "tage_gesamt": 70,
         "woche": 1
       },
