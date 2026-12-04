@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "meldung": "",
-  "letzter_lauf": "2026-12-03T19:30:52+01:00"
+  "ok": false,
+  "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet.",
+  "letzter_lauf": "2026-12-04T11:20:22+01:00"
 }

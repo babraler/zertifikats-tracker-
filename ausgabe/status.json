@@ -1,35 +1,35 @@
 {
-  "ok": true,
-  "meldung": "",
+  "ok": false,
+  "meldung": "DE000JE3NTM6: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000BE4S0F9: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000UN3TQH3: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY26180: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VJ996M9: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY25L94: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet. | DE000VY25MH8: Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet.",
   "letzter_lauf": "2026-12-03T19:30:52+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000BE4S0F9": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000UN3TQH3": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000VY26180": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000VJ996M9": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000VY25L94": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     },
     "DE000VY25MH8": {
-      "ok": true,
-      "meldung": ""
+      "ok": false,
+      "meldung": "Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, Lauf wird beendet."
     }
   }
 }
