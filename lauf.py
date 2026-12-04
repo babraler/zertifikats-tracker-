@@ -98,14 +98,20 @@ def _handelstag(r, heute):
     return b if b is not None and b == d else None
 
 
-def schon_erledigt(rows, meta, heute):
+def schon_erledigt(rows, meta, jetzt):
+    heute = jetzt.date()
     if speicher.ist_vollstaendig(rows.get(heute.isoformat())):
         return True
     a, zeit = meta.get("abruf", {}), _zeit_letzter_abruf(meta)
+    if a.get("datum") != heute.isoformat() or zeit is None:
+        return False
+    if vor_schluss(zeit):
+        # Vor Schluss genügt ein Abruf (nur Historie): verspätete Läufe kommen oft gebündelt, onvista sperrt
+        # sonst mit 429. Der erste Lauf ab 17:35 ruft wieder ab.
+        return vor_schluss(jetzt)
     # "Kein Handelstag" ist erst nach Xetra-Schluss sicher. Ein Lauf in der Nacht oder am Morgen sieht nur den
     # Vortag und darf den Abendlauf nicht sperren (sonst fehlen Brief, Delta, Theta, IV dieses Tages für immer).
-    return (a.get("datum") == heute.isoformat() and a.get("handelstag") not in (None, heute.isoformat())
-            and zeit is not None and not vor_schluss(zeit))
+    return a.get("handelstag") not in (None, heute.isoformat())
 
 
 def hole_nachrichten(config, meta, rows, pfad, heute, fetch, schlafen):
@@ -137,7 +143,7 @@ def verarbeite(z, wurzel, jetzt, kw, schlafen):
     if heute > daten_modul.lauf_ende(z):
         print(f"{z['isin']}: Laufende erreicht ({daten_modul.lauf_ende(z)}). Keine Abrufe mehr.")
         return "erledigt"
-    if schon_erledigt(rows, meta, heute):
+    if schon_erledigt(rows, meta, jetzt):
         print(f"{z['isin']}: heute schon abgerufen.")
         return "erledigt"
     ok, meldung = True, ""

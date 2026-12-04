@@ -170,6 +170,22 @@ class TestVerspaeteterLauf(Basis):
         self.assertTrue(r2.urls)
         self.assertEqual(self.zeile("2026-11-09")[3], "snapshot")
 
+    def test_vor_schluss_hoechstens_ein_abruf(self):
+        self.lauf(Router(), jetzt=datetime(2026, 11, 9, 8, 20, tzinfo=BERLIN))
+        r2 = Router()
+        self.lauf(r2, jetzt=datetime(2026, 11, 9, 10, 35, tzinfo=BERLIN))     # verspäteter zweiter Morgenlauf
+        self.assertEqual(r2.urls, [])
+        r3 = Router()
+        self.lauf(r3, jetzt=datetime(2026, 11, 9, 17, 50, tzinfo=BERLIN))
+        self.assertTrue(r3.urls)
+        self.assertEqual(self.zeile("2026-11-09")[3], "snapshot")
+
+    def test_fehlgeschlagener_morgenlauf_sperrt_nichts(self):
+        self.lauf(Router(fehler={"/stocks/": 429}), jetzt=datetime(2026, 11, 9, 10, 35, tzinfo=BERLIN))
+        r2 = Router()
+        self.lauf(r2, jetzt=datetime(2026, 11, 9, 11, 35, tzinfo=BERLIN))
+        self.assertTrue(r2.urls)
+
     def test_nachtlauf_sperrt_den_abendlauf_nicht(self):
         self.lauf(Router(), jetzt=datetime(2026, 11, 10, 1, 40, tzinfo=BERLIN))   # Fixtures zeigen den 09.11.
         r2 = Router()

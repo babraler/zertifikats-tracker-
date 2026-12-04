@@ -70,7 +70,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           B="$RUNNER_TEMP/kurse-backup"
-          if git fetch --depth=1 origin kurse-backup; then
+          # Ausdrücklich der Branch: Das Release legt einen gleichnamigen Tag an (auf main), und "kurse-backup"
+          # allein holt den Tag statt des Branches (04.12.2026: Push des Backups wäre abgewiesen worden).
+          if git fetch --depth=1 origin refs/heads/kurse-backup; then
             git worktree add --detach "$B" FETCH_HEAD
           else
             echo "Branch kurse-backup gibt es noch nicht, lege ihn an."
@@ -93,7 +95,7 @@ jobs:
 
           Wiederherstellen (im Repo-Ordner auf `main`), ergänzt nur Fehlendes, ändert nichts Vorhandenes:
 
-              git fetch origin kurse-backup
+              git fetch origin refs/heads/kurse-backup
               git worktree add ../kurse-backup FETCH_HEAD
               python -m tracker.backup wiederherstellen ../kurse-backup/daten daten
               python lauf.py --neu-bauen

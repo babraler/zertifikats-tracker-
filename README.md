@@ -11,7 +11,7 @@ py -3 -m venv .venv
 
 ## Benutzen
 
-- `.venv\Scripts\python lauf.py` ruft heute alle Zertifikate ab (je Zertifikat höchstens ein erfolgreicher Abruf pro Tag), wertet aus und baut `ausgabe/`. `--isin <ISIN>` ruft nur eines ab. Vor Xetra-Schluss (17:35) speichert ein Lauf nur die Schlusskurse der Vortage; die Kurse von heute holt erst ein Lauf ab 17:35.
+- `.venv\Scripts\python lauf.py` ruft heute alle Zertifikate ab (je Zertifikat höchstens ein erfolgreicher Abruf pro Tag), wertet aus und baut `ausgabe/`. `--isin <ISIN>` ruft nur eines ab. Vor Xetra-Schluss (17:35) speichert ein Lauf nur die Schlusskurse der Vortage (höchstens ein Abruf bis 17:35); die Kurse von heute holt erst ein Lauf ab 17:35.
 - `.venv\Scripts\python lauf.py --neu-bauen` baut ohne Netz nur Auswertung und Ausgabe neu.
 - `oeffnen.bat` baut neu und öffnet `ausgabe/index.html`.
 - Tests: `.venv\Scripts\python -m unittest discover -s tracker -t .` und `node --test tracker/app/logik.test.mjs`
@@ -58,12 +58,14 @@ Lokal testen: `python -m http.server 4420 --directory ausgabe`, dann http://loca
 Die Kurse liegen doppelt, zusätzlich zu `daten/` in `main`:
 
 1. Branch `kurse-backup`: Kopie von `daten/` und `config.json` mit eigener Historie. Wird nach jedem Lauf nur ergänzt, nie gekürzt; Tage oder Werte, die in `main` verloren gehen, bleiben dort stehen.
-2. Release „kurse-backup“: dieselben Dateien als `kurse-backup.zip` (Repo-Seite → Releases), auch am Handy herunterladbar.
+2. Release „Kurse-Backup“: dieselben Dateien als `kurse-backup.zip` (Repo-Seite → Releases), auch am Handy herunterladbar.
+
+Das Release legt einen Tag mit demselben Namen `kurse-backup` an, der auf `main` zeigt. Deshalb den Branch immer ausdrücklich als `refs/heads/kurse-backup` holen; `kurse-backup` allein holt den Tag.
 
 Fehlen in `daten/` Kurse, die das Backup noch hat, wird der Job rot mit dem Hinweis „In daten/ fehlen Kurse“. Zurückholen (ergänzt nur Fehlendes, ändert nichts Vorhandenes):
 
 ```
-git fetch origin kurse-backup
+git fetch origin refs/heads/kurse-backup
 git worktree add ../kurse-backup FETCH_HEAD
 .venv\Scripts\python -m tracker.backup wiederherstellen ../kurse-backup/daten daten
 .venv\Scripts\python lauf.py --neu-bauen
