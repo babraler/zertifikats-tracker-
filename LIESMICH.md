@@ -7,7 +7,7 @@ liegt in der Historie dieses Branches. Dieselben Dateien liegen als `kurse-backu
 
 Wiederherstellen (im Repo-Ordner auf `main`), ergänzt nur Fehlendes, ändert nichts Vorhandenes:
 
-    git fetch origin kurse-backup
+    git fetch origin refs/heads/kurse-backup
     git worktree add ../kurse-backup FETCH_HEAD
     python -m tracker.backup wiederherstellen ../kurse-backup/daten daten
     python lauf.py --neu-bauen
