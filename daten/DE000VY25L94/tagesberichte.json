@@ -2,15 +2,15 @@
  "2026-11-09": {
   "datum": "2026-11-09",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,16 % (−0,12 €), Beiersdorf-Aktie −1,13 %, DAX +1,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „DAX 40-Titel Beiersdorf-Aktie: So viel Verlust hätte ein Investment in Beiersdorf von vor 3 Jahren eingebracht“ (Finanzen.net). Gesamtmarkt: „Börse: DAX-Ausblick, Was diese Woche wichtig wird“ (tagesschau.de, Prognose).",
+  "zusammenfassung": "Zertifikat −0,20 % (−0,15 €), Beiersdorf-Aktie −1,13 %, DAX +1,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „DAX 40-Titel Beiersdorf-Aktie: So viel Verlust hätte ein Investment in Beiersdorf von vor 3 Jahren eingebracht“ (Finanzen.net). Gesamtmarkt: „Börse: DAX-Ausblick, Was diese Woche wichtig wird“ (tagesschau.de, Prognose).",
   "kurse": {
-   "z_geld": 76.74,
+   "z_geld": 76.6,
    "basis": 84.3,
    "dax": 26267.19,
-   "z_pct": -0.156128,
+   "z_pct": -0.19544,
    "basis_pct": -1.125968,
    "dax_pct": 1.730534,
-   "dz": -0.12,
+   "dz": -0.15,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -80,15 +80,15 @@
  "2026-11-10": {
   "datum": "2026-11-10",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +0,39 % (+0,30 €), Beiersdorf-Aktie +1,23 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Unternehmen erholt sich“ (WELT). Gesamtmarkt: „Dax auf Rekordjagd: Sinkender Ölpreis und KI-Comeback treiben Kurse“ (FAZ, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,44 % (+0,34 €), Beiersdorf-Aktie +1,23 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Unternehmen erholt sich“ (WELT). Gesamtmarkt: „Dax auf Rekordjagd: Sinkender Ölpreis und KI-Comeback treiben Kurse“ (FAZ, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 77.04,
+   "z_geld": 76.94,
    "basis": 85.34,
    "dax": 26347.45,
-   "z_pct": 0.39093,
+   "z_pct": 0.443864,
    "basis_pct": 1.233689,
    "dax_pct": 0.305552,
-   "dz": 0.3,
+   "dz": 0.34,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
@@ -142,10 +142,10 @@
   "phase": "vorlauf",
   "zusammenfassung": "Zertifikat −0,27 % (−0,21 €), Beiersdorf-Aktie −1,17 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Dritter Tag mit Verlusten“ (WELT). Gesamtmarkt: „DAX bleibt gut unterwegs – Zinssorgen und KI-Hoffnungen halten sich die Waage“ (wallstreetONLINE, Makro).",
   "kurse": {
-   "z_geld": 76.83,
+   "z_geld": 76.73,
    "basis": 84.34,
    "dax": 26662.77,
-   "z_pct": -0.272586,
+   "z_pct": -0.27294,
    "basis_pct": -1.171783,
    "dax_pct": 1.196776,
    "dz": -0.21,
@@ -200,15 +200,15 @@
  "2026-11-12": {
   "datum": "2026-11-12",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,21 % (−0,16 €), Beiersdorf-Aktie −0,31 %, DAX +0,41 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie testet neue NIVEA-Verpackungshilfen“ (ad-hoc-news.de). Gesamtmarkt: „Börse: Dax gibt Gewinne nach Rekordhoch wieder ab, Nvidia stürzt nach CEO-Rücktritt“ (Manager Magazin, Personalie, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,04 % (+0,03 €), Beiersdorf-Aktie −0,31 %, DAX +0,41 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie testet neue NIVEA-Verpackungshilfen“ (ad-hoc-news.de). Gesamtmarkt: „Börse: Dax gibt Gewinne nach Rekordhoch wieder ab, Nvidia stürzt nach CEO-Rücktritt“ (Manager Magazin, Personalie, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 76.67,
+   "z_geld": 76.76,
    "basis": 84.08,
    "dax": 26771.88,
-   "z_pct": -0.208252,
+   "z_pct": 0.039098,
    "basis_pct": -0.308276,
    "dax_pct": 0.409222,
-   "dz": -0.16,
+   "dz": 0.03,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
@@ -260,16 +260,16 @@
  "2026-11-13": {
   "datum": "2026-11-13",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +0,25 % (+0,19 €), Beiersdorf-Aktie +0,14 %, DAX −0,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf gab es keine Schlagzeile im Zeitraum. Gesamtmarkt: „DAX, Modine Manufacturing & Co. – Tops & Flops der Community am Nachmittag“ (Wallstreet Online).",
+  "zusammenfassung": "Zertifikat +0,09 % (+0,07 €), Beiersdorf-Aktie +0,14 %, DAX −0,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf gab es keine Schlagzeile im Zeitraum. Gesamtmarkt: „DAX, Modine Manufacturing & Co. – Tops & Flops der Community am Nachmittag“ (Wallstreet Online).",
   "kurse": {
-   "z_geld": 76.86,
+   "z_geld": 76.83,
    "basis": 84.2,
    "dax": 26749.95,
-   "z_pct": 0.247815,
+   "z_pct": 0.091193,
    "basis_pct": 0.142721,
    "dax_pct": -0.081914,
-   "dz": 0.19,
-   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "dz": 0.07,
+   "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
   },
@@ -310,15 +310,15 @@
  "2026-11-16": {
   "datum": "2026-11-16",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,30 % (−0,23 €), Beiersdorf-Aktie −0,88 %, DAX −0,57 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).",
+  "zusammenfassung": "Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −0,88 %, DAX −0,57 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).",
   "kurse": {
-   "z_geld": 76.63,
+   "z_geld": 76.66,
    "basis": 83.46,
    "dax": 26598.64,
-   "z_pct": -0.299245,
+   "z_pct": -0.221268,
    "basis_pct": -0.87886,
    "dax_pct": -0.565646,
-   "dz": -0.23,
+   "dz": -0.17,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
@@ -390,10 +390,10 @@
   "phase": "vorlauf",
   "zusammenfassung": "Zertifikat −0,37 % (−0,28 €), Beiersdorf-Aktie −1,08 %, DAX −2,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „ANALYSE-FLASH: MPCM senkt Beiersdorf auf 'Hold' und halbiert Kursziel - boerse.de“ (boerse.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax widerstandsfähiger als erwartet - ICF BANK Video“ (4investors.de).",
   "kurse": {
-   "z_geld": 76.35,
+   "z_geld": 76.38,
    "basis": 82.56,
    "dax": 26045.37,
-   "z_pct": -0.365392,
+   "z_pct": -0.365249,
    "basis_pct": -1.078361,
    "dax_pct": -2.080069,
    "dz": -0.28,
@@ -466,15 +466,15 @@
  "2026-11-18": {
   "datum": "2026-11-18",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −1,07 % (−0,81 €), Beiersdorf-Aktie −2,69 %, DAX −1,19 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf-Aktie: MPCM halbiert Kursziel auf 85 Euro“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „DAX-Prognose: Stabil, Gold fällt – Nvidia, Fed, Dt. Bank, SAP, Siemens Energy, Anthropic im Fokus“ (Der Aktionär, Prognose, eher negativ, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat −1,09 % (−0,83 €), Beiersdorf-Aktie −2,69 %, DAX −1,19 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf-Aktie: MPCM halbiert Kursziel auf 85 Euro“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „DAX-Prognose: Stabil, Gold fällt – Nvidia, Fed, Dt. Bank, SAP, Siemens Energy, Anthropic im Fokus“ (Der Aktionär, Prognose, eher negativ, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 75.535,
+   "z_geld": 75.55,
    "basis": 80.34,
    "dax": 25736.24,
-   "z_pct": -1.067453,
+   "z_pct": -1.086672,
    "basis_pct": -2.688953,
    "dax_pct": -1.18689,
-   "dz": -0.815,
+   "dz": -0.83,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Wahrscheinlicher Zusammenhang",
    "auffaellig": true
@@ -535,15 +535,15 @@
  "2026-11-19": {
   "datum": "2026-11-19",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,78 % (−0,59 €), Beiersdorf-Aktie −1,64 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf kauft Aktien zurück – doch Analysten bleiben skeptisch“ (wallstreetONLINE, Analyst/Kursziel). Gesamtmarkt: „Schwacher Handel in Frankfurt: DAX schwächer“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat −0,62 % (−0,47 €), Beiersdorf-Aktie −1,64 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf kauft Aktien zurück – doch Analysten bleiben skeptisch“ (wallstreetONLINE, Analyst/Kursziel). Gesamtmarkt: „Schwacher Handel in Frankfurt: DAX schwächer“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 74.945,
+   "z_geld": 75.08,
    "basis": 79.02,
    "dax": 25463.81,
-   "z_pct": -0.781095,
+   "z_pct": -0.622105,
    "basis_pct": -1.643017,
    "dax_pct": -1.058546,
-   "dz": -0.59,
+   "dz": -0.47,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -613,15 +613,15 @@
  "2026-11-20": {
   "datum": "2026-11-20",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,13 % (−0,10 €), Beiersdorf-Aktie +0,20 %, DAX −2,60 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Konsensus der Analysten und Kursziel | 520000 | DE0005200000“ (MarketScreener Deutschland, Analyst/Kursziel). Gesamtmarkt: „Dax verliert 2,6 Prozent“ (Börsen-Zeitung, eher negativ, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,05 % (+0,04 €), Beiersdorf-Aktie +0,20 %, DAX −2,60 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Konsensus der Analysten und Kursziel | 520000 | DE0005200000“ (MarketScreener Deutschland, Analyst/Kursziel). Gesamtmarkt: „Dax verliert 2,6 Prozent“ (Börsen-Zeitung, eher negativ, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 74.845,
+   "z_geld": 75.12,
    "basis": 79.18,
    "dax": 24802.78,
-   "z_pct": -0.133431,
+   "z_pct": 0.053277,
    "basis_pct": 0.20248,
    "dax_pct": -2.595959,
-   "dz": -0.1,
+   "dz": 0.04,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -691,16 +691,16 @@
  "2026-11-23": {
   "datum": "2026-11-23",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +0,21 % (+0,15 €), Beiersdorf-Aktie −0,33 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf: Die Charttechnik meldet \"Sekt oder Selters\"“ (FinanzNachrichten.de). Gesamtmarkt: „EZB-Zinserhöhung im Dezember: Lagarde deutet Anhebung an, Inflation bei 4,0 Prozent – Protokoll am Donnerstag – Was heißt das für Deutsche Bank Aktie, Bankaktien und den DAX?“ (AktienCheck.de, Makro).",
+  "zusammenfassung": "Zertifikat −0,16 % (−0,12 €), Beiersdorf-Aktie −0,33 %, DAX +0,31 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf: Die Charttechnik meldet \"Sekt oder Selters\"“ (FinanzNachrichten.de). Gesamtmarkt: „EZB-Zinserhöhung im Dezember: Lagarde deutet Anhebung an, Inflation bei 4,0 Prozent – Protokoll am Donnerstag – Was heißt das für Deutsche Bank Aktie, Bankaktien und den DAX?“ (AktienCheck.de, Makro).",
   "kurse": {
    "z_geld": 75.0,
    "basis": 78.92,
    "dax": 24879.92,
-   "z_pct": 0.207095,
+   "z_pct": -0.159744,
    "basis_pct": -0.328366,
    "dax_pct": 0.311014,
-   "dz": 0.155,
-   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "dz": -0.12,
+   "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
   },
@@ -751,15 +751,15 @@
  "2026-11-24": {
   "datum": "2026-11-24",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +1,10 % (+0,82 €), Beiersdorf-Aktie +2,20 %, DAX +0,55 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Zweiter Tag ohne Veränderung“ (WELT). Gesamtmarkt: „DAX: Starke Gegenreaktion - UBS“ (4investors.de, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,79 % (+0,59 €), Beiersdorf-Aktie +2,20 %, DAX +0,55 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Zweiter Tag ohne Veränderung“ (WELT). Gesamtmarkt: „DAX: Starke Gegenreaktion - UBS“ (4investors.de, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 75.825,
+   "z_geld": 75.59,
    "basis": 80.66,
    "dax": 25017.81,
-   "z_pct": 1.1,
+   "z_pct": 0.786667,
    "basis_pct": 2.204764,
    "dax_pct": 0.554222,
-   "dz": 0.825,
+   "dz": 0.59,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": true
@@ -829,15 +829,15 @@
  "2026-11-25": {
   "datum": "2026-11-25",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +1,02 % (+0,78 €), Beiersdorf-Aktie +2,23 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages“ (FinanzNachrichten.de, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).",
+  "zusammenfassung": "Zertifikat +1,18 % (+0,89 €), Beiersdorf-Aktie +2,23 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages“ (FinanzNachrichten.de, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).",
   "kurse": {
-   "z_geld": 76.6,
+   "z_geld": 76.48,
    "basis": 82.46,
    "dax": 24702.13,
-   "z_pct": 1.02209,
+   "z_pct": 1.177404,
    "basis_pct": 2.231589,
    "dax_pct": -1.261821,
-   "dz": 0.775,
+   "dz": 0.89,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": true
@@ -907,15 +907,15 @@
  "2026-11-26": {
   "datum": "2026-11-26",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +0,07 % (+0,05 €), Beiersdorf-Aktie +1,31 %, DAX +2,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,09 % (+0,07 €), Beiersdorf-Aktie +1,31 %, DAX +2,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 76.65,
+   "z_geld": 76.55,
    "basis": 83.54,
    "dax": 25215.52,
-   "z_pct": 0.065274,
+   "z_pct": 0.091527,
    "basis_pct": 1.309726,
    "dax_pct": 2.078323,
-   "dz": 0.05,
+   "dz": 0.07,
    "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -985,15 +985,15 @@
  "2026-11-27": {
   "datum": "2026-11-27",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,26 % (−0,20 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).",
+  "zusammenfassung": "Zertifikat −0,25 % (−0,19 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).",
   "kurse": {
-   "z_geld": 76.45,
+   "z_geld": 76.36,
    "basis": 82.74,
    "dax": 25441.24,
-   "z_pct": -0.260926,
+   "z_pct": -0.248204,
    "basis_pct": -0.957625,
    "dax_pct": 0.895163,
-   "dz": -0.2,
+   "dz": -0.19,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
@@ -1063,15 +1063,15 @@
  "2026-11-30": {
   "datum": "2026-11-30",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat −0,22 % (−0,17 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).",
+  "zusammenfassung": "Zertifikat −0,50 % (−0,38 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).",
   "kurse": {
-   "z_geld": 76.28,
+   "z_geld": 75.98,
    "basis": 81.06,
    "dax": 25373.68,
-   "z_pct": -0.222368,
+   "z_pct": -0.497643,
    "basis_pct": -2.030457,
    "dax_pct": -0.265553,
-   "dz": -0.17,
+   "dz": -0.38,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
@@ -1141,16 +1141,16 @@
  "2026-12-01": {
   "datum": "2026-12-01",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat −0,75 % (−0,57 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat −0,26 % (−0,20 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": 75.705,
+   "z_geld": 75.78,
    "basis": 80.54,
    "dax": 25558.8,
-   "z_pct": -0.753802,
+   "z_pct": -0.263227,
    "basis_pct": -0.6415,
    "dax_pct": 0.729575,
-   "dz": -0.575,
-   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "dz": -0.2,
+   "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
   },
@@ -1219,15 +1219,15 @@
  "2026-12-02": {
   "datum": "2026-12-02",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +0,83 % (+0,62 €), Beiersdorf-Aktie +2,04 %, DAX +0,77 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,73 % (+0,55 €), Beiersdorf-Aktie +2,04 %, DAX +0,77 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 76.33,
    "basis": 82.18,
    "dax": 25754.53,
-   "z_pct": 0.825573,
+   "z_pct": 0.725785,
    "basis_pct": 2.036255,
    "dax_pct": 0.765803,
-   "dz": 0.625,
+   "dz": 0.55,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -1297,15 +1297,15 @@
  "2026-12-03": {
   "datum": "2026-12-03",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat −0,20 % (−0,15 €), Beiersdorf-Aktie −0,85 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef“ (Manager Magazin, Personalie). Gesamtmarkt: „DAX ausgebremst – Börse zwischen Konjunkturoptimismus und Zinspessimismus“ (wallstreetONLINE, Makro).",
+  "zusammenfassung": "Zertifikat −0,25 % (−0,19 €), Beiersdorf-Aktie −0,85 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef“ (Manager Magazin, Personalie). Gesamtmarkt: „DAX ausgebremst – Börse zwischen Konjunkturoptimismus und Zinspessimismus“ (wallstreetONLINE, Makro).",
   "kurse": {
-   "z_geld": 76.18,
+   "z_geld": 76.14,
    "basis": 81.48,
    "dax": 25812.68,
-   "z_pct": -0.196515,
+   "z_pct": -0.248919,
    "basis_pct": -0.851789,
    "dax_pct": 0.225786,
-   "dz": -0.15,
+   "dz": -0.19,
    "haupttreiber": "Aktie selbst",
    "verdikt": "Marktbewegung",
    "auffaellig": false
@@ -1365,6 +1365,84 @@
     "zeit": "2026-12-03T16:11:57+01:00",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3hkdk9Cdm0zRTNleVJWNWNCUGdoSkZteGp4OVBoRnBqc1FfaDdqTnBTVWliUjY3aVJtOTBKcXVITDhEZ3JLUmR1aW1UaEpiVV9UM3JtR01mLTBXMWd1ZExmQUNWWTFlM0R1YzZ0TlI5enJXTDMyYkhSaF9XT1lsT1czM2hyZ2ZOUkxONnZDQWVqTjk4ZTFpaDktNDV3ZXdlZlFWU09uNVRjdnhOc1E?oc=5",
     "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-04": {
+  "datum": "2026-12-04",
+  "phase": "lauf",
+  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Beiersdorf Aktie: NIVEA schrumpft, Derma boomt – 18 Monate Umbau bis zur Wende 2028? DAX“ (AktienCheck.de). Gesamtmarkt: „DAX: Rekordnähe vor der Fed“ (Börse Express, Makro, eher positiv).",
+  "kurse": {
+   "z_geld": 76.54,
+   "basis": null,
+   "dax": null,
+   "z_pct": null,
+   "basis_pct": null,
+   "dax_pct": null,
+   "dz": null,
+   "haupttreiber": null,
+   "verdikt": null,
+   "auffaellig": null
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf Aktie: NIVEA schrumpft, Derma boomt – 18 Monate Umbau bis zur Wende 2028? DAX",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-04T17:08:15+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTm5WYXZwOWxfOFc1b3JoYWwtakNfYmhXUklnaVA1eHA3c3FXeUVXYVVSR3pKMXZmMk1MN3VjRVF1UDlpVjJ4ZTdCYlpsXzVPNEItVW1BY1V5ck5PRjlHLXpkcndrbGZTUFJPTDNtSmRybHZudVNJeG5KS2xwb055YnRoNnVzTFda?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Kurs erholt sich",
+    "quelle": "WELT",
+    "zeit": "2026-12-04T11:02:14+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzMyakpBQ01wQmJwWWFFV01NOUlwMjNoa1pFTTRBa3cxRF9xM2RtNUlaVDNHM2lwV2FIeGhTT1NPRjV3RGxMOHVPeW92d0NKU2xyWXdfWGNsOGQ1YXdvUGtNRUJEU2hOWDg2S0wyNlpsYnl5YTFYTzNRZ0ZZeUZ2ODlYdWxpZ3FTWTRBeHdJTlktN0dXNkdoYXU5Qklod0N1UHBKc2dMamdsZw?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Aktie DAX Gewinner am Morgen: Nivea statt Nvidia – Anleger suchen Schutz im Pflegeregal",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-04T09:51:34+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGVxT3RWcElGaXRjWXBaZDJzUTZMN2lVeTNYUGY5RUMwU3JCMldfVVpBM1J3eThWaC1xanRDaENMZHZidWwtWUwzaDNvb0sxTWxRTmNCVmF3bmg0NXJrNXJ2OXY0UXBUQ3ZZazJzV2NJcjN6ZVVESFpFbGdMbXBhRU84SUNHc0t6MEZnQmVUVHVrdVVYZy1PdG5rTVB4d3J2TzRic3ctSDBCV2FHOHQySg?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "DAX: Rekordnähe vor der Fed",
+    "quelle": "Börse Express",
+    "zeit": "2026-12-04T17:32:22+01:00",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1ZZMmJMWm9KQjJJNllwcFltNGdXU1dydU9UMXh4QnEzUHppTW4tbmJzejJXQWZfNk90MDI1TGtSd1N5ZHpmYlJNbDZZRS1WOHRWU3Zrc2NSc0RXc2M0NS1NNUljeXBMSDBxNTNvcDdSeXlnVUI3R1k0R2RCbmlsVlFmSWdYdw?oc=5",
+    "kategorie": "Makro",
+    "richtung": "positiv",
+    "passt": null
+   },
+   {
+    "titel": "Aktien Frankfurt: Dax wieder auf Erholungskurs - US-Jobdaten mildern Zinssorgen",
+    "quelle": "Cash",
+    "zeit": "2026-12-04T15:04:36+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFI2Um9UUUN0Tjg4eVdnR196QmxmeVRpQ2J3TTlQU0lNbWlMM1ZTUTZLdnVCY00xX3pKdTkyRHVULXJ5Z0c0a0xsd0xzUFBWa0FLWVV0eEZGbDZLdmd3R1VUWV9TUDVlaFByMUdfMDFWR2dUOWg4emtTWU1WaXB3WXFObE8tMmJFYzJUX25EdGxnRmFxM1RxYXR6T1B0cXZoemNkVmdQd1FOaEVY?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank - Nächster Stresstest für die Aktie steht an",
+    "quelle": "FinanzNachrichten.de",
+    "zeit": "2026-12-04T12:27:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSUtFc2hILWtkRlB6aTZ3V3VaZy1sRlFZQ0l3UDZadG5JTHc5ZzJFa0pVcEZiam16amRFT2Q5YzY5ZlhXa3AxSFRvUnJ6U2RZN3RYbDlMZ1ZLdUhLaFhLLWs2SjlIcG41a1dMbGNFa0hYd2RYVVJ6aWJ4UUNzc3ZhdHJ5TDhsNFRiMWhISUx4NkpNNm1DV0pJQ0lHODgyLVVVakNBMjQwVWJFcHYxUGh3Nk1VanBuQVRvSy1kS1ZBbFdRYnJrd2hNM3dpUEp5dDlqSGxEbE1WcGVOTzhMNmZ4T2NydVZ3dzhtNVhOZmh5TkJXRHpsMEhpdlBpNHdGQQ?oc=5",
+    "kategorie": "Makro",
     "richtung": "neutral",
     "passt": null
    }

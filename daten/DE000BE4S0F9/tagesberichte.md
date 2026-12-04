@@ -2,9 +2,25 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 04.12.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank - Nächster Stresstest für die Aktie steht an“ (FinanzNachrichten.de, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWdKemJmaVJRcC1FWGJ1Q3hFZWpsYTRSNkZENFQ1ZmRvbzEzaVlyWEx2Vm9GNWpqRE00aS1ZUGEyY055OFJ2ZEhVMjc0ajR2ZU42UzdjaFAyVTlCUF9jVmItZ3FtdnY5LU56LUozMEFlSkViVUFVb2JEbW1XbDJ6V25YTTFRN2NCcnM4?oc=5) (Finanztrends, 04.12. 05:23, Analyst/Kursziel, eher positiv)
+- [SAP-Aktie: Analysten sehen Mega-Chance – kommt jetzt die Wende?](https://news.google.com/rss/articles/CBMijwFBVV95cUxOektzd0dPWXdPb0JveHBldEprZjhhdEdQdklYR0RwSGZvVG81WXlTaGk1dkkxbEhSSWpRTXlVellkdlBtVENGbURERERVaVJjT0ZMeEJhY0cxRC1KV0JjLWpfelR2Z0wyZ0cxMHpXTXI2M2NyamxqSnpULUswTWE4VTBVQ0UtcEpBaFVmcUlJSQ?oc=5) (sharedeals.de, 04.12. 16:24, Analyst/Kursziel)
+- [SAP-Chef Klein setzt voll auf KI und peilt 40 Milliarden an](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2hpYndyOWtoZHlkR0dXcWNUTGRmYUJPMkdmdUJNQTV5elNYQ3NYTmtXTUJrUzlTellfTnVtd0RBSVBISmFDa1JBS2YtNzc1Q2pqcVlJVTQzYThKalpBSmNwTnR4OE9MTTU2eDdrcUxsRmFYTS11UWp0V3hmem9EcTlMckNpSTVJd2lV?oc=5) (aktien.news, 04.12. 15:56, Personalie)
+
+**Schlagzeilen zum Markt**
+
+- [DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank - Nächster Stresstest für die Aktie steht an](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSUtFc2hILWtkRlB6aTZ3V3VaZy1sRlFZQ0l3UDZadG5JTHc5ZzJFa0pVcEZiam16amRFT2Q5YzY5ZlhXa3AxSFRvUnJ6U2RZN3RYbDlMZ1ZLdUhLaFhLLWs2SjlIcG41a1dMbGNFa0hYd2RYVVJ6aWJ4UUNzc3ZhdHJ5TDhsNFRiMWhISUx4NkpNNm1DV0pJQ0lHODgyLVVVakNBMjQwVWJFcHYxUGh3Nk1VanBuQVRvSy1kS1ZBbFdRYnJrd2hNM3dpUEp5dDlqSGxEbE1WcGVOTzhMNmZ4T2NydVZ3dzhtNVhOZmh5TkJXRHpsMEhpdlBpNHdGQQ?oc=5) (FinanzNachrichten.de, 04.12. 12:27, Makro)
+- [Aktien Frankfurt: Dax legt vor US-Arbeitsmarktdaten wieder etwas zu](https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2JDQjNkMDRYLS1RUWx3WmZMblpub1MyazluQzkyQ0pCbXB2ZlppZ2dVaUlaVU5zMEhsNUMyYU5FTjVIanpCT2JGSTc2cklqRmI0UmlJQ1YzNHhBanR1NWxQbHd0QjZhbGF4ZVRYRElXenBNaGlhQUhhYkwxRndjYXVuMmZld1RGOU54OW1DWjRiUnJSUTNTYTN4aE9QUVYyY0Rxc1p1RDNPcWtIZjVOTHJHUHlVTGVlWlpMUjhvOTEyYVREYmZ2TDNBcw?oc=5) (T-Online, 04.12. 12:15, Makro)
+- [DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEJFUXJoSldFNWhwdUJHbmZpRFdNWGNkZGppWjFiTHk0aWN6OTRLQ2dlMGVMQUpjWmVrVHhGV1hiQzA3UnAxV1RsOUlCd0ZSUFE5Sks1Vy1IQlpkWnhRdWJVZUJiRXN0UXJLd3czc2JKREI3dmlNYV9FeThKQ0kyZDY5NUJaNUtsU1VVSE1UMFBUbGh1Z1ZGcHY4U0ItQXVJNnhHai1maXhabnhWaWRuMjcwbVlvYnk2TlJOWC01RXlxNEJXZUtaRFNyUXBWbldadFVSeHdJaGZqOW8ycnhadHFuUzZ5R205MV8zdUphRWJKcU80Ql9EUnpldw?oc=5) (BörsenNEWS.de, 04.12. 10:54, Makro)
+
 ## Donnerstag, 03.12.2026
 
-Zertifikat −0,97 % (−1,85 €), SAP-Aktie −1,61 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Rivale verliert zweistellig nach Quartalszahlen“ (Börse Online, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Jeder dritte Dax-Finanzchef ist jetzt eine Frau“ (Börsen-Zeitung, Personalie).
+Zertifikat −1,09 % (−2,07 €), SAP-Aktie −1,61 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Rivale verliert zweistellig nach Quartalszahlen“ (Börse Online, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Jeder dritte Dax-Finanzchef ist jetzt eine Frau“ (Börsen-Zeitung, Personalie).
 
 **Schlagzeilen zu SAP**
 
@@ -20,7 +36,7 @@ Zertifikat −0,97 % (−1,85 €), SAP-Aktie −1,61 %, DAX +0,23 %. Haupttreib
 
 ## Mittwoch, 02.12.2026
 
-Zertifikat −0,96 % (−1,86 €), SAP-Aktie −0,15 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+Zertifikat −0,08 % (−0,16 €), SAP-Aktie −0,15 %, DAX +0,80 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie -10%: Finanzchef nennt 24% als obere Grenze!“ (sharedeals.de, Personalie). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu SAP**
 
@@ -36,7 +52,7 @@ Zertifikat −0,96 % (−1,86 €), SAP-Aktie −0,15 %, DAX +0,80 %. Haupttreib
 
 ## Dienstag, 01.12.2026
 
-Zertifikat +0,40 % (+0,78 €), SAP-Aktie −1,57 %, DAX +0,70 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).
+Zertifikat −0,37 % (−0,71 €), SAP-Aktie −1,57 %, DAX +0,70 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „1,49 Milliarden Euro Umsatz an einem Tag: SAP Aktie fällt als TecDAX Verlierer – wer verkauft hier so viel?“ (AktienCheck.de, Quartalszahlen, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse heute: DAX – Neue KI-Zweifel treffen auf Inflationsdaten“ (Investing.com Deutsch, Makro).
 
 **Schlagzeilen zu SAP**
 
@@ -52,7 +68,7 @@ Zertifikat +0,40 % (+0,78 €), SAP-Aktie −1,57 %, DAX +0,70 %. Haupttreiber b
 
 ## Montag, 30.11.2026
 
-Zertifikat −1,28 % (−2,49 €), SAP-Aktie −1,68 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).
+Zertifikat −1,48 % (−2,87 €), SAP-Aktie −1,68 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Aktie: UBS bleibt bei Neutral und 215 Euro Kursziel“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Der Börsen-Tag: Stimmen zu den deutschen Inflationszahlen - so reagiert der Dax“ (n-tv.de, Makro).
 
 **Schlagzeilen zu SAP**
 
@@ -68,7 +84,7 @@ Zertifikat −1,28 % (−2,49 €), SAP-Aktie −1,68 %, DAX −0,27 %. Haupttre
 
 ## Freitag, 27.11.2026
 
-Zertifikat +0,86 % (+1,65 €), SAP-Aktie +0,77 %, DAX +0,90 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „AKTIE IM FOKUS: SAP in positiven Umfeld schwach - Stellenabbau und Hackerangriff“ (Finanzen.net, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+Zertifikat −0,39 % (−0,76 €), SAP-Aktie +0,77 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „AKTIE IM FOKUS: SAP in positiven Umfeld schwach - Stellenabbau und Hackerangriff“ (Finanzen.net, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
 
 **Schlagzeilen zu SAP**
 
@@ -78,7 +94,7 @@ Zertifikat +0,86 % (+1,65 €), SAP-Aktie +0,77 %, DAX +0,90 %. Haupttreiber bei
 
 ## Donnerstag, 26.11.2026
 
-Zertifikat −0,86 % (−1,67 €), SAP-Aktie +2,28 %, DAX +2,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „SAP erhöht Aktienrückkäufe plötzlich um mehr als 3.700 Prozent: Was weiß das Management?“ (Börse Online, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
+Zertifikat +1,11 % (+2,14 €), SAP-Aktie +2,28 %, DAX +2,08 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP erhöht Aktienrückkäufe plötzlich um mehr als 3.700 Prozent: Was weiß das Management?“ (Börse Online, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu SAP**
 
@@ -94,7 +110,7 @@ Zertifikat −0,86 % (−1,67 €), SAP-Aktie +2,28 %, DAX +2,08 %. Haupttreiber
 
 ## Mittwoch, 25.11.2026
 
-Zertifikat +0,35 % (+0,67 €), SAP-Aktie −0,14 %, DAX −1,26 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie unter 190 Euro: Warum Analysten 244 Euro sehen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
+Zertifikat +0,33 % (+0,64 €), SAP-Aktie −0,14 %, DAX −1,26 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie unter 190 Euro: Warum Analysten 244 Euro sehen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
 
 **Schlagzeilen zu SAP**
 
@@ -110,7 +126,7 @@ Zertifikat +0,35 % (+0,67 €), SAP-Aktie −0,14 %, DAX −1,26 %. Haupttreiber
 
 ## Dienstag, 24.11.2026
 
-Zertifikat +1,61 % (+3,08 €), SAP-Aktie +2,01 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: Der Rückkauf rollt weiter“ (Börse Express, Dividende/Rückkauf). Gesamtmarkt: „Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+Zertifikat +1,32 % (+2,50 €), SAP-Aktie +2,01 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: Der Rückkauf rollt weiter“ (Börse Express, Dividende/Rückkauf). Gesamtmarkt: „Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu SAP**
 
@@ -126,7 +142,7 @@ Zertifikat +1,61 % (+3,08 €), SAP-Aktie +2,01 %, DAX −1,26 %. Haupttreiber b
 
 ## Montag, 23.11.2026
 
-Zertifikat +2,19 % (+4,09 €), SAP-Aktie +2,00 %, DAX +1,60 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung; Kurssprung: Zertifikat +2,19 %. Zu SAP: „SAP Aktie stabilisiert sich nach starkem Kursrückgang“ (SuaraGarut.ID, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX Aktuell & Prognose (23.11.2026) \| Analyse Jens Klatt“ (XTB.com, Prognose).
+Zertifikat +1,66 % (+3,10 €), SAP-Aktie +2,00 %, DAX +1,60 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie stabilisiert sich nach starkem Kursrückgang“ (SuaraGarut.ID, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX Aktuell & Prognose (23.11.2026) \| Analyse Jens Klatt“ (XTB.com, Prognose).
 
 **Schlagzeilen zu SAP**
 
@@ -142,7 +158,7 @@ Zertifikat +2,19 % (+4,09 €), SAP-Aktie +2,00 %, DAX +1,60 %. Haupttreiber bei
 
 ## Freitag, 20.11.2026
 
-Zertifikat −0,86 % (−1,61 €), SAP-Aktie −2,32 %, DAX −2,07 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Tops und Flops KW 47/2026: SAP-Aktie verliert im DAX am meisten“ (BÖRSE am Sonntag, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Aktie schmiert ab: Analyst sieht Geschäftsmodell bedroht“ (Börse Online, Analyst/Kursziel).
+Zertifikat −1,61 % (−3,05 €), SAP-Aktie −2,32 %, DAX −2,07 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Tops und Flops KW 47/2026: SAP-Aktie verliert im DAX am meisten“ (BÖRSE am Sonntag, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Aktie schmiert ab: Analyst sieht Geschäftsmodell bedroht“ (Börse Online, Analyst/Kursziel).
 
 **Schlagzeilen zu SAP**
 
@@ -158,7 +174,7 @@ Zertifikat −0,86 % (−1,61 €), SAP-Aktie −2,32 %, DAX −2,07 %. Haupttre
 
 ## Donnerstag, 19.11.2026
 
-Zertifikat −2,78 % (−5,39 €), SAP-Aktie −3,56 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung; Kurssprung: Zertifikat −2,78 %. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie).
+Zertifikat −1,95 % (−3,79 €), SAP-Aktie −3,56 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie).
 
 **Schlagzeilen zu SAP**
 
