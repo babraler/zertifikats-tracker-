@@ -12,7 +12,7 @@ bei 403/429 sofort Abbruch (onvista.hole_bytes).
 - /ChartData/GetChartData.json?instruments={Kennung}&chartPeriod=OneYear: ein Geldkurs je Tag = letzter des Tages
   (~22:00), gleich dem onvista-Wert "historie" (56 von 58 Tagen vom 07.09. bis 30.11.2026 genau gleich).
 - chartPeriod=Intraday: Minutenwerte des letzten Handelstags mit echten Zeitstempeln (am Samstag, 05.12., der
-  04.12.). Daraus der Geldkurs vor 17:30 wie bei Vontobel (04.12.2026: 139,75).
+  04.12.). Daraus der Geldkurs vor 17:30 wie bei Vontobel (04.12.2026: 139,75), auch in der Nacht danach.
 Delta und Theta zeigt die Seite auch, aber nach eigenem Modell (04.12.: Delta 0,0831; onvista am 03.12.: 0,117);
 sie werden nicht übernommen, damit die Reihen nicht springen.
 """
@@ -21,7 +21,7 @@ import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from tracker import onvista, unicredit, vontobel
+from tracker import onvista, unicredit
 from tracker.onvista import DatenFehler
 
 # Quelle der Adressen: Produktseite und Seitenskript productdetailbundle.js, geprüft am 05.12.2026.
@@ -34,7 +34,6 @@ MAX_SEITE_BYTES = 3_000_000              # Produktseite ca. 105 KB
 MAX_CHART_BYTES = 2_000_000              # Jahresreihe ca. 4 KB, Minutenreihe ca. 11 KB
 ZEITRAUM_TAGE, ZEITRAUM_MINUTEN = "OneYear", "Intraday"
 BERLIN = ZoneInfo("Europe/Berlin")
-SCHLUSS = vontobel.SCHLUSS               # 17:30 wie bei Vontobel und UniCredit
 # Ein Discount-Zertifikat zahlt höchstens Cap × Bezug. Werte weit darüber gehören zu einer anderen Reihe.
 MAX_ZU_CAP = 1.5
 CHART_AUFRUF = re.compile(r"CreateDetailChart\(\s*'([^']{1,80})'")
@@ -61,12 +60,7 @@ def hinweis_kopf(jetzt):
     return {"Cookie": f"{HINWEIS_COOKIE}={int((jetzt + HINWEIS_GUELTIG).timestamp() * 1000)}"}
 
 
-def _deutsch(text):
-    """"1.234,56" → 1234.56; kein gültiger Kurs → None."""
-    try:
-        return onvista._kurs(float(text.replace(".", "").replace(",", ".")))
-    except (AttributeError, ValueError):
-        return None
+_deutsch = unicredit._deutsch     # "1.234,56" → 1234.56
 
 
 def parse_seite(text, isin):
@@ -120,8 +114,8 @@ def tageskurse(punkte):
     return dict(sorted(erg.items()))
 
 
-# Gleiche Regel wie bei UniCredit: nur an Werktagen ab 17:30, mit einem Wert ab 17:30 und keinem aus der Zukunft.
-schluss_heute = unicredit.schluss_heute
+# Gleiche Regel wie bei UniCredit: je Tag mit einem Wert ab 17:30 der letzte Wert davor, nichts aus der Zukunft.
+schlusstage = unicredit.schlusstage
 
 
 def _pruefe(kurse, produkt):
@@ -131,28 +125,27 @@ def _pruefe(kurse, produkt):
 
 
 def lade(isin, jetzt, produkt=None, **kw):
-    """{"historie": {Datum: Geldkurs Handelsschluss} vor heute, "schluss": {heute: Geldkurs 17:30} oder leer,
-    "brief": {"z_brief", "datum"} (letzter Briefkurs laut Produktseite) oder None}.
+    """{"historie": {Datum: Geldkurs Handelsschluss} vor heute, "schluss": {Tag: Geldkurs 17:30} des letzten
+    abgeschlossenen Handelstags laut Minutenreihe (oder leer), "brief": {"z_brief", "datum"} (letzter Briefkurs laut
+    Produktseite) oder None}.
 
-    Die Minutenreihe wird nur geholt, wenn sie zählen kann (Werktag ab 17:30).
+    Die Minutenreihe wird immer geholt: Auch ein Lauf in der Nacht oder am Wochenende findet darin noch den
+    17:30-Kurs des letzten Handelstags.
     """
     seite = onvista.hole_bytes(seite_url(isin), max_bytes=MAX_SEITE_BYTES, kopf=hinweis_kopf(jetzt), **kw)
     info = parse_seite(seite.decode("utf-8", errors="replace"), isin)
-    zeit = jetzt.astimezone(BERLIN)
-    heute = zeit.date().isoformat()
+    heute = jetzt.astimezone(BERLIN).date().isoformat()
     tage = parse_chart(onvista.hole_json(chart_url(info["kennung"], ZEITRAUM_TAGE), max_bytes=MAX_CHART_BYTES, **kw),
                        info["kennung"])
     historie = {d: k for d, k in tageskurse(tage).items() if d < heute}
     if not historie:
         raise DatenFehler("J.P. Morgan liefert keine Tageskurse für dieses Zertifikat.")
-    schluss = {}
-    if zeit.weekday() < 5 and zeit.time() >= SCHLUSS:
-        minuten = onvista.hole_json(chart_url(info["kennung"], ZEITRAUM_MINUTEN), max_bytes=MAX_CHART_BYTES, **kw)
-        schluss = schluss_heute(parse_chart(minuten, info["kennung"]), jetzt)
+    minuten = onvista.hole_json(chart_url(info["kennung"], ZEITRAUM_MINUTEN), max_bytes=MAX_CHART_BYTES, **kw)
+    schluss = schlusstage(parse_chart(minuten, info["kennung"]), jetzt)
     brief = {"brief": info["brief"]["z_brief"]} if info["brief"] else {}
     _pruefe({**historie, **schluss, **brief}, produkt)
     return {"historie": historie, "schluss": schluss, "brief": info["brief"]}
 
 
-__all__ = ["seite_url", "chart_url", "hinweis_kopf", "parse_seite", "parse_chart", "tageskurse", "schluss_heute",
+__all__ = ["seite_url", "chart_url", "hinweis_kopf", "parse_seite", "parse_chart", "tageskurse", "schlusstage",
            "lade"]

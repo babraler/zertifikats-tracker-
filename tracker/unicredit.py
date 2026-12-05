@@ -12,7 +12,9 @@ Parameter dort (Basiswert, interne Kennung, Cap, Börse, Handelszeit) antwortet 
   Der Basiswert dort ist nicht der Xetra-Schluss und wird nicht übernommen.
 - Minutenreihe (intraday=true): "Zeit mit Zone;Zertifikat;Basiswert;Cap" des letzten Handelstags. Achtung:
   Der Dienst beschriftet sie mit seinem heutigen Datum (am Samstag, 05.12.2026, die Werte vom 04.12. als 05.12.)
-  und übergeht start/end. Deshalb zählt sie nur an Werktagen ab 17:30 und nur ohne Minuten aus der Zukunft.
+  und übergeht start/end. Den echten Tag nennt die Produktseite ("Zeitpunkt der zuletzt erfolgten
+  Aktualisierung: 04.12.2026 - 22:14:43", dazu Geld 156,47 und Brief 156,66, gleich dem letzten Wert der
+  Minutenreihe). Siehe datiere_minuten: So zählt die Reihe auch in der Nacht und am Wochenende danach.
 """
 import html
 import re
@@ -30,11 +32,16 @@ CSV_PFAD = "/bin/onemarkets-relaunch/multi-chartdata.csv"
 MAX_SEITE_BYTES = 3_000_000   # Produktseite ca. 250 KB
 MAX_CSV_BYTES = 2_000_000     # Tagesreihe seit Ausgabe ca. 6 KB, Minutenreihe ca. 27 KB
 BERLIN = ZoneInfo("Europe/Berlin")
-SCHLUSS = vontobel.SCHLUSS    # 17:30 wie bei Vontobel: Geldkurs des letzten Werts davor
 ZUKUNFT = timedelta(minutes=5)   # Minuten nach jetzt (plus Toleranz) verraten eine falsch beschriftete Reihe
 # Ein Discount-Zertifikat zahlt höchstens Cap × Bezug. Werte weit darüber gehören zu einer anderen Reihe.
 MAX_ZU_CAP = 1.5
 CHART_ATTR = re.compile(r'data-chart-(intraday-)?src="([^"]{1,1000})"')
+# Kurskasten der Produktseite (data-ls-name = ISIN) und Stand darunter, geprüft am 05.12.2026
+GELD = re.compile(r'<span class="bid">\s*([0-9.,]{1,20})\s*</span>')
+BRIEF = re.compile(r'<span class="ask">\s*([0-9.,]{1,20})\s*</span>')
+STAND = re.compile(r"Zeitpunkt der zuletzt erfolgten Aktualisierung:\s*(\d{2}\.\d{2}\.\d{4})\s*-\s*(\d{2}:\d{2}:\d{2})")
+KASTEN_ZEICHEN = 5000           # Kurskasten ca. 2.700 Zeichen
+GLEICH = 0.005                  # Kurse auf den Cent gleich
 
 
 def _isin(isin):
@@ -71,6 +78,36 @@ def parse_seite(text, isin):
     if not tage or not intraday:
         raise DatenFehler("UniCredit-Produktseite nennt keine Kursreihe für dieses Zertifikat.")
     return tage, intraday
+
+
+def _deutsch(text):
+    """"1.234,56" → 1234.56; kein gültiger Kurs → None."""
+    try:
+        return onvista._kurs(float(text.replace(".", "").replace(",", ".")))
+    except (AttributeError, ValueError):
+        return None
+
+
+def parse_kurs(text, isin):
+    """{"z_geld", "z_brief", "zeit"}: letzter Geld- und Briefkurs laut Produktseite und ihr Stand (Berlin), sonst None.
+
+    Nur aus dem Kurskasten dieser ISIN (data-ls-name); ohne Stand oder ohne Geldkurs: None.
+    """
+    text = text or ""
+    kasten = text.find(f'data-ls-name="{_isin(isin)}"')
+    stand = STAND.search(text)
+    if kasten < 0 or stand is None:
+        return None
+    try:
+        zeit = datetime.strptime(" ".join(stand.groups()), "%d.%m.%Y %H:%M:%S").replace(tzinfo=BERLIN)
+    except ValueError:
+        return None
+    teil = text[kasten:kasten + KASTEN_ZEICHEN]
+    geld, brief = GELD.search(teil), BRIEF.search(teil)
+    z_geld = _deutsch(geld.group(1)) if geld else None
+    if z_geld is None:
+        return None
+    return {"z_geld": z_geld, "z_brief": _deutsch(brief.group(1)) if brief else None, "zeit": zeit}
 
 
 def _felder(inhalt):
@@ -118,20 +155,37 @@ def parse_intraday(inhalt):
     return sorted(erg)
 
 
-def schluss_heute(punkte, jetzt):
-    """{heute: Geldkurs vor 17:30} aus der Minutenreihe, sonst leer.
+def datiere_minuten(punkte, kurs, jetzt):
+    """Minutenreihe mit dem Datum ihres Handelstags, sonst leer.
 
-    Nur an Werktagen ab 17:30, wenn es einen Wert ab 17:30 gibt (der Schluss ist erfasst) und keinen aus der
-    Zukunft: Dann ist die Reihe wirklich von heute und nicht der Vortag mit heutigem Datum.
+    Der Dienst beschriftet die Reihe mit seinem heutigen Datum. Trägt sie den Tag des Seitenstands, stimmt sie.
+    Trägt sie einen späteren Tag (Nacht, Wochenende), gehört sie zum Tag des Seitenstands, wenn ihr letzter Geldkurs
+    gleich dem der Seite ist (04.12.2026: 156,47 um 21:59 und laut Seite um 22:14). Ohne Stand auf der Seite gilt
+    die alte Regel: nur eine Reihe mit dem heutigen Datum an einem Werktag. Mehrere Tage oder Widersprüche: leer.
+    """
+    tage = {p.date() for p, _ in punkte}
+    if len(tage) != 1:
+        return []
+    reihe, heute = tage.pop(), jetzt.astimezone(BERLIN).date()
+    if kurs is None:
+        return list(punkte) if reihe == heute and heute.weekday() < 5 else []
+    echt = kurs["zeit"].date()
+    if reihe == echt:
+        return list(punkte)
+    if echt < reihe and abs(punkte[-1][1] - kurs["z_geld"]) < GLEICH:
+        return [(p.replace(year=echt.year, month=echt.month, day=echt.day), k) for p, k in punkte]
+    return []
+
+
+def schlusstage(punkte, jetzt):
+    """{Tag: Geldkurs vor 17:30} je abgeschlossenem Tag der Minutenreihe (mit einem Wert ab 17:30), sonst leer.
+
+    Ein Wert aus der Zukunft (mehr als 5 Minuten nach jetzt) verrät eine falsch datierte Reihe: dann leer.
     """
     zeit = jetzt.astimezone(BERLIN)
-    if zeit.weekday() >= 5 or zeit.time() < SCHLUSS or not punkte:
-        return {}
     if any(p > zeit + ZUKUNFT for p, _ in punkte):
         return {}
-    heute = zeit.date().isoformat()
-    kurs = vontobel.schlusskurse(punkte).get(heute)
-    return {heute: kurs} if kurs is not None else {}
+    return vontobel.schlusskurse(punkte)
 
 
 def _pruefe(kurse, produkt):
@@ -141,22 +195,24 @@ def _pruefe(kurse, produkt):
 
 
 def lade(isin, jetzt, produkt=None, **kw):
-    """{"historie": {Datum: Geldkurs Handelsschluss} vor heute, "schluss": {heute: Geldkurs 17:30} oder leer}.
+    """{"historie": {Datum: Geldkurs Handelsschluss} vor heute, "schluss": {Tag: Geldkurs 17:30} des letzten
+    abgeschlossenen Handelstags laut Minutenreihe (oder leer), "brief": {"z_brief", "datum"} oder None}.
 
-    Die Minutenreihe wird nur geholt, wenn sie zählen kann (Werktag ab 17:30).
+    "brief" ist der letzte Briefkurs laut Produktseite mit dem Tag ihres Stands. Die Minutenreihe wird immer geholt:
+    Auch ein Lauf in der Nacht oder am Wochenende findet darin noch den 17:30-Kurs des letzten Handelstags.
     """
     seite = onvista.hole_bytes(seite_url(isin), max_bytes=MAX_SEITE_BYTES, **kw).decode("utf-8", errors="replace")
     tage_url, intraday_url = parse_seite(seite, isin)
-    zeit = jetzt.astimezone(BERLIN)
-    heute = zeit.date().isoformat()
+    kurs = parse_kurs(seite, isin)
+    heute = jetzt.astimezone(BERLIN).date().isoformat()
     historie = {d: k for d, k in parse_tage(onvista.hole_bytes(tage_url, max_bytes=MAX_CSV_BYTES, **kw)).items()
                 if d < heute}
-    schluss = {}
-    if zeit.weekday() < 5 and zeit.time() >= SCHLUSS:
-        punkte = parse_intraday(onvista.hole_bytes(intraday_url, max_bytes=MAX_CSV_BYTES, **kw))
-        schluss = schluss_heute(punkte, jetzt)
-    _pruefe({**historie, **schluss}, produkt)
-    return {"historie": historie, "schluss": schluss}
+    punkte = parse_intraday(onvista.hole_bytes(intraday_url, max_bytes=MAX_CSV_BYTES, **kw))
+    schluss = schlusstage(datiere_minuten(punkte, kurs, jetzt), jetzt)
+    brief = {"z_brief": kurs["z_brief"], "datum": kurs["zeit"].date()} if kurs and kurs["z_brief"] else None
+    _pruefe({**historie, **schluss, **({"brief": brief["z_brief"]} if brief else {})}, produkt)
+    return {"historie": historie, "schluss": schluss, "brief": brief}
 
 
-__all__ = ["seite_url", "parse_seite", "parse_tage", "parse_intraday", "schluss_heute", "lade"]
+__all__ = ["seite_url", "parse_seite", "parse_kurs", "parse_tage", "parse_intraday", "datiere_minuten",
+           "schlusstage", "lade"]
