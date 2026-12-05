@@ -17,8 +17,9 @@ SCHRIFT = "Arial"
 FMT_DATUM, FMT_KURS, FMT_PCT = "DD.MM.YYYY", "#,##0.00", "0.00%"
 KOPF_FUELLUNG = PatternFill("solid", fgColor="1F3A5F")
 STEUERZEICHEN = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
-QUELLE = ("Vontobel (markets.vontobel.com, Geldkurs und Basiswert 17:30 der Vontobel-Zertifikate, DAX 17:30), "
-          "onvista.de (übrige Zertifikate und ihr Basiswert), Schlagzeilen: Google News RSS")
+QUELLE = ("Vontobel (markets.vontobel.com, Geldkurs der Vontobel-Zertifikate, Basiswert und DAX, je 17:30), "
+          "UniCredit (onemarkets.de, Geldkurs der UniCredit-Zertifikate, wenn onvista ablehnt), "
+          "onvista.de (übrige Zertifikate, Ersatz für Basiswert und DAX), Schlagzeilen: Google News RSS")
 
 
 def _text(wert):

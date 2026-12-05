@@ -45,6 +45,17 @@ class RouterDax(RouterHeute):
         return super().vontobel(url)
 
 
+class RouterSap(RouterDax):
+    """Wie RouterDax, dazu SAP bei Vontobel (Suche nach der ISIN, Kennung 82; Testdaten vom 05.12.2026)."""
+
+    def vontobel(self, url):
+        if "/underlyings/search?Query=DE0007164600&" in url:
+            return (DATEN / "vontobel_sap_suche.json").read_bytes()
+        if "/charts/underlyings/82/" in url:
+            return (DATEN / f"vontobel_sap_{'tage' if '/detail/4?' in url else 'intraday'}.json").read_bytes()
+        return super().vontobel(url)
+
+
 class RouterAbkuehlung(RouterHeute):
     """Schlimmster Fall: Nach einer 429 auf Zertifikate lehnt onvista auch Aktien und DAX ab (Sperre greift über)."""
 
@@ -270,6 +281,101 @@ class TestTeilergebnisse(MitConfig):
         self.assertEqual(self.lauf(r, jetzt=ABEND), 1)
         self.assertEqual(self.zeilen()["2026-12-04"]["basis"], "212.75")
         self.assertIn("Vontobel", self.status(VONTOBEL_ISIN)["meldung"])
+
+
+
+class TestBasiswertVontobel(MitConfig):
+    """SAP für Zertifikate anderer Emittenten von Vontobel (Wert vor 17:30), onvista (Aktien) nur als Ersatz."""
+
+    ZERTIFIKATE = [CONFIG, VT]
+
+    def test_basiswert_von_vontobel_ersetzt_onvista_und_braucht_keine_aktienanfrage(self):
+        self.lauf(Router(), jetzt=datetime(2026, 12, 3, 18, 40, tzinfo=BERLIN))   # Stammdaten, Basiswert von onvista
+        self.assertEqual(self.zeilen(JPM)["2026-11-03"]["basis"], "206.65")       # onvista-Schluss
+        r = RouterSap(fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.lauf(r, jetzt=ABEND)
+        z = self.zeilen(JPM)
+        self.assertEqual((z["2026-12-03"]["basis"], z["2026-12-04"]["basis"]), ("186.29", "190.72"))
+        self.assertEqual(z["2026-12-04"]["basis"], self.zeilen()["2026-12-04"]["basis"])   # wie beim Vontobel-Zertifikat
+        self.assertEqual(z["2026-11-03"]["basis"], "206.23")                    # Vontobel ersetzt ihn
+        self.assertEqual(z["2026-12-04"]["dax"], "25919.73")
+        self.assertEqual(sum("/stocks/" in u for u in r.urls), 0)
+        self.assertEqual(sum("/underlyings/search" in u for u in r.urls), 1)
+
+    def test_vontobel_kennt_den_basiswert_nicht_dann_onvista(self):
+        r = RouterDax()                                    # Suche liefert nichts (204)
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        self.assertEqual(self.zeilen(JPM)["2026-12-04"]["basis"], "212.75")   # Xetra-Schluss aus dem Snapshot
+        self.assertEqual(sum("/stocks/" in u for u in r.urls), 1)
+
+    def test_handelstag_aus_dem_vontobel_basiswert(self):
+        markt = {"dax": None, "basis": {"quelle": "vontobel", "kurse": {}, "tag": "2026-12-04"}}
+        self.assertEqual(lauf._handelstag(markt, None, date(2026, 12, 4)), date(2026, 12, 4))
+        self.assertIsNone(lauf._letzter_tag({"quelle": "vontobel", "kurse": {}, "tag": None}))
+
+
+UC = "DE000UN3TQH3"
+META_UC = {"produkt": {"isin": UC, "wkn": "UN3TQH", "name": "DISCOUNT ZERTIFIKAT AUF SAP SE", "emittent": "UniCredit",
+                       "cap": 160.0, "bezug": 1.0, "faellig": "2027-02-26", "basis_name": "SAP",
+                       "basis_isin": "DE0007164600", "basis_art": "STOCK"}, "quelle": "onvista.de"}
+
+
+class RouterUniCredit(RouterSap):
+    """Wie RouterSap, dazu die UniCredit-Seiten (Testdaten vom 05.12.2026, Minutenreihe bis 18:40)."""
+
+    def __init__(self, **kw):
+        from tracker.test_unicredit import Router as UcRouter
+        super().__init__(**kw)
+        self.uc = UcRouter(fehler=self.fehler)
+
+    def antwort(self, url):
+        if url.startswith("https://www.onemarkets.de/"):
+            return self.uc(type("Req", (), {"full_url": url})()).read()
+        return super().antwort(url)
+
+
+class TestUniCredit(MitConfig):
+    ZERTIFIKATE = [{"isin": UC, "start": "2026-11-10", "wochen": 10}]
+
+    def setUp(self):
+        super().setUp()
+        ordner = self.pfad("daten", UC)
+        ordner.mkdir(parents=True)
+        (ordner / "meta.json").write_text(json.dumps(META_UC), encoding="utf-8")
+
+    def test_onvista_sperrt_kurse_kommen_von_unicredit(self):
+        # Lage am 04./05.12.2026: onvista lehnt Zertifikate und Aktien ab
+        r = RouterUniCredit(fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        z = self.zeilen(UC)
+        self.assertEqual((z["2026-12-04"]["z_geld"], z["2026-12-04"]["z_quelle"]), ("156.76", "emittent"))
+        self.assertEqual((z["2026-12-03"]["z_geld"], z["2026-12-03"]["z_quelle"]), ("156.13", "historie"))
+        self.assertEqual(z["2026-12-04"]["dax"], "25919.73")             # DAX von Vontobel wie bei allen
+        self.assertEqual((z["2026-12-03"]["basis"], z["2026-12-04"]["basis"]), ("186.29", "190.72"))   # SAP ebenso
+        self.assertEqual(sum("/stocks/" in u for u in r.urls), 0)
+        st = self.status(UC)
+        self.assertTrue(st["ok"])
+        self.assertIn("Kurse von UniCredit", st["meldung"])
+        meta = self.json("daten", UC, "meta.json")
+        self.assertEqual(meta["quelle"], "unicredit")
+        self.assertAlmostEqual(meta["kennzahlen"]["max_ertrag_eur"], 160.0 - 156.76, places=6)
+        self.assertEqual(meta["abruf"]["handelstag"], "2026-12-04")
+
+    def test_am_samstag_kein_kurs_fuer_samstag_und_keiner_aus_der_falsch_beschrifteten_minutenreihe(self):
+        r = RouterUniCredit(fehler={"/derivatives/": 429})
+        self.assertEqual(self.lauf(r, jetzt=datetime(2026, 12, 5, 19, 0, tzinfo=BERLIN)), 0, self.out)
+        z = self.zeilen(UC)
+        self.assertNotIn("2026-12-05", z)
+        self.assertEqual(z.get("2026-12-04", {}).get("z_geld", ""), "")   # kommt mit der Tagesreihe nach
+        self.assertFalse(any("intraday=true" in u for u in r.urls))
+
+    def test_beide_lehnen_ab_status_rot_mit_beiden_gruenden(self):
+        r = RouterUniCredit(fehler={"/derivatives/": 429, "onemarkets.de": 429})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 1)
+        st = self.status(UC)
+        self.assertFalse(st["ok"])
+        self.assertIn("onvista (Zertifikate)", st["meldung"])
+        self.assertIn("UniCredit", st["meldung"])
 
 
 if __name__ == "__main__":

@@ -224,6 +224,72 @@ class TestDax(unittest.TestCase):
             vontobel.lade_dax(MORGEN, **kw(r))
 
 
+class RouterAktie:
+    """Vontobel-Suche und Kursreihen von SAP (Kennung 82, Testdaten vom 05.12.2026). suche: Inhalt der Suche."""
+
+    def __init__(self, suche=None, fehler=None):
+        self.urls, self.fehler = [], fehler or {}
+        self.suche = lade("vontobel_sap_suche.json") if suche is None else suche
+
+    def __call__(self, req, timeout=None):
+        url = req.full_url
+        self.urls.append(url)
+        for teil, code in self.fehler.items():
+            if teil in url:
+                raise urllib.error.HTTPError(url, code, "x", {}, io.BytesIO(b""))
+        if "/underlyings/search?" in url:
+            return FakeAntwort(self.suche if isinstance(self.suche, bytes) else json.dumps(self.suche).encode())
+        if "/charts/underlyings/82/" in url:
+            teil = "tage" if url.endswith(f"/detail/{vontobel.BEREICH_TAGE}?c=de-de") else "intraday"
+            return FakeAntwort((DATEN / f"vontobel_sap_{teil}.json").read_bytes())
+        raise AssertionError("unerwartete Adresse " + url)
+
+
+class TestAktie(unittest.TestCase):
+    """Aktie als Basiswert: Kennung über die Suche nach der ISIN, Werte wie beim DAX (Balken vor 17:30)."""
+
+    def test_suche_nach_isin(self):
+        self.assertEqual(vontobel.suche_url("DE0007164600"),
+                         "https://markets.vontobel.com/api/v1/underlyings/search?Query=DE0007164600&c=de-de")
+        with self.assertRaises(ValueError):
+            vontobel.suche_url("DE0007164600&x=1")
+        self.assertEqual(vontobel.parse_suche(lade("vontobel_sap_suche.json")), 82)
+
+    def test_kein_oder_kein_eindeutiger_treffer(self):
+        eins = lade("vontobel_sap_suche.json")["payload"]["items"][0]
+        for items in ([], [eins, {**eins, "key": 83}], [{**eins, "key": True}], [{**eins, "key": "82"}],
+                      [{**eins, "key": 0}]):
+            with self.assertRaises(onvista.DatenFehler):
+                vontobel.parse_suche({"payload": {"items": items}})
+        for kaputt in ({}, {"payload": None}, {"payload": {"items": 5}}, []):
+            with self.assertRaises(onvista.DatenFehler):
+                vontobel.parse_suche(kaputt)
+
+    def test_abend_schluss_von_heute_aus_den_balken(self):
+        r = RouterAktie()
+        d = vontobel.lade_aktie("DE0007164600", ABEND, **kw(r))
+        self.assertEqual((d["kurse"]["2026-12-03"], d["kurse"]["2026-12-04"]), (186.29, 190.72))
+        self.assertEqual(d["tag"], "2026-12-04")
+        self.assertEqual(len(r.urls), 3)
+        self.assertTrue(all(u.startswith("https://markets.vontobel.com/api/v1/") for u in r.urls))
+
+    def test_vor_schluss_ohne_balken(self):
+        r = RouterAktie()
+        d = vontobel.lade_aktie("DE0007164600", MORGEN, **kw(r))
+        self.assertNotIn("2026-12-04", d["kurse"])
+        self.assertEqual(len(r.urls), 2)
+
+    def test_unbekannt_oder_gesperrt(self):
+        with self.assertRaises(onvista.DatenFehler):
+            vontobel.lade_aktie("DE0007164600", ABEND, **kw(RouterAktie(suche=b"")))     # 204: kein Treffer
+        with self.assertRaises(onvista.DatenFehler):
+            vontobel.lade_aktie("DE0007164600", ABEND, **kw(RouterAktie(suche=b"<html>")))
+        r = RouterAktie(fehler={"/underlyings/search": 429})
+        with self.assertRaises(onvista.GesperrtFehler):
+            vontobel.lade_aktie("DE0007164600", ABEND, **kw(r))
+        self.assertEqual(len(r.urls), 1)
+
+
 class TestSchlusskurse(unittest.TestCase):
     def test_letzter_geldkurs_vor_1730(self):
         punkte = vontobel.parse_intraday(lade("vontobel_intraday.json"), ISIN)

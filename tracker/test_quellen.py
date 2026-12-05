@@ -39,8 +39,8 @@ class Router:
                ("/indices/", "dax_snapshot.json"), ("/DERIVATIVE/", "hist_zertifikat.json"),
                ("/STOCK/", "hist_aktie.json"), ("/INDEX/", "hist_dax.json")]
 
-    def __init__(self, fehler=None, seite=None, dax=False):
-        self.urls, self.fehler, self.seite, self.dax = [], fehler or {}, seite, dax
+    def __init__(self, fehler=None, seite=None, dax=False, aktie=False):
+        self.urls, self.fehler, self.seite, self.dax, self.aktie = [], fehler or {}, seite, dax, aktie
 
     def antwort(self, url):
         for teil, code in self.fehler.items():
@@ -57,6 +57,11 @@ class Router:
         if self.dax and "/charts/underlyings/64/" in url:
             teil = "tage" if f"/detail/{vontobel.BEREICH_TAGE}?" in url else "intraday"
             return (DATEN / f"vontobel_dax_{teil}.json").read_bytes()
+        if self.aktie and f"/underlyings/search?Query={SAP}&" in url:
+            return (DATEN / "vontobel_sap_suche.json").read_bytes()
+        if self.aktie and "/charts/underlyings/82/" in url:
+            teil = "tage" if f"/detail/{vontobel.BEREICH_TAGE}?" in url else "intraday"
+            return (DATEN / f"vontobel_sap_{teil}.json").read_bytes()
         if VT not in url:
             return b""
         if "/prices/" in url:
@@ -139,9 +144,55 @@ class TestSitzung(unittest.TestCase):
         w = quellen.lade_wert(s, None, SAP, date(2026, 11, 1))      # unbekannte Art gilt als Aktie
         quellen.lade_wert(s, "STOCK", SAP, date(2026, 11, 1))
         dax = quellen.lade_wert(s, "INDEX", onvista.DAX_ISIN, date(2026, 11, 1))
-        self.assertEqual(set(w), {"snapshot", "historie"})
+        self.assertEqual(set(w), {"quelle", "snapshot", "historie"})   # Vontobel kennt SAP hier nicht (204)
+        self.assertEqual(w["quelle"], "onvista.de")
         self.assertEqual(min(dax["historie"]), "2026-11-02")
-        self.assertEqual(len(r.urls), 4)
+        self.assertEqual((r.anzahl("/underlyings/search"), len(r.urls)), (1, 5))   # Index: Vontobel wird nicht gefragt
+
+
+class TestBasiswertVontobel(unittest.TestCase):
+    """Aktie als Basiswert zuerst von Vontobel (seit 04.12.2026 lehnt onvista Aktien am Abend ab)."""
+
+    PRODUKT = {"cap": 160.0, "bezug": 1.0}
+
+    def test_von_vontobel_einmal_je_lauf_ohne_onvista(self):
+        r = Router(aktie=True)
+        s = sitzung(r)
+        w = quellen.lade_wert(s, "STOCK", SAP, date(2026, 11, 1), self.PRODUKT)
+        quellen.lade_wert(s, None, SAP, START, self.PRODUKT)          # zweites Zertifikat auf SAP
+        self.assertEqual((w["quelle"], w["kurse"]["2026-12-03"], w["kurse"]["2026-12-04"], w["tag"]),
+                         ("vontobel", 186.29, 190.72, "2026-12-04"))
+        self.assertEqual(min(w["kurse"]), "2026-11-03")     # ab start; den 02.11. hat Vontobel nicht (Lücke)
+        self.assertEqual((len(r.urls), r.anzahl("api.onvista.de")), (3, 0))
+
+    def test_passt_nicht_zum_cap_dann_onvista(self):
+        r = Router(aktie=True)
+        w = quellen.lade_wert(sitzung(r), "STOCK", SAP, date(2026, 11, 1), {"cap": 20.0})
+        self.assertEqual(w["quelle"], "onvista.de")
+        self.assertEqual(r.anzahl("/stocks/"), 1)
+
+    def test_vontobel_gesperrt_dann_onvista(self):
+        r = Router(aktie=True, fehler={"/underlyings/search": 429})
+        s = sitzung(r)
+        w = quellen.lade_wert(s, "STOCK", SAP, date(2026, 11, 1), self.PRODUKT)
+        self.assertEqual(w["quelle"], "onvista.de")
+        self.assertIn(quellen.VONTOBEL, s.sperren)
+
+    def test_beide_lehnen_ab_ein_fehler_mit_beiden_gruenden(self):
+        r = Router(aktie=True, fehler={"/underlyings/search": 429, "/stocks/": 429})
+        s = sitzung(r)
+        for _ in range(2):
+            with self.assertRaises(onvista.GesperrtFehler) as f:
+                quellen.lade_wert(s, "STOCK", SAP, date(2026, 11, 1), self.PRODUKT)
+        self.assertIn("Vontobel", str(f.exception))
+        self.assertIn("onvista (Aktien)", str(f.exception))
+        self.assertEqual(len(r.urls), 2)                             # je Quelle eine Anfrage
+
+    def test_index_als_basiswert_nur_bei_onvista(self):
+        r = Router(aktie=True)
+        w = quellen.lade_wert(sitzung(r), "INDEX", onvista.DAX_ISIN, date(2026, 11, 1), self.PRODUKT)
+        self.assertEqual(w["quelle"], "onvista.de")
+        self.assertEqual(r.anzahl("markets.vontobel.com"), 0)
 
 
 class TestDax(unittest.TestCase):

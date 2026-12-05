@@ -38,6 +38,8 @@ ART_BASIS = {2: "STOCK"}   # Vontobel-Typ des Basiswerts → onvista-Art; Unbeka
 # Tageswert = Balken 17:25 (03.12.2026: 25.826,61; Xetra-Schluss laut onvista 25.812,68), wie bei den Zertifikaten.
 DAX_KENNUNG = 64
 DAX_BEREICH = (1_000.0, 100_000.0)   # Plausibilität: eine andere Reihe (Aktie, falsche Kennung) fällt sofort auf
+# Aktien als Basiswert (05.12.2026): Kennung über /v1/underlyings/search?Query={ISIN} (SAP DE0007164600 → 82, genau
+# ein Treffer; dieselbe Kennung trägt die Basiswertreihe in den Kursreihen der Vontobel-SAP-Zertifikate).
 
 
 def _isin(isin):
@@ -65,6 +67,10 @@ def chart_url(isin, bereich):
 def basiswert_url(kennung, bereich):
     """Kursreihe eines Vontobel-Basiswerts (Adresse aus dem Seitenskript: /v1/charts/underlyings/{id}/detail/{range})."""
     return f"{BASIS_URL}/charts/underlyings/{int(kennung)}/detail/{int(bereich)}?c={KULTUR}"
+
+
+def suche_url(isin):
+    return f"{BASIS_URL}/underlyings/search?Query={_isin(isin)}&c={KULTUR}"
 
 
 def seite_url(isin):
@@ -220,22 +226,51 @@ def lade_dax(jetzt, **kw):
     nur, wenn die Tagesreihe heute schon führt. Die 5-Minuten-Reihe läuft bis 22:00, ihr 17:25-Balken ist der
     Tageswert der Tagesreihe (geprüft am 05.12.2026 für den 03. und 04.12.).
     """
+    return lade_basiswert(DAX_KENNUNG, jetzt, DAX_BEREICH, "DAX", **kw)
+
+
+def lade_basiswert(kennung, jetzt, bereich=None, name="Basiswert", **kw):
+    """Kurse eines Vontobel-Basiswerts wie beim DAX (Werte vor 17:30). bereich: (min, max) zur Plausibilität."""
     zeit = jetzt.astimezone(BERLIN)
     heute = zeit.date().isoformat()
-    punkte = _gueltig(_reihe(onvista.hole_json(basiswert_url(DAX_KENNUNG, BEREICH_TAGE), **kw), DAX_KENNUNG), "close")
+    punkte = _gueltig(_reihe(onvista.hole_json(basiswert_url(kennung, BEREICH_TAGE), **kw), kennung), "close")
     alle = _je_tag(punkte)
     if not alle:
-        raise DatenFehler("Vontobel liefert keine DAX-Kurse.")
+        raise DatenFehler(f"Vontobel liefert keine {name}-Kurse.")
     kurse = _bis(alle, heute, False)
     if zeit.time() >= SCHLUSS:
-        intraday = onvista.hole_json(basiswert_url(DAX_KENNUNG, BEREICH_INTRADAY), **kw)
-        balken = [(z.astimezone(BERLIN), k) for z, k in _gueltig(_reihe(intraday, DAX_KENNUNG), "close")]
+        intraday = onvista.hole_json(basiswert_url(kennung, BEREICH_INTRADAY), **kw)
+        balken = [(z.astimezone(BERLIN), k) for z, k in _gueltig(_reihe(intraday, kennung), "close")]
         kurse = {**_bis(schlusskurse(balken), heute, True), **kurse}
         alle = {**alle, **{z.date().isoformat(): k for z, k in balken}}
-    if any(not DAX_BEREICH[0] <= k <= DAX_BEREICH[1] for k in kurse.values()):
-        raise DatenFehler("Vontobel-DAX-Reihe enthält unplausible Werte.")
+    if bereich and any(not bereich[0] <= k <= bereich[1] for k in kurse.values()):
+        raise DatenFehler(f"Vontobel-{name}-Reihe enthält unplausible Werte.")
     tage = [d for d in alle if d <= heute]
     return {"kurse": dict(sorted(kurse.items())), "tag": max(tage) if tage else None}
+
+
+def parse_suche(d):
+    """Kennung des einen Basiswerts aus der Suche nach seiner ISIN. Kein oder mehrere Treffer: DatenFehler."""
+    try:
+        treffer = [i for i in d["payload"]["items"] if isinstance(i, dict)]
+    except (KeyError, TypeError):
+        raise DatenFehler("Vontobel-Basiswertsuche hat einen unerwarteten Aufbau.") from None
+    kennung = treffer[0].get("key") if len(treffer) == 1 else None
+    if isinstance(kennung, bool) or not isinstance(kennung, int) or kennung <= 0:
+        raise DatenFehler("Vontobel kennt diesen Basiswert nicht eindeutig.")
+    return kennung
+
+
+def lade_aktie(isin, jetzt, **kw):
+    """Aktie als Basiswert bei Vontobel: {"kurse", "tag"} wie lade_dax, Kennung über die Suche nach der ISIN."""
+    inhalt = onvista.hole_bytes(suche_url(isin), **kw)
+    if not inhalt.strip():
+        raise DatenFehler("Vontobel kennt diesen Basiswert nicht.")
+    try:
+        kennung = parse_suche(json.loads(inhalt))
+    except (ValueError, RecursionError):
+        raise DatenFehler("Vontobel-Basiswertsuche ist kein gültiges JSON.") from None
+    return lade_basiswert(kennung, jetzt, name="Basiswert", **kw)
 
 
 def _bis(kurse, heute, mit_heute):
@@ -306,6 +341,7 @@ def kennzahlen(produkt, zeile):
     return erg
 
 
-__all__ = ["preis_url", "chart_url", "basiswert_url", "seite_url", "lade_dax", "parse_preis", "lade_preis", "parse_tage", "parse_basis_tage",
+__all__ = ["preis_url", "chart_url", "basiswert_url", "suche_url", "seite_url", "lade_dax", "lade_basiswert",
+           "parse_suche", "lade_aktie", "parse_preis", "lade_preis", "parse_tage", "parse_basis_tage",
            "parse_intraday", "parse_basis_intraday",
            "schlusskurse", "lade", "parse_produkt", "lade_produkt", "kennzahlen"]

@@ -98,14 +98,16 @@ def _kurse_eintragen(rows, zert, markt, start, jetzt):
         rows = speicher.uebernehme_emittent(rows, bis(zert["kurse"]), ab=ab, basis=bis(zert.get("basis")))
     elif zert:
         rows = speicher.fuelle_historie(rows, {"z": zert["historie"]})
-    dax = markt.get("dax")
-    if dax and dax["quelle"] == quellen.QUELLE_VONTOBEL:
-        rows = speicher.uebernehme_emittent(rows, {}, ab=ab, dax=bis(dax["kurse"]))
+    # DAX und Basiswert von Vontobel (Wert vor 17:30) ersetzen wie die Emittentenkurse: eine einheitliche Reihe
+    for feld in ("dax", "basis"):
+        w = markt.get(feld)
+        if w and w["quelle"] == quellen.QUELLE_VONTOBEL:
+            rows = speicher.uebernehme_emittent(rows, {}, ab=ab, **{feld: bis(w["kurse"])})
     return speicher.fuelle_historie(rows, {k: w["historie"] for k, w in markt.items() if w and "historie" in w})
 
 
 def _kennzahlen(zert, rows):
-    if zert["quelle"] == quellen.QUELLE_VONTOBEL:
+    if zert["quelle"] != quellen.QUELLE_ONVISTA:   # Emittent: selbst rechnen, wie onvista
         # Maximalertrag zum letzten Zertifikatskurs; Discount zum letzten Tag, an dem auch der Basiswert da ist
         mit_kurs = [rows[d] for d in sorted(rows, reverse=True) if rows[d]["z_geld"] is not None]
         k = vontobel.kennzahlen(zert["produkt"], mit_kurs[0] if mit_kurs else {})
@@ -144,12 +146,18 @@ def abruf(config, rows, meta, jetzt, sitzung):
         # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
         hinweis = "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     elif handelstag == heute:
+        if zert and zert["quelle"] == quellen.QUELLE_UNICREDIT:
+            # Geldkurs 17:30 vom Emittenten. Erst hier, weil die Minutenreihe von UniCredit das Datum des Dienstes
+            # trägt (am Wochenende oder Feiertag den Vortag): Sie zählt nur, wenn heute Handelstag ist.
+            rows = speicher.uebernehme_emittent(rows, zert["schluss"], ab=heute.isoformat())
         werte = _snapshot_werte(zert, markt, handelstag, rows.get(heute.isoformat()))
         rows = speicher.fuelle_snapshot(rows, heute.isoformat(), werte)
     elif handelstag is None:
         hinweis = "Handelstag nicht erkennbar, der nächste Lauf versucht es erneut."
     else:
         hinweis = f"Heute ({heute.isoformat()}) kein Handelstag, letzter Handelstag {handelstag}."
+    if zert and zert.get("hinweis"):
+        hinweis = " ".join(t for t in (zert["hinweis"], hinweis) if t)
     abruf_neu = None if probleme else {"datum": heute.isoformat(), "handelstag": handelstag.isoformat() if handelstag
                                        else None, "zeit": jetzt.isoformat(timespec="seconds")}
     return rows, _meta_neu(meta, zert, produkt, rows, abruf_neu), hinweis, probleme
@@ -160,27 +168,37 @@ def _basis_vom_emittenten(zert):
 
 
 def _markt(sitzung, zert, produkt, start, probleme):
-    """DAX (Vontobel, sonst onvista); Basiswert von onvista (Aktien) nur, wenn der Emittent ihn nicht liefert."""
+    """DAX und Basiswert (je Vontobel, sonst onvista); den Basiswert nur, wenn das Zertifikat ihn nicht mitbringt."""
     dax = _teil(probleme, quellen.lade_dax, sitzung, start)
     basis = None
     if not _basis_vom_emittenten(zert) and produkt and produkt.get("basis_isin"):
-        basis = _teil(probleme, quellen.lade_wert, sitzung, produkt.get("basis_art"), produkt["basis_isin"], start)
+        basis = _teil(probleme, quellen.lade_wert, sitzung, produkt.get("basis_art"), produkt["basis_isin"], start,
+                      produkt)
     return {"basis": basis, "dax": dax}
+
+
+def _letzter_tag(wert):
+    """Letzter Tag mit Kursen: onvista aus dem Snapshot, Vontobel aus der Reihe ("tag")."""
+    if not wert:
+        return None
+    if "snapshot" in wert:
+        return wert["snapshot"]["datum_berlin"]
+    return date.fromisoformat(wert["tag"]) if wert.get("tag") else None
 
 
 def _handelstag(markt, zert, heute):
     """Der DAX entscheidet: Notiert er heute, ist heute Handelstag (er wird nur an Handelstagen berechnet).
 
-    Ohne DAX genügt ein anderer Zeuge von heute (onvista-Basiswert, Vontobel-Preis). Samstag und Sonntag ruht Xetra
+    Ohne DAX genügt ein anderer Zeuge von heute (Basiswert, Vontobel-Preis). Samstag und Sonntag ruht Xetra
     immer, dann gilt der letzte DAX-Tag. Ein früherer Tag an einem Werktag (Feiertag) nur, wenn DAX und
-    onvista-Basiswert denselben Tag zeigen. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
+    Basiswert denselben Tag zeigen. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
     ruhigem Kurs stehen und würde sonst einen Handelstag als Feiertag sperren. Sonst None, der nächste Lauf versucht
     es erneut. Am 24.12. und 31.12. stellt Vontobel Preise, Xetra ruht: Das ergibt None statt eines falschen
     Handelstags.
     """
     dax = markt.get("dax")
     dax_tag = date.fromisoformat(dax["tag"]) if dax and dax.get("tag") else None
-    basis_tag = markt["basis"]["snapshot"]["datum_berlin"] if markt.get("basis") else None
+    basis_tag = _letzter_tag(markt.get("basis"))
     vontobel = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL
     preis_tag = zert["preis"]["zeit"].astimezone(BERLIN).date() if vontobel else None
     if heute.weekday() >= 5:
@@ -317,9 +335,9 @@ def _ausgabe_passt(wurzel, cfg):
 
 
 def _markt_vorab(ziele, wurzel, jetzt, sitzung):
-    """DAX und onvista-Basiswerte der offenen Zertifikate vor allen Zertifikatsabrufen holen (bleibt in der Sitzung).
+    """DAX und Basiswerte der offenen Zertifikate vor allen Zertifikatsabrufen holen (bleibt in der Sitzung).
 
-    Der DAX kommt dabei zuerst von Vontobel; onvista wird nur gefragt, wenn Vontobel ihn nicht liefert.
+    DAX und Basiswert kommen dabei zuerst von Vontobel; onvista wird nur gefragt, wenn Vontobel nicht liefert.
 
     Vorsicht: Am 04.12.2026 sah es zuerst so aus, als lehne onvista nach einer 429 auf Zertifikate auch Aktien
     und DAX ab. Belegt ist nur die Sperre je Kategorie; die Reihenfolge schadet nicht und schützt, falls eine
@@ -333,7 +351,7 @@ def _markt_vorab(ziele, wurzel, jetzt, sitzung):
             continue          # ohne Stammdaten entscheidet erst der Zertifikatsabruf, ob Marktdaten nötig sind
         _teil([], quellen.lade_dax, sitzung, sitzung.start)
         if not quellen.bei_vontobel(meta):     # Vontobel liefert den Basiswert selbst
-            _teil([], quellen.lade_wert, sitzung, p.get("basis_art"), p["basis_isin"], sitzung.start)
+            _teil([], quellen.lade_wert, sitzung, p.get("basis_art"), p["basis_isin"], sitzung.start, p)
 
 
 def _abrufen(ziele, wurzel, jetzt, kw, schlafen):
