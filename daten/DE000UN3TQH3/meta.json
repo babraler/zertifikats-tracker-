@@ -8,17 +8,18 @@
     "bezug": 1.0,
     "faellig": "2027-02-19",
     "basis_name": "SAP",
-    "basis_isin": "DE0007164600"
+    "basis_isin": "DE0007164600",
+    "basis_art": null
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.91,
-    "max_ertrag_pct": 2.50496508425,
-    "discount_pct": 15.6891732072
+    "max_ertrag_eur": 3.93,
+    "max_ertrag_pct": 2.5181008521817176,
+    "discount_pct": 15.422191207257496
   },
   "abruf": {
-    "datum": "2026-12-03",
-    "handelstag": "2026-12-03",
-    "zeit": "2026-12-03T19:30:52+01:00"
+    "datum": "2026-12-05",
+    "handelstag": "2026-12-04",
+    "zeit": "2026-12-05T12:29:27+01:00"
   },
-  "quelle": "onvista.de"
+  "quelle": "unicredit"
 }

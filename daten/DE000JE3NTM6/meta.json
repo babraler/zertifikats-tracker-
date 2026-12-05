@@ -8,7 +8,8 @@
     "bezug": 1.0,
     "faellig": "2027-03-19",
     "basis_name": "SAP",
-    "basis_isin": "DE0007164600"
+    "basis_isin": "DE0007164600",
+    "basis_art": null
   },
   "kennzahlen": {
     "max_ertrag_eur": 3.0,
