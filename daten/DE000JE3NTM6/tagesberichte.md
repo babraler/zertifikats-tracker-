@@ -4,19 +4,19 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 04.12.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).
+Zertifikat +0,10 % (+0,14 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).
 
 **Schlagzeilen zu SAP**
 
 - [SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWdKemJmaVJRcC1FWGJ1Q3hFZWpsYTRSNkZENFQ1ZmRvbzEzaVlyWEx2Vm9GNWpqRE00aS1ZUGEyY055OFJ2ZEhVMjc0ajR2ZU42UzdjaFAyVTlCUF9jVmItZ3FtdnY5LU56LUozMEFlSkViVUFVb2JEbW1XbDJ6V25YTTFRN2NCcnM4?oc=5) (Finanztrends, 04.12. 05:23, Analyst/Kursziel, eher positiv)
-- [SAP-Aktie: CEO Klein gibt keine Jobgarantie im KI-Umbruch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWFSblcwZXE4ck5sMnFwSkEzc01QUTZZQ2s3UzYzV0JLZU1jVzBQcEpJRlo4dVE5Q2tJd2s4OVBEX3FmejExOXo4TFdiV19mdTFtWXNkVmNhWUlKWDlCYUFTbTZRMGJ6M3h6NURWdnF2SXJmTHo1RnM4LVZPRVB1TDR0UWdkYkYwcFJzNE9XUEg0U2pxSE8yM1dQRW5ka29XM2VsOVpYMnZYNHZzdWtWZEZJcnpLU281V1Rj?oc=5) (AD HOC NEWS, 04.12. 16:49, Personalie)
-- [SAP-Aktie: Analysten sehen Mega-Chance – kommt jetzt die Wende?](https://news.google.com/rss/articles/CBMijwFBVV95cUxOektzd0dPWXdPb0JveHBldEprZjhhdEdQdklYR0RwSGZvVG81WXlTaGk1dkkxbEhSSWpRTXlVellkdlBtVENGbURERERVaVJjT0ZMeEJhY0cxRC1KV0JjLWpfelR2Z0wyZ0cxMHpXTXI2M2NyamxqSnpULUswTWE4VTBVQ0UtcEpBaFVmcUlJSQ?oc=5) (sharedeals.de, 04.12. 16:24, Analyst/Kursziel)
+- [SAP-Aktie: Es geht wieder stark bergauf](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHMtTFNLNGdXU2NWZE9LMkNPU2NqNzBEcTFPaGlEMDFLZGNQb0N6VW9ybWFva2RSNDUtZTRKSUZyaHdZOHdoV2xHOWZYVDE3c0x3OEZQbnBxLTJkdWRiTmNWb2dCY2EwTWZySklzalNqQUxFOVBEZEVMd2kyYW9kNmkyeEVScFBWeXZob2dyUE5fVWFkcldrenlGTXJZb0kweDd4U1ljcVFNbjFIY1NzbA?oc=5) (WELT, 04.12. 12:55, Sonstiges, eher positiv)
+- [SAP SE Aktie News: SAP SE steigt am Freitagmittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2tJcTFHa2prQ2RmV20tV3lWSzEwTFhTVGE3RklpTU1oeU1Hb0N2LWFheW4zbzh6MlJpT09hZUtPV0ZOQUw5UjZkbEFXVWZkQXRWVW53YmtoRUxBQ01OcDkxNTRJT1NVcF9RdEczQkxIMjFEYTk4MFdjOF9xMG5Bdlg3RW4wYmtmRkJ3T29ZV3c?oc=5) (finanzen.ch, 04.12. 12:29, Sonstiges, eher positiv)
 
 **Schlagzeilen zum Markt**
 
 - [DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEJFUXJoSldFNWhwdUJHbmZpRFdNWGNkZGppWjFiTHk0aWN6OTRLQ2dlMGVMQUpjWmVrVHhGV1hiQzA3UnAxV1RsOUlCd0ZSUFE5Sks1Vy1IQlpkWnhRdWJVZUJiRXN0UXJLd3czc2JKREI3dmlNYV9FeThKQ0kyZDY5NUJaNUtsU1VVSE1UMFBUbGh1Z1ZGcHY4U0ItQXVJNnhHai1maXhabnhWaWRuMjcwbVlvYnk2TlJOWC01RXlxNEJXZUtaRFNyUXBWbldadFVSeHdJaGZqOW8ycnhadHFuUzZ5R205MV8zdUphRWJKcU80Ql9EUnpldw?oc=5) (BörsenNEWS.de, 04.12. 10:54, Makro)
 - [DAX im Bann der US-Arbeitsmarktdaten – KI-Trade wackelt wegen OpenAI](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZU1DdG9SZ3hMTWg2RVJzNWRwZ3JPbE9kR184LVRsbkk5bWtKV0RZSWZQRE5jRVFsRFVJRzBGYzFRd01Sa3J3d29IUnN0ZFlWSnduNDNDeXNfV0VYRnVzcWtDcXktcnBOdzFXQXN6VW0wdUVhYnF6bnV5OUVBWk91MFRiVDZSTEFNWUM2cWhCd1dXeVRVc1pUbFJQMjVJN1lhdl9oZERZTm55QnRFZjhjcGc4WmpPZEkyWUZFeDNOQTRtUEpqQmVFY0xsVnNjYkVsRXZJ?oc=5) (Der Aktionär, 04.12. 09:10, Makro)
-- [DAX-Prognose: Stabil, Bitcoin schwach – US-Jobdaten, Infineon, Crowdstrike, Nvidia, OpenAI im Fokus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcHgyRExOQVpvVnRNaTJ1bmZmc1VHRHNHV0F1akpsazB0elFtRkplVlFRMzc4dlM5RkVWWWZSejBDTlhpbnQtVGFMZ005anhrdGVLTzBUUkNxVW5Nc09WbG96U2IwaEJFUWJRWG5lb0Q4eVA4UlIzS0NtZmF2RnZaTkVmalZ2cjRzczNyNWNTdExIS3RPSlhlYmNETW1hSWFxci02eXl1T0xXdDdFV0phYWV1azRkdDJUUE1YdGI1NTAwdzJqR2xPVXlkRk1fMUdaRVluMGVlODQzLXJtdmlVZ0JXcw?oc=5) (Der Aktionär, 04.12. 07:59, Prognose, eher negativ)
+- [WOCHENAUSBLICK: Dax trotz Tech-Schwäche auf Erholungskurs - Fokus auf der Fed](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOU5VS2hpcFlXdC1XWUN3TzBKeS0xYndSaEJ2WXhteE9rSVFrLWFQdUplY2VkNXdOdmRPQXYyM2pYSEtIYnNnc0JPTHF3cE5Zc3I3SGVMQWFNdHZQR0NGV1VzbWJUNkh5NEZjc2NqUnVzSkl2b09PRkVSM0tzY21jejFzeEk5M1l3eTJwX3FfX0ZNdGVkU196LVFBYkIya3ZSaE8wZmEwbTBpeTZieWs4X2hUendRNjRqNDZ6bVJYTWNaQUN1Q2NCelZFalVxX2F2dlgzOGpINA?oc=5) (T-Online, 04.12. 15:45, Prognose)
 
 ## Donnerstag, 03.12.2026
 

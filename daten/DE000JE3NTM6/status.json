@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-05T12:29:27+01:00"
+  "ok": true,
+  "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend.",
+  "letzter_lauf": "2026-12-05T12:38:04+01:00"
 }

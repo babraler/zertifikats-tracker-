@@ -2177,18 +2177,18 @@
  "2026-12-04": {
   "datum": "2026-12-04",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).",
+  "zusammenfassung": "Zertifikat +0,10 % (+0,14 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).",
   "kurse": {
-   "z_geld": null,
+   "z_geld": 139.63,
    "basis": 190.72,
    "dax": 25919.73,
-   "z_pct": null,
-   "basis_pct": null,
-   "dax_pct": null,
-   "dz": null,
-   "haupttreiber": null,
-   "verdikt": null,
-   "auffaellig": null
+   "z_pct": 0.100366,
+   "basis_pct": 2.378013,
+   "dax_pct": 0.360558,
+   "dz": 0.14,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
   },
   "spruenge": [],
   "nachrichten_unternehmen": [
@@ -2199,25 +2199,25 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWdKemJmaVJRcC1FWGJ1Q3hFZWpsYTRSNkZENFQ1ZmRvbzEzaVlyWEx2Vm9GNWpqRE00aS1ZUGEyY055OFJ2ZEhVMjc0ajR2ZU42UzdjaFAyVTlCUF9jVmItZ3FtdnY5LU56LUozMEFlSkViVUFVb2JEbW1XbDJ6V25YTTFRN2NCcnM4?oc=5",
     "kategorie": "Analyst/Kursziel",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    },
    {
-    "titel": "SAP-Aktie: CEO Klein gibt keine Jobgarantie im KI-Umbruch",
-    "quelle": "AD HOC NEWS",
-    "zeit": "2026-12-04T16:49:55+01:00",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWFSblcwZXE4ck5sMnFwSkEzc01QUTZZQ2s3UzYzV0JLZU1jVzBQcEpJRlo4dVE5Q2tJd2s4OVBEX3FmejExOXo4TFdiV19mdTFtWXNkVmNhWUlKWDlCYUFTbTZRMGJ6M3h6NURWdnF2SXJmTHo1RnM4LVZPRVB1TDR0UWdkYkYwcFJzNE9XUEg0U2pxSE8yM1dQRW5ka29XM2VsOVpYMnZYNHZzdWtWZEZJcnpLU281V1Rj?oc=5",
-    "kategorie": "Personalie",
-    "richtung": "neutral",
-    "passt": null
+    "titel": "SAP-Aktie: Es geht wieder stark bergauf",
+    "quelle": "WELT",
+    "zeit": "2026-12-04T12:55:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHMtTFNLNGdXU2NWZE9LMkNPU2NqNzBEcTFPaGlEMDFLZGNQb0N6VW9ybWFva2RSNDUtZTRKSUZyaHdZOHdoV2xHOWZYVDE3c0x3OEZQbnBxLTJkdWRiTmNWb2dCY2EwTWZySklzalNqQUxFOVBEZEVMd2kyYW9kNmkyeEVScFBWeXZob2dyUE5fVWFkcldrenlGTXJZb0kweDd4U1ljcVFNbjFIY1NzbA?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
    },
    {
-    "titel": "SAP-Aktie: Analysten sehen Mega-Chance – kommt jetzt die Wende?",
-    "quelle": "sharedeals.de",
-    "zeit": "2026-12-04T16:24:57+01:00",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOektzd0dPWXdPb0JveHBldEprZjhhdEdQdklYR0RwSGZvVG81WXlTaGk1dkkxbEhSSWpRTXlVellkdlBtVENGbURERERVaVJjT0ZMeEJhY0cxRC1KV0JjLWpfelR2Z0wyZ0cxMHpXTXI2M2NyamxqSnpULUswTWE4VTBVQ0UtcEpBaFVmcUlJSQ?oc=5",
-    "kategorie": "Analyst/Kursziel",
-    "richtung": "neutral",
-    "passt": null
+    "titel": "SAP SE Aktie News: SAP SE steigt am Freitagmittag",
+    "quelle": "finanzen.ch",
+    "zeit": "2026-12-04T12:29:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2tJcTFHa2prQ2RmV20tV3lWSzEwTFhTVGE3RklpTU1oeU1Hb0N2LWFheW4zbzh6MlJpT09hZUtPV0ZOQUw5UjZkbEFXVWZkQXRWVW53YmtoRUxBQ01OcDkxNTRJT1NVcF9RdEczQkxIMjFEYTk4MFdjOF9xMG5Bdlg3RW4wYmtmRkJ3T29ZV3c?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
    }
   ],
   "nachrichten_markt": [
@@ -2240,12 +2240,12 @@
     "passt": null
    },
    {
-    "titel": "DAX-Prognose: Stabil, Bitcoin schwach – US-Jobdaten, Infineon, Crowdstrike, Nvidia, OpenAI im Fokus",
-    "quelle": "Der Aktionär",
-    "zeit": "2026-12-04T07:59:03+01:00",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcHgyRExOQVpvVnRNaTJ1bmZmc1VHRHNHV0F1akpsazB0elFtRkplVlFRMzc4dlM5RkVWWWZSejBDTlhpbnQtVGFMZ005anhrdGVLTzBUUkNxVW5Nc09WbG96U2IwaEJFUWJRWG5lb0Q4eVA4UlIzS0NtZmF2RnZaTkVmalZ2cjRzczNyNWNTdExIS3RPSlhlYmNETW1hSWFxci02eXl1T0xXdDdFV0phYWV1azRkdDJUUE1YdGI1NTAwdzJqR2xPVXlkRk1fMUdaRVluMGVlODQzLXJtdmlVZ0JXcw?oc=5",
+    "titel": "WOCHENAUSBLICK: Dax trotz Tech-Schwäche auf Erholungskurs - Fokus auf der Fed",
+    "quelle": "T-Online",
+    "zeit": "2026-12-04T15:45:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOU5VS2hpcFlXdC1XWUN3TzBKeS0xYndSaEJ2WXhteE9rSVFrLWFQdUplY2VkNXdOdmRPQXYyM2pYSEtIYnNnc0JPTHF3cE5Zc3I3SGVMQWFNdHZQR0NGV1VzbWJUNkh5NEZjc2NqUnVzSkl2b09PRkVSM0tzY21jejFzeEk5M1l3eTJwX3FfX0ZNdGVkU196LVFBYkIya3ZSaE8wZmEwbTBpeTZieWs4X2hUendRNjRqNDZ6bVJYTWNaQUN1Q2NCelZFalVxX2F2dlgzOGpINA?oc=5",
     "kategorie": "Prognose",
-    "richtung": "negativ",
+    "richtung": "neutral",
     "passt": null
    }
   ],
