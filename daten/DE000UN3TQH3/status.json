@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend.",
-  "letzter_lauf": "2026-12-05T12:29:27+01:00"
+  "ok": false,
+  "meldung": "DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+  "letzter_lauf": "2026-12-06T00:50:43+01:00"
 }

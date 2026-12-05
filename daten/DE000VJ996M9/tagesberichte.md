@@ -224,7 +224,7 @@ Zertifikat −0,14 % (−0,11 €), Beiersdorf-Aktie −1,08 %, DAX −2,11 %. H
 
 ## Montag, 16.11.2026
 
-Zertifikat −0,05 % (−0,04 €), Beiersdorf-Aktie −0,81 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).
+Zertifikat −0,05 % (−0,04 €), Beiersdorf-Aktie −0,81 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).
 
 **Schlagzeilen zu Beiersdorf**
 

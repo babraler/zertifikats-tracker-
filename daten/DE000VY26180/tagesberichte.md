@@ -216,7 +216,7 @@ Zertifikat −0,43 % (−0,63 €), SAP-Aktie −5,66 %, DAX −2,11 %. Haupttre
 
 ## Montag, 16.11.2026
 
-Zertifikat +0,03 % (+0,04 €), SAP-Aktie −0,05 %, DAX −0,40 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+Zertifikat +0,03 % (+0,04 €), SAP-Aktie −0,05 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu SAP**
 

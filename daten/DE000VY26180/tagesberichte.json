@@ -470,7 +470,7 @@
  "2026-11-16": {
   "datum": "2026-11-16",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat +0,03 % (+0,04 €), SAP-Aktie −0,05 %, DAX −0,40 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,03 % (+0,04 €), SAP-Aktie −0,05 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 147.48,
    "basis": 213.38,
@@ -479,7 +479,7 @@
    "basis_pct": -0.046843,
    "dax_pct": -0.3988,
    "dz": 0.04,
-   "haupttreiber": "DAX-Bewegung",
+   "haupttreiber": "Zeitwert",
    "verdikt": "Marktbewegung",
    "auffaellig": false
   },
