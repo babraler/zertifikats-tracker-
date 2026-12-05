@@ -2,14 +2,20 @@ name: Kurse abrufen
 
 on:
   schedule:
-    # UTC: 16:50 = 17:50 Berlin im Winter (kurz nach Xetra-Schluss 17:35, Zertifikatskurs nah am Schlusskurs);
-    # 19:10, 20:30 und 21:40 Berlin sind Sicherungen. GitHub startet geplante Läufe teils Stunden zu spät;
-    # je mehr Termine, desto eher liegt einer am Abend. Bereits erledigte Tage kosten keinen Abruf bei onvista,
-    # und ein Lauf vor 17:35 (verspätet in der Nacht oder am Morgen) speichert nur Schlusskurse der Vortage.
+    # UTC: 16:50 = 17:50 Berlin im Winter (kurz nach Xetra-Schluss 17:35); 19:10, 20:30 und 21:40 Berlin sind
+    # Sicherungen. GitHub startet geplante Läufe teils Stunden zu spät oder gar nicht (Nov./Dez. 2026: meist
+    # zwischen 23:50 und 06:00 Berlin). Die Quellen zeigen die Kurse des letzten Handelstags bis zum nächsten
+    # Handelsbeginn (Geldkurs 17:30, letzter Brief); jeder Lauf bis dahin trägt sie nach. Daher zusätzlich
+    # Termine in der Nacht (00:23, 02:47, 05:13 Berlin) und am Wochenende (11:37 Berlin) für den Freitag.
+    # Erledigte Tage kosten keinen Abruf; ein unvollständiger Tag wird frühestens nach einer Stunde erneut versucht.
     - cron: "50 16 * * 1-5"
     - cron: "10 18 * * 1-5"
     - cron: "30 19 * * 1-5"
     - cron: "40 20 * * 1-5"
+    - cron: "23 23 * * 1-5"
+    - cron: "47 1 * * 2-6"
+    - cron: "13 4 * * 2-6"
+    - cron: "37 10 * * 0,6"
   workflow_dispatch:
 
 permissions:

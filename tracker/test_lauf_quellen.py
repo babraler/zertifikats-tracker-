@@ -2,6 +2,7 @@
 import json
 import unittest
 from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 import lauf
 from tracker.test_lauf import BERLIN, CONFIG, DATEN, VONTOBEL_ISIN, Basis, Router
@@ -250,6 +251,14 @@ class TestHandelstag(unittest.TestCase):
         h, g = self.HEUTE, self.GESTERN
         self.assertIsNone(lauf._handelstag(self.markt(dax=g), self.zert(g), h))
 
+    def test_vontobel_zertifikat_bringt_den_basiswert_als_zeugen_mit(self):
+        # Dienstag 01:51 nach einem Montag: DAX und SAP-Reihe des Zertifikats enden am Montag
+        h, g = self.HEUTE, self.GESTERN
+        zert = {**self.zert(g), "basis": {"2026-12-02": 189.13, "2026-12-03": 186.29}}
+        self.assertEqual(lauf._handelstag(self.markt(dax=g), zert, h), g)
+        self.assertIsNone(lauf._handelstag(self.markt(dax=g), {**zert, "basis": {"2026-12-02": 189.13}}, h))
+        self.assertIsNone(lauf._handelstag(self.markt(dax=g), {**zert, "basis": {}}, h))
+
     def test_wochenende(self):
         samstag, sonntag = date(2026, 12, 5), date(2026, 12, 6)
         self.assertEqual(lauf._handelstag(self.markt(dax=self.HEUTE), self.zert(self.HEUTE), samstag), self.HEUTE)
@@ -422,13 +431,34 @@ class TestUniCredit(MitConfig):
         self.assertAlmostEqual(meta["kennzahlen"]["max_ertrag_eur"], 160.0 - 156.76, places=6)
         self.assertEqual(meta["abruf"]["handelstag"], "2026-12-04")
 
-    def test_am_samstag_kein_kurs_fuer_samstag_und_keiner_aus_der_falsch_beschrifteten_minutenreihe(self):
-        r = RouterUniCredit(fehler={"/derivatives/": 429})
-        self.assertEqual(self.lauf(r, jetzt=datetime(2026, 12, 5, 19, 0, tzinfo=BERLIN)), 0, self.out)
+    def test_am_samstag_holt_der_lauf_den_freitag_nach(self):
+        # Lage am 05.12.2026: Die Minutenreihe zeigt den 04.12., beschriftet mit "2026-12-05"; die Produktseite nennt
+        # Brief und Stand vom 04.12. Ein Lauf am Samstag trägt Geldkurs 17:30 und Brief des Freitags nach.
+        from tracker.test_unicredit import intraday_bis
+        r = RouterUniCredit(fehler={"/derivatives/": 429, "/stocks/": 429})
+        r.uc.intraday = intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN), "2026-12-05")
+        self.assertEqual(self.lauf(r, jetzt=datetime(2026, 12, 5, 12, 29, tzinfo=BERLIN)), 0, self.out)
         z = self.zeilen(UC)
         self.assertNotIn("2026-12-05", z)
-        self.assertEqual(z.get("2026-12-04", {}).get("z_geld", ""), "")   # kommt mit der Tagesreihe nach
-        self.assertFalse(any("intraday=true" in u for u in r.urls))
+        freitag = z["2026-12-04"]
+        self.assertEqual((freitag["z_geld"], freitag["z_brief"], freitag["z_quelle"]), ("156.76", "156.66", "emittent"))
+        self.assertEqual((freitag["basis"], freitag["dax"]), ("190.72", "25919.73"))
+        self.assertTrue(any("intraday=true" in u for u in r.urls))
+        self.assertIn("kein Handelstag, letzter Handelstag 2026-12-04", self.status(UC)["meldung"])
+        # Tag vollständig: Später am Samstag fragt niemand mehr, auch nicht nach 17:35
+        r2 = RouterUniCredit(fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.lauf(r2, jetzt=datetime(2026, 12, 5, 19, 0, tzinfo=BERLIN))
+        self.assertEqual(r2.urls, [])
+
+    def test_falsch_beschriftete_minutenreihe_ohne_passenden_stand_zaehlt_nicht(self):
+        from tracker.test_unicredit import intraday_bis
+        r = RouterUniCredit(fehler={"/derivatives/": 429, "/stocks/": 429})
+        r.uc.intraday = intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN), "2026-12-05")
+        r.uc.seite = (DATEN / "unicredit_produkt.html").read_bytes().replace(b"156,47", b"156,40")
+        self.lauf(r, jetzt=datetime(2026, 12, 5, 12, 29, tzinfo=BERLIN))
+        z = self.zeilen(UC)
+        self.assertNotIn("2026-12-05", z)
+        self.assertNotEqual(z.get("2026-12-04", {}).get("z_quelle", ""), "emittent")
 
     def test_beide_lehnen_ab_status_rot_mit_beiden_gruenden(self):
         r = RouterUniCredit(fehler={"/derivatives/": 429, "onemarkets.de": 429})
@@ -437,6 +467,112 @@ class TestUniCredit(MitConfig):
         self.assertFalse(st["ok"])
         self.assertIn("onvista (Zertifikate)", st["meldung"])
         self.assertIn("UniCredit", st["meldung"])
+
+
+FREITAG_UTC = int(datetime(2026, 12, 4, tzinfo=ZoneInfo("UTC")).timestamp() * 1000)
+
+
+class RouterNacht(RouterDax):
+    """Wie RouterDax, aber nach dem Freitag: Die Tagesreihe von Vontobel führt den 04.12. schon (so am 05.12.2026
+    um 01:51: Geld 146,73, SAP 190,72). preis: anderer letzter Preis (dict) oder None für die Testdaten."""
+
+    def __init__(self, preis=None, **kw):
+        super().__init__(**kw)
+        self.preis = preis
+
+    def vontobel(self, url):
+        if self.preis is not None and "/prices/" in url and VONTOBEL_ISIN in url:
+            return json.dumps(self.preis).encode("utf-8")
+        b = super().vontobel(url)
+        if "/detail/4" in url and VONTOBEL_ISIN in url:
+            d = json.loads(b)
+            for s in d["payload"]["series"]:
+                s["points"].insert(0, {"timestamp": FREITAG_UTC, **({"bid": 146.73} if s.get("isProduct")
+                                                                     else {"close": 190.72})})
+            return json.dumps(d).encode("utf-8")
+        return b
+
+
+class TestNachholen(MitConfig):
+    """GitHub startet die Abendläufe oft erst nachts oder am nächsten Tag. Die Quellen zeigen die Kurse des letzten
+    Handelstags bis zum nächsten Handelsbeginn; ein später Lauf trägt sie für diesen Tag nach."""
+
+    def test_vontobel_lauf_in_der_nacht_zum_samstag(self):
+        # Kein Abendlauf am Freitag; erster Lauf Samstag 01:51 (wie am 05.12.2026). Vontobel zeigt noch den letzten
+        # Preis vom Freitag (Testdaten: 17:36, Brief 147,04).
+        self.assertEqual(self.lauf(RouterNacht(), jetzt=datetime(2026, 12, 5, 1, 51, tzinfo=BERLIN)), 0, self.out)
+        freitag = self.zeilen()["2026-12-04"]
+        self.assertEqual((freitag["z_geld"], freitag["z_brief"], freitag["z_quelle"]), ("146.73", "147.04", "emittent"))
+        self.assertEqual((freitag["basis"], freitag["dax"]), ("190.72", "25919.73"))
+        self.assertNotIn("2026-12-05", self.zeilen())
+        self.assertIn("kein Handelstag", self.status(VONTOBEL_ISIN)["meldung"])
+        r2 = RouterNacht()
+        self.lauf(r2, jetzt=datetime(2026, 12, 5, 12, 37, tzinfo=BERLIN))
+        self.assertEqual(r2.urls, [])                                    # Freitag vollständig
+
+    def test_vontobel_lauf_am_montag_frueh_holt_den_freitag_nach(self):
+        montag = datetime(2026, 12, 7, 3, 47, tzinfo=BERLIN)
+        self.assertEqual(self.lauf(RouterNacht(), jetzt=montag), 0, self.out)
+        z = self.zeilen()
+        self.assertEqual((z["2026-12-04"]["z_brief"], z["2026-12-04"]["z_quelle"]), ("147.04", "emittent"))
+        self.assertEqual(z.get("2026-12-07", {}).get("z_geld", ""), "")   # vor Schluss nichts von heute
+        self.assertIn("Kurse bis zum letzten Handelstag (2026-12-04) gespeichert", self.status(VONTOBEL_ISIN)["meldung"])
+
+    def test_brief_eines_anderen_tags_zaehlt_nicht(self):
+        # Der letzte Preis ist schon von Montag: Der Freitag bekommt keinen Brief davon
+        r = RouterNacht(preis={"latestTimestamp": "2026-12-07T08:05:00+00:00", "bid": 147.1, "ask": 147.2})
+        self.lauf(r, jetzt=datetime(2026, 12, 7, 3, 47, tzinfo=BERLIN))
+        self.assertEqual(self.zeilen()["2026-12-04"]["z_brief"], "")
+
+    def test_unvollstaendiger_freitag_wird_nach_einer_stunde_erneut_versucht(self):
+        # Samstag 12:37: Der letzte Preis ist alt (Donnerstag), also kein Brief für Freitag. Ein Lauf kurz danach
+        # wartet, einer nach über einer Stunde versucht es erneut und schließt den Freitag ab.
+        alt = {"latestTimestamp": "2026-12-03T16:29:00+00:00", "bid": 146.27, "ask": 146.61}
+        self.lauf(RouterNacht(preis=alt), jetzt=datetime(2026, 12, 5, 12, 37, tzinfo=BERLIN))
+        self.assertEqual(self.zeilen()["2026-12-04"]["z_brief"], "")
+        r2 = RouterNacht()
+        self.lauf(r2, jetzt=datetime(2026, 12, 5, 13, 10, tzinfo=BERLIN))
+        self.assertEqual(r2.urls, [])
+        r3 = RouterNacht()
+        self.lauf(r3, jetzt=datetime(2026, 12, 5, 13, 40, tzinfo=BERLIN))
+        self.assertTrue(r3.urls)
+        self.assertEqual(self.zeilen()["2026-12-04"]["z_brief"], "147.04")
+
+
+class TestNachholenRegel(unittest.TestCase):
+    """lauf.schon_erledigt mit gespeichertem letzten Abruf (Zeit und Handelstag)."""
+
+    VOLL = {"datum": "2026-12-04", "z_geld": 146.72, "z_brief": 147.04, "z_quelle": "emittent", "basis": 190.72,
+            "dax": 25919.73}
+    OFFEN = {**VOLL, "z_brief": None}
+
+    def erledigt(self, zeile, zuletzt, jetzt, handelstag="2026-12-04"):
+        meta = {"abruf": {"datum": zuletzt.date().isoformat(), "handelstag": handelstag, "zeit": zuletzt.isoformat()}}
+        return lauf.schon_erledigt({"2026-12-04": zeile}, meta, jetzt)
+
+    def test_samstag(self):
+        def t(h, m):
+            return datetime(2026, 12, 5, h, m, tzinfo=BERLIN)
+        self.assertTrue(self.erledigt(self.OFFEN, t(12, 37), t(13, 20)))     # Läufe kommen gebündelt: warten
+        self.assertFalse(self.erledigt(self.OFFEN, t(12, 37), t(13, 40)))    # nach einer Stunde erneut
+        self.assertTrue(self.erledigt(self.VOLL, t(12, 37), t(13, 40)))      # vollständig: nichts zu tun
+        self.assertTrue(self.erledigt(self.VOLL, t(12, 37), t(19, 0)))       # am Wochenende auch nicht ab 17:35
+        self.assertTrue(self.erledigt(self.OFFEN, t(19, 0), t(19, 30)))
+        self.assertFalse(self.erledigt(self.OFFEN, t(19, 0), t(20, 5)))
+        self.assertFalse(self.erledigt(self.OFFEN, t(12, 37), t(19, 0), handelstag=None))   # unklar: erneut
+
+    def test_werktag(self):
+        def m(h, mi):
+            return datetime(2026, 12, 7, h, mi, tzinfo=BERLIN)
+        self.assertFalse(self.erledigt(self.OFFEN, m(1, 47), m(4, 13)))      # Montag früh: Freitag noch offen
+        self.assertTrue(self.erledigt(self.OFFEN, m(1, 47), m(2, 13)))
+        self.assertTrue(self.erledigt(self.VOLL, m(1, 47), m(4, 13)))
+        # Heute wird gehandelt: vor Schluss ein Abruf, ab 17:35 wieder (heute noch unvollständig)
+        self.assertTrue(self.erledigt(self.OFFEN, m(10, 0), m(12, 0), handelstag="2026-12-07"))
+        self.assertFalse(self.erledigt(self.VOLL, m(10, 0), m(17, 50), handelstag="2026-12-07"))
+        self.assertFalse(self.erledigt(self.VOLL, m(18, 40), m(19, 30), handelstag="2026-12-07"))
+        # Feiertag (Werktag ohne Handel): nach Schluss steht er fest
+        self.assertTrue(self.erledigt(self.VOLL, m(18, 40), m(19, 30)))
 
 
 if __name__ == "__main__":

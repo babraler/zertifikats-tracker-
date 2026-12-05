@@ -14,7 +14,7 @@ import hashlib
 import json
 import sys
 import time
-from datetime import date, datetime, time as uhrzeit
+from datetime import date, datetime, time as uhrzeit, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -30,6 +30,9 @@ EXIT_OK, EXIT_ABRUF, EXIT_CONFIG = 0, 1, 2
 # Xetra-Schluss 17:35 Berlin (Quelle: SPEC, Nachrichtenfenster). Vorher ist der Kurs von heute noch kein Schlusskurs.
 # GitHub startet geplante Läufe teils Stunden zu spät (Nov./Dez. 2026: nachts oder am nächsten Vormittag).
 XETRA_SCHLUSS = uhrzeit(17, 35)
+# Nachholen: Ist der letzte Handelstag nach einem Lauf vor Schluss noch unvollständig (Brief, 17:30-Kurs), darf ein
+# späterer Lauf vor Schluss es erneut versuchen, frühestens nach dieser Pause (Läufe kommen oft gebündelt).
+NACHHOLEN_PAUSE = timedelta(hours=1)
 
 
 def lade_config(pfad):
@@ -69,24 +72,28 @@ def _meta_neu(meta, zert, produkt, rows, abruf_neu):
     return neu
 
 
-def _snapshot_werte(zert, markt, handelstag, zeile):
-    """Werte von jetzt für die Zeile des Handelstags. zeile: deren bisheriger Stand (oder None)."""
+def _snapshot_werte(zert, markt, tag, zeile):
+    """Letzte Werte der Quellen für die Zeile des Handelstags tag, wenn sie von diesem Tag sind.
+
+    zeile: deren bisheriger Stand (oder None). Nach Handelsschluss bleiben die letzten Kurse bis zum nächsten
+    Handelsbeginn stehen; ein Lauf in der Nacht oder am Wochenende holt sie so noch nach.
+    """
     werte = {}
-    if zert and zert["quelle"] == quellen.QUELLE_ONVISTA and zert["snapshot"]["datum_berlin"] == handelstag:
+    if zert and zert["quelle"] == quellen.QUELLE_ONVISTA and zert["snapshot"]["datum_berlin"] == tag:
         werte.update({k: zert["snapshot"][k] for k in ("z_geld", "z_brief", "delta", "theta_tag", "iv")})
-    vontobel_heute = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and \
-        zert["preis"]["zeit"].astimezone(BERLIN).date() == handelstag
-    if vontobel_heute and zeile and zeile.get("z_geld") is not None:
-        # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte (Zeit des Abrufs),
-        # wie früher beim onvista-Snapshot; Vontobel liefert keinen Briefkurs von 17:30.
+    vontobel_tag = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and \
+        zert["preis"]["zeit"].astimezone(BERLIN).date() == tag
+    if vontobel_tag and zeile and zeile.get("z_geld") is not None:
+        # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte Briefkurs des Tages: Vontobel
+        # stellt bis 17:30 (05.12.2026: letzter Preis 04.12. 17:29:59, Geld 146,73 wie der Schlusskurs, Brief 146,79).
         werte["z_brief"] = zert["preis"]["z_brief"]
     brief = zert.get("brief") if zert else None
-    if brief and brief["datum"] == handelstag and zeile and zeile.get("z_geld") is not None:
-        werte["z_brief"] = brief["z_brief"]       # J.P. Morgan: letzter Briefkurs laut Produktseite, wie bei Vontobel
+    if brief and brief["datum"] == tag and zeile and zeile.get("z_geld") is not None:
+        werte["z_brief"] = brief["z_brief"]   # J.P. Morgan, UniCredit: letzter Briefkurs laut Produktseite
     for feld in ("basis", "dax"):
         snap = markt[feld].get("snapshot") if markt.get(feld) else None   # nur onvista; Vontobel kommt als Reihe
         # Nach Xetra-Schluss ist "last" ein Nachbörsenwert (prePostTrading): dann zählt der Schlusskurs der Historie.
-        if snap and not snap["prepost"] and snap["datum_berlin"] == handelstag:
+        if snap and not snap["prepost"] and snap["datum_berlin"] == tag:
             werte[feld] = snap["last"]
     return werte
 
@@ -143,27 +150,57 @@ def abruf(config, rows, meta, jetzt, sitzung):
     if zert is None and markt["basis"] is None:
         return rows, None, "", probleme
     rows = _kurse_eintragen(rows, zert, markt, start, jetzt)
-    handelstag, hinweis = _handelstag(markt, zert, heute), ""
-    if vor_schluss(jetzt):
-        # Verspäteter oder früher Lauf: nur Schlusskurse der Vortage. Ein Snapshot jetzt wäre ein Zwischenkurs
-        # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
-        hinweis = "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
-    elif handelstag == heute:
-        if zert and zert["quelle"] in quellen.ERSATZ_QUELLEN:
-            # Geldkurs 17:30 vom Emittenten. Erst hier, weil die Minutenreihe von UniCredit das Datum des Dienstes
-            # trägt (am Wochenende oder Feiertag den Vortag): Sie zählt nur, wenn heute Handelstag ist.
-            rows = speicher.uebernehme_emittent(rows, zert["schluss"], ab=heute.isoformat())
-        werte = _snapshot_werte(zert, markt, handelstag, rows.get(heute.isoformat()))
-        rows = speicher.fuelle_snapshot(rows, heute.isoformat(), werte)
-    elif handelstag is None:
-        hinweis = "Handelstag nicht erkennbar, der nächste Lauf versucht es erneut."
-    else:
-        hinweis = f"Heute ({heute.isoformat()}) kein Handelstag, letzter Handelstag {handelstag}."
+    handelstag = _handelstag(markt, zert, heute)
+    tag = abgeschlossener_handelstag(handelstag, heute, jetzt)
+    if tag is not None:
+        rows = _tag_abschliessen(rows, zert, markt, tag, start)
+    hinweis = _hinweis(handelstag, tag, heute, jetzt)
     if zert and zert.get("hinweis"):
         hinweis = " ".join(t for t in (zert["hinweis"], hinweis) if t)
     abruf_neu = None if probleme else {"datum": heute.isoformat(), "handelstag": handelstag.isoformat() if handelstag
                                        else None, "zeit": jetzt.isoformat(timespec="seconds")}
     return rows, _meta_neu(meta, zert, produkt, rows, abruf_neu), hinweis, probleme
+
+
+def abgeschlossener_handelstag(handelstag, heute, jetzt):
+    """Letzter Handelstag, dessen Xetra-Schluss vorbei ist: heute ab 17:35, sonst der letzte Handelstag vor heute
+    (Lauf in der Nacht, am Wochenende, an einem Feiertag). None, solange heute noch gehandelt wird oder unklar ist."""
+    if handelstag is None or (handelstag == heute and vor_schluss(jetzt)):
+        return None
+    return handelstag
+
+
+def _tag_abschliessen(rows, zert, markt, tag, start):
+    """Werte des abgeschlossenen Handelstags tag eintragen: Geldkurs 17:30 aus der Minutenreihe von UniCredit oder
+    J.P. Morgan (ersetzt den Abendkurs der Tagesreihe), Briefkurs und bei onvista die Kennzahlen (nur Leeres).
+
+    GitHub startet die Abendläufe oft erst nachts oder am nächsten Morgen. Die Quellen zeigen die letzten Kurse des
+    Handelstags bis zum nächsten Handelsbeginn; solange holt jeder Lauf sie noch nach.
+    """
+    d = tag.isoformat()
+    if zert and zert["quelle"] in quellen.ERSATZ_QUELLEN:
+        rows = speicher.uebernehme_emittent(rows, {k: v for k, v in zert["schluss"].items() if k == d},
+                                            ab=start.isoformat())
+    werte, z = _snapshot_werte(zert, markt, tag, rows.get(d)), rows.get(d)
+    if werte.get("z_geld") is not None and z and z["z_quelle"] == "historie":
+        # onvista in der Nacht: Die Historie kennt den Tag schon (Geldkurs zum Handelsschluss). Der Snapshot zeigt
+        # denselben letzten Kurs, dazu Brief und Kennzahlen; er gilt, damit Geld und Brief vom selben Zeitpunkt sind.
+        rows = {**rows, d: {**z, "z_geld": None, "z_quelle": None}}
+    return speicher.fuelle_snapshot(rows, d, werte)
+
+
+def _hinweis(handelstag, tag, heute, jetzt):
+    if handelstag is None:
+        return "Handelstag nicht erkennbar, der nächste Lauf versucht es erneut."
+    if tag is None:
+        # Ein Kurs von jetzt wäre ein Zwischenkurs und würde den Abendlauf sperren (Zeile gälte als vollständig).
+        return "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
+    if tag == heute:
+        return ""
+    if vor_schluss(jetzt) and heute.weekday() < 5:
+        return (f"Vor Xetra-Schluss: Kurse bis zum letzten Handelstag ({tag.isoformat()}) gespeichert, "
+                "die Kurse von heute folgen am Abend.")
+    return f"Heute ({heute.isoformat()}) kein Handelstag, letzter Handelstag {tag.isoformat()}."
 
 
 def _basis_vom_emittenten(zert):
@@ -193,16 +230,19 @@ def _handelstag(markt, zert, heute):
     """Der DAX entscheidet: Notiert er heute, ist heute Handelstag (er wird nur an Handelstagen berechnet).
 
     Ohne DAX genügt ein anderer Zeuge von heute (Basiswert, Vontobel-Preis). Samstag und Sonntag ruht Xetra
-    immer, dann gilt der letzte DAX-Tag. Ein früherer Tag an einem Werktag (Feiertag) nur, wenn DAX und
-    Basiswert denselben Tag zeigen. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
+    immer, dann gilt der letzte DAX-Tag. Ein früherer Tag an einem Werktag (Nacht, Morgen, Feiertag) nur, wenn DAX
+    und Basiswert denselben Tag zeigen. Bei Vontobel-Zertifikaten kommt der Basiswert mit dem Zertifikat (Werte
+    vor 17:30), dann zählt dessen letzter Tag. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
     ruhigem Kurs stehen und würde sonst einen Handelstag als Feiertag sperren. Sonst None, der nächste Lauf versucht
     es erneut. Am 24.12. und 31.12. stellt Vontobel Preise, Xetra ruht: Das ergibt None statt eines falschen
     Handelstags.
     """
     dax = markt.get("dax")
     dax_tag = date.fromisoformat(dax["tag"]) if dax and dax.get("tag") else None
-    basis_tag = _letzter_tag(markt.get("basis"))
     vontobel = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL
+    basis_tag = _letzter_tag(markt.get("basis"))
+    if basis_tag is None and vontobel and zert.get("basis"):
+        basis_tag = date.fromisoformat(max(zert["basis"]))
     preis_tag = zert["preis"]["zeit"].astimezone(BERLIN).date() if vontobel else None
     if heute.weekday() >= 5:
         return dax_tag if dax_tag and dax_tag < heute else None
@@ -218,13 +258,21 @@ def schon_erledigt(rows, meta, jetzt):
     a, zeit = meta.get("abruf", {}), _zeit_letzter_abruf(meta)
     if a.get("datum") != heute.isoformat() or zeit is None:
         return False
+    if vor_schluss(zeit) and not vor_schluss(jetzt) and heute.weekday() < 5:
+        return False                       # Der erste Lauf ab 17:35 ruft wieder ab (am Wochenende kein Handel).
+    tag = a.get("handelstag")
+    vortag = tag not in (None, heute.isoformat())
+    # Ist der letzte Handelstag vor heute noch unvollständig (Brief, 17:30-Kurs) oder unklar, versucht es ein späterer
+    # Lauf erneut, solange die Quellen den Tag noch zeigen (bis zum nächsten Handelsbeginn), frühestens nach
+    # NACHHOLEN_PAUSE.
+    offen = tag is None or (vortag and not speicher.ist_vollstaendig(rows.get(tag)))
+    nachholen = offen and jetzt - zeit >= NACHHOLEN_PAUSE
     if vor_schluss(zeit):
-        # Vor Schluss genügt ein Abruf (nur Historie): verspätete Läufe kommen oft gebündelt, onvista sperrt
-        # sonst mit 429. Der erste Lauf ab 17:35 ruft wieder ab.
-        return vor_schluss(jetzt)
+        # Vor Schluss genügt sonst ein Abruf: Verspätete Läufe kommen oft gebündelt, onvista sperrt sonst mit 429.
+        return not nachholen
     # "Kein Handelstag" ist erst nach Xetra-Schluss sicher. Ein Lauf in der Nacht oder am Morgen sieht nur den
     # Vortag und darf den Abendlauf nicht sperren (sonst fehlen Brief, Delta, Theta, IV dieses Tages für immer).
-    return a.get("handelstag") not in (None, heute.isoformat())
+    return vortag and not nachholen
 
 
 def hole_nachrichten(config, meta, rows, pfad, heute, fetch, schlafen):

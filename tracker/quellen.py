@@ -181,8 +181,9 @@ def _onvista_zertifikat(sitzung, isin, start):
 def _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz):
     """onvista liefert mehr (Brief, Delta, Theta, IV). Lehnt es ab, kommen die Geldkurse vom Emittenten.
 
-    Emittent: "historie" {Datum: Geldkurs Handelsschluss} wie die onvista-Historie, "schluss" {heute: Geldkurs 17:30},
-    "brief" {"z_brief", "datum"} oder None (nur J.P. Morgan). "hinweis" nennt den Grund, warum onvista nicht lieferte.
+    Emittent: "historie" {Datum: Geldkurs Handelsschluss} wie die onvista-Historie, "schluss" {Tag: Geldkurs 17:30}
+    des letzten abgeschlossenen Handelstags, "brief" {"z_brief", "datum"} (letzter Briefkurs laut Produktseite) oder
+    None. "hinweis" nennt den Grund, warum onvista nicht lieferte.
     """
     try:
         return _onvista_zertifikat(sitzung, isin, start)

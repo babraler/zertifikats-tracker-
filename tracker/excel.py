@@ -15,12 +15,14 @@ from openpyxl.utils import get_column_letter
 SCHRIFT = "Arial"
 # Excel zeigt diese US-Formatcodes je nach Systemsprache mit deutschem Komma und Punkt an.
 FMT_DATUM, FMT_KURS, FMT_PCT = "DD.MM.YYYY", "#,##0.00", "0.00%"
+FMT_DELTA, FMT_THETA = "0.000", "0.0000"
 KOPF_FUELLUNG = PatternFill("solid", fgColor="1F3A5F")
 STEUERZEICHEN = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 QUELLE = ("Vontobel (markets.vontobel.com, Geldkurs der Vontobel-Zertifikate, Basiswert und DAX, je 17:30), "
           "UniCredit (onemarkets.de) und J.P. Morgan (jpmorgan-zertifikate.de): Kurse ihrer Zertifikate, wenn onvista "
           "ablehnt, "
-          "onvista.de (übrige Zertifikate, Ersatz für Basiswert und DAX), Schlagzeilen: Google News RSS")
+          "onvista.de (übrige Zertifikate, Ersatz für Basiswert und DAX), Schlagzeilen: Google News RSS. "
+          "Brief: letzter des Tages (UniCredit und J.P. Morgan bis 22:00). Delta, Theta, Vola: onvista, sonst berechnet")
 
 
 def _text(wert):
@@ -77,8 +79,9 @@ def _diagramm(ws, titel, spalte, n, kat_spalte, anker):
 
 
 def _tageskurse(ws, d):
-    _kopf(ws, ["Datum", "Zertifikat Geld", "Zertifikat Brief", "Basiswert", "DAX", "Zertifikat %", "Basiswert %", "DAX %", "Phase", "Kurssprung"],
-          [12, 15, 15, 12, 12, 13, 13, 11, 10, 24])
+    _kopf(ws, ["Datum", "Zertifikat Geld", "Zertifikat Brief", "Basiswert", "DAX", "Zertifikat %", "Basiswert %", "DAX %", "Phase", "Kurssprung",
+               "Delta", "Theta je Tag", "Implizite Vola", "Delta, Theta, Vola"],
+          [12, 15, 15, 12, 12, 13, 13, 11, 10, 24, 9, 12, 12, 16])
     for i, t in enumerate(d["tage"], start=2):
         _zelle(ws, i, 1, _datum(t["datum"]), FMT_DATUM)
         for sp, k in ((2, "z_geld"), (3, "z_brief"), (4, "basis"), (5, "dax")):
@@ -87,8 +90,19 @@ def _tageskurse(ws, d):
             _zelle(ws, i, sp, _pct(t[k]), FMT_PCT)
         _zelle(ws, i, 9, t["phase"])
         _zelle(ws, i, 10, sprung_text(t.get("spruenge")))
+        _kennzahlen(ws, i, 11, t)
     _filter_bis(ws, len(d["tage"]))
-    _diagramm(ws, "Zertifikat (Geldkurs)", 2, len(d["tage"]), 1, "L2")
+    _diagramm(ws, "Zertifikat (Geldkurs)", 2, len(d["tage"]), 1, "P2")
+
+
+def _kennzahlen(ws, zeile, sp, t):
+    """Delta, Theta (€ je Kalendertag), IV und ihre Herkunft: onvista oder selbst berechnet (tracker/modell.py)."""
+    if t.get("theta_tag") is None and t.get("iv") is None:
+        return      # Delta allein ist der Analysewert (ggf. vom Vortag übernommen), keine Kennzahl des Tages
+    _zelle(ws, zeile, sp, t.get("delta"), FMT_DELTA)
+    _zelle(ws, zeile, sp + 1, t.get("theta_tag"), FMT_THETA)
+    _zelle(ws, zeile, sp + 2, _pct(t.get("iv")), FMT_PCT)
+    _zelle(ws, zeile, sp + 3, "berechnet" if t.get("kz_berechnet") else "onvista")
 
 
 def sprung_text(spruenge):

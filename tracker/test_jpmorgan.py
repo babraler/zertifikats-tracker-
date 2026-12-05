@@ -133,9 +133,13 @@ class TestReihen(unittest.TestCase):
 
     def test_geldkurs_vor_1730(self):
         punkte = jpmorgan.parse_chart(json.loads(intraday_bis(ABEND)), KENNUNG)
-        self.assertEqual(jpmorgan.schluss_heute(punkte, ABEND), {"2026-12-04": 139.75})
+        self.assertEqual(jpmorgan.schlusstage(punkte, ABEND), {"2026-12-04": 139.75})
         mittag = datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN)
-        self.assertEqual(jpmorgan.schluss_heute(punkte, mittag), {})
+        self.assertEqual(jpmorgan.schlusstage(punkte, mittag), {})                 # Werte aus der Zukunft
+        bis_mittag = jpmorgan.parse_chart(json.loads(intraday_bis(mittag)), KENNUNG)
+        self.assertEqual(jpmorgan.schlusstage(bis_mittag, mittag), {})             # noch kein Wert ab 17:30
+        samstag = datetime(2026, 12, 5, 12, 38, tzinfo=BERLIN)
+        self.assertEqual(jpmorgan.schlusstage(punkte, samstag), {"2026-12-04": 139.75})
 
 
 class TestLade(unittest.TestCase):
@@ -155,12 +159,19 @@ class TestLade(unittest.TestCase):
         self.assertEqual(r.cookies[1:], [None, None])
         self.assertEqual(set(r.agenten), {onvista.USER_AGENT})
 
-    def test_tagsueber_und_am_wochenende_ohne_minutenreihe(self):
-        for jetzt in (datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN), datetime(2026, 12, 5, 18, 40, tzinfo=BERLIN)):
-            r = Router()
-            erg = lade(r, jetzt)
-            self.assertEqual(len(r.urls), 2)
-            self.assertEqual(erg["schluss"], {})
+    def test_tagsueber_kein_schlusskurs(self):
+        mittag = datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN)
+        r = Router(intraday=intraday_bis(mittag))
+        self.assertEqual(lade(r, mittag)["schluss"], {})
+        self.assertEqual(len(r.urls), 3)
+
+    def test_samstag_holt_den_freitag_nach(self):
+        # 05.12.2026 12:38: Die Minutenreihe zeigt noch den 04.12. (echte Zeitstempel), die Seite den Brief vom 04.12.
+        r = Router(intraday=intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN)))
+        erg = lade(r, datetime(2026, 12, 5, 12, 38, tzinfo=BERLIN))
+        self.assertEqual(len(r.urls), 3)
+        self.assertEqual(erg["schluss"], {"2026-12-04": 139.75})
+        self.assertEqual(erg["brief"], {"z_brief": 139.93, "datum": date(2026, 12, 4)})
         self.assertEqual(max(erg["historie"]), "2026-12-04")          # Samstag: der Freitag ist schon Historie
 
     def test_reihe_passt_nicht_zum_cap(self):

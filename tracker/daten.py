@@ -2,7 +2,7 @@
 import math
 from datetime import date, datetime, timedelta
 
-from tracker import analyse, nachrichten, speicher, tagesbericht
+from tracker import analyse, modell, nachrichten, speicher, tagesbericht
 
 VORLAUF_TAGE = 30        # Quelle: SPEC.md, daten.json ("höchstens 30 Kalendertage anzeigen")
 RUNDEN = 6
@@ -53,6 +53,9 @@ def _tag(row, a, start, news, verdikt):
     for k in EXTRA_FELDER:
         t[k] = _r(a[k])
     t["theta_tag"], t["iv"] = row["theta_tag"], row["iv"]
+    if row.get("delta") is not None:
+        t["delta"] = _r(row["delta"])   # Delta des Tages, auch ohne Erklärung (erster Tag, fehlender Vortag)
+    t["kz_berechnet"] = bool(row.get("kz_berechnet"))   # Delta, Theta, IV aus dem Modell (tracker/modell.py)
     return t
 
 
@@ -92,7 +95,8 @@ def _aktuell(rows, meta, produkt):
     k = meta.get("kennzahlen", {})
     z = letzte or {}
     return {"z_geld": z.get("z_geld"), "z_brief": z.get("z_brief"), "max_ertrag_eur": k.get("max_ertrag_eur"),
-            "max_ertrag_pct": k.get("max_ertrag_pct"), "delta": z.get("delta"), "discount_pct": k.get("discount_pct"),
+            "max_ertrag_pct": k.get("max_ertrag_pct"), "delta": z.get("delta"),
+            "delta_berechnet": bool(z.get("kz_berechnet")), "discount_pct": k.get("discount_pct"),
             "cap_abstand_pct": analyse.cap_abstand_pct(z.get("basis"), produkt["cap"]),
             "seit_start": {k: _r(v) for k, v in _seit_start(rows, date.fromisoformat(produkt["lauf_start"])).items()}}
 
@@ -117,8 +121,12 @@ def tage_mit_analyse(config, meta, rows, news_roh):
 
 
 def baue_daten(config, meta, rows, news_roh, jetzt, ok, meldung, stand_zeit=None):
-    """jetzt bestimmt den Fortschritt; stand_zeit (Zeit des letzten Abrufs) den angezeigten Stand."""
+    """jetzt bestimmt den Fortschritt; stand_zeit (Zeit des letzten Abrufs) den angezeigten Stand.
+
+    Fehlende Delta, Theta und IV rechnet tracker/modell.py nach (in einer Kopie, kurse.csv bleibt, wie sie ist).
+    """
     produkt = _produkt(config, meta)
+    rows = modell.ergaenze(rows, produkt)
     stand = (stand_zeit or jetzt).isoformat(timespec="seconds")
     wochen = [{k: _r(v) for k, v in w.items()} for w in speicher.wochenschnitte(rows, lauf_start(config))]
     return {

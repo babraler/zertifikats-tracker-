@@ -160,6 +160,25 @@ class TestExcel(unittest.TestCase):
             self.assertIn(ws.cell(2, sp).value, (None, ""))
             wb.close()
 
+    def test_kennzahlen_spalten_mit_herkunft(self):
+        d = beispiel()
+        d["tage"][-1].update(delta=0.1294, theta_tag=0.0455, iv=44.32, kz_berechnet=True)
+        d["tage"][-2].update(delta=0.148, theta_tag=0.0457, iv=41.71, kz_berechnet=False)
+        d["tage"][0].update(delta=0.5, theta_tag=None, iv=None)      # nur Analysewert: keine Kennzahl des Tages
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / "k.xlsx"
+            excel.schreibe(d, pfad)
+            wb = openpyxl.load_workbook(pfad)
+            ws = wb["Tageskurse"]
+            kopf = [c.value for c in ws[1]]
+            sp, n = kopf.index("Delta") + 1, len(d["tage"]) + 1
+            self.assertEqual(kopf[sp - 1:sp + 3], ["Delta", "Theta je Tag", "Implizite Vola", "Delta, Theta, Vola"])
+            self.assertEqual([ws.cell(n, sp + i).value for i in range(4)], [0.1294, 0.0455, 0.4432, "berechnet"])
+            self.assertEqual(ws.cell(n - 1, sp + 3).value, "onvista")
+            self.assertEqual(ws.cell(n, sp + 2).number_format, "0.00%")
+            self.assertIsNone(ws.cell(2, sp).value)
+            wb.close()
+
     def test_info_blatt(self):
         werte = {r[0]: r[1] for r in self.wb["Info"].iter_rows(values_only=True) if r[0]}
         self.assertEqual(werte["ISIN"], "DE000JE3NTM6")

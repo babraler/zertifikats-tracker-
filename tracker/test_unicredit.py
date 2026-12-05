@@ -1,13 +1,14 @@
 """Tests für unicredit.py: Adressen aus der Produktseite, Tages- und Minutenreihe, Schutz vor falschem Datum.
 
-Testdaten vom 05.12.2026 (www.onemarkets.de, DE000UN3TQH3): unicredit_produkt.html ist ein Auszug der Produktseite,
+Testdaten vom 05.12.2026 (www.onemarkets.de, DE000UN3TQH3): unicredit_produkt.html ist ein Auszug der Produktseite
+(Adressen der Kursreihen, Kurskasten mit Geld 156,47 und Brief 156,66, Stand 04.12.2026 22:14:43),
 unicredit_tage.csv die Tagesreihe seit Ausgabe. unicredit_intraday.csv sind die Minutenwerte vom 04.12.2026;
 der Dienst hatte sie am 05.12. mit seinem Datum beschriftet (2026-12-05T…), hier steht der echte Tag.
 """
 import io
 import unittest
 import urllib.error
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -17,6 +18,7 @@ DATEN = Path(__file__).parent / "testdaten"
 UC = "DE000UN3TQH3"
 BERLIN = ZoneInfo("Europe/Berlin")
 ABEND = datetime(2026, 12, 4, 18, 40, tzinfo=BERLIN)
+SAMSTAG = datetime(2026, 12, 5, 12, 29, tzinfo=BERLIN)
 PRODUKT = {"isin": UC, "emittent": "UniCredit", "cap": 160.0, "bezug": 1.0}
 
 
@@ -111,30 +113,83 @@ class TestReihen(unittest.TestCase):
         self.assertEqual(unicredit.parse_intraday(b"2026-12-04T17:00:00;156.7;;160"), [])   # ohne Zone
 
 
-class TestSchluss(unittest.TestCase):
+class TestKurskasten(unittest.TestCase):
+    def seite(self):
+        return (DATEN / "unicredit_produkt.html").read_text(encoding="utf-8")
+
+    def test_geld_brief_und_stand(self):
+        self.assertEqual(unicredit.parse_kurs(self.seite(), UC),
+                         {"z_geld": 156.47, "z_brief": 156.66, "zeit": datetime(2026, 12, 4, 22, 14, 43, tzinfo=BERLIN)})
+
+    def test_nur_der_kasten_dieser_isin_und_nur_mit_stand(self):
+        seite = self.seite()
+        self.assertIsNone(unicredit.parse_kurs(seite.replace('data-ls-name="DE000UN3TQH3"', 'data-ls-name="X"'), UC))
+        self.assertIsNone(unicredit.parse_kurs(seite.replace("Zeitpunkt der zuletzt", "Zeitpunkt"), UC))
+        self.assertIsNone(unicredit.parse_kurs(seite.replace("04.12.2026 - 22:14:43", "31.02.2026 - 22:14:43"), UC))
+        self.assertIsNone(unicredit.parse_kurs(seite.replace("156,47", "-"), UC))
+        ohne_brief = unicredit.parse_kurs(seite.replace("156,66", "-"), UC)
+        self.assertEqual((ohne_brief["z_geld"], ohne_brief["z_brief"]), (156.47, None))
+        self.assertIsNone(unicredit.parse_kurs("", UC))
+
+
+class TestDatieren(unittest.TestCase):
+    """Die Minutenreihe trägt das Datum des Dienstes; der Stand der Produktseite nennt den echten Tag."""
+
+    KURS = {"z_geld": 156.47, "z_brief": 156.66, "zeit": datetime(2026, 12, 4, 22, 14, 43, tzinfo=BERLIN)}
+
+    def punkte(self, datum="2026-12-04", zeit=datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN)):
+        return unicredit.parse_intraday(intraday_bis(zeit, datum))
+
+    def test_reihe_vom_tag_des_stands_bleibt(self):
+        p = self.punkte()
+        self.assertEqual(unicredit.datiere_minuten(p, self.KURS, ABEND), p)
+
+    def test_samstag_beschriftet_mit_05_12_gehoert_zum_04_12(self):
+        # Lage am 05.12.2026: Reihe "2026-12-05T…", letzter Wert 21:59 156,47 wie Geldkurs und Stand der Seite
+        d = unicredit.datiere_minuten(self.punkte("2026-12-05"), self.KURS, SAMSTAG)
+        self.assertEqual(d, self.punkte())
+        self.assertEqual(unicredit.schlusstage(d, SAMSTAG), {"2026-12-04": 156.76})
+
+    def test_montag_frueh_beschriftet_mit_07_12_gehoert_zum_04_12(self):
+        montag = datetime(2026, 12, 7, 3, 47, tzinfo=BERLIN)
+        d = unicredit.datiere_minuten(self.punkte("2026-12-07"), self.KURS, montag)
+        self.assertEqual(unicredit.schlusstage(d, montag), {"2026-12-04": 156.76})
+
+    def test_widerspruch_ergibt_nichts(self):
+        anders = {**self.KURS, "z_geld": 156.40}                         # letzter Wert passt nicht zur Seite
+        self.assertEqual(unicredit.datiere_minuten(self.punkte("2026-12-05"), anders, SAMSTAG), [])
+        spaeter = {**self.KURS, "zeit": datetime(2026, 12, 7, 9, 0, tzinfo=BERLIN)}   # Stand nach der Reihe
+        self.assertEqual(unicredit.datiere_minuten(self.punkte("2026-12-05"), spaeter, SAMSTAG), [])
+        zwei = self.punkte() + self.punkte("2026-12-05")                  # zwei Tage in einer Reihe
+        self.assertEqual(unicredit.datiere_minuten(sorted(zwei), self.KURS, SAMSTAG), [])
+        self.assertEqual(unicredit.datiere_minuten([], self.KURS, SAMSTAG), [])
+
+    def test_ohne_stand_nur_heutige_reihe_an_einem_werktag(self):
+        p = self.punkte()
+        self.assertEqual(unicredit.datiere_minuten(p, None, ABEND), p)
+        self.assertEqual(unicredit.datiere_minuten(self.punkte("2026-12-05"), None, SAMSTAG), [])
+        self.assertEqual(unicredit.datiere_minuten(p, None, SAMSTAG), [])
+
+
+class TestSchlusstage(unittest.TestCase):
     def punkte(self, zeit, datum="2026-12-04"):
         return unicredit.parse_intraday(intraday_bis(zeit, datum))
 
     def test_geldkurs_vor_1730_am_abend(self):
-        self.assertEqual(unicredit.schluss_heute(self.punkte(ABEND), ABEND), {"2026-12-04": 156.76})
+        self.assertEqual(unicredit.schlusstage(self.punkte(ABEND), ABEND), {"2026-12-04": 156.76})
 
     def test_ohne_wert_ab_1730_ist_der_tag_nicht_abgeschlossen(self):
-        zeit = datetime(2026, 12, 4, 17, 29, 30, tzinfo=BERLIN)
-        punkte = self.punkte(zeit)
-        self.assertEqual(unicredit.schluss_heute(punkte, ABEND), {})
+        punkte = self.punkte(datetime(2026, 12, 4, 17, 29, 30, tzinfo=BERLIN))
+        self.assertEqual(unicredit.schlusstage(punkte, ABEND), {})
+        mittag = datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN)
+        self.assertEqual(unicredit.schlusstage(self.punkte(mittag), mittag), {})
 
-    def test_werte_aus_der_zukunft_verraten_den_vortag_mit_heutigem_datum(self):
+    def test_werte_aus_der_zukunft_verraten_eine_falsch_datierte_reihe(self):
         # Ein Lauf um 18:40 bekommt Werte bis 21:59: Das ist der Vortag, nur mit heutigem Datum beschriftet.
         alles = unicredit.parse_intraday((DATEN / "unicredit_intraday.csv").read_bytes())
-        self.assertEqual(unicredit.schluss_heute(alles, ABEND), {})
-        self.assertEqual(unicredit.schluss_heute(alles, datetime(2026, 12, 4, 22, 30, tzinfo=BERLIN)),
+        self.assertEqual(unicredit.schlusstage(alles, ABEND), {})
+        self.assertEqual(unicredit.schlusstage(alles, datetime(2026, 12, 4, 22, 30, tzinfo=BERLIN)),
                          {"2026-12-04": 156.76})
-
-    def test_wochenende_und_vor_1730_nichts(self):
-        samstag = datetime(2026, 12, 5, 18, 40, tzinfo=BERLIN)
-        self.assertEqual(unicredit.schluss_heute(self.punkte(samstag, "2026-12-05"), samstag), {})
-        mittag = datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN)
-        self.assertEqual(unicredit.schluss_heute(self.punkte(mittag), mittag), {})
 
 
 class TestLade(unittest.TestCase):
@@ -145,15 +200,29 @@ class TestLade(unittest.TestCase):
         self.assertTrue(all(u.startswith("https://www.onemarkets.de/") for u in r.urls))
         self.assertEqual(erg["schluss"], {"2026-12-04": 156.76})
         self.assertEqual(list(erg["historie"])[-1], "2026-12-03")
+        self.assertEqual(erg["brief"], {"z_brief": 156.66, "datum": date(2026, 12, 4)})
 
-    def test_tagsueber_und_am_wochenende_ohne_minutenreihe(self):
-        for jetzt in (datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN), datetime(2026, 12, 5, 18, 40, tzinfo=BERLIN)):
-            r = Router()
-            erg = lade(r, jetzt)
-            self.assertEqual(len(r.urls), 2)
-            self.assertEqual(erg["schluss"], {})
-        # Samstag: der 04.12. wäre schon gestern, steht aber noch nicht in der Tagesreihe
+    def test_tagsueber_kein_schlusskurs(self):
+        mittag = datetime(2026, 12, 4, 12, 0, tzinfo=BERLIN)
+        r = Router(intraday=intraday_bis(mittag))
+        self.assertEqual(lade(r, mittag)["schluss"], {})
+        self.assertEqual(len(r.urls), 3)
+
+    def test_samstag_holt_den_freitag_nach(self):
+        # 05.12.2026 12:29: Minutenreihe mit "2026-12-05T…" beschriftet, Seite mit Stand 04.12.2026 22:14:43
+        r = Router(intraday=intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN), "2026-12-05"))
+        erg = lade(r, SAMSTAG)
+        self.assertEqual(len(r.urls), 3)
+        self.assertEqual(erg["schluss"], {"2026-12-04": 156.76})
+        self.assertEqual(erg["brief"], {"z_brief": 156.66, "datum": date(2026, 12, 4)})
+        # der 04.12. steht noch nicht in der Tagesreihe (sie endet am 03.12.)
         self.assertNotIn("2026-12-04", erg["historie"])
+
+    def test_ohne_stand_auf_der_seite_kein_brief_und_am_samstag_kein_schluss(self):
+        seite = (DATEN / "unicredit_produkt.html").read_bytes().replace(b"Zeitpunkt der zuletzt", b"Zeitpunkt")
+        r = Router(seite=seite, intraday=intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN), "2026-12-05"))
+        erg = lade(r, SAMSTAG)
+        self.assertEqual((erg["schluss"], erg["brief"]), ({}, None))
 
     def test_tage_ab_heute_zaehlen_nicht(self):
         tage = b"03.12.2026;156.13;187.3;160 04.12.2026;156.47;191.0;160"
@@ -209,6 +278,7 @@ class TestQuellenwahl(unittest.TestCase):
         z = self.lade(r)
         self.assertEqual(z["quelle"], "unicredit")
         self.assertEqual(z["schluss"], {"2026-12-04": 156.76})
+        self.assertEqual(z["brief"], {"z_brief": 156.66, "datum": date(2026, 12, 4)})
         self.assertEqual(min(z["historie"]), "2026-11-02")                 # ab start (01.11. war ein Sonntag)
         self.assertEqual(z["produkt"]["cap"], 160.0)
         self.assertIn("429", z["hinweis"])
