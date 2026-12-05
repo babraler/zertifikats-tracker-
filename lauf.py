@@ -80,6 +80,9 @@ def _snapshot_werte(zert, markt, handelstag, zeile):
         # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte (Zeit des Abrufs),
         # wie früher beim onvista-Snapshot; Vontobel liefert keinen Briefkurs von 17:30.
         werte["z_brief"] = zert["preis"]["z_brief"]
+    brief = zert.get("brief") if zert else None
+    if brief and brief["datum"] == handelstag and zeile and zeile.get("z_geld") is not None:
+        werte["z_brief"] = brief["z_brief"]       # J.P. Morgan: letzter Briefkurs laut Produktseite, wie bei Vontobel
     for feld in ("basis", "dax"):
         snap = markt[feld].get("snapshot") if markt.get(feld) else None   # nur onvista; Vontobel kommt als Reihe
         # Nach Xetra-Schluss ist "last" ein Nachbörsenwert (prePostTrading): dann zählt der Schlusskurs der Historie.
@@ -146,7 +149,7 @@ def abruf(config, rows, meta, jetzt, sitzung):
         # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
         hinweis = "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     elif handelstag == heute:
-        if zert and zert["quelle"] == quellen.QUELLE_UNICREDIT:
+        if zert and zert["quelle"] in quellen.ERSATZ_QUELLEN:
             # Geldkurs 17:30 vom Emittenten. Erst hier, weil die Minutenreihe von UniCredit das Datum des Dienstes
             # trägt (am Wochenende oder Feiertag den Vortag): Sie zählt nur, wenn heute Handelstag ist.
             rows = speicher.uebernehme_emittent(rows, zert["schluss"], ab=heute.isoformat())

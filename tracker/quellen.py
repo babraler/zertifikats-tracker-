@@ -6,23 +6,28 @@ Jede weitere Anfrage dorthin würde die Sperre verlängern, die anderen Quellen 
 Es wird nichts umgangen (Entscheidungslog 09.11.2026).
 
 Zertifikatskurse kommen zuerst vom Emittenten (Vontobel, mit dem Basiswert zum selben Zeitpunkt), sonst von onvista.
-UniCredit-Zertifikate kommen von onvista (mit Brief, Delta, Theta, IV); lehnt onvista ab, vom Emittenten (unicredit.py).
+UniCredit- und J.P.-Morgan-Zertifikate kommen von onvista (mit Brief, Delta, Theta, IV); lehnt onvista ab, vom
+Emittenten (unicredit.py, jpmorgan.py).
 Der DAX kommt zuerst von Vontobel (Wert vor 17:30 wie die Zertifikate), sonst von onvista (Indizes, Xetra-Schluss).
 Basiswert (Aktie) der übrigen Zertifikate ebenso zuerst von Vontobel (Suche nach der ISIN), sonst von onvista (Aktien).
 Je Wert eine Abfrage für alle Zertifikate des Laufs.
 """
-from tracker import onvista, unicredit, vontobel
+from tracker import jpmorgan, onvista, unicredit, vontobel
 
 VONTOBEL = "vontobel"
 UNICREDIT = "unicredit"
+JPMORGAN = "jpmorgan"
 ONVISTA_ZERTIFIKATE = "onvista-zertifikate"
 ONVISTA_AKTIEN = "onvista-aktien"
 ONVISTA_INDIZES = "onvista-indizes"
 NACHRICHTEN = "nachrichten"
-NAMEN = {VONTOBEL: "Vontobel", UNICREDIT: "UniCredit", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)", ONVISTA_AKTIEN: "onvista (Aktien)",
-         ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News"}
+NAMEN = {VONTOBEL: "Vontobel", UNICREDIT: "UniCredit", JPMORGAN: "J.P. Morgan", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)",
+         ONVISTA_AKTIEN: "onvista (Aktien)", ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News"}
 QUELLE_VONTOBEL, QUELLE_ONVISTA = "vontobel", "onvista.de"   # Wert von "quelle" in meta.json
-QUELLE_UNICREDIT = "unicredit"
+QUELLE_UNICREDIT, QUELLE_JPMORGAN = "unicredit", "jpmorgan"
+# Emittenten als Ersatz, wenn onvista ablehnt: Quelle (Sperre) → (Modul, Wert von "quelle" in meta.json)
+ERSATZ = {UNICREDIT: (unicredit, QUELLE_UNICREDIT), JPMORGAN: (jpmorgan, QUELLE_JPMORGAN)}
+ERSATZ_QUELLEN = tuple(q for _, q in ERSATZ.values())
 # Basiswert/Cap bei Discount-Zertifikaten (unsere: 1,1 bis 1,4). Weit außerhalb ist es die falsche Reihe (z. B. ein Index).
 BASIS_ZU_CAP = (0.2, 5.0)
 
@@ -98,9 +103,23 @@ def bei_vontobel(meta):
     return None if not e else "vontobel" in str(e).lower()
 
 
+def _emittent(meta):
+    return "".join(c for c in str((meta.get("produkt") or {}).get("emittent") or "").lower() if c.isalnum())
+
+
 def bei_unicredit(meta):
     """True, wenn meta.json UniCredit als Emittenten nennt (onvista: "UniCredit")."""
-    return "unicredit" in str((meta.get("produkt") or {}).get("emittent") or "").lower()
+    return "unicredit" in _emittent(meta)
+
+
+def bei_jpmorgan(meta):
+    """True, wenn meta.json J.P. Morgan als Emittenten nennt (onvista: "J.P. Morgan")."""
+    return "jpmorgan" in _emittent(meta)
+
+
+def ersatzquelle(meta):
+    """Emittent, der einspringt, wenn onvista ablehnt (UNICREDIT, JPMORGAN), sonst None."""
+    return UNICREDIT if bei_unicredit(meta) else JPMORGAN if bei_jpmorgan(meta) else None
 
 
 def _produkt_brauchbar(p):
@@ -148,8 +167,9 @@ def lade_zertifikat(sitzung, isin, meta, start):
             basis = v["basis"] if _basis_plausibel(v["basis"], produkt) else {}   # sonst Basiswert von onvista
             return {"quelle": QUELLE_VONTOBEL, "produkt": produkt, "kurse": v["kurse"], "basis": basis,
                     "preis": v["preis"]}
-    if bei_unicredit(meta):
-        return _onvista_sonst_unicredit(sitzung, isin, meta, start)
+    ersatz = ersatzquelle(meta)
+    if ersatz:
+        return _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz)
     return _onvista_zertifikat(sitzung, isin, start)
 
 
@@ -158,24 +178,25 @@ def _onvista_zertifikat(sitzung, isin, start):
     return {"quelle": QUELLE_ONVISTA, "produkt": z, "historie": hist, "snapshot": z}
 
 
-def _onvista_sonst_unicredit(sitzung, isin, meta, start):
-    """onvista liefert mehr (Brief, Delta, Theta, IV). Lehnt es ab, kommen die Geldkurse von UniCredit.
+def _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz):
+    """onvista liefert mehr (Brief, Delta, Theta, IV). Lehnt es ab, kommen die Geldkurse vom Emittenten.
 
-    UniCredit: "historie" {Datum: Geldkurs Handelsschluss} wie die onvista-Historie, "schluss" {heute: Geldkurs 17:30}.
-    "hinweis" nennt den Grund, warum onvista nicht lieferte.
+    Emittent: "historie" {Datum: Geldkurs Handelsschluss} wie die onvista-Historie, "schluss" {heute: Geldkurs 17:30},
+    "brief" {"z_brief", "datum"} oder None (nur J.P. Morgan). "hinweis" nennt den Grund, warum onvista nicht lieferte.
     """
     try:
         return _onvista_zertifikat(sitzung, isin, start)
     except onvista.AbrufFehler as e:
         grund = str(e)
+    modul, quelle = ERSATZ[ersatz]
     try:
-        u = sitzung.hole(UNICREDIT, unicredit.lade, isin, sitzung.jetzt, meta.get("produkt"))
+        u = sitzung.hole(ersatz, modul.lade, isin, sitzung.jetzt, meta.get("produkt"))
     except onvista.AbrufFehler as e:
         raise type(e)(f"{grund}; {e}") from None
     ab = start.isoformat()
-    return {"quelle": QUELLE_UNICREDIT, "produkt": meta["produkt"], "snapshot": None, "schluss": u["schluss"],
-            "historie": {d: k for d, k in u["historie"].items() if d >= ab},
-            "hinweis": f"Kurse von UniCredit, weil onvista nicht lieferte ({grund})."}
+    return {"quelle": quelle, "produkt": meta["produkt"], "snapshot": None, "schluss": u["schluss"],
+            "historie": {d: k for d, k in u["historie"].items() if d >= ab}, "brief": u.get("brief"),
+            "hinweis": f"Kurse von {NAMEN[ersatz]}, weil onvista nicht lieferte ({grund})."}
 
 
 def lade_dax(sitzung, start):
@@ -215,6 +236,6 @@ def lade_wert(sitzung, art, isin, start, produkt=None):
     return {"quelle": QUELLE_ONVISTA, "snapshot": snap, "historie": hist}
 
 
-__all__ = ["Sitzung", "bei_vontobel", "bei_unicredit", "lade_zertifikat", "lade_dax", "lade_wert", "VONTOBEL",
-           "UNICREDIT", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
+__all__ = ["Sitzung", "bei_vontobel", "bei_unicredit", "bei_jpmorgan", "ersatzquelle", "lade_zertifikat", "lade_dax",
+           "lade_wert", "VONTOBEL", "UNICREDIT", "JPMORGAN", "QUELLE_JPMORGAN", "ERSATZ", "ERSATZ_QUELLEN", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
            "QUELLE_ONVISTA", "QUELLE_UNICREDIT"]
