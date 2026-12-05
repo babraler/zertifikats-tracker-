@@ -1,5 +1,5 @@
 {
   "ok": false,
   "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-05T02:57:06+01:00"
+  "letzter_lauf": "2026-12-05T03:40:21+01:00"
 }
