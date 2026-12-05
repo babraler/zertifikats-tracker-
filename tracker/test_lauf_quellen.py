@@ -10,6 +10,7 @@ JPM = CONFIG["isin"]
 VT = {"isin": VONTOBEL_ISIN, "start": "2026-11-10", "wochen": 10}
 ABEND = datetime(2026, 12, 4, 18, 40, tzinfo=BERLIN)
 SPAETER = datetime(2026, 12, 4, 19, 30, tzinfo=BERLIN)
+JPM_SEITE = "jpmorgan-zertifikate.de"
 BALKEN_1730 = int(datetime(2026, 12, 4, 17, 30, tzinfo=BERLIN).timestamp() * 1000)
 
 
@@ -57,10 +58,13 @@ class RouterSap(RouterDax):
 
 
 class RouterAbkuehlung(RouterHeute):
-    """Schlimmster Fall: Nach einer 429 auf Zertifikate lehnt onvista auch Aktien und DAX ab (Sperre greift über)."""
+    """Schlimmster Fall: Nach einer 429 auf Zertifikate lehnt onvista auch Aktien und DAX ab (Sperre greift über).
+
+    J.P. Morgan lehnt hier ebenfalls ab, damit das Zertifikat ohne Kurse bleibt.
+    """
 
     def __init__(self, **kw):
-        super().__init__(fehler={"/derivatives/": 429}, **kw)
+        super().__init__(fehler={"/derivatives/": 429, JPM_SEITE: 429}, **kw)
         self.gesperrt = False
 
     def antwort(self, url):
@@ -161,7 +165,7 @@ class TestMehrereQuellen(MitConfig):
     def test_gesperrtes_zertifikat_mit_stammdaten_bekommt_trotzdem_basiswert_und_dax(self):
         self.lauf(Router(), jetzt=datetime(2026, 12, 3, 18, 40, tzinfo=BERLIN))
         meta_vorher = self.json("daten", JPM, "meta.json")
-        r2 = RouterHeute(fehler={"/derivatives/": 429})
+        r2 = RouterHeute(fehler={"/derivatives/": 429, JPM_SEITE: 429})        # auch der Emittent lehnt ab
         self.assertEqual(self.lauf(r2, jetzt=ABEND), 1)
         self.assertEqual(self.zeilen(JPM)["2026-12-04"]["basis"], "212.75")   # Xetra-Schluss aus dem Snapshot
         meta = self.json("daten", JPM, "meta.json")
@@ -292,7 +296,7 @@ class TestBasiswertVontobel(MitConfig):
     def test_basiswert_von_vontobel_ersetzt_onvista_und_braucht_keine_aktienanfrage(self):
         self.lauf(Router(), jetzt=datetime(2026, 12, 3, 18, 40, tzinfo=BERLIN))   # Stammdaten, Basiswert von onvista
         self.assertEqual(self.zeilen(JPM)["2026-11-03"]["basis"], "206.65")       # onvista-Schluss
-        r = RouterSap(fehler={"/derivatives/": 429, "/stocks/": 429})
+        r = RouterSap(fehler={"/derivatives/": 429, "/stocks/": 429, JPM_SEITE: 429})
         self.lauf(r, jetzt=ABEND)
         z = self.zeilen(JPM)
         self.assertEqual((z["2026-12-03"]["basis"], z["2026-12-04"]["basis"]), ("186.29", "190.72"))
@@ -312,6 +316,63 @@ class TestBasiswertVontobel(MitConfig):
         markt = {"dax": None, "basis": {"quelle": "vontobel", "kurse": {}, "tag": "2026-12-04"}}
         self.assertEqual(lauf._handelstag(markt, None, date(2026, 12, 4)), date(2026, 12, 4))
         self.assertIsNone(lauf._letzter_tag({"quelle": "vontobel", "kurse": {}, "tag": None}))
+
+
+class RouterJPMorgan(RouterSap):
+    """Wie RouterSap, dazu die J.P.-Morgan-Seiten (Testdaten vom 05.12.2026, Minutenreihe bis 18:40)."""
+
+    def __init__(self, **kw):
+        from tracker.test_jpmorgan import Router as JpmRouter
+        super().__init__(**kw)
+        self.jpm = JpmRouter(fehler=self.fehler)
+
+    def __call__(self, req, timeout=None):
+        if req.full_url.startswith("https://www.jpmorgan-zertifikate.de/"):
+            self.urls.append(req.full_url)
+            return self.jpm(req, timeout)
+        return super().__call__(req, timeout)
+
+
+class TestJPMorgan(MitConfig):
+    """J.P.-Morgan-Zertifikat, wenn onvista Zertifikate und Aktien ablehnt (Lage am 04./05.12.2026)."""
+
+    ZERTIFIKATE = [CONFIG]
+
+    def setUp(self):
+        super().setUp()
+        ordner = self.pfad("daten", JPM)
+        ordner.mkdir(parents=True)
+        meta = {"produkt": {"isin": JPM, "wkn": "JE3NTM", "name": "DISCOUNT CERTIFICATE AUF SAP SE",
+                            "emittent": "J.P. Morgan", "cap": 142.5, "bezug": 1.0, "faellig": "2027-03-19",
+                            "basis_name": "SAP", "basis_isin": "DE0007164600", "basis_art": "STOCK"},
+                "quelle": "onvista.de"}
+        (ordner / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
+
+    def test_kurse_von_jpmorgan_tag_vollstaendig(self):
+        r = RouterJPMorgan(fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        z = self.zeilen(JPM)
+        heute = z["2026-12-04"]
+        self.assertEqual((heute["z_geld"], heute["z_brief"], heute["z_quelle"]), ("139.75", "139.93", "emittent"))
+        self.assertEqual((heute["basis"], heute["dax"]), ("190.72", "25919.73"))
+        self.assertEqual((z["2026-12-03"]["z_geld"], z["2026-12-03"]["z_quelle"]), ("139.53", "historie"))
+        st = self.status(JPM)
+        self.assertTrue(st["ok"])
+        self.assertIn("Kurse von J.P. Morgan", st["meldung"])
+        meta = self.json("daten", JPM, "meta.json")
+        self.assertEqual((meta["quelle"], meta["abruf"]["handelstag"]), ("jpmorgan", "2026-12-04"))
+        self.assertAlmostEqual(meta["kennzahlen"]["max_ertrag_eur"], 142.5 - 139.75, places=6)
+        # Tag vollständig: ein späterer Lauf fragt niemanden mehr
+        r2 = RouterJPMorgan(fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.assertEqual(self.lauf(r2, jetzt=SPAETER), 0, self.out)
+        self.assertFalse(any("jpmorgan" in u or "onvista" in u for u in r2.urls), r2.urls)
+
+    def test_brief_von_einem_anderen_tag_zaehlt_nicht(self):
+        r = RouterJPMorgan(fehler={"/derivatives/": 429, "/stocks/": 429})
+        r.jpm.seite = (DATEN / "jpmorgan_produkt.html").read_bytes().replace(b"04.12.2026", b"03.12.2026")
+        self.lauf(r, jetzt=ABEND)
+        heute = self.zeilen(JPM)["2026-12-04"]
+        self.assertEqual((heute["z_geld"], heute["z_brief"]), ("139.75", ""))
 
 
 UC = "DE000UN3TQH3"

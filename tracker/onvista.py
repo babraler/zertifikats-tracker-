@@ -38,8 +38,12 @@ class DatenFehler(AbrufFehler):
     """Antwort kam an, passt aber nicht zum erwarteten Aufbau."""
 
 
-def hole_bytes(url, *, oeffnen=None, schlafen=time.sleep, max_bytes=MAX_BYTES):
-    """GET mit Timeout und bis zu zwei Wiederholungen bei 5xx/Netzfehler."""
+def hole_bytes(url, *, oeffnen=None, schlafen=time.sleep, max_bytes=MAX_BYTES, kopf=None):
+    """GET mit Timeout und bis zu zwei Wiederholungen bei 5xx/Netzfehler.
+
+    kopf: weitere Kopfzeilen (z. B. das Cookie der vom Nutzer erlaubten Hinweis-Bestätigung bei J.P. Morgan).
+    Der User-Agent bleibt immer der ehrliche.
+    """
     if not url.startswith("https://"):
         raise AbrufFehler("Nur https-Adressen sind erlaubt.")
     oeffnen = oeffnen or urllib.request.urlopen
@@ -47,7 +51,7 @@ def hole_bytes(url, *, oeffnen=None, schlafen=time.sleep, max_bytes=MAX_BYTES):
     for versuch in range(WIEDERHOLUNGEN + 1):
         if versuch:
             schlafen(WARTEZEIT_S * versuch)
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        req = urllib.request.Request(url, headers={**(kopf or {}), "User-Agent": USER_AGENT})
         try:
             with oeffnen(req, timeout=TIMEOUT_S) as antwort:
                 inhalt = antwort.read(max_bytes + 1)
