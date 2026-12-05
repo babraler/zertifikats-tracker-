@@ -4,7 +4,7 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 04.12.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Beiersdorf Aktie: NIVEA schrumpft, Derma boomt – 18 Monate Umbau bis zur Wende 2028? DAX“ (AktienCheck.de). Gesamtmarkt: „DAX: Rekordnähe vor der Fed“ (Börse Express, Makro, eher positiv).
+Zertifikat +0,33 % (+0,24 €), Beiersdorf-Aktie +1,23 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: NIVEA schrumpft, Derma boomt – 18 Monate Umbau bis zur Wende 2028? DAX“ (AktienCheck.de). Gesamtmarkt: „DAX: Rekordnähe vor der Fed“ (Börse Express, Makro, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -20,7 +20,7 @@ Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht verg
 
 ## Donnerstag, 03.12.2026
 
-Zertifikat −0,14 % (−0,10 €), Beiersdorf-Aktie −0,85 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef“ (Manager Magazin, Personalie). Gesamtmarkt: „DAX-FLASH: Kaum verändert erwartet - Wenig Impulse aus USA, Asien stark“ (T-Online, eher positiv, passt zur Bewegung des DAX).
+Zertifikat −0,14 % (−0,10 €), Beiersdorf-Aktie −0,69 %, DAX +0,07 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf: Nivea-Mutter beruft neuen Deutschlandchef“ (Manager Magazin, Personalie). Gesamtmarkt: „DAX-FLASH: Kaum verändert erwartet - Wenig Impulse aus USA, Asien stark“ (T-Online, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -36,7 +36,7 @@ Zertifikat −0,14 % (−0,10 €), Beiersdorf-Aktie −0,85 %, DAX +0,23 %. Hau
 
 ## Mittwoch, 02.12.2026
 
-Zertifikat +0,45 % (+0,33 €), Beiersdorf-Aktie +2,04 %, DAX +0,77 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+Zertifikat +0,45 % (+0,33 €), Beiersdorf-Aktie +1,66 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer des Tages – der Nivea-Konzern kommt nicht vom Fleck, die Analysten wollen Beweise sehen, wann kommt die Wende bei Beiersdorf?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Dax steigt leicht trotz Inflationsängsten“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -52,7 +52,7 @@ Zertifikat +0,45 % (+0,33 €), Beiersdorf-Aktie +2,04 %, DAX +0,77 %. Haupttrei
 
 ## Dienstag, 01.12.2026
 
-Zertifikat −0,17 % (−0,12 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
+Zertifikat −0,17 % (−0,12 €), Beiersdorf-Aktie −0,92 %, DAX +0,82 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer am Abend – die Flucht aus den sicheren Häfen beschleunigt sich, Kurs fällt unter das Konsensziel, wie weit rutscht der Nivea-Konzern noch?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX mit positivem Vorzeichen“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -68,7 +68,7 @@ Zertifikat −0,17 % (−0,12 €), Beiersdorf-Aktie −0,64 %, DAX +0,73 %. Hau
 
 ## Montag, 30.11.2026
 
-Zertifikat −0,26 % (−0,19 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
+Zertifikat −0,26 % (−0,19 €), Beiersdorf-Aktie −1,32 %, DAX −0,22 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „(m+) Nivea in der Krise: Beiersdorf-Chef rudert bei Beauty-Strategie zurück“ (Manager Magazin, Personalie). Gesamtmarkt: „Fed und EZB erhöhen wohl die Zinsen – was das für 5 DAX-Aktien heißt“ (Investing.com Deutsch, Makro).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -84,7 +84,7 @@ Zertifikat −0,26 % (−0,19 €), Beiersdorf-Aktie −2,03 %, DAX −0,27 %. H
 
 ## Freitag, 27.11.2026
 
-Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).
+Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −1,03 %, DAX +0,76 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Bernstein Research: Beiersdorf-Aktie erhält Outperform“ (finanzen.at, Analyst/Kursziel). Gesamtmarkt: „Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank“ (WirtschaftsWoche, Makro).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -100,7 +100,7 @@ Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,96 %, DAX +0,90 %. Hau
 
 ## Donnerstag, 26.11.2026
 
-Zertifikat 0,00 % (0,00 €), Beiersdorf-Aktie +1,31 %, DAX +2,08 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
+Zertifikat 0,00 % (0,00 €), Beiersdorf-Aktie +0,87 %, DAX +1,95 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Bernstein hält an Outperform und 95 Euro fest“ (ad-hoc-news.de, Analyst/Kursziel). Gesamtmarkt: „Börse: DAX-Ausblick, Kurssprung dank Schnäppchenjägern“ (tagesschau.de, Prognose, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -116,7 +116,7 @@ Zertifikat 0,00 % (0,00 €), Beiersdorf-Aktie +1,31 %, DAX +2,08 %. Haupttreibe
 
 ## Mittwoch, 25.11.2026
 
-Zertifikat +0,72 % (+0,52 €), Beiersdorf-Aktie +2,23 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages“ (FinanzNachrichten.de, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
+Zertifikat +0,72 % (+0,52 €), Beiersdorf-Aktie +3,03 %, DAX −1,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Buy or Goodbye?: British American Tobacco, BASF, Beiersdorf & Henkel - Analystenstimmen des Tages“ (FinanzNachrichten.de, Analyst/Kursziel). Gesamtmarkt: „Trading Idee: DAX — Zollsorgen bremsen die Erholung, Ziel 26.000 Punkte“ (Finanzen.net, Makro).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -132,7 +132,7 @@ Zertifikat +0,72 % (+0,52 €), Beiersdorf-Aktie +2,23 %, DAX −1,26 %. Haupttr
 
 ## Dienstag, 24.11.2026
 
-Zertifikat +0,49 % (+0,35 €), Beiersdorf-Aktie +2,10 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Zweiter Tag ohne Veränderung“ (WELT). Gesamtmarkt: „Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+Zertifikat +0,49 % (+0,35 €), Beiersdorf-Aktie +1,51 %, DAX −1,34 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Zweiter Tag ohne Veränderung“ (WELT). Gesamtmarkt: „Schwacher Wochentag in Frankfurt: LUS-DAX am Dienstagnachmittag im Minus“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -148,7 +148,7 @@ Zertifikat +0,49 % (+0,35 €), Beiersdorf-Aktie +2,10 %, DAX −1,26 %. Haupttr
 
 ## Montag, 23.11.2026
 
-Zertifikat −0,10 % (−0,07 €), Beiersdorf-Aktie −0,23 %, DAX +2,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „EQS-CMS: Beiersdorf Aktiengesellschaft: Bekanntmachung gemäß Art. 5 Abs. 1 lit. b) der Verordnung (EU) Nr. 596/2014 und Art. 2 Abs. 2 und 3 der Delegierten Verordnung (EU) Nr. 2016/1052“ (boerse.de). Gesamtmarkt: „Xtrackers DAX ETF 1C steigt“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
+Zertifikat −0,10 % (−0,07 €), Beiersdorf-Aktie −0,40 %, DAX +2,12 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „EQS-CMS: Beiersdorf Aktiengesellschaft: Bekanntmachung gemäß Art. 5 Abs. 1 lit. b) der Verordnung (EU) Nr. 596/2014 und Art. 2 Abs. 2 und 3 der Delegierten Verordnung (EU) Nr. 2016/1052“ (boerse.de). Gesamtmarkt: „Xtrackers DAX ETF 1C steigt“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -163,7 +163,7 @@ Zertifikat −0,10 % (−0,07 €), Beiersdorf-Aktie −0,23 %, DAX +2,15 %. Hau
 
 ## Freitag, 20.11.2026
 
-Zertifikat +0,04 % (+0,03 €), Beiersdorf-Aktie +0,20 %, DAX −2,60 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Gleichbleibend“ (WELT). Gesamtmarkt: „DAX Check am Mittag: Scout24, Infineon und Siemens Energy brechen ein, FMC und Vonovia vorn - DAX fällt um 1,7 Prozent“ (AktienCheck.de, eher negativ, passt zur Bewegung des DAX).
+Zertifikat +0,04 % (+0,03 €), Beiersdorf-Aktie +0,20 %, DAX −2,61 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: Gleichbleibend“ (WELT). Gesamtmarkt: „DAX Check am Mittag: Scout24, Infineon und Siemens Energy brechen ein, FMC und Vonovia vorn - DAX fällt um 1,7 Prozent“ (AktienCheck.de, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -178,7 +178,7 @@ Zertifikat +0,04 % (+0,03 €), Beiersdorf-Aktie +0,20 %, DAX −2,60 %. Haupttr
 
 ## Donnerstag, 19.11.2026
 
-Zertifikat −0,39 % (−0,28 €), Beiersdorf-Aktie −1,64 %, DAX −1,06 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf kauft Aktien zurück – doch Analysten bleiben skeptisch“ (wallstreetONLINE, Analyst/Kursziel). Gesamtmarkt: „DAX-Prognose: Fest, Gold schwach – Anthropic, Nvidia, Zalando, Siemens Energy, SAP, Walmart im Fokus“ (Der Aktionär, Prognose, eher negativ, passt zur Bewegung des DAX).
+Zertifikat −0,39 % (−0,28 €), Beiersdorf-Aktie −1,52 %, DAX −0,97 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf kauft Aktien zurück – doch Analysten bleiben skeptisch“ (wallstreetONLINE, Analyst/Kursziel). Gesamtmarkt: „DAX-Prognose: Fest, Gold schwach – Anthropic, Nvidia, Zalando, Siemens Energy, SAP, Walmart im Fokus“ (Der Aktionär, Prognose, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -193,7 +193,7 @@ Zertifikat −0,39 % (−0,28 €), Beiersdorf-Aktie −1,64 %, DAX −1,06 %. H
 
 ## Mittwoch, 18.11.2026
 
-Zertifikat −0,64 % (−0,47 €), Beiersdorf-Aktie −2,69 %, DAX −1,19 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: MPCM schickt Kursziel von 170 auf 85 Euro“ (Börse Express, Analyst/Kursziel). Gesamtmarkt: „Vorwürfe gegen Dax-Konzern: Deutsche-Bank-Chef Sewing räumt nach Datenleck Fehler ein“ (DIE ZEIT, Personalie).
+Zertifikat −0,64 % (−0,47 €), Beiersdorf-Aktie −2,73 %, DAX −1,26 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: MPCM schickt Kursziel von 170 auf 85 Euro“ (Börse Express, Analyst/Kursziel). Gesamtmarkt: „Vorwürfe gegen Dax-Konzern: Deutsche-Bank-Chef Sewing räumt nach Datenleck Fehler ein“ (DIE ZEIT, Personalie).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -207,7 +207,7 @@ Zertifikat −0,64 % (−0,47 €), Beiersdorf-Aktie −2,69 %, DAX −1,19 %. H
 
 ## Dienstag, 17.11.2026
 
-Zertifikat −0,21 % (−0,15 €), Beiersdorf-Aktie −1,08 %, DAX −2,08 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: MPCM-Analyst Christoph Dolleschal stuft auf „Hold“ ab – Kursziel halbiert auf 85 Euro“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „DAX fällt weiter - Nvidia, Asta, Adidas, Dividenden, Bitcoin, China, KI, Jensen Huang“ (Börse Online, Dividende/Rückkauf, eher negativ, passt zur Bewegung des DAX).
+Zertifikat −0,21 % (−0,15 €), Beiersdorf-Aktie −1,08 %, DAX −2,11 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: MPCM-Analyst Christoph Dolleschal stuft auf „Hold“ ab – Kursziel halbiert auf 85 Euro“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „DAX fällt weiter - Nvidia, Asta, Adidas, Dividenden, Bitcoin, China, KI, Jensen Huang“ (Börse Online, Dividende/Rückkauf, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
@@ -223,7 +223,7 @@ Zertifikat −0,21 % (−0,15 €), Beiersdorf-Aktie −1,08 %, DAX −2,08 %. H
 
 ## Montag, 16.11.2026
 
-Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,88 %, DAX −0,57 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: Nivea-Dämpfer trotz Rückkauf?“ (Börse Global, Dividende/Rückkauf). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
+Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,81 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: Nivea-Dämpfer trotz Rückkauf?“ (Börse Global, Dividende/Rückkauf). Gesamtmarkt: „Schwacher Handel: DAX verbucht am Montagnachmittag Verluste“ (Finanzen.net, eher negativ, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
