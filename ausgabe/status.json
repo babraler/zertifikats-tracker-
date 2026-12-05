@@ -1,35 +1,35 @@
 {
   "ok": false,
-  "meldung": "DE000JE3NTM6: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000BE4S0F9: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY26180: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VJ996M9: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25L94: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25MH8: onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-03T19:30:52+01:00",
+  "meldung": "DE000JE3NTM6: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+  "letzter_lauf": "2026-12-05T01:51:27+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": false,
-      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000BE4S0F9": {
-      "ok": false,
-      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000UN3TQH3": {
       "ok": false,
-      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VY26180": {
-      "ok": false,
-      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VJ996M9": {
-      "ok": false,
-      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VY25L94": {
-      "ok": false,
-      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VY25MH8": {
-      "ok": false,
-      "meldung": "onvista (Basiswert/DAX): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     }
   }
 }
