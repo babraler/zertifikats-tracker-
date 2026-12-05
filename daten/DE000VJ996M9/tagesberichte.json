@@ -310,7 +310,7 @@
  "2026-11-16": {
   "datum": "2026-11-16",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −0,05 % (−0,04 €), Beiersdorf-Aktie −0,81 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).",
+  "zusammenfassung": "Zertifikat −0,05 % (−0,04 €), Beiersdorf-Aktie −0,81 %, DAX −0,40 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie: DAX Verlierer, Nivea schrumpft weiter – Prognose: Gelingt der Turnaround?“ (AktienCheck.de, Prognose). Gesamtmarkt: „DAX ohne Schwung – Technologieaktien belasten, Zinsängste bremsen“ (wallstreetONLINE, Makro).",
   "kurse": {
    "z_geld": 77.04,
    "basis": 83.59,
@@ -319,7 +319,7 @@
    "basis_pct": -0.80693,
    "dax_pct": -0.3988,
    "dz": -0.04,
-   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "haupttreiber": "Aktie selbst",
    "verdikt": "Im normalen Rauschen",
    "auffaellig": false
   },
