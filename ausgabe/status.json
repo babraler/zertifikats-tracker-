@@ -1,11 +1,11 @@
 {
-  "ok": false,
-  "meldung": "DE000JE3NTM6: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-05T12:29:27+01:00",
+  "ok": true,
+  "meldung": "",
+  "letzter_lauf": "2026-12-05T12:38:04+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
-      "ok": false,
-      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000BE4S0F9": {
       "ok": true,
