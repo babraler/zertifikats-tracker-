@@ -47,6 +47,9 @@ class Router:
                 raise urllib.error.HTTPError(url, code, "x", {}, io.BytesIO(b""))
         if "/prices/" in url:
             return FakeAntwort(self.preis)
+        if "/charts/underlyings/" in url:
+            teil = "tage" if url.endswith(f"/detail/{vontobel.BEREICH_TAGE}?c=de-de") else "intraday"
+            return FakeAntwort((DATEN / f"vontobel_dax_{teil}.json").read_bytes())
         if f"/detail/{vontobel.BEREICH_TAGE}" in url:
             return FakeAntwort((DATEN / "vontobel_tage.json").read_bytes())
         if f"/detail/{vontobel.BEREICH_INTRADAY}" in url:
@@ -66,6 +69,8 @@ class TestAdressen(unittest.TestCase):
         self.assertEqual(vontobel.chart_url(ISIN, 4),
                          "https://markets.vontobel.com/api/v1/charts/products/DE000VY26180/detail/4?c=de-de")
         self.assertTrue(vontobel.seite_url(ISIN).endswith("/de-de/produkte/anlage/discount-zertifikate/DE000VY26180"))
+        self.assertEqual(vontobel.basiswert_url(64, 1),
+                         "https://markets.vontobel.com/api/v1/charts/underlyings/64/detail/1?c=de-de")
 
     def test_ungueltige_isin_wird_abgelehnt(self):
         for kaputt in ("../x", "DE000VY2618", "de000vy26180", "DE000VY26180?x=1", None):
@@ -122,6 +127,101 @@ class TestTageskurse(unittest.TestCase):
         for d in ({}, {"payload": None}, {"payload": {"series": "x"}}, []):
             with self.assertRaises(onvista.DatenFehler, msg=d):
                 vontobel.parse_tage(d, ISIN)
+
+
+class TestBasiswert(unittest.TestCase):
+    def test_basiswert_zum_selben_zeitpunkt_wie_der_geldkurs(self):
+        # 03.12.2026: Vontobel-Tageswert SAP 186,29 = Balken 17:25 (Xetra-Schluss laut onvista 186,02)
+        self.assertEqual(vontobel.parse_basis_tage(lade("vontobel_tage.json"), ISIN)["2026-12-03"], 186.29)
+        punkte = vontobel.parse_basis_intraday(lade("vontobel_intraday.json"), ISIN)
+        self.assertEqual(vontobel.schlusskurse(punkte)["2026-12-03"], 186.29)
+
+    def test_ohne_eindeutige_basiswertreihe_kein_basiswert(self):
+        d = lade("vontobel_tage.json")
+        andere = [s for s in d["payload"]["series"] if not s["isProduct"]][0]
+        d["payload"]["series"].append(dict(andere, priceIdentifier="83"))
+        self.assertEqual(vontobel.parse_basis_tage(d, ISIN), {})
+        d["payload"]["series"] = [s for s in d["payload"]["series"] if s["isProduct"]]
+        self.assertEqual(vontobel.parse_basis_tage(d, ISIN), {})
+        self.assertEqual(vontobel.parse_tage(d, ISIN)["2026-12-03"], 146.27)
+
+    def test_isproduct_muss_ein_wahrheitswert_sein(self):
+        d = lade("vontobel_tage.json")
+        for s in d["payload"]["series"]:
+            if not s["isProduct"]:
+                s["isProduct"] = "false"                 # Text statt Wahrheitswert: weder Zertifikat noch Basiswert
+        self.assertEqual(vontobel.parse_basis_tage(d, ISIN), {})
+
+    def test_basiswert_heute_auch_ohne_eigenen_balken_ab_1730(self):
+        # Zertifikat hat den Balken ab 17:30, die Basiswertreihe endet vorher: Basiswert zählt trotzdem
+        d = lade("vontobel_intraday.json")
+        ab_1730 = datetime(2026, 12, 4, 17, 30, tzinfo=BERLIN).timestamp() * 1000
+        for s in d["payload"]["series"]:
+            if s["isProduct"]:
+                s["points"].append({"timestamp": ab_1730, "bid": 146.8})
+            else:
+                s["points"] = [p for p in s["points"] if p["timestamp"] < ab_1730]
+        r = Router()
+        r.__class__ = type("R", (Router,), {"__call__": lambda self, req, timeout=None: FakeAntwort(
+            json.dumps(d).encode()) if "/detail/1" in req.full_url else Router.__call__(self, req, timeout)})
+        v = vontobel.lade(ISIN, ABEND, **kw(r))
+        self.assertIn("2026-12-04", v["kurse"])
+        self.assertIn("2026-12-04", v["basis"])
+
+    def test_lade_liefert_den_basiswert_mit(self):
+        d = vontobel.lade(ISIN, ABEND, **kw(Router()))
+        self.assertEqual(d["basis"]["2026-12-03"], 186.29)
+        self.assertLessEqual(max(d["basis"]), "2026-12-04")          # nie nach heute
+
+
+class TestDax(unittest.TestCase):
+    """DAX bei Vontobel (Testdaten vom 05.12.2026, 00:30): Tageswert = Balken 17:25 wie bei den Zertifikaten."""
+
+    def test_nach_schluss_kommt_heute_aus_den_balken(self):
+        d = vontobel.lade_dax(ABEND, **kw(Router()))
+        self.assertEqual((d["kurse"]["2026-12-03"], d["kurse"]["2026-12-04"]), (25826.61, 25919.73))
+        self.assertEqual(d["tag"], "2026-12-04")
+
+    def test_vor_schluss_kein_wert_von_heute_aber_handelstag_erkennbar(self):
+        r = Router()
+        d = vontobel.lade_dax(MORGEN, **kw(r))
+        self.assertNotIn("2026-12-04", d["kurse"])
+        self.assertEqual(d["tag"], "2026-12-04")
+        self.assertEqual(len(r.urls), 1)                            # ohne 5-Minuten-Balken
+
+    def test_am_wochenende_ist_der_freitag_der_letzte_tag(self):
+        d = vontobel.lade_dax(datetime(2026, 12, 5, 0, 30, tzinfo=BERLIN), **kw(Router()))
+        self.assertEqual((max(d["kurse"]), d["tag"]), ("2026-12-04", "2026-12-04"))
+        self.assertGreater(len(d["kurse"]), 200)                    # ein Jahr Tageswerte
+
+    def test_falsche_reihe_oder_unplausible_werte_sind_fehler(self):
+        tage = lade("vontobel_dax_tage.json")
+        tage["payload"]["series"][0]["priceIdentifier"] = "82"
+        with self.assertRaises(onvista.DatenFehler):
+            vontobel._reihe(tage, vontobel.DAX_KENNUNG)
+        tage = lade("vontobel_dax_tage.json")
+        tage["payload"]["series"][0]["points"][1]["close"] = 189.17   # Aktienkurs statt Index (03.12.)
+        r = Router()
+        r.__class__ = type("R", (Router,), {"__call__": lambda self, req, timeout=None: FakeAntwort(
+            json.dumps(tage).encode())})
+        with self.assertRaises(onvista.DatenFehler):
+            vontobel.lade_dax(MORGEN, **kw(r))
+
+    def test_kennung_als_zahl_wird_erkannt(self):
+        tage = lade("vontobel_dax_tage.json")
+        tage["payload"]["series"][0]["priceIdentifier"] = 64
+        self.assertEqual(vontobel._reihe(tage, vontobel.DAX_KENNUNG)["priceIdentifier"], 64)
+
+    def test_punkte_ohne_liste_sind_ein_datenfehler(self):
+        self.assertEqual(vontobel._gueltig({"points": 5}, "close"), [])
+        self.assertEqual(vontobel._gueltig({"points": True}, "close"), [])
+        tage = lade("vontobel_dax_tage.json")
+        tage["payload"]["series"][0]["points"] = 5
+        r = Router()
+        r.__class__ = type("R", (Router,), {"__call__": lambda self, req, timeout=None: FakeAntwort(
+            json.dumps(tage).encode())})
+        with self.assertRaises(onvista.DatenFehler):
+            vontobel.lade_dax(MORGEN, **kw(r))
 
 
 class TestSchlusskurse(unittest.TestCase):

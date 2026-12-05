@@ -119,20 +119,24 @@ def fuelle_historie(rows, hist):
     return neu
 
 
-def uebernehme_emittent(rows, kurse, ab=None):
+def uebernehme_emittent(rows, kurse, ab=None, basis=None, dax=None):
     """Schlusskurse des Emittenten {Datum: Geldkurs 17:30} als z_geld eintragen, ab Datum ab (ISO).
 
     Anders als die onvista-Historie ersetzen sie vorhandene Zertifikatskurse: eine einheitliche Reihe
     (gleicher Zeitpunkt, gleiche Kursart) statt Mittelkurs am Abend gemischt mit Geldkurs zur Abrufzeit.
+    basis, dax: Basiswert und DAX des Emittenten zum selben Zeitpunkt {Datum: Kurs}; ersetzen ebenso.
     Alle übrigen Werte der Zeile bleiben. Alte Werte stehen in der Git-Historie und im Branch kurse-backup.
     """
     neu = _kopie(rows)
-    for d, kurs in kurse.items():
-        k = _kurs(kurs)
-        if k is None or not _datum_ok(d) or (ab is not None and d < ab):
-            continue
-        z = neu.setdefault(d, _leer_zeile(d))
-        z["z_geld"], z["z_quelle"] = k, EMITTENT
+    for feld, reihe in (("z_geld", kurse), ("basis", basis or {}), ("dax", dax or {})):
+        for d, kurs in reihe.items():
+            k = _kurs(kurs)
+            if k is None or not _datum_ok(d) or (ab is not None and d < ab):
+                continue
+            z = neu.setdefault(d, _leer_zeile(d))
+            z[feld] = k
+            if feld == "z_geld":
+                z["z_quelle"] = EMITTENT
     return neu
 
 

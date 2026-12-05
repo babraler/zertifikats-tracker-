@@ -115,6 +115,21 @@ class TestEmittent(unittest.TestCase):
         neu = speicher.uebernehme_emittent({}, {"2026-09-01": None, "kein-datum": 1.0, "2026-09-02": -1.0})
         self.assertEqual(neu, {})
 
+    def test_basiswert_vom_emittenten_ersetzt_den_onvista_wert(self):
+        rows = {"2026-12-02": zeile("2026-12-02", z_geld=146.61, z_quelle="snapshot", basis=189.0, dax=25755.49)}
+        neu = speicher.uebernehme_emittent(rows, {"2026-12-02": 146.48}, ab="2026-12-01",
+                                           basis={"2026-11-30": 190.0, "2026-12-02": 189.25, "2026-12-03": -1})
+        self.assertEqual((neu["2026-12-02"]["basis"], neu["2026-12-02"]["dax"]), (189.25, 25755.49))
+        self.assertNotIn("2026-11-30", neu)                         # vor ab
+        self.assertNotIn("2026-12-03", neu)                         # ungültig
+        self.assertEqual(rows["2026-12-02"]["basis"], 189.0)
+
+    def test_dax_vom_emittenten_ersetzt_den_onvista_wert(self):
+        rows = {"2026-12-03": zeile("2026-12-03", z_geld=139.49, z_quelle="snapshot", basis=186.02, dax=25812.68)}
+        neu = speicher.uebernehme_emittent(rows, {}, dax={"2026-12-03": 25826.61})
+        self.assertEqual(neu["2026-12-03"], zeile("2026-12-03", z_geld=139.49, z_quelle="snapshot", basis=186.02,
+                                                  dax=25826.61))
+
     def test_spaeterer_snapshot_aendert_den_emittentenkurs_nicht(self):
         rows = speicher.uebernehme_emittent({}, {"2026-12-04": 146.72})
         neu = speicher.fuelle_snapshot(rows, "2026-12-04", {"z_geld": 146.75, "z_brief": 147.04})

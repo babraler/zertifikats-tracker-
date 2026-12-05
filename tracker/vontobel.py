@@ -1,7 +1,8 @@
 """Kurse von Vontobel-Zertifikaten direkt beim Emittenten (markets.vontobel.com).
 
 Plan B aus dem Entscheidungslog (09.11.2026): Sperrt onvista, kommen die Kurse von der Seite der ausgebenden Bank.
-Seit 04.12.2026 lehnt onvista Zertifikatsabrufe mit HTTP 429 ab (auch vom PC aus), Aktien und Indizes liefert es weiter.
+Seit 04.12.2026 lehnt onvista Zertifikatsabrufe mit HTTP 429 ab (auch vom PC aus), seit dem Abend auch Aktien
+und in der Nacht zum 05.12. auch Indizes. Deshalb kommen von hier auch Basiswert und DAX.
 Geprüft am 04.12.2026: robots.txt erlaubt alles, die Schnittstelle braucht weder Anmeldung noch Schlüssel.
 Abruf wie bei onvista: ehrlicher User-Agent, bei 403/429 sofort Abbruch (onvista.hole_bytes).
 
@@ -33,6 +34,10 @@ MAX_TEXT = 80                 # Namen aus der Produktseite (längster echter: ca
 BEZUG_BEREICH = (1e-4, 1e4)   # Bezugsverhältnis; Discount-Zertifikate liegen praktisch bei 0,01 bis 1
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__" type="application/json"[^>]*>(.*?)</script>', re.S)
 ART_BASIS = {2: "STOCK"}   # Vontobel-Typ des Basiswerts → onvista-Art; Unbekanntes gilt als Aktie wie bisher
+# Vontobel-Basiswert "DAX®": Kennung aus /v1/underlyings/search?Query=DAX, geprüft am 05.12.2026.
+# Tageswert = Balken 17:25 (03.12.2026: 25.826,61; Xetra-Schluss laut onvista 25.812,68), wie bei den Zertifikaten.
+DAX_KENNUNG = 64
+DAX_BEREICH = (1_000.0, 100_000.0)   # Plausibilität: eine andere Reihe (Aktie, falsche Kennung) fällt sofort auf
 
 
 def _isin(isin):
@@ -55,6 +60,11 @@ def preis_url(isin):
 
 def chart_url(isin, bereich):
     return f"{BASIS_URL}/charts/products/{_isin(isin)}/detail/{int(bereich)}?c={KULTUR}"
+
+
+def basiswert_url(kennung, bereich):
+    """Kursreihe eines Vontobel-Basiswerts (Adresse aus dem Seitenskript: /v1/charts/underlyings/{id}/detail/{range})."""
+    return f"{BASIS_URL}/charts/underlyings/{int(kennung)}/detail/{int(bereich)}?c={KULTUR}"
 
 
 def seite_url(isin):
@@ -99,42 +109,73 @@ def lade_preis(isin, **kw):
         raise DatenFehler("Vontobel-Preis ist kein gültiges JSON.") from None
 
 
-def _punkte(d, isin):
+def _serien(d, isin):
+    """(Reihe des Zertifikats, Reihe des Basiswerts oder None). Basiswert nur, wenn es genau eine andere Reihe gibt."""
     try:
-        serien = d["payload"]["series"]
-        if not isinstance(serien, list):
-            raise TypeError
+        serien = [s for s in d["payload"]["series"] if isinstance(s, dict)]
     except (KeyError, TypeError):
         raise DatenFehler("Vontobel-Kursreihe hat einen unerwarteten Aufbau.") from None
-    for s in serien:
-        if isinstance(s, dict) and s.get("isProduct") and s.get("priceIdentifier") == isin:
-            return [p for p in (s.get("points") or []) if isinstance(p, dict)]
-    raise DatenFehler("Vontobel liefert keine Kursreihe für dieses Zertifikat.")
+    produkt = [s for s in serien if s.get("isProduct") is True and s.get("priceIdentifier") == isin]
+    if not produkt:
+        raise DatenFehler("Vontobel liefert keine Kursreihe für dieses Zertifikat.")
+    andere = [s for s in serien if s.get("isProduct") is False]
+    return produkt[0], andere[0] if len(andere) == 1 else None
 
 
-def _gueltig(d, isin):
-    """[(Zeitpunkt UTC, Geldkurs)] aufsteigend, ungültige Punkte fallen weg."""
-    erg = []
-    for p in _punkte(d, isin):
-        zeit, kurs = _zeitpunkt(p.get("timestamp")), onvista._kurs(p.get("bid"))
+def _reihe(d, kennung):
+    """Die eine Reihe des Basiswerts kennung in einer Basiswert-Antwort."""
+    try:
+        serien = [s for s in d["payload"]["series"] if isinstance(s, dict)]
+    except (KeyError, TypeError):
+        raise DatenFehler("Vontobel-Basiswertreihe hat einen unerwarteten Aufbau.") from None
+    passend = [s for s in serien if s.get("isProduct") is False and str(s.get("priceIdentifier")) == str(kennung)]
+    if len(passend) != 1:
+        raise DatenFehler("Vontobel liefert keine eindeutige Kursreihe für diesen Basiswert.")
+    return passend[0]
+
+
+def _gueltig(serie, feld):
+    """[(Zeitpunkt UTC, Kurs)] aufsteigend, ungültige Punkte fallen weg."""
+    erg, punkte = [], (serie or {}).get("points")
+    for p in punkte if isinstance(punkte, list) else []:
+        if not isinstance(p, dict):
+            continue
+        zeit, kurs = _zeitpunkt(p.get("timestamp")), onvista._kurs(p.get(feld))
         if zeit is not None and kurs is not None:
             erg.append((zeit, kurs))
     return sorted(erg)
 
 
+def _je_tag(punkte):
+    return dict(sorted((z.date().isoformat(), k) for z, k in punkte))
+
+
 def parse_tage(d, isin):
     """Tageskurse {ISO-Datum: Geldkurs 17:30}. Das Datum ist der UTC-Tag des Zeitstempels (00:00 UTC)."""
-    return dict(sorted((z.date().isoformat(), k) for z, k in _gueltig(d, isin)))
+    return _je_tag(_gueltig(_serien(d, isin)[0], "bid"))
+
+
+def parse_basis_tage(d, isin):
+    """Basiswert je Tag {ISO-Datum: Kurs} zum selben Zeitpunkt wie der Geldkurs (Balken vor 17:30, nicht Xetra).
+
+    Geprüft am 04.12.2026: Tageswert SAP 03.12. = 186,29 = Balken 17:25; Xetra-Schluss war 186,02.
+    """
+    return _je_tag(_gueltig(_serien(d, isin)[1], "close"))
 
 
 def parse_intraday(d, isin):
-    return [(z.astimezone(BERLIN), k) for z, k in _gueltig(d, isin)]
+    return [(z.astimezone(BERLIN), k) for z, k in _gueltig(_serien(d, isin)[0], "bid")]
 
 
-def schlusskurse(punkte, schluss=SCHLUSS):
-    """{Berliner Datum: Geldkurs des letzten Balkens vor schluss}, nur für Tage mit einem Balken ab schluss.
+def parse_basis_intraday(d, isin):
+    return [(z.astimezone(BERLIN), k) for z, k in _gueltig(_serien(d, isin)[1], "close")]
 
-    Der Balken ab schluss zeigt, dass der Schlusszeitpunkt vorbei und erfasst ist.
+
+def schlusskurse(punkte, schluss=SCHLUSS, fertig=None):
+    """{Berliner Datum: Kurs des letzten Balkens vor schluss}, nur für abgeschlossene Tage.
+
+    Abgeschlossen ist ein Tag mit einem Balken ab schluss (der Schlusszeitpunkt ist vorbei und erfasst) oder,
+    falls fertig gegeben ist, ein Tag aus fertig (für den Basiswert: die Tage, an denen das Zertifikat schloss).
     """
     vorher, danach = {}, set()
     for zeit, kurs in sorted(punkte):
@@ -143,11 +184,14 @@ def schlusskurse(punkte, schluss=SCHLUSS):
             vorher[tag.date().isoformat()] = kurs
         else:
             danach.add(tag.date().isoformat())
-    return {d: k for d, k in sorted(vorher.items()) if d in danach}
+    tage = danach if fertig is None else set(fertig)
+    return {d: k for d, k in sorted(vorher.items()) if d in tage}
 
 
 def lade(isin, jetzt, **kw):
-    """Preis und Schlusskurse {Datum: Geldkurs 17:30} bis heute; None, wenn es kein Vontobel-Produkt ist.
+    """Preis, Schlusskurse {Datum: Geldkurs 17:30} und Basiswert zur selben Zeit bis heute.
+
+    None, wenn es kein Vontobel-Produkt ist. "basis" ist leer, wenn Vontobel keine eindeutige Basiswertreihe liefert.
 
     Vergangene Tage kommen aus der Tagesreihe. Heute kommt nur aus den 5-Minuten-Balken und erst ab 17:30
     (jetzt, nicht der Zeitstempel des letzten Preises: der bleibt bei ruhigem Kurs stehen).
@@ -157,13 +201,45 @@ def lade(isin, jetzt, **kw):
         return None
     zeit = jetzt.astimezone(BERLIN)
     heute = zeit.date().isoformat()
-    tage = {d: k for d, k in parse_tage(onvista.hole_json(chart_url(isin, BEREICH_TAGE), **kw), isin).items()
-            if d < heute}
-    schluss = {}
+    tage = onvista.hole_json(chart_url(isin, BEREICH_TAGE), **kw)
+    kurse, basis = _bis(parse_tage(tage, isin), heute, False), _bis(parse_basis_tage(tage, isin), heute, False)
     if zeit.time() >= SCHLUSS:
-        punkte = parse_intraday(onvista.hole_json(chart_url(isin, BEREICH_INTRADAY), **kw), isin)
-        schluss = {d: k for d, k in schlusskurse(punkte).items() if d <= heute}
-    return {"preis": preis, "kurse": dict(sorted({**schluss, **tage}.items()))}
+        intraday = onvista.hole_json(chart_url(isin, BEREICH_INTRADAY), **kw)
+        schluss = _bis(schlusskurse(parse_intraday(intraday, isin)), heute, True)
+        kurse = {**schluss, **kurse}
+        # Basiswert zum Schlusszeitpunkt des Zertifikats, auch wenn seine eigene Reihe vor 17:30 endet
+        basis = {**_bis(schlusskurse(parse_basis_intraday(intraday, isin), fertig=schluss), heute, True), **basis}
+    return {"preis": preis, "kurse": dict(sorted(kurse.items())), "basis": dict(sorted(basis.items()))}
+
+
+def lade_dax(jetzt, **kw):
+    """DAX bei Vontobel: {"kurse": {Datum: Wert vor 17:30}, "tag": letzter Tag mit Kursen (ISO) oder None}.
+
+    Gleiche Regeln wie beim Zertifikat: vergangene Tage aus der Tagesreihe, heute nur aus den 5-Minuten-Balken und
+    erst ab 17:30. "tag" ist der letzte Tag mit Kursen (der DAX wird nur an Handelstagen berechnet); heute vor 17:30
+    nur, wenn die Tagesreihe heute schon führt. Die 5-Minuten-Reihe läuft bis 22:00, ihr 17:25-Balken ist der
+    Tageswert der Tagesreihe (geprüft am 05.12.2026 für den 03. und 04.12.).
+    """
+    zeit = jetzt.astimezone(BERLIN)
+    heute = zeit.date().isoformat()
+    punkte = _gueltig(_reihe(onvista.hole_json(basiswert_url(DAX_KENNUNG, BEREICH_TAGE), **kw), DAX_KENNUNG), "close")
+    alle = _je_tag(punkte)
+    if not alle:
+        raise DatenFehler("Vontobel liefert keine DAX-Kurse.")
+    kurse = _bis(alle, heute, False)
+    if zeit.time() >= SCHLUSS:
+        intraday = onvista.hole_json(basiswert_url(DAX_KENNUNG, BEREICH_INTRADAY), **kw)
+        balken = [(z.astimezone(BERLIN), k) for z, k in _gueltig(_reihe(intraday, DAX_KENNUNG), "close")]
+        kurse = {**_bis(schlusskurse(balken), heute, True), **kurse}
+        alle = {**alle, **{z.date().isoformat(): k for z, k in balken}}
+    if any(not DAX_BEREICH[0] <= k <= DAX_BEREICH[1] for k in kurse.values()):
+        raise DatenFehler("Vontobel-DAX-Reihe enthält unplausible Werte.")
+    tage = [d for d in alle if d <= heute]
+    return {"kurse": dict(sorted(kurse.items())), "tag": max(tage) if tage else None}
+
+
+def _bis(kurse, heute, mit_heute):
+    return {d: k for d, k in kurse.items() if d < heute or (mit_heute and d == heute)}
 
 
 def _seitendaten(html):
@@ -230,5 +306,6 @@ def kennzahlen(produkt, zeile):
     return erg
 
 
-__all__ = ["preis_url", "chart_url", "seite_url", "parse_preis", "lade_preis", "parse_tage", "parse_intraday",
+__all__ = ["preis_url", "chart_url", "basiswert_url", "seite_url", "lade_dax", "parse_preis", "lade_preis", "parse_tage", "parse_basis_tage",
+           "parse_intraday", "parse_basis_intraday",
            "schlusskurse", "lade", "parse_produkt", "lade_produkt", "kennzahlen"]

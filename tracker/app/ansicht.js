@@ -403,7 +403,7 @@ function foot(){
   const x=h('a',{href:'kurse.xlsx',download:'kurse.xlsx',text:'kurse.xlsx'});
   return h('footer',null,
     h('div',{text:'Stand: '+tStand(P.stand)}),
-    h('div',null,'Quellen: Vontobel (Kurse der Vontobel-Zertifikate, Geldkurs 17:30), onvista (übrige Zertifikate, Basiswert, DAX), Google News (Schlagzeilen). Alle Kurse als Excel: ',x,'.'),
+    h('div',null,'Quellen: Vontobel (Vontobel-Zertifikate, ihr Basiswert und DAX, je 17:30), onvista (übrige Zertifikate und Basiswert), Google News (Schlagzeilen). Alle Kurse als Excel: ',x,'.'),
     h('div',{text:'Regelbasierte Auswertung ohne KI. Keine Anlageberatung.'}),
     extra.entfernen?h('div',null,h('a',{href:extra.entfernen,target:'_blank',rel:'noopener noreferrer',text:'Dieses Zertifikat nicht mehr verfolgen'}),' (nur für den Betreiber, öffnet GitHub)'):null);
 }

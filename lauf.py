@@ -1,6 +1,7 @@
 """Einstieg: python lauf.py [--neu-bauen] [--isin ISIN]
 
-Je Zertifikat aus config.json: Kurse (Emittent Vontobel, sonst onvista) → Basiswert und DAX (onvista)
+Je Zertifikat aus config.json: Kurse (Emittent Vontobel, sonst onvista) → Basiswert (Vontobel oder onvista)
+→ DAX (Vontobel, sonst onvista)
 → heutige Zeile → Nachrichten. Quellenwahl, Sperren je Quelle und Marktdaten-Zwischenspeicher: tracker/quellen.py.
 Danach entsteht die Ausgabe für alle Zertifikate aus den gespeicherten Daten.
 --neu-bauen: ohne Netz, nur Auswertung und Ausgabe.  --isin: nur dieses Zertifikat abrufen.
@@ -13,7 +14,7 @@ import hashlib
 import json
 import sys
 import time
-from datetime import datetime, time as uhrzeit
+from datetime import date, datetime, time as uhrzeit
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -79,27 +80,28 @@ def _snapshot_werte(zert, markt, handelstag, zeile):
         # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte (Zeit des Abrufs),
         # wie früher beim onvista-Snapshot; Vontobel liefert keinen Briefkurs von 17:30.
         werte["z_brief"] = zert["preis"]["z_brief"]
-    if markt:
-        b, d = markt["basis"], markt["dax"]
+    for feld in ("basis", "dax"):
+        snap = markt[feld].get("snapshot") if markt.get(feld) else None   # nur onvista; Vontobel kommt als Reihe
         # Nach Xetra-Schluss ist "last" ein Nachbörsenwert (prePostTrading): dann zählt der Schlusskurs der Historie.
-        if not b["prepost"] and b["datum_berlin"] == handelstag:
-            werte["basis"] = b["last"]
-        if not d["prepost"] and d["datum_berlin"] == handelstag:
-            werte["dax"] = d["last"]
+        if snap and not snap["prepost"] and snap["datum_berlin"] == handelstag:
+            werte[feld] = snap["last"]
     return werte
 
 
 def _kurse_eintragen(rows, zert, markt, start, jetzt):
-    heute = jetzt.date().isoformat()
-    if zert and zert["quelle"] == quellen.QUELLE_VONTOBEL:
+    heute, ab = jetzt.date().isoformat(), start.isoformat()
+
+    def bis(reihe):
         # Vor Xetra-Schluss wäre ein Wert von heute noch kein Schlusskurs; Tage nach heute gibt es nicht.
-        kurse = {d: k for d, k in zert["kurse"].items() if d < heute or (d == heute and not vor_schluss(jetzt))}
-        rows = speicher.uebernehme_emittent(rows, kurse, ab=start.isoformat())
+        return {d: k for d, k in (reihe or {}).items() if d < heute or (d == heute and not vor_schluss(jetzt))}
+    if zert and zert["quelle"] == quellen.QUELLE_VONTOBEL:
+        rows = speicher.uebernehme_emittent(rows, bis(zert["kurse"]), ab=ab, basis=bis(zert.get("basis")))
     elif zert:
         rows = speicher.fuelle_historie(rows, {"z": zert["historie"]})
-    if markt:
-        rows = speicher.fuelle_historie(rows, markt["historie"])
-    return rows
+    dax = markt.get("dax")
+    if dax and dax["quelle"] == quellen.QUELLE_VONTOBEL:
+        rows = speicher.uebernehme_emittent(rows, {}, ab=ab, dax=bis(dax["kurse"]))
+    return speicher.fuelle_historie(rows, {k: w["historie"] for k, w in markt.items() if w and "historie" in w})
 
 
 def _kennzahlen(zert, rows):
@@ -130,13 +132,13 @@ def abruf(config, rows, meta, jetzt, sitzung):
     start = onvista.historie_start(daten_modul.lauf_start(config), heute)
     zert = _teil(probleme, quellen.lade_zertifikat, sitzung, config["isin"], meta, start)
     produkt = zert["produkt"] if zert else meta.get("produkt")
-    markt = None
-    if produkt and produkt.get("basis_isin"):
-        markt = _teil(probleme, quellen.lade_markt, sitzung, produkt.get("basis_art"), produkt["basis_isin"], start)
-    if zert is None and markt is None:
+    if zert is None and not (produkt and produkt.get("basis_isin")):
+        return rows, None, "", probleme          # nichts zu speichern: der DAX allein wäre keine Zeile wert
+    markt = _markt(sitzung, zert, produkt, start, probleme)
+    if zert is None and markt["basis"] is None:
         return rows, None, "", probleme
     rows = _kurse_eintragen(rows, zert, markt, start, jetzt)
-    handelstag, hinweis = (_handelstag(markt, heute) if markt else None), ""
+    handelstag, hinweis = _handelstag(markt, zert, heute), ""
     if vor_schluss(jetzt):
         # Verspäteter oder früher Lauf: nur Schlusskurse der Vortage. Ein Snapshot jetzt wäre ein Zwischenkurs
         # und würde den Abendlauf sperren, weil die Zeile dann als vollständig gilt.
@@ -153,12 +155,39 @@ def abruf(config, rows, meta, jetzt, sitzung):
     return rows, _meta_neu(meta, zert, produkt, rows, abruf_neu), hinweis, probleme
 
 
-def _handelstag(markt, heute):
-    """Heute, wenn Aktie oder DAX heute notieren. Feiertag nur, wenn beide denselben früheren Tag zeigen; sonst None."""
-    b, d = markt["basis"]["datum_berlin"], markt["dax"]["datum_berlin"]
-    if heute in (b, d):
+def _basis_vom_emittenten(zert):
+    return bool(zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and zert.get("basis"))
+
+
+def _markt(sitzung, zert, produkt, start, probleme):
+    """DAX (Vontobel, sonst onvista); Basiswert von onvista (Aktien) nur, wenn der Emittent ihn nicht liefert."""
+    dax = _teil(probleme, quellen.lade_dax, sitzung, start)
+    basis = None
+    if not _basis_vom_emittenten(zert) and produkt and produkt.get("basis_isin"):
+        basis = _teil(probleme, quellen.lade_wert, sitzung, produkt.get("basis_art"), produkt["basis_isin"], start)
+    return {"basis": basis, "dax": dax}
+
+
+def _handelstag(markt, zert, heute):
+    """Der DAX entscheidet: Notiert er heute, ist heute Handelstag (er wird nur an Handelstagen berechnet).
+
+    Ohne DAX genügt ein anderer Zeuge von heute (onvista-Basiswert, Vontobel-Preis). Samstag und Sonntag ruht Xetra
+    immer, dann gilt der letzte DAX-Tag. Ein früherer Tag an einem Werktag (Feiertag) nur, wenn DAX und
+    onvista-Basiswert denselben Tag zeigen. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
+    ruhigem Kurs stehen und würde sonst einen Handelstag als Feiertag sperren. Sonst None, der nächste Lauf versucht
+    es erneut. Am 24.12. und 31.12. stellt Vontobel Preise, Xetra ruht: Das ergibt None statt eines falschen
+    Handelstags.
+    """
+    dax = markt.get("dax")
+    dax_tag = date.fromisoformat(dax["tag"]) if dax and dax.get("tag") else None
+    basis_tag = markt["basis"]["snapshot"]["datum_berlin"] if markt.get("basis") else None
+    vontobel = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL
+    preis_tag = zert["preis"]["zeit"].astimezone(BERLIN).date() if vontobel else None
+    if heute.weekday() >= 5:
+        return dax_tag if dax_tag and dax_tag < heute else None
+    if dax_tag == heute or (dax_tag is None and heute in (basis_tag, preis_tag)):
         return heute
-    return b if b is not None and b == d else None
+    return dax_tag if dax_tag and dax_tag == basis_tag else None
 
 
 def schon_erledigt(rows, meta, jetzt):
@@ -199,18 +228,23 @@ def _lies_status(ordner):
     return bool(s.get("ok", True)), str(s.get("meldung") or "")
 
 
+def _grund_erledigt(z, rows, meta, jetzt):
+    """Text, warum heute kein Abruf nötig ist; None, wenn abgerufen werden soll."""
+    if jetzt.date() > daten_modul.lauf_ende(z):
+        return f"Laufende erreicht ({daten_modul.lauf_ende(z)}). Keine Abrufe mehr."
+    return "heute schon abgerufen." if schon_erledigt(rows, meta, jetzt) else None
+
+
 def verarbeite(z, wurzel, jetzt, sitzung, schlafen):
     """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen" oder "fehler".
 
     "fehler" heißt: mindestens ein Teil fehlte. Was ankam, ist trotzdem gespeichert.
     """
-    heute, ordner = jetzt.date(), _ordner(wurzel, z)
+    ordner = _ordner(wurzel, z)
     rows, meta = speicher.lies_kurse(ordner / "kurse.csv"), speicher.lies_meta(ordner / "meta.json")
-    if heute > daten_modul.lauf_ende(z):
-        print(f"{z['isin']}: Laufende erreicht ({daten_modul.lauf_ende(z)}). Keine Abrufe mehr.")
-        return "erledigt"
-    if schon_erledigt(rows, meta, jetzt):
-        print(f"{z['isin']}: heute schon abgerufen.")
+    grund = _grund_erledigt(z, rows, meta, jetzt)
+    if grund:
+        print(f"{z['isin']}: {grund}")
         return "erledigt"
     ok, meldung = _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen)
     speicher.schreibe_json(ordner / "status.json",
@@ -282,11 +316,32 @@ def _ausgabe_passt(wurzel, cfg):
     return speicher.lies_meta(wurzel / "ausgabe" / "daten.json").get("konfig") == fingerabdruck(cfg)
 
 
+def _markt_vorab(ziele, wurzel, jetzt, sitzung):
+    """DAX und onvista-Basiswerte der offenen Zertifikate vor allen Zertifikatsabrufen holen (bleibt in der Sitzung).
+
+    Der DAX kommt dabei zuerst von Vontobel; onvista wird nur gefragt, wenn Vontobel ihn nicht liefert.
+
+    Vorsicht: Am 04.12.2026 sah es zuerst so aus, als lehne onvista nach einer 429 auf Zertifikate auch Aktien
+    und DAX ab. Belegt ist nur die Sperre je Kategorie; die Reihenfolge schadet nicht und schützt, falls eine
+    Sperre doch übergreift. Fehler hier merkt sich die Sitzung, sie landen beim Zertifikat.
+    """
+    for z in ziele:
+        ordner = _ordner(wurzel, z)
+        rows, meta = speicher.lies_kurse(ordner / "kurse.csv"), speicher.lies_meta(ordner / "meta.json")
+        p = meta.get("produkt") or {}
+        if not p.get("basis_isin") or _grund_erledigt(z, rows, meta, jetzt):
+            continue          # ohne Stammdaten entscheidet erst der Zertifikatsabruf, ob Marktdaten nötig sind
+        _teil([], quellen.lade_dax, sitzung, sitzung.start)
+        if not quellen.bei_vontobel(meta):     # Vontobel liefert den Basiswert selbst
+            _teil([], quellen.lade_wert, sitzung, p.get("basis_art"), p["basis_isin"], sitzung.start)
+
+
 def _abrufen(ziele, wurzel, jetzt, kw, schlafen):
     """Alle Ziele nacheinander, mit einer gemeinsamen Sitzung (Sperren je Quelle, Marktdaten einmal je Lauf)."""
     heute = jetzt.date()
     start = min(onvista.historie_start(daten_modul.lauf_start(z), heute) for z in ziele)
     sitzung, ergebnisse = quellen.Sitzung(start, jetzt, **kw), []
+    _markt_vorab(ziele, wurzel, jetzt, sitzung)
     for z in ziele:
         if "abgerufen" in ergebnisse or "fehler" in ergebnisse:
             schlafen(ZERT_PAUSE_S)

@@ -1,21 +1,26 @@
 """Abrufe eines Laufs: Quelle je Zertifikat wählen, Sperren je Quelle, Marktdaten nur einmal je Lauf.
 
-Seit 04.12.2026 lehnt onvista Zertifikatsabrufe mit HTTP 429 ab, Aktien und Indizes liefert es weiter.
-Deshalb gilt eine Sperre nur für die Quelle, die abgelehnt hat: Jede weitere Anfrage dorthin würde die Sperre
-verlängern, die anderen Quellen laufen weiter. Es wird nichts umgangen (Entscheidungslog 09.11.2026).
+Seit 04.12.2026 lehnt onvista Zertifikate mit HTTP 429 ab, am Abend auch Aktien; Indizes liefert es weiter.
+Sperren gelten also je Kategorie. Deshalb gilt eine Sperre nur für die Quelle (Kategorie), die abgelehnt hat:
+Jede weitere Anfrage dorthin würde die Sperre verlängern, die anderen Quellen laufen weiter.
+Es wird nichts umgangen (Entscheidungslog 09.11.2026).
 
-Zertifikatskurse kommen zuerst vom Emittenten (Vontobel), sonst von onvista.
-Basiswert und DAX kommen von onvista, je Wert eine Anfrage für alle Zertifikate des Laufs.
+Zertifikatskurse kommen zuerst vom Emittenten (Vontobel, mit dem Basiswert zum selben Zeitpunkt), sonst von onvista.
+Der DAX kommt zuerst von Vontobel (Wert vor 17:30 wie die Zertifikate), sonst von onvista (Indizes, Xetra-Schluss).
+Basiswert der übrigen Zertifikate von onvista (Aktien). Je Wert eine Anfrage für alle Zertifikate des Laufs.
 """
 from tracker import onvista, vontobel
 
 VONTOBEL = "vontobel"
 ONVISTA_ZERTIFIKATE = "onvista-zertifikate"
-ONVISTA_MARKT = "onvista-markt"
+ONVISTA_AKTIEN = "onvista-aktien"
+ONVISTA_INDIZES = "onvista-indizes"
 NACHRICHTEN = "nachrichten"
-NAMEN = {VONTOBEL: "Vontobel", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)", ONVISTA_MARKT: "onvista (Basiswert/DAX)",
-         NACHRICHTEN: "Google News"}
+NAMEN = {VONTOBEL: "Vontobel", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)", ONVISTA_AKTIEN: "onvista (Aktien)",
+         ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News"}
 QUELLE_VONTOBEL, QUELLE_ONVISTA = "vontobel", "onvista.de"   # Wert von "quelle" in meta.json
+# Basiswert/Cap bei Discount-Zertifikaten (unsere: 1,1 bis 1,4). Weit außerhalb ist es die falsche Reihe (z. B. ein Index).
+BASIS_ZU_CAP = (0.2, 5.0)
 
 
 class Sitzung:
@@ -23,7 +28,7 @@ class Sitzung:
 
     def __init__(self, start, jetzt, **kw):
         self.start, self.jetzt, self.heute, self.kw = start, jetzt, jetzt.date(), kw
-        self.sperren, self._markt = {}, {}
+        self.sperren, self._markt, self._dax = {}, {}, None
 
     def hole(self, quelle, abruf, *args, **extra):
         """abruf(*args, **kw, **extra) über quelle. Nach einer Sperre dieser Quelle: Fehler ohne Anfrage."""
@@ -42,7 +47,8 @@ class Sitzung:
         schluessel = (art, isin)
         if schluessel not in self._markt:
             try:
-                self._markt[schluessel] = self.hole(ONVISTA_MARKT, onvista.lade_wert, art, isin, self.start, self.heute)
+                quelle = ONVISTA_INDIZES if art == "INDEX" else ONVISTA_AKTIEN
+                self._markt[schluessel] = self.hole(quelle, onvista.lade_wert, art, isin, self.start, self.heute)
             except onvista.AbrufFehler as e:
                 self._markt[schluessel] = e
         erg = self._markt[schluessel]
@@ -50,6 +56,24 @@ class Sitzung:
             raise erg
         snap, hist = erg
         return snap, {d: k for d, k in hist.items() if d >= ab}
+
+
+    def dax(self):
+        """DAX für den ganzen Lauf: Vontobel, sonst onvista. Ergebnis oder Fehler gilt für den ganzen Lauf."""
+        if self._dax is None:
+            try:
+                v = self.hole(VONTOBEL, vontobel.lade_dax, self.jetzt)
+                self._dax = {"quelle": QUELLE_VONTOBEL, "kurse": v["kurse"], "tag": v["tag"]}
+            except onvista.AbrufFehler as fehler_vontobel:
+                try:
+                    snap, hist = self.markt("INDEX", onvista.DAX_ISIN, self.start.isoformat())
+                    self._dax = {"quelle": QUELLE_ONVISTA, "snapshot": snap, "historie": hist,
+                                 "tag": snap["datum_berlin"].isoformat() if snap["datum_berlin"] else None}
+                except onvista.AbrufFehler as e:
+                    self._dax = type(e)(f"DAX: {fehler_vontobel}; {e}")
+        if isinstance(self._dax, Exception):
+            raise self._dax
+        return self._dax
 
 
 def bei_vontobel(meta):
@@ -77,10 +101,15 @@ def _vontobel_produkt(sitzung, isin, meta):
         return p    # Art bleibt offen (Abruf nimmt Aktie an), der nächste Lauf fragt erneut
 
 
+def _basis_plausibel(basis, produkt):
+    cap = (produkt or {}).get("cap")
+    return bool(cap) and all(BASIS_ZU_CAP[0] <= k / cap <= BASIS_ZU_CAP[1] for k in basis.values())
+
+
 def lade_zertifikat(sitzung, isin, meta, start):
     """Kurse beim Emittenten (Vontobel), sonst bei onvista. Rückgabe dict mit "quelle" und "produkt".
 
-    Vontobel: "kurse" {Datum: Geldkurs 17:30} und "preis" (letzter Geld-/Briefkurs).
+    Vontobel: "kurse" {Datum: Geldkurs 17:30}, "basis" {Datum: Basiswert 17:30} und "preis" (letzter Geld-/Briefkurs).
     onvista: "historie" {Datum: Schlusskurs} ab start und "snapshot" (Kurse und Kennzahlen jetzt).
     """
     vontobel_bekannt = bei_vontobel(meta)
@@ -93,19 +122,29 @@ def lade_zertifikat(sitzung, isin, meta, start):
                 raise
             v = None    # Emittent noch unbekannt (oder Produktseite unbrauchbar): onvista versuchen
         if v is not None:
-            return {"quelle": QUELLE_VONTOBEL, "produkt": produkt, "kurse": v["kurse"], "preis": v["preis"]}
+            basis = v["basis"] if _basis_plausibel(v["basis"], produkt) else {}   # sonst Basiswert von onvista
+            return {"quelle": QUELLE_VONTOBEL, "produkt": produkt, "kurse": v["kurse"], "basis": basis,
+                    "preis": v["preis"]}
     z, hist = sitzung.hole(ONVISTA_ZERTIFIKATE, onvista.lade_zertifikat, isin, start, sitzung.heute)
     return {"quelle": QUELLE_ONVISTA, "produkt": z, "historie": hist, "snapshot": z}
 
 
-def lade_markt(sitzung, art, basis_isin, start):
-    """Basiswert und DAX ab start. Rückgabe {"basis": Snapshot, "dax": Snapshot, "historie": {...}}."""
+def lade_dax(sitzung, start):
+    """DAX ab start. Vontobel: {"quelle", "kurse", "tag"}; onvista: {"quelle", "snapshot", "historie", "tag"}.
+
+    "tag" ist der letzte Tag mit DAX-Kursen (ISO): Daran erkennt der Lauf den Handelstag.
+    """
+    d, ab = sitzung.dax(), start.isoformat()
+    reihe = "kurse" if d["quelle"] == QUELLE_VONTOBEL else "historie"
+    return {**d, reihe: {t: k for t, k in d[reihe].items() if t >= ab}}
+
+
+def lade_wert(sitzung, art, isin, start):
+    """Aktie oder Index bei onvista ab start (unbekannte Art gilt als Aktie). Rückgabe {"snapshot", "historie"}."""
     art = art if art in onvista.PFADE else "STOCK"
-    ab = start.isoformat()
-    basis, hist_basis = sitzung.markt(art, basis_isin, ab)
-    dax, hist_dax = sitzung.markt("INDEX", onvista.DAX_ISIN, ab)
-    return {"basis": basis, "dax": dax, "historie": {"basis": hist_basis, "dax": hist_dax}}
+    snap, hist = sitzung.markt(art, isin, start.isoformat())
+    return {"snapshot": snap, "historie": hist}
 
 
-__all__ = ["Sitzung", "bei_vontobel", "lade_zertifikat", "lade_markt", "VONTOBEL", "ONVISTA_ZERTIFIKATE",
-           "ONVISTA_MARKT", "NACHRICHTEN", "QUELLE_VONTOBEL", "QUELLE_ONVISTA"]
+__all__ = ["Sitzung", "bei_vontobel", "lade_zertifikat", "lade_dax", "lade_wert", "VONTOBEL", "ONVISTA_ZERTIFIKATE",
+           "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL", "QUELLE_ONVISTA"]

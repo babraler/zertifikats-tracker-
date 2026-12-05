@@ -39,8 +39,8 @@ class Router:
                ("/indices/", "dax_snapshot.json"), ("/DERIVATIVE/", "hist_zertifikat.json"),
                ("/STOCK/", "hist_aktie.json"), ("/INDEX/", "hist_dax.json")]
 
-    def __init__(self, fehler=None, seite=None):
-        self.urls, self.fehler, self.seite = [], fehler or {}, seite
+    def __init__(self, fehler=None, seite=None, dax=False):
+        self.urls, self.fehler, self.seite, self.dax = [], fehler or {}, seite, dax
 
     def antwort(self, url):
         for teil, code in self.fehler.items():
@@ -54,6 +54,9 @@ class Router:
         raise AssertionError("unerwartete Adresse " + url)
 
     def vontobel(self, url):
+        if self.dax and "/charts/underlyings/64/" in url:
+            teil = "tage" if f"/detail/{vontobel.BEREICH_TAGE}?" in url else "intraday"
+            return (DATEN / f"vontobel_dax_{teil}.json").read_bytes()
         if VT not in url:
             return b""
         if "/prices/" in url:
@@ -86,7 +89,7 @@ class TestSitzung(unittest.TestCase):
         self.assertEqual(r.anzahl("/derivatives/"), 1)          # die zweite Anfrage unterbleibt
         self.assertIn("onvista (Zertifikate)", str(f.exception))
         self.assertIn("429", str(f.exception))
-        s.hole(quellen.ONVISTA_MARKT, onvista.lade_wert, "STOCK", SAP, START, HEUTE)   # andere Quelle läuft weiter
+        s.hole(quellen.ONVISTA_AKTIEN, onvista.lade_wert, "STOCK", SAP, START, HEUTE)   # andere Quelle läuft weiter
         self.assertEqual(r.anzahl("/stocks/"), 1)
 
     def test_andere_fehler_sperren_nicht(self):
@@ -116,14 +119,57 @@ class TestSitzung(unittest.TestCase):
                 s.markt("STOCK", SAP, "2026-11-01")
         self.assertEqual(r.anzahl("/stocks/"), onvista.WIEDERHOLUNGEN + 1)   # nur der erste Versuch fragt an
 
-    def test_lade_markt(self):
+    def test_aktien_gesperrt_indizes_laufen_weiter(self):
+        # 04.12.2026: onvista lehnt Aktien mit 429 ab, Indizes liefert es (Sperren gelten je Kategorie)
+        r = Router(fehler={"/stocks/": 429})
+        s = sitzung(r)
+        with self.assertRaises(onvista.GesperrtFehler) as f:
+            s.markt("STOCK", SAP, "2026-11-01")
+        self.assertIn("onvista (Aktien)", str(f.exception))
+        with self.assertRaises(onvista.GesperrtFehler):
+            s.markt("STOCK", "DE0005200000", "2026-11-01")          # anderer Basiswert: keine Anfrage mehr
+        self.assertEqual(r.anzahl("/stocks/"), 1)
+        snap, _ = s.markt("INDEX", onvista.DAX_ISIN, "2026-11-01")
+        self.assertIsNotNone(snap["last"])
+        self.assertEqual(set(s.sperren), {quellen.ONVISTA_AKTIEN})
+
+    def test_lade_wert(self):
         r = Router()
         s = sitzung(r)
-        m = quellen.lade_markt(s, None, SAP, date(2026, 11, 1))     # unbekannte Art gilt als Aktie
-        quellen.lade_markt(s, "STOCK", SAP, date(2026, 11, 1))
-        self.assertEqual(set(m), {"basis", "dax", "historie"})
-        self.assertEqual(min(m["historie"]["dax"]), "2026-11-02")
+        w = quellen.lade_wert(s, None, SAP, date(2026, 11, 1))      # unbekannte Art gilt als Aktie
+        quellen.lade_wert(s, "STOCK", SAP, date(2026, 11, 1))
+        dax = quellen.lade_wert(s, "INDEX", onvista.DAX_ISIN, date(2026, 11, 1))
+        self.assertEqual(set(w), {"snapshot", "historie"})
+        self.assertEqual(min(dax["historie"]), "2026-11-02")
         self.assertEqual(len(r.urls), 4)
+
+
+class TestDax(unittest.TestCase):
+    def test_dax_von_vontobel_einmal_je_lauf(self):
+        r = Router(dax=True)
+        s = sitzung(r)
+        d = quellen.lade_dax(s, date(2026, 11, 1))
+        quellen.lade_dax(s, START)
+        self.assertEqual((d["quelle"], d["kurse"]["2026-12-04"], d["tag"]), ("vontobel", 25919.73, "2026-12-04"))
+        self.assertEqual(min(d["kurse"]), "2026-11-02")
+        self.assertEqual((r.anzahl("/underlyings/"), r.anzahl("api.onvista.de")), (2, 0))
+
+    def test_ohne_vontobel_dax_kommt_er_von_onvista(self):
+        r = Router()
+        d = quellen.lade_dax(sitzung(r), date(2026, 11, 1))
+        self.assertEqual((d["quelle"], min(d["historie"])), ("onvista.de", "2026-11-02"))
+        self.assertEqual(d["tag"], d["snapshot"]["datum_berlin"].isoformat())
+
+    def test_beide_quellen_gesperrt(self):
+        r = Router(dax=True, fehler={"/underlyings/": 429, "/indices/": 429})
+        s = sitzung(r)
+        for _ in range(2):
+            with self.assertRaises(onvista.GesperrtFehler) as f:
+                quellen.lade_dax(s, START)
+        self.assertIn("Vontobel", str(f.exception))
+        self.assertIn("onvista (Indizes)", str(f.exception))
+        self.assertEqual(len(r.urls), 2)                             # je Quelle eine Anfrage
+        self.assertIn(quellen.VONTOBEL, s.sperren)                  # gleiche Adresse: Vontobel ruht für den Lauf
 
 
 class TestQuellenwahl(unittest.TestCase):
@@ -139,8 +185,22 @@ class TestQuellenwahl(unittest.TestCase):
         self.assertEqual(z["quelle"], "vontobel")
         self.assertEqual(z["kurse"]["2026-12-03"], 146.27)
         self.assertEqual(z["preis"]["z_brief"], 147.04)
+        self.assertEqual(z["basis"]["2026-12-03"], 186.29)          # Basiswert zum selben Zeitpunkt
         self.assertIs(z["produkt"], META_VT["produkt"])
         self.assertTrue(all(u.startswith("https://markets.vontobel.com/api/") for u in r.urls))
+
+    def test_basis_plausibel_grenzen(self):
+        cap = {"cap": 200.0}
+        self.assertTrue(quellen._basis_plausibel({"a": 40.0, "b": 1000.0}, cap))   # genau 0,2 und 5
+        self.assertFalse(quellen._basis_plausibel({"a": 39.9}, cap))
+        self.assertFalse(quellen._basis_plausibel({"a": 1000.1}, cap))
+        self.assertFalse(quellen._basis_plausibel({"a": 190.0}, {}))               # ohne Cap keine Prüfung möglich
+        self.assertFalse(quellen._basis_plausibel({"a": 190.0}, None))
+
+    def test_unplausibler_basiswert_von_vontobel_wird_nicht_genommen(self):
+        meta = {"produkt": dict(META_VT["produkt"], cap=20.0)}       # SAP 186 zu Cap 20: falsche Reihe
+        z = quellen.lade_zertifikat(sitzung(Router()), VT, meta, START)
+        self.assertEqual((z["basis"], z["kurse"]["2026-12-03"]), ({}, 146.27))
 
     def test_vontobel_ohne_meta_holt_die_produktseite(self):
         r = Router()
