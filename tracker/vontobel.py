@@ -9,13 +9,18 @@ Abruf wie bei onvista: ehrlicher User-Agent, bei 403/429 sofort Abbruch (onvista
 Gespeichert wird der Geldkurs um 17:30 Uhr Berlin, den Vontobel als Tageswert führt (previousClose 17:29:55).
 Für den laufenden Tag zählt nur der 5-Minuten-Balken vor 17:30, nie ein Tagespunkt von heute (dessen Inhalt
 während des Tages ist ungeprüft). Werte vom Emittenten werden vor dem Speichern geprüft (Typ, Länge, Bereich).
+
+Seit 06.12.2026 (Sonntag, ab 00:00) antwortet Vontobel zeitweise mit leeren Kursreihen ("series": [] oder
+"points": [], isSuccess true); volle Antworten kamen nur noch aus dem Zwischenspeicher des Servers. Deshalb:
+leere Reihe erneut anfragen (_hole_reihen), und der letzte Preis ersetzt den Schlusskurs (preis_schluss).
 """
 import json
 import re
 from datetime import datetime, time, timezone
+from time import sleep
 from zoneinfo import ZoneInfo
 
-from tracker import onvista
+from tracker import kalender, onvista
 from tracker.onvista import DatenFehler
 
 # Quelle der Adressen: Netzwerkabrufe der Produktseite, geprüft am 04.12.2026.
@@ -38,6 +43,8 @@ ART_BASIS = {2: "STOCK"}   # Vontobel-Typ des Basiswerts → onvista-Art; Unbeka
 # Tageswert = Balken 17:25 (03.12.2026: 25.826,61; Xetra-Schluss laut onvista 25.812,68), wie bei den Zertifikaten.
 DAX_KENNUNG = 64
 DAX_BEREICH = (1_000.0, 100_000.0)   # Plausibilität: eine andere Reihe (Aktie, falsche Kennung) fällt sofort auf
+LEER_VERSUCHE = 3     # leere Kursreihe: so oft fragen (06.12.2026: Antworten wechselten zwischen leer und voll)
+LEER_PAUSE_S = 5.0    # Pause vor dem zweiten Versuch, vor dem dritten doppelt so lang
 # Aktien als Basiswert (05.12.2026): Kennung über /v1/underlyings/search?Query={ISIN} (SAP DE0007164600 → 82, genau
 # ein Treffer; dieselbe Kennung trägt die Basiswertreihe in den Kursreihen der Vontobel-SAP-Zertifikate).
 
@@ -113,6 +120,30 @@ def lade_preis(isin, **kw):
         return parse_preis(json.loads(inhalt))
     except (ValueError, RecursionError):
         raise DatenFehler("Vontobel-Preis ist kein gültiges JSON.") from None
+
+
+def _leer(d):
+    """True, wenn eine Kursreihen-Antwort keinen einzigen Kurs enthält (keine Reihe oder nur Reihen ohne Punkte)."""
+    try:
+        serien = d["payload"]["series"]
+    except (KeyError, TypeError):
+        return False     # falscher Aufbau: Den meldet die Auswertung danach
+    return isinstance(serien, list) and not any(isinstance(s, dict) and s.get("points") for s in serien)
+
+
+def _hole_reihen(url, **kw):
+    """Antwort einer Kursreihen-Adresse; ist sie leer, bis zu LEER_VERSUCHE Anfragen mit wachsender Pause.
+
+    Eine leere Antwort ist keine Sperre (HTTP 200, isSuccess true). Nach den Versuchen kommt sie leer zurück.
+    """
+    schlafen = kw.get("schlafen") or sleep
+    for versuch in range(LEER_VERSUCHE):
+        if versuch:
+            schlafen(LEER_PAUSE_S * versuch)
+        d = onvista.hole_json(url, **kw)
+        if not _leer(d):
+            break
+    return d
 
 
 def _serien(d, isin):
@@ -194,28 +225,61 @@ def schlusskurse(punkte, schluss=SCHLUSS, fertig=None):
     return {d: k for d, k in sorted(vorher.items()) if d in tage}
 
 
+def preis_schluss(preis, jetzt):
+    """{Tag: Geldkurs} aus dem letzten Preis, wenn er der Schlusskurs eines abgeschlossenen Tags ist; sonst leer.
+
+    Vontobel führt als Tageswert den letzten Geldkurs vor 17:30. Liegt der letzte Preis vor 17:30 und ist sein Tag
+    vorbei (ein früherer Tag oder heute ab 17:30), ist er genau dieser Wert: Er bleibt bis zum nächsten
+    Handelsbeginn stehen (06.12.2026: Preis 04.12. 17:29:59, Geld 146,73 wie die Tagesreihe). Ein Preis ab 17:30
+    zählt nicht (04.12.2026 um 17:36 stand dort ein späterer Kurs), ebenso wenig ein Preis vom 24.12. oder 31.12.:
+    Vontobel stellt dann Kurse, Xetra ruht (kalender.py).
+    """
+    p, zeit = preis["zeit"].astimezone(BERLIN), jetzt.astimezone(BERLIN)
+    if p.time() >= SCHLUSS or p > zeit or not kalender.ist_handelstag(p.date()):
+        return {}
+    if p.date() < zeit.date() or zeit.time() >= SCHLUSS:
+        return {p.date().isoformat(): preis["z_geld"]}
+    return {}
+
+
 def lade(isin, jetzt, **kw):
     """Preis, Schlusskurse {Datum: Geldkurs 17:30} und Basiswert zur selben Zeit bis heute.
 
     None, wenn es kein Vontobel-Produkt ist. "basis" ist leer, wenn Vontobel keine eindeutige Basiswertreihe liefert.
+    "hinweis" steht nur da, wenn die Tagesreihe leer blieb.
 
     Vergangene Tage kommen aus der Tagesreihe. Heute kommt nur aus den 5-Minuten-Balken und erst ab 17:30
-    (jetzt, nicht der Zeitstempel des letzten Preises: der bleibt bei ruhigem Kurs stehen).
+    (jetzt, nicht der Zeitstempel des letzten Preises: der bleibt bei ruhigem Kurs stehen). Fehlt der Tag des
+    letzten Preises in beiden Reihen (leer oder veraltet), kommt sein Geldkurs aus dem Preis (preis_schluss).
     """
     preis = lade_preis(isin, **kw)
     if preis is None:
         return None
     zeit = jetzt.astimezone(BERLIN)
     heute = zeit.date().isoformat()
-    tage = onvista.hole_json(chart_url(isin, BEREICH_TAGE), **kw)
-    kurse, basis = _bis(parse_tage(tage, isin), heute, False), _bis(parse_basis_tage(tage, isin), heute, False)
+    tage = _hole_reihen(chart_url(isin, BEREICH_TAGE), **kw)
+    leer = _leer(tage)
+    kurse, basis = {}, {}
+    if not leer:
+        kurse, basis = _bis(parse_tage(tage, isin), heute, False), _bis(parse_basis_tage(tage, isin), heute, False)
     if zeit.time() >= SCHLUSS:
-        intraday = onvista.hole_json(chart_url(isin, BEREICH_INTRADAY), **kw)
-        schluss = _bis(schlusskurse(parse_intraday(intraday, isin)), heute, True)
-        kurse = {**schluss, **kurse}
-        # Basiswert zum Schlusszeitpunkt des Zertifikats, auch wenn seine eigene Reihe vor 17:30 endet
-        basis = {**_bis(schlusskurse(parse_basis_intraday(intraday, isin), fertig=schluss), heute, True), **basis}
-    return {"preis": preis, "kurse": dict(sorted(kurse.items())), "basis": dict(sorted(basis.items()))}
+        intraday = _hole_reihen(chart_url(isin, BEREICH_INTRADAY), **kw)
+        if not _leer(intraday):
+            schluss = _bis(schlusskurse(parse_intraday(intraday, isin)), heute, True)
+            kurse = {**schluss, **kurse}
+            # Basiswert zum Schlusszeitpunkt des Zertifikats, auch wenn seine eigene Reihe vor 17:30 endet
+            basis = {**_bis(schlusskurse(parse_basis_intraday(intraday, isin), fertig=schluss), heute, True), **basis}
+    aus_preis = {d: k for d, k in _bis(preis_schluss(preis, zeit), heute, True).items() if d not in kurse}
+    erg = {"preis": preis, "kurse": dict(sorted({**kurse, **aus_preis}.items())), "basis": dict(sorted(basis.items()))}
+    if leer:
+        tag = "".join(f"; Geldkurs vom {_datum_de(d)} aus dem letzten Preis" for d in aus_preis)
+        erg["hinweis"] = f"Vontobel liefert gerade keine Kursreihe{tag}."
+    return erg
+
+
+def _datum_de(iso):
+    """2026-12-04 → 04.12.2026"""
+    return ".".join(reversed(iso.split("-")))
 
 
 def lade_dax(jetzt, **kw):
@@ -233,14 +297,17 @@ def lade_basiswert(kennung, jetzt, bereich=None, name="Basiswert", **kw):
     """Kurse eines Vontobel-Basiswerts wie beim DAX (Werte vor 17:30). bereich: (min, max) zur Plausibilität."""
     zeit = jetzt.astimezone(BERLIN)
     heute = zeit.date().isoformat()
-    punkte = _gueltig(_reihe(onvista.hole_json(basiswert_url(kennung, BEREICH_TAGE), **kw), kennung), "close")
-    alle = _je_tag(punkte)
+    tage = _hole_reihen(basiswert_url(kennung, BEREICH_TAGE), **kw)
+    if _leer(tage):
+        raise DatenFehler(f"Vontobel liefert gerade keine {name}-Kurse (leere Kursreihe).")
+    alle = _je_tag(_gueltig(_reihe(tage, kennung), "close"))
     if not alle:
         raise DatenFehler(f"Vontobel liefert keine {name}-Kurse.")
     kurse = _bis(alle, heute, False)
     if zeit.time() >= SCHLUSS:
-        intraday = onvista.hole_json(basiswert_url(kennung, BEREICH_INTRADAY), **kw)
-        balken = [(z.astimezone(BERLIN), k) for z, k in _gueltig(_reihe(intraday, kennung), "close")]
+        intraday = _hole_reihen(basiswert_url(kennung, BEREICH_INTRADAY), **kw)
+        balken = [] if _leer(intraday) else [(z.astimezone(BERLIN), k)
+                                             for z, k in _gueltig(_reihe(intraday, kennung), "close")]
         kurse = {**_bis(schlusskurse(balken), heute, True), **kurse}
         alle = {**alle, **{z.date().isoformat(): k for z, k in balken}}
     if bereich and any(not bereich[0] <= k <= bereich[1] for k in kurse.values()):
@@ -343,5 +410,5 @@ def kennzahlen(produkt, zeile):
 
 __all__ = ["preis_url", "chart_url", "basiswert_url", "suche_url", "seite_url", "lade_dax", "lade_basiswert",
            "parse_suche", "lade_aktie", "parse_preis", "lade_preis", "parse_tage", "parse_basis_tage",
-           "parse_intraday", "parse_basis_intraday",
+           "parse_intraday", "parse_basis_intraday", "preis_schluss",
            "schlusskurse", "lade", "parse_produkt", "lade_produkt", "kennzahlen"]

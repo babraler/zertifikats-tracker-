@@ -365,6 +365,107 @@ class TestLade(unittest.TestCase):
         self.assertLessEqual(max(d["kurse"]), "2026-11-30")
 
 
+# Leere Antworten wie am 06.12.2026 ab 00:00 (isSuccess true, keine Kurse)
+LEER_PRODUKT = json.dumps({"payload": {"time": {"from": 1, "to": 2}, "series": [], "lines": [], "performances": {}},
+                           "isSuccess": True, "errorCode": "00000"}).encode()
+LEER_BASISWERT = json.dumps({"payload": {"series": [{"priceIdentifier": "64", "priceType": 32, "isProduct": False,
+                                                     "points": []}]}, "isSuccess": True, "errorCode": "00000"}).encode()
+PREIS_SCHLUSS = json.dumps({"latestTimestamp": "2026-12-04T16:29:59+00:00", "latest": 146.73, "bid": 146.73,
+                            "ask": 146.79}).encode()
+SONNTAG = datetime(2026, 12, 6, 0, 50, tzinfo=BERLIN)
+
+
+class RouterLeer(Router):
+    """Wie Router, aber Kursreihen kommen leer: leer {Teil der Adresse: Zahl leerer Antworten, None = immer}."""
+
+    def __init__(self, leer, **kw):
+        super().__init__(**kw)
+        self.leer, self.pausen = dict(leer), []
+
+    def __call__(self, req, timeout=None):
+        for teil, rest in self.leer.items():
+            if teil in req.full_url and "/charts/" in req.full_url and rest != 0:
+                self.urls.append(req.full_url)
+                self.leer[teil] = None if rest is None else rest - 1
+                return FakeAntwort(LEER_BASISWERT if "/underlyings/" in req.full_url else LEER_PRODUKT)
+        return super().__call__(req, timeout)
+
+    def kw(self):
+        return {"oeffnen": self, "schlafen": self.pausen.append}
+
+
+class TestLeereReihen(unittest.TestCase):
+    """Vontobel antwortet zeitweise mit leeren Kursreihen: erneut fragen, sonst der letzte Preis als Schlusskurs."""
+
+    TAGE, INTRADAY = f"/detail/{vontobel.BEREICH_TAGE}?", f"/detail/{vontobel.BEREICH_INTRADAY}?"
+
+    def test_leer_erkennen(self):
+        self.assertTrue(vontobel._leer(json.loads(LEER_PRODUKT)))
+        self.assertTrue(vontobel._leer(json.loads(LEER_BASISWERT)))
+        self.assertFalse(vontobel._leer(lade("vontobel_tage.json")))
+        self.assertFalse(vontobel._leer(lade("vontobel_dax_tage.json")))
+        for kaputt in ({}, [], {"payload": None}, {"payload": {"series": None}}):
+            self.assertFalse(vontobel._leer(kaputt))        # falscher Aufbau meldet die Auswertung
+
+    def test_einmal_leer_dann_voll(self):
+        r = RouterLeer({self.TAGE: 1})
+        d = vontobel.lade(ISIN, MORGEN, **r.kw())
+        self.assertEqual(d["kurse"]["2026-12-03"], 146.27)
+        self.assertNotIn("hinweis", d)
+        self.assertEqual(sum(self.TAGE in u for u in r.urls), 2)
+        self.assertEqual(r.pausen, [vontobel.LEER_PAUSE_S])
+
+    def test_immer_leer_geldkurs_aus_dem_letzten_preis(self):
+        # Sonntag 00:50: Tagesreihe leer, der letzte Preis zeigt den Schlusskurs vom Freitag (17:29:59)
+        r = RouterLeer({self.TAGE: None, self.INTRADAY: None}, preis=PREIS_SCHLUSS)
+        d = vontobel.lade(ISIN, SONNTAG, **r.kw())
+        self.assertEqual(d["kurse"], {"2026-12-04": 146.73})
+        self.assertEqual(d["basis"], {})
+        self.assertEqual((d["preis"]["z_geld"], d["preis"]["z_brief"]), (146.73, 146.79))
+        self.assertEqual(d["hinweis"], "Vontobel liefert gerade keine Kursreihe; Geldkurs vom 04.12.2026 aus dem "
+                                       "letzten Preis.")
+        self.assertEqual(sum(self.TAGE in u for u in r.urls), vontobel.LEER_VERSUCHE)
+        self.assertEqual(r.pausen, [5.0, 10.0])
+        self.assertFalse(any(self.INTRADAY in u for u in r.urls))       # Minutenreihe erst ab 17:30
+
+    def test_leere_minutenreihe_am_abend_ist_kein_fehler(self):
+        r = RouterLeer({self.INTRADAY: None})
+        d = vontobel.lade(ISIN, ABEND, **r.kw())
+        self.assertEqual(d["kurse"]["2026-12-03"], 146.27)
+        self.assertNotIn("2026-12-04", d["kurse"])          # Testpreis 17:36: kein Schlusskurs
+        self.assertNotIn("hinweis", d)
+
+    def test_dax_leer_ist_ein_fehler_mit_klarer_meldung(self):
+        r = RouterLeer({"/charts/underlyings/": None})
+        with self.assertRaisesRegex(onvista.DatenFehler, "keine DAX-Kurse .leere Kursreihe"):
+            vontobel.lade_dax(ABEND, **r.kw())
+        self.assertEqual(len(r.urls), vontobel.LEER_VERSUCHE)
+
+    def test_dax_mit_leerer_minutenreihe_kommt_aus_der_tagesreihe(self):
+        r = RouterLeer({f"/charts/underlyings/{vontobel.DAX_KENNUNG}/detail/{vontobel.BEREICH_INTRADAY}": None})
+        d = vontobel.lade_dax(ABEND, **r.kw())
+        self.assertEqual(d["kurse"]["2026-12-03"], 25826.61)
+        self.assertNotIn("2026-12-04", d["kurse"])
+
+
+class TestPreisSchluss(unittest.TestCase):
+    def preis(self, tag, h, m, geld=146.73):
+        return {"z_geld": geld, "z_brief": 146.79, "zeit": datetime(2026, 12, tag, h, m, tzinfo=BERLIN)}
+
+    def test_regeln(self):
+        def jetzt(tag, h, m=0):
+            return datetime(2026, 12, tag, h, m, tzinfo=BERLIN)
+        freitag = self.preis(4, 17, 29)
+        self.assertEqual(vontobel.preis_schluss(freitag, jetzt(6, 0, 50)), {"2026-12-04": 146.73})   # Wochenende
+        self.assertEqual(vontobel.preis_schluss(freitag, jetzt(4, 17, 31)), {"2026-12-04": 146.73})  # nach 17:30
+        self.assertEqual(vontobel.preis_schluss(freitag, jetzt(4, 17, 29)), {})        # Tag noch nicht vorbei
+        self.assertEqual(vontobel.preis_schluss(self.preis(4, 17, 36), jetzt(5, 1, 0)), {})   # später Kurs
+        self.assertEqual(vontobel.preis_schluss(self.preis(4, 16, 50), jetzt(4, 18, 40)), {"2026-12-04": 146.73})
+        self.assertEqual(vontobel.preis_schluss(self.preis(7, 9, 5), jetzt(7, 3, 47)), {})     # aus der Zukunft
+        self.assertEqual(vontobel.preis_schluss(self.preis(24, 13, 59), jetzt(26, 10)), {})   # Heiligabend: Xetra ruht
+        self.assertEqual(vontobel.preis_schluss(self.preis(23, 17, 29), jetzt(24, 10)), {"2026-12-23": 146.73})
+
+
 class TestProdukt(unittest.TestCase):
     def test_stammdaten_aus_der_produktseite(self):
         html = (DATEN / "vontobel_produkt.html").read_text(encoding="utf-8")
