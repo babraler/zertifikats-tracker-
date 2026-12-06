@@ -4,7 +4,7 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 04.12.2026
 
-Zertifikat +0,10 % (+0,14 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).
+Zertifikat +0,19 % (+0,26 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).
 
 **Schlagzeilen zu SAP**
 

@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-05T12:38:04+01:00",
+  "stand": "2026-12-06T01:46:04+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-05T12:38:04+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -23,18 +23,18 @@
         }
       },
       "aktuell": {
-        "z_geld": 139.63,
-        "z_brief": null,
-        "max_ertrag_eur": 2.87,
-        "max_ertrag_pct": 2.0554322137076593,
-        "delta": 0.1067451684379912,
+        "z_geld": 139.75,
+        "z_brief": 139.93,
+        "max_ertrag_eur": 2.75,
+        "max_ertrag_pct": 1.9677996422182469,
+        "delta": 0.10434952466337855,
         "delta_berechnet": true,
-        "discount_pct": 26.787961409395976,
+        "discount_pct": 26.630662751677846,
         "cap_abstand_pct": 33.83859649122807,
         "seit_start": {
           "bezug_datum": "2026-11-09",
-          "z_eur": -0.51,
-          "z_pct": -0.363922,
+          "z_eur": -0.39,
+          "z_pct": -0.278293,
           "basis_pct": -9.880452,
           "dax_pct": -1.31554
         }
@@ -2231,25 +2231,25 @@
         {
           "datum": "2026-12-04",
           "phase": "lauf",
-          "z_geld": 139.63,
-          "z_brief": null,
-          "z_quelle": "historie",
+          "z_geld": 139.75,
+          "z_brief": 139.93,
+          "z_quelle": "emittent",
           "basis": 190.72,
           "dax": 25919.73,
-          "z_pct": 0.100366,
+          "z_pct": 0.186393,
           "basis_pct": 2.378013,
           "dax_pct": 0.360558,
-          "dz": 0.14,
-          "delta": 0.106745,
+          "dz": 0.26,
+          "delta": 0.10435,
           "beta": 0.697937,
-          "effekt_markt": 0.050041,
-          "effekt_aktie": 0.42284,
-          "effekt_zeit": 0.043737,
-          "effekt_rest": -0.376618,
+          "effekt_markt": 0.048918,
+          "effekt_aktie": 0.41335,
+          "effekt_zeit": 0.042455,
+          "effekt_rest": -0.244723,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
           "z_score": 1.192448,
-          "text": "Das Zertifikat stieg von 139,49 € auf 139,63 € (+0,14 € oder +0,10 %). Die SAP-Aktie stieg um 2,38 %, der DAX stieg um 0,36 %; davon entfallen rechnerisch etwa +0,25 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,11); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,42 €).",
+          "text": "Das Zertifikat stieg von 139,49 € auf 139,75 € (+0,26 € oder +0,19 %). Die SAP-Aktie stieg um 2,38 %, der DAX stieg um 0,36 %; davon entfallen rechnerisch etwa +0,25 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,10); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,41 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -2280,16 +2280,16 @@
               "passt": null
             }
           ],
-          "effekt_basis": 0.472881,
+          "effekt_basis": 0.462268,
           "aktie_spez_pct": 2.126366,
           "cap_abstand_pct": 33.838596,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.04373681251044559,
-          "iv": 48.82057542522516,
+          "theta_tag": 0.04245489575723127,
+          "iv": 48.17785965982549,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,10 % (+0,14 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro)."
+          "zusammenfassung": "Zertifikat +0,19 % (+0,26 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro)."
         }
       ],
       "wochen": [
@@ -2350,12 +2350,12 @@
           "bis": "2026-12-04",
           "tage": 5,
           "unvollstaendig": false,
-          "z_schnitt": 139.628,
+          "z_schnitt": 139.652,
           "basis_schnitt": 189.32,
           "dax_schnitt": 25700.976,
-          "z_vorwoche_pct": 0.177931,
-          "z_schluss": 139.63,
-          "z_woche_pct": 0.0,
+          "z_vorwoche_pct": 0.19515,
+          "z_schluss": 139.75,
+          "z_woche_pct": 0.085941,
           "basis_schluss": 190.72,
           "basis_woche_pct": -2.224956,
           "dax_schluss": 25919.73,
@@ -2363,13 +2363,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T12:38:04+01:00"
+        "ok": true,
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
-      "stand": "2026-12-05T01:51:27+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -2391,12 +2391,12 @@
       },
       "aktuell": {
         "z_geld": 192.81,
-        "z_brief": null,
+        "z_brief": 193.21,
         "max_ertrag_eur": 27.0,
         "max_ertrag_pct": 14.003423058969972,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -1.095847315436238,
+        "discount_pct": -1.3055788590603967,
         "cap_abstand_pct": -13.234156771757426,
         "seit_start": {
           "bezug_datum": "2026-11-19",
@@ -3844,7 +3844,7 @@
           "datum": "2026-12-04",
           "phase": "lauf",
           "z_geld": 192.81,
-          "z_brief": null,
+          "z_brief": 193.21,
           "z_quelle": "emittent",
           "basis": 190.72,
           "dax": 25919.73,
@@ -3964,13 +3964,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T01:51:27+01:00"
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
-      "stand": "2026-12-05T12:29:27+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -3991,18 +3991,18 @@
         }
       },
       "aktuell": {
-        "z_geld": 156.07,
-        "z_brief": 157.56,
-        "max_ertrag_eur": 3.93,
-        "max_ertrag_pct": 2.5181008521817176,
-        "delta": 0.185815208835,
-        "delta_berechnet": false,
-        "discount_pct": 15.422191207257496,
-        "cap_abstand_pct": 16.431249999999995,
+        "z_geld": 156.76,
+        "z_brief": 156.66,
+        "max_ertrag_eur": 3.24,
+        "max_ertrag_pct": 2.0668537892319527,
+        "delta": 0.15541591887718287,
+        "delta_berechnet": true,
+        "discount_pct": 17.858640939597315,
+        "cap_abstand_pct": 19.2,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 0.9001,
-          "z_pct": 0.580074,
+          "z_eur": 1.5901,
+          "z_pct": 1.024748,
           "basis_pct": 1.695638,
           "dax_pct": 1.638228
         }
@@ -5702,37 +5702,65 @@
         {
           "datum": "2026-12-04",
           "phase": "lauf",
-          "z_geld": null,
-          "z_brief": null,
-          "z_quelle": null,
+          "z_geld": 156.76,
+          "z_brief": 156.66,
+          "z_quelle": "emittent",
           "basis": 190.72,
           "dax": 25919.73,
-          "z_pct": null,
-          "basis_pct": null,
-          "dax_pct": null,
-          "dz": null,
-          "delta": null,
-          "beta": null,
-          "effekt_markt": null,
-          "effekt_aktie": null,
-          "effekt_zeit": null,
-          "effekt_rest": null,
-          "haupttreiber": null,
-          "auffaellig": null,
-          "z_score": null,
-          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
-          "verdikt": null,
-          "nachrichten": [],
-          "effekt_basis": null,
-          "aktie_spez_pct": null,
-          "cap_abstand_pct": null,
-          "delta_geschaetzt": null,
-          "beta_geschaetzt": null,
-          "theta_tag": null,
-          "iv": null,
-          "kz_berechnet": false,
+          "z_pct": 0.442109,
+          "basis_pct": 2.378013,
+          "dax_pct": 0.360558,
+          "dz": 0.69,
+          "delta": 0.155416,
+          "beta": 0.697937,
+          "effekt_markt": 0.072858,
+          "effekt_aktie": 0.615635,
+          "effekt_zeit": 0.056602,
+          "effekt_rest": -0.055095,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": 1.188248,
+          "text": "Das Zertifikat stieg von 156,07 € auf 156,76 € (+0,69 € oder +0,44 %). Die SAP-Aktie stieg um 2,38 %, der DAX stieg um 0,36 %; davon entfallen rechnerisch etwa +0,25 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,16 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,69 € an, der Zeitwert trug +0,06 € bei. Haupttreiber des Tages: Aktie selbst (+0,62 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an",
+              "quelle": "Finanztrends",
+              "zeit": "2026-12-04T05:23:17+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWdKemJmaVJRcC1FWGJ1Q3hFZWpsYTRSNkZENFQ1ZmRvbzEzaVlyWEx2Vm9GNWpqRE00aS1ZUGEyY055OFJ2ZEhVMjc0ajR2ZU42UzdjaFAyVTlCUF9jVmItZ3FtdnY5LU56LUozMEFlSkViVUFVb2JEbW1XbDJ6V25YTTFRN2NCcnM4?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "positiv",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie: CEO Klein gibt keine Jobgarantie im KI-Umbruch",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-04T16:49:55+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWFSblcwZXE4ck5sMnFwSkEzc01QUTZZQ2s3UzYzV0JLZU1jVzBQcEpJRlo4dVE5Q2tJd2s4OVBEX3FmejExOXo4TFdiV19mdTFtWXNkVmNhWUlKWDlCYUFTbTZRMGJ6M3h6NURWdnF2SXJmTHo1RnM4LVZPRVB1TDR0UWdkYkYwcFJzNE9XUEg0U2pxSE8yM1dQRW5ka29XM2VsOVpYMnZYNHZzdWtWZEZJcnpLU281V1Rj?oc=5",
+              "kategorie": "Personalie",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP-Aktie: Analysten sehen Mega-Chance – kommt jetzt die Wende?",
+              "quelle": "sharedeals.de",
+              "zeit": "2026-12-04T16:24:57+01:00",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOektzd0dPWXdPb0JveHBldEprZjhhdEdQdklYR0RwSGZvVG81WXlTaGk1dkkxbEhSSWpRTXlVellkdlBtVENGbURERERVaVJjT0ZMeEJhY0cxRC1KV0JjLWpfelR2Z0wyZ0cxMHpXTXI2M2NyamxqSnpULUswTWE4VTBVQ0UtcEpBaFVmcUlJSQ?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": 0.688493,
+          "aktie_spez_pct": 2.126366,
+          "cap_abstand_pct": 19.2,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.056602428833514296,
+          "iv": 41.66388243840237,
+          "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro)."
+          "zusammenfassung": "Zertifikat +0,44 % (+0,69 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro)."
         }
       ],
       "wochen": [
@@ -5774,14 +5802,14 @@
           "woche": "2026-W49",
           "von": "2026-11-30",
           "bis": "2026-12-04",
-          "tage": 4,
-          "unvollstaendig": true,
-          "z_schnitt": 156.234975,
+          "tage": 5,
+          "unvollstaendig": false,
+          "z_schnitt": 156.33998,
           "basis_schnitt": 189.32,
           "dax_schnitt": 25700.976,
-          "z_vorwoche_pct": 0.317821,
-          "z_schluss": 156.07,
-          "z_woche_pct": -0.25564,
+          "z_vorwoche_pct": 0.385245,
+          "z_schluss": 156.76,
+          "z_woche_pct": 0.185339,
           "basis_schluss": 190.72,
           "basis_woche_pct": -2.224956,
           "dax_schluss": 25919.73,
@@ -5789,13 +5817,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T12:29:27+01:00"
+        "ok": true,
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
-      "stand": "2026-12-05T01:51:27+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -5817,12 +5845,12 @@
       },
       "aktuell": {
         "z_geld": 146.73,
-        "z_brief": null,
+        "z_brief": 146.79,
         "max_ertrag_eur": 3.27,
         "max_ertrag_pct": 2.228583111838077,
         "delta": 0.12941434625202142,
         "delta_berechnet": true,
-        "discount_pct": 23.065226510067117,
+        "discount_pct": 23.03376677852349,
         "cap_abstand_pct": 27.146666666666665,
         "seit_start": {
           "bezug_datum": "2026-11-19",
@@ -7528,7 +7556,7 @@
           "datum": "2026-12-04",
           "phase": "lauf",
           "z_geld": 146.73,
-          "z_brief": null,
+          "z_brief": 146.79,
           "z_quelle": "emittent",
           "basis": 190.72,
           "dax": 25919.73,
@@ -7642,13 +7670,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T01:51:27+01:00"
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
-      "stand": "2026-12-05T01:51:27+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -7670,12 +7698,12 @@
       },
       "aktuell": {
         "z_geld": 77.03,
-        "z_brief": null,
+        "z_brief": 77.19,
         "max_ertrag_eur": 1.97,
         "max_ertrag_pct": 2.557445151239775,
         "delta": 0.3242045928378283,
         "delta_berechnet": true,
-        "discount_pct": 6.585010914382727,
+        "discount_pct": 6.390977443609014,
         "cap_abstand_pct": 4.37974683544303,
         "seit_start": {
           "bezug_datum": "2026-11-20",
@@ -9242,7 +9270,7 @@
           "datum": "2026-12-04",
           "phase": "lauf",
           "z_geld": 77.03,
-          "z_brief": null,
+          "z_brief": 77.19,
           "z_quelle": "emittent",
           "basis": 82.46,
           "dax": 25919.73,
@@ -9339,13 +9367,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T01:51:27+01:00"
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
-      "stand": "2026-12-05T01:51:27+01:00",
+      "stand": "2026-12-06T01:46:04+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -9367,12 +9395,12 @@
       },
       "aktuell": {
         "z_geld": 76.54,
-        "z_brief": null,
+        "z_brief": 76.57,
         "max_ertrag_eur": 3.46,
         "max_ertrag_pct": 4.520512150509529,
         "delta": 0.3879514291396413,
         "delta_berechnet": true,
-        "discount_pct": 7.1792384186271985,
+        "discount_pct": 7.14285714285714,
         "cap_abstand_pct": 3.074999999999992,
         "seit_start": {
           "bezug_datum": "2026-11-27",
@@ -10764,7 +10792,7 @@
           "datum": "2026-12-04",
           "phase": "lauf",
           "z_geld": 76.54,
-          "z_brief": null,
+          "z_brief": 76.57,
           "z_quelle": "emittent",
           "basis": 82.46,
           "dax": 25919.73,
@@ -10844,9 +10872,9 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T01:51:27+01:00"
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T01:46:04+01:00"
       }
     },
     {
@@ -10872,7 +10900,7 @@
       },
       "aktuell": {
         "z_geld": 73.02,
-        "z_brief": null,
+        "z_brief": 73.05,
         "max_ertrag_eur": 1.98,
         "max_ertrag_pct": 2.71158586688579,
         "delta": 0.2439040989413206,
@@ -12129,7 +12157,7 @@
           "datum": "2026-12-04",
           "phase": "lauf",
           "z_geld": 73.02,
-          "z_brief": null,
+          "z_brief": 73.05,
           "z_quelle": "emittent",
           "basis": 82.46,
           "dax": 25919.73,
@@ -12210,43 +12238,43 @@
       ],
       "status": {
         "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
         "letzter_lauf": "2026-12-05T01:51:27+01:00"
       }
     }
   ],
   "status": {
     "ok": false,
-    "meldung": "DE000JE3NTM6: DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000BE4S0F9: Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000UN3TQH3: DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY26180: Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VJ996M9: Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25L94: Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder. | DE000VY25MH8: Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-    "letzter_lauf": "2026-12-05T12:38:04+01:00",
+    "meldung": "DE000VY25MH8: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+    "letzter_lauf": "2026-12-06T01:46:04+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
-        "ok": false,
-        "meldung": "DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000BE4S0F9": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000UN3TQH3": {
-        "ok": false,
-        "meldung": "DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000VY26180": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000VJ996M9": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000VY25L94": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000VY25MH8": {
         "ok": false,
-        "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
       }
     }
   },
