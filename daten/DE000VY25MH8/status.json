@@ -1,5 +1,5 @@
 {
   "ok": false,
-  "meldung": "Vontobel: Vontobel liefert keine Kursreihe für dieses Zertifikat.; DAX: Vontobel: Vontobel liefert keine DAX-Kurse.; onvista (Indizes): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; Basiswert: Vontobel: Vontobel liefert keine Basiswert-Kurse.; onvista (Aktien): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-06T00:50:43+01:00"
+  "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
+  "letzter_lauf": "2026-12-06T01:46:04+01:00"
 }
