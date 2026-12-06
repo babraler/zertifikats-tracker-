@@ -1,7 +1,7 @@
 {
-  "ok": false,
-  "meldung": "DE000VY25MH8: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-06T01:46:04+01:00",
+  "ok": true,
+  "meldung": "",
+  "letzter_lauf": "2026-12-06T02:00:50+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
@@ -28,8 +28,8 @@
       "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
     },
     "DE000VY25MH8": {
-      "ok": false,
-      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
     }
   }
 }

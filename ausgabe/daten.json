@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-06T01:46:04+01:00",
+  "stand": "2026-12-06T02:00:50+01:00",
   "zertifikate": [
     {
       "stand": "2026-12-06T01:46:04+01:00",
@@ -10878,7 +10878,7 @@
       }
     },
     {
-      "stand": "2026-12-05T01:51:27+01:00",
+      "stand": "2026-12-06T02:00:50+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -10905,7 +10905,7 @@
         "max_ertrag_pct": 2.71158586688579,
         "delta": 0.2439040989413206,
         "delta_berechnet": true,
-        "discount_pct": 11.447974775648795,
+        "discount_pct": 11.411593499878725,
         "cap_abstand_pct": 9.946666666666658,
         "seit_start": {
           "bezug_datum": "2026-11-27",
@@ -12237,16 +12237,16 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-05T01:51:27+01:00"
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04.",
+        "letzter_lauf": "2026-12-06T02:00:50+01:00"
       }
     }
   ],
   "status": {
-    "ok": false,
-    "meldung": "DE000VY25MH8: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.",
-    "letzter_lauf": "2026-12-06T01:46:04+01:00",
+    "ok": true,
+    "meldung": "",
+    "letzter_lauf": "2026-12-06T02:00:50+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
@@ -12273,8 +12273,8 @@
         "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       },
       "DE000VY25MH8": {
-        "ok": false,
-        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
       }
     }
   },
