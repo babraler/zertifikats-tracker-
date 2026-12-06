@@ -448,6 +448,57 @@ class TestLeereReihen(unittest.TestCase):
         self.assertNotIn("2026-12-04", d["kurse"])
 
 
+class RouterOhnePreis(Router):
+    """Wie Router, aber der Preis kommt die ersten n Male leer (wie HTTP 204); n None: immer."""
+
+    def __init__(self, n=None, **kw):
+        super().__init__(**kw)
+        self.n, self.pausen = n, []
+
+    def __call__(self, req, timeout=None):
+        if "/prices/" in req.full_url and self.n != 0:
+            self.urls.append(req.full_url)
+            self.n = None if self.n is None else self.n - 1
+            return FakeAntwort(b"")
+        return super().__call__(req, timeout)
+
+    def kw(self):
+        return {"oeffnen": self, "schlafen": self.pausen.append}
+
+
+class TestLeererPreis(unittest.TestCase):
+    """06.12.2026 01:46: Preis eines bekannten Vontobel-Produkts kurz leer. Leer heißt sonst: kein Vontobel-Produkt."""
+
+    def preise(self, r):
+        return sum("/prices/" in u for u in r.urls)
+
+    def test_unbekanntes_produkt_fragt_nur_einmal(self):
+        r = RouterOhnePreis()
+        self.assertIsNone(vontobel.lade("DE000UN3TQH3", ABEND, **r.kw()))
+        self.assertEqual((len(r.urls), r.pausen), (1, []))
+
+    def test_bekanntes_produkt_fragt_erneut(self):
+        r = RouterOhnePreis(n=1)
+        d = vontobel.lade(ISIN, ABEND, bekannt=True, **r.kw())
+        self.assertEqual((d["preis"]["z_brief"], d["kurse"]["2026-12-03"]), (147.04, 146.27))
+        self.assertNotIn("hinweis", d)
+        self.assertEqual((self.preise(r), r.pausen), (2, [5.0]))
+
+    def test_bekanntes_produkt_ohne_preis_kurse_aus_der_reihe(self):
+        r = RouterOhnePreis()
+        d = vontobel.lade(ISIN, ABEND, bekannt=True, **r.kw())
+        self.assertIsNone(d["preis"])
+        self.assertEqual((d["kurse"]["2026-12-03"], d["basis"]["2026-12-03"]), (146.27, 186.29))
+        self.assertEqual(d["hinweis"], "Vontobel liefert gerade keinen Preis; Geldkurse aus der Kursreihe, ohne Briefkurs.")
+        self.assertEqual((self.preise(r), r.pausen), (3, [5.0, 10.0]))
+
+    def test_weder_preis_noch_reihe_ist_ein_fehler(self):
+        r = RouterLeer({f"/detail/{vontobel.BEREICH_TAGE}?": None}, preis=b"")
+        with self.assertRaisesRegex(onvista.DatenFehler, "weder Preis noch Kursreihe"):
+            vontobel.lade(ISIN, SONNTAG, bekannt=True, **r.kw())
+        self.assertEqual(r.pausen, [5.0, 10.0, 5.0, 10.0])     # je drei Versuche für Preis und Tagesreihe
+
+
 class TestPreisSchluss(unittest.TestCase):
     def preis(self, tag, h, m, geld=146.73):
         return {"z_geld": geld, "z_brief": 146.79, "zeit": datetime(2026, 12, tag, h, m, tzinfo=BERLIN)}

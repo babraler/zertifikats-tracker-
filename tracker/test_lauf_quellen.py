@@ -78,6 +78,13 @@ class RouterAbkuehlung(RouterHeute):
             raise
 
 
+class RouterOhnePreis(RouterHeute):
+    """Wie RouterHeute, aber Vontobel liefert keinen Preis (leere Antwort wie bei einem fremden Produkt)."""
+
+    def vontobel(self, url):
+        return b"" if "/prices/" in url else super().vontobel(url)
+
+
 class MitConfig(Basis):
     ZERTIFIKATE = [VT]
 
@@ -136,6 +143,19 @@ class TestVontobel(MitConfig):
     def test_vor_schluss_kein_kurs_von_heute(self):
         self.lauf(RouterHeute(), jetzt=datetime(2026, 12, 4, 10, 0, tzinfo=BERLIN))
         self.assertEqual(self.zeilen().get("2026-12-04", {}).get("z_geld", ""), "")
+
+    def test_leerer_preis_bei_bekanntem_produkt_kurse_aus_der_reihe_ohne_onvista(self):
+        # 06.12.2026 01:46: Der Preis kam kurz leer; der Lauf hielt VY25MH8 für fremd und fragte onvista (429)
+        self.lauf(RouterHeute(), jetzt=datetime(2026, 12, 4, 10, 0, tzinfo=BERLIN))   # meta.json: Vontobel
+        r = RouterOhnePreis()
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        self.assertEqual(sum("/prices/" in u for u in r.urls), 3)
+        self.assertFalse(any("/derivatives/" in u or "/DERIVATIVE/" in u for u in r.urls))
+        z = self.zeilen()
+        self.assertEqual((z["2026-12-03"]["z_geld"], z["2026-12-04"]["z_quelle"]), ("146.27", "emittent"))
+        self.assertTrue(z["2026-12-04"]["z_geld"])
+        self.assertEqual(z["2026-12-04"]["z_brief"], "")                # den gibt es nur mit dem Preis
+        self.assertIn("keinen Preis", self.status(VONTOBEL_ISIN)["meldung"])
 
     def test_gespeicherte_stammdaten_ersparen_die_produktseite(self):
         self.lauf(Router(), jetzt=ABEND)

@@ -131,19 +131,36 @@ def _leer(d):
     return isinstance(serien, list) and not any(isinstance(s, dict) and s.get("points") for s in serien)
 
 
+def _wiederholt(holen, ist_leer, versuche, **kw):
+    """holen() bis zu versuche Mal, solange die Antwort leer ist; Pause LEER_PAUSE_S, vor dem dritten doppelt so lang.
+
+    Nach den Versuchen kommt die letzte Antwort zurück, auch wenn sie leer ist.
+    """
+    schlafen = kw.get("schlafen") or sleep
+    for versuch in range(versuche):
+        if versuch:
+            schlafen(LEER_PAUSE_S * versuch)
+        antwort = holen()
+        if not ist_leer(antwort):
+            break
+    return antwort
+
+
 def _hole_reihen(url, **kw):
     """Antwort einer Kursreihen-Adresse; ist sie leer, bis zu LEER_VERSUCHE Anfragen mit wachsender Pause.
 
     Eine leere Antwort ist keine Sperre (HTTP 200, isSuccess true). Nach den Versuchen kommt sie leer zurück.
     """
-    schlafen = kw.get("schlafen") or sleep
-    for versuch in range(LEER_VERSUCHE):
-        if versuch:
-            schlafen(LEER_PAUSE_S * versuch)
-        d = onvista.hole_json(url, **kw)
-        if not _leer(d):
-            break
-    return d
+    return _wiederholt(lambda: onvista.hole_json(url, **kw), _leer, LEER_VERSUCHE, **kw)
+
+
+def _hole_preis(isin, bekannt, **kw):
+    """Letzter Preis oder None, wenn die Antwort leer bleibt.
+
+    Leer heißt sonst: kein Vontobel-Produkt (204). Ist es laut meta.json eines (bekannt), ist eine leere Antwort eine
+    Störung (06.12.2026 01:46: DE000VY25MH8 leer, wenige Minuten später wieder da): dann bis zu LEER_VERSUCHE Anfragen.
+    """
+    return _wiederholt(lambda: lade_preis(isin, **kw), lambda p: p is None, LEER_VERSUCHE if bekannt else 1, **kw)
 
 
 def _serien(d, isin):
@@ -242,23 +259,27 @@ def preis_schluss(preis, jetzt):
     return {}
 
 
-def lade(isin, jetzt, **kw):
+def lade(isin, jetzt, bekannt=False, **kw):
     """Preis, Schlusskurse {Datum: Geldkurs 17:30} und Basiswert zur selben Zeit bis heute.
 
-    None, wenn es kein Vontobel-Produkt ist. "basis" ist leer, wenn Vontobel keine eindeutige Basiswertreihe liefert.
-    "hinweis" steht nur da, wenn die Tagesreihe leer blieb.
+    None, wenn es kein Vontobel-Produkt ist. bekannt: laut meta.json ein Vontobel-Produkt; bleibt der Preis dann leer,
+    ist "preis" None und die Kurse kommen allein aus den Reihen (ohne Briefkurs). Liefert Vontobel weder Preis noch
+    Tagesreihe: DatenFehler. "basis" ist leer, wenn Vontobel keine eindeutige Basiswertreihe liefert. "hinweis" steht
+    nur da, wenn der Preis oder die Tagesreihe leer blieb.
 
     Vergangene Tage kommen aus der Tagesreihe. Heute kommt nur aus den 5-Minuten-Balken und erst ab 17:30
     (jetzt, nicht der Zeitstempel des letzten Preises: der bleibt bei ruhigem Kurs stehen). Fehlt der Tag des
     letzten Preises in beiden Reihen (leer oder veraltet), kommt sein Geldkurs aus dem Preis (preis_schluss).
     """
-    preis = lade_preis(isin, **kw)
-    if preis is None:
+    preis = _hole_preis(isin, bekannt, **kw)
+    if preis is None and not bekannt:
         return None
     zeit = jetzt.astimezone(BERLIN)
     heute = zeit.date().isoformat()
     tage = _hole_reihen(chart_url(isin, BEREICH_TAGE), **kw)
     leer = _leer(tage)
+    if leer and preis is None:
+        raise DatenFehler("Vontobel liefert gerade weder Preis noch Kursreihe (leere Antworten).")
     kurse, basis = {}, {}
     if not leer:
         kurse, basis = _bis(parse_tage(tage, isin), heute, False), _bis(parse_basis_tage(tage, isin), heute, False)
@@ -269,9 +290,13 @@ def lade(isin, jetzt, **kw):
             kurse = {**schluss, **kurse}
             # Basiswert zum Schlusszeitpunkt des Zertifikats, auch wenn seine eigene Reihe vor 17:30 endet
             basis = {**_bis(schlusskurse(parse_basis_intraday(intraday, isin), fertig=schluss), heute, True), **basis}
-    aus_preis = {d: k for d, k in _bis(preis_schluss(preis, zeit), heute, True).items() if d not in kurse}
+    aus_preis = {}
+    if preis is not None:
+        aus_preis = {d: k for d, k in _bis(preis_schluss(preis, zeit), heute, True).items() if d not in kurse}
     erg = {"preis": preis, "kurse": dict(sorted({**kurse, **aus_preis}.items())), "basis": dict(sorted(basis.items()))}
-    if leer:
+    if preis is None:
+        erg["hinweis"] = "Vontobel liefert gerade keinen Preis; Geldkurse aus der Kursreihe, ohne Briefkurs."
+    elif leer:
         tag = "".join(f"; Geldkurs vom {_datum_de(d)} aus dem letzten Preis" for d in aus_preis)
         erg["hinweis"] = f"Vontobel liefert gerade keine Kursreihe{tag}."
     return erg
