@@ -1,7 +1,7 @@
 """Tests für lauf.py mit mehreren Quellen: Vontobel-Kurse, Sperren je Quelle, Teilergebnisse (Netz gemockt)."""
 import json
 import unittest
-from datetime import date, datetime
+from datetime import date, datetime, time
 from zoneinfo import ZoneInfo
 
 import lauf
@@ -224,9 +224,11 @@ class TestDaxVontobel(MitConfig):
 
 
 class TestHandelstag(unittest.TestCase):
-    """Der DAX entscheidet; ein früherer Tag braucht zwei Zeugen."""
+    """Zeigt ein Zeuge heute, ist heute Handelstag. Sonst der neueste Zeuge, nach Schluss an einem Handelstag aber
+    keiner (unklar)."""
 
     HEUTE, GESTERN = date(2026, 12, 4), date(2026, 12, 3)
+    NACHT, ABEND = time(1, 51), time(18, 40)
 
     def markt(self, dax=None, basis=None):
         return {"dax": {"tag": dax.isoformat()} if dax else None,
@@ -235,36 +237,67 @@ class TestHandelstag(unittest.TestCase):
     def zert(self, tag):
         return {"quelle": "vontobel", "preis": {"zeit": datetime.combine(tag, datetime.min.time(), BERLIN)}}
 
-    def test_regeln(self):
-        h, g = self.HEUTE, self.GESTERN
-        self.assertEqual(lauf._handelstag(self.markt(dax=h), None, h), h)
-        self.assertIsNone(lauf._handelstag(self.markt(dax=g), self.zert(h), h))      # 24.12.: Preis ja, DAX nein
-        self.assertEqual(lauf._handelstag(self.markt(), self.zert(h), h), h)         # ohne DAX genügt der Preis
-        self.assertEqual(lauf._handelstag(self.markt(basis=h), None, h), h)          # oder der Basiswert
-        self.assertEqual(lauf._handelstag(self.markt(dax=g, basis=g), None, h), g)   # zwei Zeugen: gestern
-        self.assertIsNone(lauf._handelstag(self.markt(dax=g), None, h))              # ein Zeuge reicht nicht
-        self.assertIsNone(lauf._handelstag(self.markt(), None, h))
+    def ht(self, markt, zert, heute, zeit):
+        return lauf._handelstag(markt, zert, heute, datetime.combine(heute, zeit, BERLIN))
 
-    def test_ruhiger_preis_sperrt_keinen_handelstag(self):
-        # DAX von heute verspätet, Zertifikat ruhig (Zeitstempel von gestern): kein "kein Handelstag", sonst
-        # wäre heute für die übrigen Läufe gesperrt und Brief, Delta, Theta, IV fehlten für immer.
+    def test_heute(self):
         h, g = self.HEUTE, self.GESTERN
-        self.assertIsNone(lauf._handelstag(self.markt(dax=g), self.zert(g), h))
+        for zeit in (self.NACHT, self.ABEND):
+            self.assertEqual(self.ht(self.markt(dax=h), None, h, zeit), h)
+            self.assertEqual(self.ht(self.markt(), self.zert(h), h, zeit), h)        # ohne DAX genügt der Preis
+            self.assertEqual(self.ht(self.markt(basis=h), None, h, zeit), h)         # oder der Basiswert
+            self.assertEqual(self.ht(self.markt(dax=g), self.zert(h), h, zeit), h)   # DAX hinkt hinterher
+            self.assertIsNone(self.ht(self.markt(), None, h, zeit))
+
+    def test_nach_schluss_ohne_kurs_von_heute_unklar(self):
+        # Ein früherer Tag würde die übrigen Abendläufe sperren, obwohl nur die Quellen hinterherhinken
+        h, g = self.HEUTE, self.GESTERN
+        self.assertIsNone(self.ht(self.markt(dax=g, basis=g), self.zert(g), h, self.ABEND))
+        self.assertIsNone(self.ht(self.markt(dax=g), None, h, self.ABEND))
+
+    def test_vor_schluss_der_neueste_zeuge(self):
+        # Dienstag 01:51 nach einem Montag: alle Quellen zeigen noch den Montag
+        h, g = self.HEUTE, self.GESTERN
+        self.assertEqual(self.ht(self.markt(dax=g, basis=g), None, h, self.NACHT), g)
+        self.assertEqual(self.ht(self.markt(dax=g), None, h, self.NACHT), g)
+        # DAX und Basiswert aus einem veralteten Zwischenspeicher: der Preis des Zertifikats zeigt den Montag
+        vorgestern = date(2026, 12, 2)
+        self.assertEqual(self.ht(self.markt(dax=vorgestern, basis=vorgestern), self.zert(g), h, self.NACHT), g)
 
     def test_vontobel_zertifikat_bringt_den_basiswert_als_zeugen_mit(self):
-        # Dienstag 01:51 nach einem Montag: DAX und SAP-Reihe des Zertifikats enden am Montag
         h, g = self.HEUTE, self.GESTERN
-        zert = {**self.zert(g), "basis": {"2026-12-02": 189.13, "2026-12-03": 186.29}}
-        self.assertEqual(lauf._handelstag(self.markt(dax=g), zert, h), g)
-        self.assertIsNone(lauf._handelstag(self.markt(dax=g), {**zert, "basis": {"2026-12-02": 189.13}}, h))
-        self.assertIsNone(lauf._handelstag(self.markt(dax=g), {**zert, "basis": {}}, h))
+        zert = {"quelle": "vontobel", "preis": {"zeit": datetime(2026, 12, 2, 17, 29, tzinfo=BERLIN)},
+                "basis": {"2026-12-02": 189.13, "2026-12-03": 186.29}}
+        self.assertEqual(self.ht(self.markt(), zert, h, self.NACHT), g)
+
+    def test_emittenten_zeugen(self):
+        # J.P. Morgan und UniCredit: Tag des 17:30-Kurses und Stand des Briefkurses; onvista: Snapshot
+        samstag, f = date(2026, 12, 5), self.HEUTE
+        for zert in ({"quelle": "unicredit", "schluss": {"2026-12-04": 156.76}, "brief": None},
+                     {"quelle": "jpmorgan", "schluss": {}, "brief": {"z_brief": 139.95, "datum": f}},
+                     {"quelle": "onvista.de", "snapshot": {"datum_berlin": f}}):
+            self.assertEqual(self.ht(self.markt(), zert, samstag, self.NACHT), f, zert["quelle"])
+        self.assertIsNone(self.ht(self.markt(), {"quelle": "jpmorgan", "schluss": {}, "brief": None}, samstag,
+                                  self.NACHT))
 
     def test_wochenende(self):
         samstag, sonntag = date(2026, 12, 5), date(2026, 12, 6)
-        self.assertEqual(lauf._handelstag(self.markt(dax=self.HEUTE), self.zert(self.HEUTE), samstag), self.HEUTE)
-        self.assertEqual(lauf._handelstag(self.markt(dax=self.HEUTE), None, sonntag), self.HEUTE)
-        self.assertIsNone(lauf._handelstag(self.markt(dax=samstag), None, samstag))  # nie heute am Wochenende
-        self.assertIsNone(lauf._handelstag(self.markt(), self.zert(samstag), samstag))
+        self.assertEqual(self.ht(self.markt(dax=self.HEUTE), self.zert(self.HEUTE), samstag, self.ABEND), self.HEUTE)
+        self.assertEqual(self.ht(self.markt(dax=self.HEUTE), None, sonntag, self.NACHT), self.HEUTE)
+        self.assertEqual(self.ht(self.markt(), self.zert(self.HEUTE), sonntag, self.NACHT), self.HEUTE)  # ohne DAX
+        self.assertEqual(self.ht(self.markt(dax=self.GESTERN), self.zert(self.HEUTE), samstag, self.NACHT),
+                         self.HEUTE)                                                  # neuester Zeuge
+        self.assertIsNone(self.ht(self.markt(dax=samstag), None, samstag, self.ABEND))  # nie heute am Wochenende
+        self.assertIsNone(self.ht(self.markt(), self.zert(samstag), samstag, self.ABEND))
+
+    def test_feiertage_nach_kalender(self):
+        # 24.12.2026 (Donnerstag): Vontobel stellt Preise, Xetra ruht; der 23.12. bleibt der letzte Handelstag
+        heiligabend, vortag = date(2026, 12, 24), date(2026, 12, 23)
+        for zeit in (self.NACHT, self.ABEND):
+            self.assertEqual(self.ht(self.markt(dax=vortag), self.zert(heiligabend), heiligabend, zeit), vortag)
+        self.assertIsNone(self.ht(self.markt(), self.zert(heiligabend), date(2026, 12, 25), self.NACHT))
+        self.assertEqual(self.ht(self.markt(dax=vortag), self.zert(heiligabend), date(2026, 12, 28), self.NACHT),
+                         vortag)
 
 
 class TestTeilergebnisse(MitConfig):
@@ -323,7 +356,7 @@ class TestBasiswertVontobel(MitConfig):
 
     def test_handelstag_aus_dem_vontobel_basiswert(self):
         markt = {"dax": None, "basis": {"quelle": "vontobel", "kurse": {}, "tag": "2026-12-04"}}
-        self.assertEqual(lauf._handelstag(markt, None, date(2026, 12, 4)), date(2026, 12, 4))
+        self.assertEqual(lauf._handelstag(markt, None, date(2026, 12, 4), ABEND), date(2026, 12, 4))
         self.assertIsNone(lauf._letzter_tag({"quelle": "vontobel", "kurse": {}, "tag": None}))
 
 
@@ -342,6 +375,12 @@ class RouterJPMorgan(RouterSap):
         return super().__call__(req, timeout)
 
 
+META_JPM = {"produkt": {"isin": JPM, "wkn": "JE3NTM", "name": "DISCOUNT CERTIFICATE AUF SAP SE",
+                        "emittent": "J.P. Morgan", "cap": 142.5, "bezug": 1.0, "faellig": "2027-03-19",
+                        "basis_name": "SAP", "basis_isin": "DE0007164600", "basis_art": "STOCK"},
+            "quelle": "onvista.de"}
+
+
 class TestJPMorgan(MitConfig):
     """J.P.-Morgan-Zertifikat, wenn onvista Zertifikate und Aktien ablehnt (Lage am 04./05.12.2026)."""
 
@@ -351,11 +390,7 @@ class TestJPMorgan(MitConfig):
         super().setUp()
         ordner = self.pfad("daten", JPM)
         ordner.mkdir(parents=True)
-        meta = {"produkt": {"isin": JPM, "wkn": "JE3NTM", "name": "DISCOUNT CERTIFICATE AUF SAP SE",
-                            "emittent": "J.P. Morgan", "cap": 142.5, "bezug": 1.0, "faellig": "2027-03-19",
-                            "basis_name": "SAP", "basis_isin": "DE0007164600", "basis_art": "STOCK"},
-                "quelle": "onvista.de"}
-        (ordner / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
+        (ordner / "meta.json").write_text(json.dumps(META_JPM), encoding="utf-8")
 
     def test_kurse_von_jpmorgan_tag_vollstaendig(self):
         r = RouterJPMorgan(fehler={"/derivatives/": 429, "/stocks/": 429})
@@ -537,6 +572,84 @@ class TestNachholen(MitConfig):
         self.lauf(r3, jetzt=datetime(2026, 12, 5, 13, 40, tzinfo=BERLIN))
         self.assertTrue(r3.urls)
         self.assertEqual(self.zeilen()["2026-12-04"]["z_brief"], "147.04")
+
+
+class RouterSonntag(RouterSap):
+    """Lage am 06.12.2026 um 00:50: Vontobel liefert leere Kursreihen (Zertifikate, DAX, SAP), aber noch den letzten
+    Preis vom Freitag (17:29:59); onvista lehnt Zertifikate, Aktien und Indizes ab; J.P. Morgan und UniCredit zeigen
+    den Freitag (UniCredit beschriftet seine Minutenreihe mit dem Sonntag)."""
+
+    LEER = json.dumps({"payload": {"series": []}, "isSuccess": True, "errorCode": "00000"}).encode()
+    PREIS = {"latestTimestamp": "2026-12-04T16:29:59+00:00", "latest": 146.73, "bid": 146.73, "ask": 146.79}
+
+    def __init__(self, **kw):
+        from tracker.test_jpmorgan import Router as JpmRouter
+        from tracker.test_unicredit import Router as UcRouter
+        from tracker.test_unicredit import intraday_bis
+        super().__init__(fehler={"/derivatives/": 429, "/stocks/": 429, "/indices/": 429}, **kw)
+        self.jpm = JpmRouter(fehler=self.fehler)
+        self.uc = UcRouter(intraday=intraday_bis(datetime(2026, 12, 4, 23, 59, tzinfo=BERLIN), "2026-12-06"),
+                           fehler=self.fehler)
+
+    def vontobel(self, url):
+        if "/charts/" in url:
+            return self.LEER
+        if "/prices/" in url and VONTOBEL_ISIN in url:
+            return json.dumps(self.PREIS).encode("utf-8")
+        return super().vontobel(url)
+
+    def antwort(self, url):
+        if url.startswith("https://www.onemarkets.de/"):
+            return self.uc(type("Req", (), {"full_url": url})()).read()
+        return super().antwort(url)
+
+    def __call__(self, req, timeout=None):
+        if req.full_url.startswith("https://www.jpmorgan-zertifikate.de/"):
+            self.urls.append(req.full_url)
+            return self.jpm(req, timeout)
+        return super().__call__(req, timeout)
+
+
+class TestOhneDax(MitConfig):
+    """06.12.2026, 00:50: Ohne DAX erkannte der Lauf den Handelstag nicht und holte den Freitag nicht nach.
+    Die Kurse der Emittenten zeigen den letzten Handelstag ebenso."""
+
+    ZERTIFIKATE = [CONFIG, {"isin": UC, "start": "2026-11-10", "wochen": 10}, VT]
+    SONNTAG = datetime(2026, 12, 6, 0, 50, tzinfo=BERLIN)
+
+    def setUp(self):
+        super().setUp()
+        for isin, meta in ((JPM, META_JPM), (UC, META_UC)):
+            ordner = self.pfad("daten", isin)
+            ordner.mkdir(parents=True)
+            (ordner / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
+
+    def test_freitag_wird_trotzdem_abgeschlossen(self):
+        r = RouterSonntag()
+        self.assertEqual(self.lauf(r, jetzt=self.SONNTAG), 1, self.out)        # DAX und SAP fehlen: rot
+        for isin, geld, brief in ((UC, "156.76", "156.66"), (JPM, "139.75", "139.93"),
+                                  (VONTOBEL_ISIN, "146.73", "146.79")):
+            freitag = self.zeilen(isin)["2026-12-04"]
+            self.assertEqual((freitag["z_geld"], freitag["z_brief"], freitag["z_quelle"]), (geld, brief, "emittent"),
+                             isin)
+            self.assertNotIn("2026-12-06", self.zeilen(isin))
+        self.assertIn("DAX", self.status(UC)["meldung"])
+        self.assertIn("leere Kursreihe", self.status(VONTOBEL_ISIN)["meldung"])
+
+    def test_vorhandene_zeile_bekommt_brief_und_17_30_kurs(self):
+        # Stand in main am 06.12.2026: Freitag mit Basiswert und DAX, aber ohne Brief bzw. nur mit dem Abendkurs
+        kopf = "datum,z_geld,z_brief,z_quelle,basis,dax,delta,theta_tag,iv\n"
+        for isin, zeile in ((UC, "2026-12-04,,,,190.72,25919.73,,,"),
+                            (JPM, "2026-12-04,139.63,,historie,190.72,25919.73,,,"),
+                            (VONTOBEL_ISIN, "2026-12-04,146.73,,emittent,190.72,25919.73,,,")):
+            self.pfad("daten", isin).mkdir(parents=True, exist_ok=True)
+            self.pfad("daten", isin, "kurse.csv").write_text(kopf + zeile + "\n", encoding="utf-8")
+        self.lauf(RouterSonntag(), jetzt=self.SONNTAG)
+        for isin in (UC, JPM, VONTOBEL_ISIN):
+            freitag = self.zeilen(isin)["2026-12-04"]
+            self.assertTrue(all(freitag[k] for k in ("z_geld", "z_brief", "basis", "dax")), (isin, freitag))
+            self.assertEqual(freitag["z_quelle"], "emittent")
+        self.assertEqual(self.zeilen(JPM)["2026-12-04"]["z_geld"], "139.75")     # 17:30 statt Abendkurs
 
 
 class TestNachholenRegel(unittest.TestCase):

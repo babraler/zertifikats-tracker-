@@ -151,7 +151,8 @@ def lade_zertifikat(sitzung, isin, meta, start):
 
     Rückgabe dict mit "quelle" und "produkt".
 
-    Vontobel: "kurse" {Datum: Geldkurs 17:30}, "basis" {Datum: Basiswert 17:30} und "preis" (letzter Geld-/Briefkurs).
+    Vontobel: "kurse" {Datum: Geldkurs 17:30}, "basis" {Datum: Basiswert 17:30} und "preis" (letzter Geld-/Briefkurs),
+    "hinweis", wenn Vontobel gerade keine Kursreihe liefert.
     onvista: "historie" {Datum: Schlusskurs} ab start und "snapshot" (Kurse und Kennzahlen jetzt).
     """
     vontobel_bekannt = bei_vontobel(meta)
@@ -165,8 +166,9 @@ def lade_zertifikat(sitzung, isin, meta, start):
             v = None    # Emittent noch unbekannt (oder Produktseite unbrauchbar): onvista versuchen
         if v is not None:
             basis = v["basis"] if _basis_plausibel(v["basis"], produkt) else {}   # sonst Basiswert von onvista
-            return {"quelle": QUELLE_VONTOBEL, "produkt": produkt, "kurse": v["kurse"], "basis": basis,
-                    "preis": v["preis"]}
+            erg = {"quelle": QUELLE_VONTOBEL, "produkt": produkt, "kurse": v["kurse"], "basis": basis,
+                   "preis": v["preis"]}
+            return {**erg, "hinweis": v["hinweis"]} if v.get("hinweis") else erg
     ersatz = ersatzquelle(meta)
     if ersatz:
         return _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz)

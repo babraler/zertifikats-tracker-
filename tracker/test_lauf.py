@@ -5,11 +5,13 @@ import json
 import tempfile
 import unittest
 import urllib.error
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from unittest import mock
 from zoneinfo import ZoneInfo
 
 import lauf
+from tracker import kalender
 
 BERLIN = ZoneInfo("Europe/Berlin")
 DATEN = Path(__file__).parent / "testdaten"
@@ -19,6 +21,12 @@ RSS = ("<?xml version='1.0'?><rss><channel><item><title>SAP hebt Prognose an - H
        "<source>Handelsblatt</source></item></channel></rss>").encode("utf-8")
 VONTOBEL_ISIN = "DE000VY26180"
 VORLAGE = "<html><script>const DATEN = /*__DATEN__*/null;</script></html>"
+
+
+def feiertag(tag):
+    """Xetra-Kalender mit tag als zusätzlichem Börsenfeiertag (die Fixtures kennen nur Tage bis zum 09.11.2026)."""
+    echt = kalender.ist_handelstag
+    return mock.patch.object(kalender, "ist_handelstag", lambda t: t != tag and echt(t))
 
 
 class FakeAntwort:
@@ -163,11 +171,25 @@ class TestZweiterLauf(Basis):
 
     def test_feiertag_wird_nur_einmal_abgerufen(self):
         jetzt = datetime(2026, 11, 10, 18, 40, tzinfo=BERLIN)   # Fixtures zeigen Handelstag 09.11.
-        self.lauf(Router(), jetzt=jetzt)
-        self.assertNotIn("2026-11-10", self.csv().read_text(encoding="utf-8"))
-        r2 = Router()
-        self.lauf(r2, jetzt=jetzt)
+        with feiertag(date(2026, 11, 10)):
+            self.lauf(Router(), jetzt=jetzt)
+            self.assertNotIn("2026-11-10", self.csv().read_text(encoding="utf-8"))
+            r2 = Router()
+            self.lauf(r2, jetzt=jetzt + timedelta(hours=2))
         self.assertEqual(r2.urls, [])
+
+    def test_ohne_kurs_von_heute_nach_schluss_erst_nach_einer_stunde_erneut(self):
+        # Laut Kalender Handelstag, aber keine Quelle zeigt heute: unklar (Quellen hinken hinterher)
+        jetzt = datetime(2026, 11, 10, 18, 40, tzinfo=BERLIN)
+        self.lauf(Router(), jetzt=jetzt)
+        status = json.loads(self.pfad("ausgabe", "status.json").read_text(encoding="utf-8"))
+        self.assertIn("nicht erkennbar", status["je_zertifikat"]["DE000JE3NTM6"]["meldung"])
+        r2 = Router()
+        self.lauf(r2, jetzt=jetzt + timedelta(minutes=50))
+        self.assertEqual(r2.urls, [])
+        r3 = Router()
+        self.lauf(r3, jetzt=jetzt + timedelta(hours=1))
+        self.assertTrue(r3.urls)
 
 
 class TestVerspaeteterLauf(Basis):
@@ -205,12 +227,13 @@ class TestVerspaeteterLauf(Basis):
         self.assertTrue(r2.urls)
 
     def test_nachtlauf_sperrt_den_abendlauf_nicht(self):
-        self.lauf(Router(), jetzt=datetime(2026, 11, 10, 1, 40, tzinfo=BERLIN))   # Fixtures zeigen den 09.11.
-        r2 = Router()
-        self.lauf(r2, jetzt=datetime(2026, 11, 10, 18, 40, tzinfo=BERLIN))
-        self.assertTrue(r2.urls)
-        r3 = Router()
-        self.lauf(r3, jetzt=datetime(2026, 11, 10, 21, 40, tzinfo=BERLIN))     # nach Schluss: Feiertag steht fest
+        with feiertag(date(2026, 11, 10)):
+            self.lauf(Router(), jetzt=datetime(2026, 11, 10, 1, 40, tzinfo=BERLIN))   # Fixtures zeigen den 09.11.
+            r2 = Router()
+            self.lauf(r2, jetzt=datetime(2026, 11, 10, 18, 40, tzinfo=BERLIN))
+            self.assertTrue(r2.urls)
+            r3 = Router()
+            self.lauf(r3, jetzt=datetime(2026, 11, 10, 21, 40, tzinfo=BERLIN))     # nach Schluss: Feiertag steht fest
         self.assertEqual(r3.urls, [])
 
 

@@ -19,7 +19,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tracker import daten as daten_modul
-from tracker import excel, konfig, nachrichten, onvista, quellen, seite, speicher, tagesbericht, vontobel
+from tracker import excel, kalender, konfig, nachrichten, onvista, quellen, seite, speicher, tagesbericht, vontobel
 from tracker.konfig import ConfigFehler
 
 WURZEL = Path(__file__).resolve().parent
@@ -150,7 +150,7 @@ def abruf(config, rows, meta, jetzt, sitzung):
     if zert is None and markt["basis"] is None:
         return rows, None, "", probleme
     rows = _kurse_eintragen(rows, zert, markt, start, jetzt)
-    handelstag = _handelstag(markt, zert, heute)
+    handelstag = _handelstag(markt, zert, heute, jetzt)
     tag = abgeschlossener_handelstag(handelstag, heute, jetzt)
     if tag is not None:
         rows = _tag_abschliessen(rows, zert, markt, tag, start)
@@ -226,29 +226,50 @@ def _letzter_tag(wert):
     return date.fromisoformat(wert["tag"]) if wert.get("tag") else None
 
 
-def _handelstag(markt, zert, heute):
-    """Der DAX entscheidet: Notiert er heute, ist heute Handelstag (er wird nur an Handelstagen berechnet).
+def _zertifikat_tage(zert):
+    """Tage, an denen das Zertifikat selbst zuletzt Kurse hatte (Zeugen für den Handelstag).
 
-    Ohne DAX genügt ein anderer Zeuge von heute (Basiswert, Vontobel-Preis). Samstag und Sonntag ruht Xetra
-    immer, dann gilt der letzte DAX-Tag. Ein früherer Tag an einem Werktag (Nacht, Morgen, Feiertag) nur, wenn DAX
-    und Basiswert denselben Tag zeigen. Bei Vontobel-Zertifikaten kommt der Basiswert mit dem Zertifikat (Werte
-    vor 17:30), dann zählt dessen letzter Tag. Der Vontobel-Preis zählt dafür nicht: sein Zeitstempel bleibt bei
-    ruhigem Kurs stehen und würde sonst einen Handelstag als Feiertag sperren. Sonst None, der nächste Lauf versucht
-    es erneut. Am 24.12. und 31.12. stellt Vontobel Preise, Xetra ruht: Das ergibt None statt eines falschen
-    Handelstags.
+    Vontobel: Tag des letzten Preises und letzter Tag der Kursreihe. J.P. Morgan, UniCredit: Tag des 17:30-Kurses
+    aus der Minutenreihe und Stand des Briefkurses auf der Produktseite. onvista: Tag des Snapshots.
+    """
+    if not zert:
+        return []
+    if zert["quelle"] == quellen.QUELLE_VONTOBEL:
+        tage = [zert["preis"]["zeit"].astimezone(BERLIN).date()]
+        return tage + ([date.fromisoformat(max(zert["kurse"]))] if zert.get("kurse") else [])
+    if zert["quelle"] == quellen.QUELLE_ONVISTA:
+        return [zert["snapshot"]["datum_berlin"]]
+    brief = zert.get("brief")
+    return [date.fromisoformat(d) for d in zert.get("schluss") or {}] + ([brief["datum"]] if brief else [])
+
+
+def _handelstag(markt, zert, heute, jetzt):
+    """Letzter Handelstag laut den Quellen: heute oder der letzte Tag mit Kursen davor; None, wenn unklar.
+
+    Zeugen sind die letzten Tage mit Kursen: DAX, Basiswert (bei Vontobel-Zertifikaten aus deren Kursreihe) und das
+    Zertifikat selbst beim Emittenten (_zertifikat_tage). Es zählen nur Xetra-Handelstage (kalender.py): Vontobel
+    stellt am 24.12. und 31.12. Preise, Xetra ruht.
+    - Zeigt ein Zeuge heute, ist heute Handelstag.
+    - Sonst gilt der neueste Zeuge vor heute, wenn heute kein Handelstag ist (Wochenende, Feiertag) oder der
+      Xetra-Schluss noch bevorsteht (Nacht, Morgen): Die Quellen zeigen bis zum nächsten Handelsbeginn den letzten
+      Handelstag. Der neueste, weil einzelne Quellen hinterherhinken (06.12.2026: Vontobel lieferte nur Reihen aus
+      seinem Zwischenspeicher, nachts noch ohne den Vortag) oder ausfallen (DAX fehlte: Vontobel leer, onvista 429).
+    - Nach Xetra-Schluss an einem Handelstag ohne Kurs von heute: None, der nächste Lauf versucht es erneut. Ein
+      früherer Tag würde die übrigen Läufe des Abends sperren (schon_erledigt), obwohl nur die Quellen
+      hinterherhinken; ein ruhiger Kurs behält zudem seinen alten Zeitstempel.
     """
     dax = markt.get("dax")
     dax_tag = date.fromisoformat(dax["tag"]) if dax and dax.get("tag") else None
-    vontobel = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL
     basis_tag = _letzter_tag(markt.get("basis"))
-    if basis_tag is None and vontobel and zert.get("basis"):
+    if basis_tag is None and zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and zert.get("basis"):
         basis_tag = date.fromisoformat(max(zert["basis"]))
-    preis_tag = zert["preis"]["zeit"].astimezone(BERLIN).date() if vontobel else None
-    if heute.weekday() >= 5:
-        return dax_tag if dax_tag and dax_tag < heute else None
-    if dax_tag == heute or (dax_tag is None and heute in (basis_tag, preis_tag)):
+    zeugen = {t for t in (dax_tag, basis_tag, *_zertifikat_tage(zert))
+              if t and t <= heute and kalender.ist_handelstag(t)}
+    if heute in zeugen:
         return heute
-    return dax_tag if dax_tag and dax_tag == basis_tag else None
+    if kalender.ist_handelstag(heute) and not vor_schluss(jetzt):
+        return None
+    return max(zeugen, default=None)
 
 
 def schon_erledigt(rows, meta, jetzt):
@@ -272,7 +293,9 @@ def schon_erledigt(rows, meta, jetzt):
         return not nachholen
     # "Kein Handelstag" ist erst nach Xetra-Schluss sicher. Ein Lauf in der Nacht oder am Morgen sieht nur den
     # Vortag und darf den Abendlauf nicht sperren (sonst fehlen Brief, Delta, Theta, IV dieses Tages für immer).
-    return vortag and not nachholen
+    # Nach Schluss ruft an einem Handelstag jeder Lauf ab, bis die Zeile vollständig ist. Ist der Handelstag unklar
+    # (kein Kurs von heute, _handelstag), erst wieder nach NACHHOLEN_PAUSE.
+    return tag != heute.isoformat() and not nachholen
 
 
 def hole_nachrichten(config, meta, rows, pfad, heute, fetch, schlafen):
