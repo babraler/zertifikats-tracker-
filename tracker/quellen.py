@@ -151,14 +151,15 @@ def lade_zertifikat(sitzung, isin, meta, start):
 
     Rückgabe dict mit "quelle" und "produkt".
 
-    Vontobel: "kurse" {Datum: Geldkurs 17:30}, "basis" {Datum: Basiswert 17:30} und "preis" (letzter Geld-/Briefkurs),
-    "hinweis", wenn Vontobel gerade keine Kursreihe liefert.
+    Vontobel: "kurse" {Datum: Geldkurs 17:30}, "basis" {Datum: Basiswert 17:30} und "preis" (letzter Geld-/Briefkurs;
+    None, wenn Vontobel bei einem bekannten Vontobel-Produkt gerade keinen liefert), "hinweis", wenn Vontobel gerade
+    keinen Preis oder keine Kursreihe liefert.
     onvista: "historie" {Datum: Schlusskurs} ab start und "snapshot" (Kurse und Kennzahlen jetzt).
     """
     vontobel_bekannt = bei_vontobel(meta)
     if vontobel_bekannt is not False:
         try:
-            v = sitzung.hole(VONTOBEL, vontobel.lade, isin, sitzung.jetzt)
+            v = sitzung.hole(VONTOBEL, vontobel.lade, isin, sitzung.jetzt, bekannt=bool(vontobel_bekannt))
             produkt = _vontobel_produkt(sitzung, isin, meta) if v is not None else None
         except onvista.AbrufFehler:
             if vontobel_bekannt:

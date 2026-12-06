@@ -81,12 +81,11 @@ def _snapshot_werte(zert, markt, tag, zeile):
     werte = {}
     if zert and zert["quelle"] == quellen.QUELLE_ONVISTA and zert["snapshot"]["datum_berlin"] == tag:
         werte.update({k: zert["snapshot"][k] for k in ("z_geld", "z_brief", "delta", "theta_tag", "iv")})
-    vontobel_tag = zert and zert["quelle"] == quellen.QUELLE_VONTOBEL and \
-        zert["preis"]["zeit"].astimezone(BERLIN).date() == tag
-    if vontobel_tag and zeile and zeile.get("z_geld") is not None:
+    preis = zert.get("preis") if zert and zert["quelle"] == quellen.QUELLE_VONTOBEL else None   # None: Vontobel leer
+    if preis and preis["zeit"].astimezone(BERLIN).date() == tag and zeile and zeile.get("z_geld") is not None:
         # Geldkurs ist der Schlusskurs 17:30 vom Emittenten. Der Briefkurs ist der letzte Briefkurs des Tages: Vontobel
         # stellt bis 17:30 (05.12.2026: letzter Preis 04.12. 17:29:59, Geld 146,73 wie der Schlusskurs, Brief 146,79).
-        werte["z_brief"] = zert["preis"]["z_brief"]
+        werte["z_brief"] = preis["z_brief"]
     brief = zert.get("brief") if zert else None
     if brief and brief["datum"] == tag and zeile and zeile.get("z_geld") is not None:
         werte["z_brief"] = brief["z_brief"]   # J.P. Morgan, UniCredit: letzter Briefkurs laut Produktseite
@@ -229,13 +228,14 @@ def _letzter_tag(wert):
 def _zertifikat_tage(zert):
     """Tage, an denen das Zertifikat selbst zuletzt Kurse hatte (Zeugen für den Handelstag).
 
-    Vontobel: Tag des letzten Preises und letzter Tag der Kursreihe. J.P. Morgan, UniCredit: Tag des 17:30-Kurses
-    aus der Minutenreihe und Stand des Briefkurses auf der Produktseite. onvista: Tag des Snapshots.
+    Vontobel: Tag des letzten Preises (wenn Vontobel einen liefert) und letzter Tag der Kursreihe. J.P. Morgan,
+    UniCredit: Tag des 17:30-Kurses aus der Minutenreihe und Stand des Briefkurses auf der Produktseite. onvista: Tag
+    des Snapshots.
     """
     if not zert:
         return []
     if zert["quelle"] == quellen.QUELLE_VONTOBEL:
-        tage = [zert["preis"]["zeit"].astimezone(BERLIN).date()]
+        tage = [zert["preis"]["zeit"].astimezone(BERLIN).date()] if zert.get("preis") else []
         return tage + ([date.fromisoformat(max(zert["kurse"]))] if zert.get("kurse") else [])
     if zert["quelle"] == quellen.QUELLE_ONVISTA:
         return [zert["snapshot"]["datum_berlin"]]

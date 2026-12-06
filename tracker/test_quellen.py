@@ -80,6 +80,13 @@ class Router:
         return sum(teil in u for u in self.urls)
 
 
+class RouterOhnePreis(Router):
+    """Vontobel liefert gerade keinen Preis (leere Antwort wie bei einem fremden Produkt), auch nicht für VT."""
+
+    def vontobel(self, url):
+        return b"" if "/prices/" in url else super().vontobel(url)
+
+
 def sitzung(router):
     return quellen.Sitzung(START, JETZT, oeffnen=router, schlafen=lambda s: None)
 
@@ -299,6 +306,14 @@ class TestQuellenwahl(unittest.TestCase):
         s = sitzung(r)
         self.assertEqual(quellen.lade_zertifikat(s, JPM, {}, START)["quelle"], "onvista.de")
         self.assertIn(quellen.VONTOBEL, s.sperren)
+
+    def test_vontobel_produkt_ohne_preis_bleibt_bei_vontobel(self):
+        # 06.12.2026 01:46: Der leere Preis galt als "kein Vontobel-Produkt", der Lauf fragte onvista (429)
+        r = RouterOhnePreis()
+        z = quellen.lade_zertifikat(sitzung(r), VT, META_VT, START)
+        self.assertEqual((z["quelle"], z["preis"], z["kurse"]["2026-12-03"]), ("vontobel", None, 146.27))
+        self.assertIn("keinen Preis", z["hinweis"])
+        self.assertEqual((r.anzahl("/prices/"), r.anzahl("api.onvista.de")), (3, 0))
 
     def test_vontobel_gesperrt_bei_vontobel_produkt_ist_ein_fehler_ohne_onvista(self):
         r = Router(fehler={"/prices/": 429})
