@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 07.12.2026
+
+Zertifikat +0,10 % (+0,07 €), Beiersdorf-Aktie +0,24 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Commerzbank-Analyst hebt EBIT-Prognose und Kursziel nach Zahlen an - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: Commerzbank-Analyst hebt EBIT-Prognose und Kursziel nach Zahlen an - Aktienanalyse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFcwXzBUanJoQmh1bFpKajZpYVhUZnZOM3Q3SVpUbGcxWmQzNHZ2QVI5YlZLbmNiMmtsX05USUJOemwxTWFtT1I0dzY4MW1WSXAtYXBCSjJpOFlzQWhuWldwM0ZxdlBXQ2VLaTZFQUplbFFjNHlPOWFYbzQ1azB2OEFGRDR6RlFfX2dsNjNRRENiX09ucDZwZE1VSVNTbUg0MTlVOU9meXJXTUxjSnA2b0VxX25tQjVpWlNJbE1GVTRxUEhEbHZ6bk96SEpoOV9tbTZN?oc=5) (AktienCheck.de, 07.12. 10:32, Analyst/Kursziel, eher positiv)
+- [Beiersdorf-Aktie: Margenziel für 2016 angehoben - Kursziel steigt - Aktienanalyse](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdW5YSGlwWFc4V094WWt4a3R4dVA4WlQ0TWVVU3BZVHdGTE5DTnBKT2lyYzMxUTlBSlBvOWVLQkhzMlpubkM3WXRxRmg0dFdaeXR3aTR1M00wMWtsUE1XZS1ad2VNTVJRSlhQdXRHV2stZmZmU3FLUkwyMnJndGw2cmk1NDVRY0cyakxHemxMTnRBRVZoSkg4aERtMFM3dE1DNk8welJaZHVMMk44QXUzMnVrclBUbjRJN1ViMGo0ZTMtUzg?oc=5) (AktienCheck.de, 07.12. 03:02, Analyst/Kursziel, eher positiv)
+- [Beiersdorf-Aktie: Fortsetzung der positiven Kursentwicklung erwartet - Kaufempfehlung, Kursziel erhöht! Aktienanalyse](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNW05OWhvZk53NXdVNVg2a09xSjkwd2lWVUpLLVhubGdxOGRmeGtsYVdEQ1huM2dXZVBjWWxLYjUxenFXVG1RSUtFQnRzcm1qWFEzakNnX0FWbVJER2FrbjdQeEZVRFdsakI1N1psSTN4N2Ztc3hGYml6bGFMdFE4REhMcnJSeVlmWGlab0xzSDd5SlIwX0o0OUE3VVlpLTNYMnRla3pGME5DZ2s2WjAtNDFGS2hvdU1SVkxtNmNiOGRGdlUwZ0hZT0dHdldSdlNvRkJIZjgtSmppcFlIazRaR2xxdkh4WTVfd0VaWV93?oc=5) (AktienCheck.de, 06.12. 22:22, Analyst/Kursziel, eher positiv)
+
 ## Freitag, 04.12.2026
 
 Zertifikat +0,33 % (+0,24 €), Beiersdorf-Aktie +1,23 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie: NIVEA schrumpft, Derma boomt – 18 Monate Umbau bis zur Wende 2028? DAX“ (AktienCheck.de). Gesamtmarkt: „DAX: Rekordnähe vor der Fed“ (Börse Express, Makro, eher positiv, passt zur Bewegung des DAX).

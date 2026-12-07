@@ -1123,5 +1123,55 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-07": {
+  "datum": "2026-12-07",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +0,10 % (+0,07 €), Beiersdorf-Aktie +0,24 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Commerzbank-Analyst hebt EBIT-Prognose und Kursziel nach Zahlen an - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "kurse": {
+   "z_geld": 73.09,
+   "basis": 82.66,
+   "dax": 25792.74,
+   "z_pct": 0.095864,
+   "basis_pct": 0.242542,
+   "dax_pct": -0.489936,
+   "dz": 0.07,
+   "haupttreiber": "Zeitwert",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf-Aktie: Commerzbank-Analyst hebt EBIT-Prognose und Kursziel nach Zahlen an - Aktienanalyse",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-07T10:32:07+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFcwXzBUanJoQmh1bFpKajZpYVhUZnZOM3Q3SVpUbGcxWmQzNHZ2QVI5YlZLbmNiMmtsX05USUJOemwxTWFtT1I0dzY4MW1WSXAtYXBCSjJpOFlzQWhuWldwM0ZxdlBXQ2VLaTZFQUplbFFjNHlPOWFYbzQ1azB2OEFGRDR6RlFfX2dsNjNRRENiX09ucDZwZE1VSVNTbUg0MTlVOU9meXJXTUxjSnA2b0VxX25tQjVpWlNJbE1GVTRxUEhEbHZ6bk96SEpoOV9tbTZN?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Margenziel für 2016 angehoben - Kursziel steigt - Aktienanalyse",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-07T03:02:15+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdW5YSGlwWFc4V094WWt4a3R4dVA4WlQ0TWVVU3BZVHdGTE5DTnBKT2lyYzMxUTlBSlBvOWVLQkhzMlpubkM3WXRxRmg0dFdaeXR3aTR1M00wMWtsUE1XZS1ad2VNTVJRSlhQdXRHV2stZmZmU3FLUkwyMnJndGw2cmk1NDVRY0cyakxHemxMTnRBRVZoSkg4aERtMFM3dE1DNk8welJaZHVMMk44QXUzMnVrclBUbjRJN1ViMGo0ZTMtUzg?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Fortsetzung der positiven Kursentwicklung erwartet - Kaufempfehlung, Kursziel erhöht! Aktienanalyse",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-06T22:22:30+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNW05OWhvZk53NXdVNVg2a09xSjkwd2lWVUpLLVhubGdxOGRmeGtsYVdEQ1huM2dXZVBjWWxLYjUxenFXVG1RSUtFQnRzcm1qWFEzakNnX0FWbVJER2FrbjdQeEZVRFdsakI1N1psSTN4N2Ztc3hGYml6bGFMdFE4REhMcnJSeVlmWGlab0xzSDd5SlIwX0o0OUE3VVlpLTNYMnRla3pGME5DZ2s2WjAtNDFGS2hvdU1SVkxtNmNiOGRGdlUwZ0hZT0dHdldSdlNvRkJIZjgtSmppcFlIazRaR2xxdkh4WTVfd0VaWV93?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "positiv",
+    "passt": true
+   }
+  ],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

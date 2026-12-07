@@ -1586,5 +1586,55 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-07": {
+  "datum": "2026-12-07",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,04 % (−0,07 €), SAP-Aktie −0,62 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kein Kauf mehr! Gewinnschätzungen und Kursziel gesenkt - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "kurse": {
+   "z_geld": 156.69,
+   "basis": 189.54,
+   "dax": 25792.74,
+   "z_pct": -0.044654,
+   "basis_pct": -0.618708,
+   "dax_pct": -0.489936,
+   "dz": -0.07,
+   "haupttreiber": "Zeitwert",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie: Kein Kauf mehr! Gewinnschätzungen und Kursziel gesenkt - Aktienanalyse",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-06T10:48:29+01:00",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQV9KMlhoVkxZLXNYcVdVSzJadDRxMkFYcmstdmhEZlR3dXZSY3l0ZEpxOFNjcWg4Vno2WDhrall6MFpvNjUyQmluMjZvbXpodUhrb1o0U2k0bWt4eTZIdnRiamtzcEdpVm9FcTdicjZJZHJrOXBENjNLX2N2OTJlSVNQVUpycndvYkR4Q0pPX2d0OFZGbHItcVlCTmVwUTNlTTNZekg5cEdRdWFoTFJxcmdCX2VRaldZQ09oOE1FQTNLbUps?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "SAP Aktie Prognose: BofA sieht 247 Euro und kürt SAP zum Top-Pick für 2027 – reicht die KI-Wende für 30 Prozent Potenzial?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-07T17:16:28+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXktSmx6THRUWWNwcnhndTMzQlBRdzdyMDZiWlItd09jejF3aUtsNTFnb2tybWRya1JDR01jMzBNb1R5V2xwZVpSSDRnWEtFVXI5ZVlsQnZmblVUc28xaXZqWVFjMGNob1VYNjJkenNMLV9PMWZnTmRPQjl0c2pCSjVLYlFfT014NmVFSndSOFpkOEMzUEdRd2oxTi1VQWN0dWJ6aXMyLVFuZw?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP-Aktie: Wachstumsaussichten haben sich eingetrübt! Abstufung und Kurszielsenkung - Aktienanalyse",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-07T16:56:02+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkxfNE94QVVPR2ZhQXFSY2hnd3VzemdLb2lPX0RJMDFCOWV1eDNqM21XTnVRQ1RFNXdaX3hBLXJlaVEwYjh5bGFyWHZfc1pTUkEtNmk5Sy1ka19qMEtrbzBMRE81czJSNmVFbUZPUm52bUlIdWctRGJRTy1MYk44dk9QWlpRVWY1TGlvS3FScUlxTHlLaDJsTmRqS3JpYjc5X3ozdGtpVlE4MmI4T2FhS29qWWxybjN2MDJZcDViU0dYSUZsZ0tIbl9EMlBTaldBQ3lzeGM4SzJia1JP?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
