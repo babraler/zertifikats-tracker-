@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 07.12.2026
+
+Zertifikat +0,06 % (+0,08 €), SAP-Aktie −0,62 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kein Kauf mehr! Gewinnschätzungen und Kursziel gesenkt - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Kein Kauf mehr! Gewinnschätzungen und Kursziel gesenkt - Aktienanalyse](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQV9KMlhoVkxZLXNYcVdVSzJadDRxMkFYcmstdmhEZlR3dXZSY3l0ZEpxOFNjcWg4Vno2WDhrall6MFpvNjUyQmluMjZvbXpodUhrb1o0U2k0bWt4eTZIdnRiamtzcEdpVm9FcTdicjZJZHJrOXBENjNLX2N2OTJlSVNQVUpycndvYkR4Q0pPX2d0OFZGbHItcVlCTmVwUTNlTTNZekg5cEdRdWFoTFJxcmdCX2VRaldZQ09oOE1FQTNLbUps?oc=5) (AktienCheck.de, 06.12. 10:48, Analyst/Kursziel, eher negativ)
+- [SAP Aktie Prognose: BofA sieht 247 Euro und kürt SAP zum Top-Pick für 2027 – reicht die KI-Wende für 30 Prozent Potenzial?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXktSmx6THRUWWNwcnhndTMzQlBRdzdyMDZiWlItd09jejF3aUtsNTFnb2tybWRya1JDR01jMzBNb1R5V2xwZVpSSDRnWEtFVXI5ZVlsQnZmblVUc28xaXZqWVFjMGNob1VYNjJkenNMLV9PMWZnTmRPQjl0c2pCSjVLYlFfT014NmVFSndSOFpkOEMzUEdRd2oxTi1VQWN0dWJ6aXMyLVFuZw?oc=5) (AktienCheck.de, 07.12. 17:16, Prognose)
+- [SAP-Aktie: Wachstumsaussichten haben sich eingetrübt! Abstufung und Kurszielsenkung - Aktienanalyse](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkxfNE94QVVPR2ZhQXFSY2hnd3VzemdLb2lPX0RJMDFCOWV1eDNqM21XTnVRQ1RFNXdaX3hBLXJlaVEwYjh5bGFyWHZfc1pTUkEtNmk5Sy1ka19qMEtrbzBMRE81czJSNmVFbUZPUm52bUlIdWctRGJRTy1MYk44dk9QWlpRVWY1TGlvS3FScUlxTHlLaDJsTmRqS3JpYjc5X3ozdGtpVlE4MmI4T2FhS29qWWxybjN2MDJZcDViU0dYSUZsZ0tIbl9EMlBTaldBQ3lzeGM4SzJia1JP?oc=5) (AktienCheck.de, 07.12. 16:56, Analyst/Kursziel)
+
 ## Freitag, 04.12.2026
 
 Zertifikat +0,19 % (+0,26 €), SAP-Aktie +2,38 %, DAX +0,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Jefferies hebt Kursziel auf 260 Euro an“ (Finanztrends, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX zittert vor den US-Arbeitsmarktdaten: Deutsche Bank – Nächster Stresstest für die Aktie steht an“ (BörsenNEWS.de, Makro).

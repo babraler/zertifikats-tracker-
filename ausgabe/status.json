@@ -1,35 +1,35 @@
 {
   "ok": true,
   "meldung": "",
-  "letzter_lauf": "2026-12-06T02:00:50+01:00",
+  "letzter_lauf": "2026-12-07T19:06:40+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
-      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
     },
     "DE000BE4S0F9": {
       "ok": true,
-      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": ""
     },
     "DE000UN3TQH3": {
       "ok": true,
-      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
     },
     "DE000VY26180": {
       "ok": true,
-      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": ""
     },
     "DE000VJ996M9": {
       "ok": true,
-      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": ""
     },
     "DE000VY25L94": {
       "ok": true,
-      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": ""
     },
     "DE000VY25MH8": {
       "ok": true,
-      "meldung": "Heute (2026-12-06) kein Handelstag, letzter Handelstag 2026-12-04."
+      "meldung": ""
     }
   }
 }
