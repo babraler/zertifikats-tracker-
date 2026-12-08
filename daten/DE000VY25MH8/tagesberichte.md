@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 08.12.2026
+
+Zertifikat −0,44 % (−0,32 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Montag, 07.12.2026
 
 Zertifikat +0,10 % (+0,07 €), Beiersdorf-Aktie +0,24 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Commerzbank-Analyst hebt EBIT-Prognose und Kursziel nach Zahlen an - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.

@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 08.12.2026
+
+Zertifikat +0,10 % (+0,15 €), SAP-Aktie +0,72 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6T1c0Si1HbWFDYTFlM2cyc1ppZDZONnE3ZVcxNjEwaDJOb1dMejJvX3I1bG9uRHJMbm90ME81V3N1SVhOcTBHV0x4cFptUUJoOU1tbVM3emFsVk12?oc=5) (AktienCheck.de, 08.12. 13:31, Analyst/Kursziel, eher positiv)
+- [SAP Aktienanalyse: Cloud wächst um 26 Prozent, der Rückkauf läuft – warum die Aktie trotzdem rund ein Drittel unter dem Rekord steht](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJDT05kanF6dW13UjhENVhwYTl5VzJsaGw5UXZrVjFJUFZDeVd2aGxEYlVqc3R6NlVxRmFaVmNtckQ2UjdWdGZJS2hIQVR3ZnUyNmh5QnIzTS1KbmlqRDlCSHhxaGFuWkpmckFqMExMdGN2RlpVSDN4ckdsME9SREtwcjM3Zk1UR0REUEVXdGJqRFdoVFRtYTl4ZURPbzkxM3hoQ2tuTlpwa0k?oc=5) (AktienCheck.de, 08.12. 13:24, Dividende/Rückkauf, eher positiv)
+- [SAP Kursziel erhöht](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemVvaXhHWXpFRkY5SFFJcWRpRm9FbW1oWUNGLXhlaHp6QWN1Qlc2YjNVR2JSaTBCU3BIeXRTemxRSW1DU1Z0TXJwZWIzdUdHQkdYNmt2ay1qLUh4Y3lxTnZ6bXFzT25aTGJOLUZNQVlkTldXc2c?oc=5) (AktienCheck.de, 08.12. 11:41, Analyst/Kursziel, eher positiv)
+
 ## Montag, 07.12.2026
 
 Zertifikat 0,00 % (0,00 €), SAP-Aktie −0,62 %, DAX −0,49 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kein Kauf mehr! Gewinnschätzungen und Kursziel gesenkt - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.

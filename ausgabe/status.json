@@ -1,35 +1,35 @@
 {
-  "ok": true,
-  "meldung": "",
-  "letzter_lauf": "2026-12-08T06:28:10+01:00",
+  "ok": false,
+  "meldung": "DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.",
+  "letzter_lauf": "2026-12-08T23:30:22+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
-      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
     },
     "DE000BE4S0F9": {
       "ok": true,
-      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": ""
     },
     "DE000UN3TQH3": {
-      "ok": true,
-      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "ok": false,
+      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder."
     },
     "DE000VY26180": {
       "ok": true,
-      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": ""
     },
     "DE000VJ996M9": {
       "ok": true,
-      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": ""
     },
     "DE000VY25L94": {
       "ok": true,
-      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": ""
     },
     "DE000VY25MH8": {
       "ok": true,
-      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend."
+      "meldung": ""
     }
   }
 }
