@@ -1640,18 +1640,18 @@
  "2026-12-08": {
   "datum": "2026-12-08",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "zusammenfassung": "Zertifikat +0,11 % (+0,17 €), SAP-Aktie +0,72 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
   "kurse": {
-   "z_geld": null,
+   "z_geld": 156.86,
    "basis": 190.9,
    "dax": 25753.5,
-   "z_pct": null,
-   "basis_pct": null,
-   "dax_pct": null,
-   "dz": null,
-   "haupttreiber": null,
-   "verdikt": null,
-   "auffaellig": null
+   "z_pct": 0.108494,
+   "basis_pct": 0.717527,
+   "dax_pct": -0.152136,
+   "dz": 0.17,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
   },
   "spruenge": [],
   "nachrichten_unternehmen": [
@@ -1662,7 +1662,7 @@
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6T1c0Si1HbWFDYTFlM2cyc1ppZDZONnE3ZVcxNjEwaDJOb1dMejJvX3I1bG9uRHJMbm90ME81V3N1SVhOcTBHV0x4cFptUUJoOU1tbVM3emFsVk12?oc=5",
     "kategorie": "Analyst/Kursziel",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    },
    {
     "titel": "SAP Aktienanalyse: Cloud wächst um 26 Prozent, der Rückkauf läuft – warum die Aktie trotzdem rund ein Drittel unter dem Rekord steht",
@@ -1671,7 +1671,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJDT05kanF6dW13UjhENVhwYTl5VzJsaGw5UXZrVjFJUFZDeVd2aGxEYlVqc3R6NlVxRmFaVmNtckQ2UjdWdGZJS2hIQVR3ZnUyNmh5QnIzTS1KbmlqRDlCSHhxaGFuWkpmckFqMExMdGN2RlpVSDN4ckdsME9SREtwcjM3Zk1UR0REUEVXdGJqRFdoVFRtYTl4ZURPbzkxM3hoQ2tuTlpwa0k?oc=5",
     "kategorie": "Dividende/Rückkauf",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    },
    {
     "titel": "SAP Kursziel erhöht",
@@ -1680,7 +1680,7 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemVvaXhHWXpFRkY5SFFJcWRpRm9FbW1oWUNGLXhlaHp6QWN1Qlc2YjNVR2JSaTBCU3BIeXRTemxRSW1DU1Z0TXJwZWIzdUdHQkdYNmt2ay1qLUh4Y3lxTnZ6bXFzT25aTGJOLUZNQVlkTldXc2c?oc=5",
     "kategorie": "Analyst/Kursziel",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    }
   ],
   "nachrichten_markt": [],
