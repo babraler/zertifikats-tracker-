@@ -1,0 +1,32 @@
+name: Quellen-Test (vorübergehend)
+on:
+  push:
+    branches: [claude/gettex-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: gettex.lade mit echten Daten
+        run: |
+          python - <<'PY'
+          import time
+          from datetime import datetime, date
+          from zoneinfo import ZoneInfo
+          from tracker import gettex
+          B = ZoneInfo("Europe/Berlin")
+          produkt = {"cap": 160.0, "bezug": 1.0}
+          for isin, jetzt in (("DE000UN3TQH3", datetime.now(B)), ("DE000UN3TQH3", datetime(2026, 12, 8, 23, 0, tzinfo=B))):
+              t = time.time()
+              try:
+                  print(isin, jetzt.isoformat(timespec="minutes"), gettex.lade(isin, jetzt, produkt))
+              except Exception as e:
+                  print(isin, "FEHLER", type(e).__name__, e)
+              print(f"  Dauer {time.time() - t:.1f} s")
+          PY
