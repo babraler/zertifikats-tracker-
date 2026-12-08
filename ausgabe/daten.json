@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-08T23:30:22+01:00",
+  "stand": "2026-12-08T23:52:42+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-08T23:52:42+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -2508,7 +2508,7 @@
       "status": {
         "ok": true,
         "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "letzter_lauf": "2026-12-08T23:52:42+01:00"
       }
     },
     {
@@ -4256,7 +4256,7 @@
       }
     },
     {
-      "stand": "2026-12-08T06:28:10+01:00",
+      "stand": "2026-12-08T23:52:42+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -4277,18 +4277,18 @@
         }
       },
       "aktuell": {
-        "z_geld": 156.69,
-        "z_brief": 156.72,
-        "max_ertrag_eur": 3.31,
-        "max_ertrag_pct": 2.112451337034911,
-        "delta": 0.16067720549051012,
+        "z_geld": 156.86,
+        "z_brief": 157.13,
+        "max_ertrag_eur": 3.14,
+        "max_ertrag_pct": 2.001785031238038,
+        "delta": 0.15259380603209594,
         "delta_berechnet": true,
-        "discount_pct": 17.315606204495094,
-        "cap_abstand_pct": 18.462499999999995,
+        "discount_pct": 17.689889994761664,
+        "cap_abstand_pct": 19.312500000000004,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 1.5201,
-          "z_pct": 0.979636,
+          "z_eur": 1.6901,
+          "z_pct": 1.089193,
           "basis_pct": 1.791618,
           "dax_pct": 0.986395
         }
@@ -6114,37 +6114,65 @@
         {
           "datum": "2026-12-08",
           "phase": "lauf",
-          "z_geld": null,
-          "z_brief": null,
-          "z_quelle": null,
+          "z_geld": 156.86,
+          "z_brief": 157.13,
+          "z_quelle": "emittent",
           "basis": 190.9,
           "dax": 25753.5,
-          "z_pct": null,
-          "basis_pct": null,
-          "dax_pct": null,
-          "dz": null,
-          "delta": null,
-          "beta": null,
-          "effekt_markt": null,
-          "effekt_aktie": null,
-          "effekt_zeit": null,
-          "effekt_rest": null,
-          "haupttreiber": null,
-          "auffaellig": null,
-          "z_score": null,
-          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
-          "verdikt": null,
-          "nachrichten": [],
-          "effekt_basis": null,
-          "aktie_spez_pct": null,
-          "cap_abstand_pct": null,
-          "delta_geschaetzt": null,
-          "beta_geschaetzt": null,
-          "theta_tag": null,
-          "iv": null,
-          "kz_berechnet": false,
+          "z_pct": 0.108494,
+          "basis_pct": 0.717527,
+          "dax_pct": -0.152136,
+          "dz": 0.17,
+          "delta": 0.152594,
+          "beta": 0.761311,
+          "effekt_markt": -0.033499,
+          "effekt_aktie": 0.241027,
+          "effekt_zeit": 0.058544,
+          "effekt_rest": -0.096072,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": 0.498789,
+          "text": "Das Zertifikat stieg von 156,69 € auf 156,86 € (+0,17 € oder +0,11 %). Die SAP-Aktie stieg um 0,72 %, der DAX fiel um 0,15 %; davon entfallen rechnerisch etwa −0,12 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,15 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,21 € an, der Zeitwert trug +0,06 € bei. Haupttreiber des Tages: Aktie selbst (+0,24 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-08T13:31:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6T1c0Si1HbWFDYTFlM2cyc1ppZDZONnE3ZVcxNjEwaDJOb1dMejJvX3I1bG9uRHJMbm90ME81V3N1SVhOcTBHV0x4cFptUUJoOU1tbVM3emFsVk12?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "positiv",
+              "passt": true
+            },
+            {
+              "titel": "SAP Aktienanalyse: Cloud wächst um 26 Prozent, der Rückkauf läuft – warum die Aktie trotzdem rund ein Drittel unter dem Rekord steht",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-08T13:24:43+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJDT05kanF6dW13UjhENVhwYTl5VzJsaGw5UXZrVjFJUFZDeVd2aGxEYlVqc3R6NlVxRmFaVmNtckQ2UjdWdGZJS2hIQVR3ZnUyNmh5QnIzTS1KbmlqRDlCSHhxaGFuWkpmckFqMExMdGN2RlpVSDN4ckdsME9SREtwcjM3Zk1UR0REUEVXdGJqRFdoVFRtYTl4ZURPbzkxM3hoQ2tuTlpwa0k?oc=5",
+              "kategorie": "Dividende/Rückkauf",
+              "richtung": "positiv",
+              "passt": true
+            },
+            {
+              "titel": "SAP Kursziel erhöht",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-08T11:41:15+01:00",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemVvaXhHWXpFRkY5SFFJcWRpRm9FbW1oWUNGLXhlaHp6QWN1Qlc2YjNVR2JSaTBCU3BIeXRTemxRSW1DU1Z0TXJwZWIzdUdHQkdYNmt2ay1qLUh4Y3lxTnZ6bXFzT25aTGJOLUZNQVlkTldXc2c?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "positiv",
+              "passt": true
+            }
+          ],
+          "effekt_basis": 0.207528,
+          "aktie_spez_pct": 0.833349,
+          "cap_abstand_pct": 19.3125,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.058544405229866925,
+          "iv": 42.43315669446104,
+          "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+          "zusammenfassung": "Zertifikat +0,11 % (+0,17 €), SAP-Aktie +0,72 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
         }
       ],
       "wochen": [
@@ -6203,14 +6231,14 @@
           "woche": "2026-W50",
           "von": "2026-12-07",
           "bis": "2026-12-08",
-          "tage": 1,
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 156.69,
+          "z_schnitt": 156.775,
           "basis_schnitt": 190.22,
           "dax_schnitt": 25773.12,
-          "z_vorwoche_pct": 0.223884,
-          "z_schluss": 156.69,
-          "z_woche_pct": -0.044654,
+          "z_vorwoche_pct": 0.278253,
+          "z_schluss": 156.86,
+          "z_woche_pct": 0.063792,
           "basis_schluss": 190.9,
           "basis_woche_pct": 0.094379,
           "dax_schluss": 25753.5,
@@ -6218,9 +6246,9 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.",
-        "letzter_lauf": "2026-12-08T06:28:10+01:00"
+        "ok": true,
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
+        "letzter_lauf": "2026-12-08T23:52:42+01:00"
       }
     },
     {
@@ -13161,9 +13189,9 @@
     }
   ],
   "status": {
-    "ok": false,
-    "meldung": "DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.",
-    "letzter_lauf": "2026-12-08T23:30:22+01:00",
+    "ok": true,
+    "meldung": "",
+    "letzter_lauf": "2026-12-08T23:52:42+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
@@ -13174,8 +13202,8 @@
         "meldung": ""
       },
       "DE000UN3TQH3": {
-        "ok": false,
-        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder."
+        "ok": true,
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
       },
       "DE000VY26180": {
         "ok": true,

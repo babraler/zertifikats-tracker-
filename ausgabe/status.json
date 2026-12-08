@@ -1,7 +1,7 @@
 {
-  "ok": false,
-  "meldung": "DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.",
-  "letzter_lauf": "2026-12-08T23:30:22+01:00",
+  "ok": true,
+  "meldung": "",
+  "letzter_lauf": "2026-12-08T23:52:42+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
@@ -12,8 +12,8 @@
       "meldung": ""
     },
     "DE000UN3TQH3": {
-      "ok": false,
-      "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder."
+      "ok": true,
+      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
     },
     "DE000VY26180": {
       "ok": true,
