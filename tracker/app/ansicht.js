@@ -403,7 +403,7 @@ function foot(){
   const x=h('a',{href:'kurse.xlsx',download:'kurse.xlsx',text:'kurse.xlsx'});
   return h('footer',null,
     h('div',{text:'Stand: '+tStand(P.stand)}),
-    h('div',null,'Quellen: Vontobel (Vontobel-Zertifikate, Basiswert und DAX, je 17:30), UniCredit und J.P. Morgan (ihre Zertifikate, wenn onvista ablehnt), onvista (übrige Zertifikate, Ersatz für Basiswert und DAX), Google News (Schlagzeilen). Geldkurs 17:30, Brief der letzte des Tages (UniCredit und J.P. Morgan notieren bis 22:00). Delta, Theta und Volatilität: onvista, wo es sie lieferte, sonst selbst berechnet (Black-Scholes aus Geldkurs und Basiswert). Alle Kurse als Excel: ',x,'.'),
+    h('div',null,'Quellen: Vontobel (Vontobel-Zertifikate, Basiswert und DAX, je 17:30), UniCredit und J.P. Morgan (ihre Zertifikate, wenn onvista ablehnt), gettex (Börsendaten der UniCredit-Zertifikate, wenn auch UniCredit ablehnt), onvista (übrige Zertifikate, Ersatz für Basiswert und DAX), Google News (Schlagzeilen). Geldkurs 17:30, Brief der letzte des Tages (UniCredit und J.P. Morgan notieren bis 22:00). Delta, Theta und Volatilität: onvista, wo es sie lieferte, sonst selbst berechnet (Black-Scholes aus Geldkurs und Basiswert). Alle Kurse als Excel: ',x,'.'),
     h('div',{text:'Regelbasierte Auswertung ohne KI. Keine Anlageberatung.'}),
     extra.entfernen?h('div',null,h('a',{href:extra.entfernen,target:'_blank',rel:'noopener noreferrer',text:'Dieses Zertifikat nicht mehr verfolgen'}),' (nur für den Betreiber, öffnet GitHub)'):null);
 }

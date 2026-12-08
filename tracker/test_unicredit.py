@@ -245,14 +245,17 @@ class TestQuellenwahl(unittest.TestCase):
 
     META = {"produkt": {**PRODUKT, "basis_isin": "DE0007164600", "basis_art": "STOCK"}}
 
-    def router(self, fehler=None):
-        from tracker import test_quellen
+    def router(self, fehler=None, gettex_dateien=None):
+        from tracker import gettex, test_gettex, test_quellen
         onvista_router, uc_router = test_quellen.Router(fehler=fehler), Router(fehler=fehler)
+        gettex_router = test_gettex.Router(gettex_dateien)
 
         def oeffnen(req, timeout=None):
+            if req.full_url.startswith(gettex.HOST):
+                return gettex_router(req, timeout)
             ziel = uc_router if req.full_url.startswith(unicredit.HOST) else onvista_router
             return ziel(req, timeout)
-        oeffnen.urls = lambda: onvista_router.urls + uc_router.urls
+        oeffnen.urls = lambda: onvista_router.urls + uc_router.urls + gettex_router.urls
         return oeffnen
 
     def lade(self, oeffnen, jetzt=ABEND):
@@ -284,12 +287,22 @@ class TestQuellenwahl(unittest.TestCase):
         self.assertIn("429", z["hinweis"])
         self.assertIn("UniCredit", z["hinweis"])
 
-    def test_beide_lehnen_ab_ein_fehler_mit_beiden_gruenden(self):
-        r = self.router(fehler={"/derivatives/": 429, "productpage": 503})
+    def test_alle_lehnen_ab_ein_fehler_mit_allen_gruenden(self):
+        r = self.router(fehler={"/derivatives/": 429, "productpage": 503})     # gettex: Datei fehlt (404)
         with self.assertRaises(onvista.AbrufFehler) as k:
             self.lade(r)
-        self.assertIn("onvista", str(k.exception))
-        self.assertIn("UniCredit", str(k.exception))
+        for quelle in ("onvista", "UniCredit", "gettex"):
+            self.assertIn(quelle, str(k.exception))
+
+    def test_unicredit_lehnt_ab_dann_quote_von_gettex(self):
+        from tracker.test_gettex import datei
+        r = self.router(fehler={"/derivatives/": 429, "productpage": 403}, gettex_dateien={
+            "pretrade.20261204.16.30.mund.csv.gz": datei("DE000UN3TQH3,16:29:40.5,EUR,156.74,15000,156.78,15000")})
+        z = self.lade(r)
+        self.assertEqual((z["quelle"], z["schluss"], z["historie"]), ("gettex", {"2026-12-04": 156.74}, {}))
+        self.assertEqual(z["brief"], {"z_brief": 156.78, "datum": date(2026, 12, 4)})
+        self.assertIn("Kurse von gettex, weil onvista und UniCredit nicht lieferten", z["hinweis"])
+        self.assertEqual(sum("productpage" in u for u in r.urls()), 1)
 
 
 if __name__ == "__main__":

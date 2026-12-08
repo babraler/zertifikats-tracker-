@@ -21,6 +21,7 @@ STEUERZEICHEN = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 QUELLE = ("Vontobel (markets.vontobel.com, Geldkurs der Vontobel-Zertifikate, Basiswert und DAX, je 17:30), "
           "UniCredit (onemarkets.de) und J.P. Morgan (jpmorgan-zertifikate.de): Kurse ihrer Zertifikate, wenn onvista "
           "ablehnt, "
+          "gettex (Börsendaten, UniCredit-Zertifikate, wenn auch UniCredit ablehnt), "
           "onvista.de (übrige Zertifikate, Ersatz für Basiswert und DAX), Schlagzeilen: Google News RSS. "
           "Brief: letzter des Tages (UniCredit und J.P. Morgan bis 22:00). Delta, Theta, Vola: onvista, sonst berechnet")
 

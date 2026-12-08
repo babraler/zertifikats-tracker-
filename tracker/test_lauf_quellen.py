@@ -1,5 +1,7 @@
 """Tests für lauf.py mit mehreren Quellen: Vontobel-Kurse, Sperren je Quelle, Teilergebnisse (Netz gemockt)."""
+import io
 import json
+import urllib.error
 import unittest
 from datetime import date, datetime, time
 from zoneinfo import ZoneInfo
@@ -446,12 +448,28 @@ META_UC = {"produkt": {"isin": UC, "wkn": "UN3TQH", "name": "DISCOUNT ZERTIFIKAT
 
 
 class RouterUniCredit(RouterSap):
-    """Wie RouterSap, dazu die UniCredit-Seiten (Testdaten vom 05.12.2026, Minutenreihe bis 18:40)."""
+    """Wie RouterSap, dazu die UniCredit-Seiten (Testdaten vom 05.12.2026, Minutenreihe bis 18:40) und gettex
+    (dateien: Name → gzip-Inhalt; unbekannte Dateien: 404)."""
 
-    def __init__(self, **kw):
+    def __init__(self, dateien=None, **kw):
         from tracker.test_unicredit import Router as UcRouter
         super().__init__(**kw)
         self.uc = UcRouter(fehler=self.fehler)
+        self.dateien = dateien or {}
+
+    def __call__(self, req, timeout=None):
+        url = req.full_url
+        if "erdk.bayerische-boerse.de" not in url:
+            return super().__call__(req, timeout)
+        from tracker.test_gettex import BytesAntwort
+        self.urls.append(url)
+        for teil, code in self.fehler.items():
+            if teil in url:
+                raise urllib.error.HTTPError(url, code, "x", {}, io.BytesIO(b""))
+        name = url.rsplit("/", 1)[-1]
+        if name not in self.dateien:
+            raise urllib.error.HTTPError(url, 404, "x", {}, io.BytesIO(b""))
+        return BytesAntwort(self.dateien[name])
 
     def antwort(self, url):
         if url.startswith("https://www.onemarkets.de/"):
@@ -522,6 +540,57 @@ class TestUniCredit(MitConfig):
         self.assertFalse(st["ok"])
         self.assertIn("onvista (Zertifikate)", st["meldung"])
         self.assertIn("UniCredit", st["meldung"])
+
+
+GETTEX_1630 = "pretrade.20261204.16.30.mund.csv.gz"
+
+
+class TestGettex(MitConfig):
+    """Lage am 08.12.2026: onvista lehnt Zertifikate ab (429), onemarkets.de ebenfalls (403). Der Quote 17:30 kommt
+    dann von gettex (verzögerte Vorhandelsdaten der Börse)."""
+    ZERTIFIKATE = TestUniCredit.ZERTIFIKATE
+
+    def setUp(self):
+        super().setUp()
+        ordner = self.pfad("daten", UC)
+        ordner.mkdir(parents=True)
+        (ordner / "meta.json").write_text(json.dumps(META_UC), encoding="utf-8")
+
+    def dateien(self):
+        from tracker.test_gettex import datei
+        return {GETTEX_1630: datei("DE0007164600,16:29:59.9,EUR,190.86,700,190.92,700",
+                                   "DE000UN3TQH3,16:29:40.5,EUR,156.74,15000,156.78,15000")}
+
+    def test_onvista_und_unicredit_sperren_kurse_kommen_von_gettex(self):
+        r = RouterUniCredit(dateien=self.dateien(), fehler={"/derivatives/": 429, "/stocks/": 429, "onemarkets.de": 403})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        freitag = self.zeilen(UC)["2026-12-04"]
+        self.assertEqual((freitag["z_geld"], freitag["z_brief"], freitag["z_quelle"]), ("156.74", "156.78", "emittent"))
+        self.assertEqual((freitag["basis"], freitag["dax"]), ("190.72", "25919.73"))
+        st = self.status(UC)
+        self.assertTrue(st["ok"], st)
+        self.assertIn("Kurse von gettex, weil onvista und UniCredit nicht lieferten", st["meldung"])
+        meta = self.json("daten", UC, "meta.json")
+        self.assertEqual((meta["quelle"], meta["abruf"]["handelstag"]), ("gettex", "2026-12-04"))
+        self.assertEqual(sum("onemarkets.de" in u for u in r.urls), 1)      # nach der Sperre keine weitere Anfrage
+        # Tag vollständig: Ein späterer Lauf fragt niemanden mehr
+        r2 = RouterUniCredit(dateien=self.dateien(), fehler={"/derivatives/": 429, "onemarkets.de": 403})
+        self.lauf(r2, jetzt=SPAETER)
+        self.assertEqual(r2.urls, [])
+
+    def test_unicredit_liefert_gettex_bleibt_unberuehrt(self):
+        r = RouterUniCredit(dateien=self.dateien(), fehler={"/derivatives/": 429, "/stocks/": 429})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 0, self.out)
+        self.assertEqual(self.json("daten", UC, "meta.json")["quelle"], "unicredit")
+        self.assertFalse(any("bayerische-boerse" in u for u in r.urls))
+
+    def test_alle_drei_lehnen_ab_status_rot_mit_allen_gruenden(self):
+        r = RouterUniCredit(fehler={"/derivatives/": 429, "onemarkets.de": 403, "bayerische-boerse": 429})
+        self.assertEqual(self.lauf(r, jetzt=ABEND), 1)
+        st = self.status(UC)
+        self.assertFalse(st["ok"])
+        for quelle in ("onvista (Zertifikate)", "UniCredit", "gettex"):
+            self.assertIn(quelle, st["meldung"])
 
 
 FREITAG_UTC = int(datetime(2026, 12, 4, tzinfo=ZoneInfo("UTC")).timestamp() * 1000)

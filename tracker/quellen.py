@@ -7,27 +7,31 @@ Es wird nichts umgangen (Entscheidungslog 09.11.2026).
 
 Zertifikatskurse kommen zuerst vom Emittenten (Vontobel, mit dem Basiswert zum selben Zeitpunkt), sonst von onvista.
 UniCredit- und J.P.-Morgan-Zertifikate kommen von onvista (mit Brief, Delta, Theta, IV); lehnt onvista ab, vom
-Emittenten (unicredit.py, jpmorgan.py).
+Emittenten (unicredit.py, jpmorgan.py). Lehnt bei UniCredit auch der Emittent ab, kommt der Quote 17:30 von der Börse
+gettex (gettex.py, verzögerte Vorhandelsdaten; seit 08.12.2026).
 Der DAX kommt zuerst von Vontobel (Wert vor 17:30 wie die Zertifikate), sonst von onvista (Indizes, Xetra-Schluss).
 Basiswert (Aktie) der übrigen Zertifikate ebenso zuerst von Vontobel (Suche nach der ISIN), sonst von onvista (Aktien).
 Je Wert eine Abfrage für alle Zertifikate des Laufs.
 """
-from tracker import jpmorgan, onvista, unicredit, vontobel
+from tracker import gettex, jpmorgan, onvista, unicredit, vontobel
 
 VONTOBEL = "vontobel"
 UNICREDIT = "unicredit"
 JPMORGAN = "jpmorgan"
+GETTEX = "gettex"
 ONVISTA_ZERTIFIKATE = "onvista-zertifikate"
 ONVISTA_AKTIEN = "onvista-aktien"
 ONVISTA_INDIZES = "onvista-indizes"
 NACHRICHTEN = "nachrichten"
-NAMEN = {VONTOBEL: "Vontobel", UNICREDIT: "UniCredit", JPMORGAN: "J.P. Morgan", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)",
+NAMEN = {VONTOBEL: "Vontobel", UNICREDIT: "UniCredit", JPMORGAN: "J.P. Morgan", GETTEX: "gettex", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)",
          ONVISTA_AKTIEN: "onvista (Aktien)", ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News"}
 QUELLE_VONTOBEL, QUELLE_ONVISTA = "vontobel", "onvista.de"   # Wert von "quelle" in meta.json
-QUELLE_UNICREDIT, QUELLE_JPMORGAN = "unicredit", "jpmorgan"
+QUELLE_UNICREDIT, QUELLE_JPMORGAN, QUELLE_GETTEX = "unicredit", "jpmorgan", "gettex"
 # Emittenten als Ersatz, wenn onvista ablehnt: Quelle (Sperre) → (Modul, Wert von "quelle" in meta.json)
 ERSATZ = {UNICREDIT: (unicredit, QUELLE_UNICREDIT), JPMORGAN: (jpmorgan, QUELLE_JPMORGAN)}
-ERSATZ_QUELLEN = tuple(q for _, q in ERSATZ.values())
+# Lehnt auch der Emittent ab: Börse mit den Quotes seiner Produkte (nur UniCredit stand am 08.12.2026 bei gettex)
+BOERSE = {UNICREDIT: (GETTEX, gettex, QUELLE_GETTEX)}
+ERSATZ_QUELLEN = tuple(q for _, q in ERSATZ.values()) + tuple(q for _, _, q in BOERSE.values())
 # Basiswert/Cap bei Discount-Zertifikaten (unsere: 1,1 bis 1,4). Weit außerhalb ist es die falsche Reihe (z. B. ein Index).
 BASIS_ZU_CAP = (0.2, 5.0)
 
@@ -187,6 +191,8 @@ def _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz):
     Emittent: "historie" {Datum: Geldkurs Handelsschluss} wie die onvista-Historie, "schluss" {Tag: Geldkurs 17:30}
     des letzten abgeschlossenen Handelstags, "brief" {"z_brief", "datum"} (letzter Briefkurs laut Produktseite) oder
     None. "hinweis" nennt den Grund, warum onvista nicht lieferte.
+    Lehnt auch der Emittent ab, liefert die Börse (BOERSE, nur UniCredit: gettex) dasselbe ohne Historie, mit dem
+    Brief desselben Quotes wie der Geldkurs 17:30.
     """
     try:
         return _onvista_zertifikat(sitzung, isin, start)
@@ -195,12 +201,21 @@ def _onvista_sonst_emittent(sitzung, isin, meta, start, ersatz):
     modul, quelle = ERSATZ[ersatz]
     try:
         u = sitzung.hole(ersatz, modul.lade, isin, sitzung.jetzt, meta.get("produkt"))
+        von = ersatz
     except onvista.AbrufFehler as e:
-        raise type(e)(f"{grund}; {e}") from None
+        if ersatz not in BOERSE:
+            raise type(e)(f"{grund}; {e}") from None
+        grund = f"{grund}; {e}"
+        von, modul, quelle = BOERSE[ersatz]
+        try:
+            u = sitzung.hole(von, modul.lade, isin, sitzung.jetzt, meta.get("produkt"))
+        except onvista.AbrufFehler as e2:
+            raise type(e2)(f"{grund}; {e2}") from None
     ab = start.isoformat()
+    warum = "onvista nicht lieferte" if von == ersatz else f"onvista und {NAMEN[ersatz]} nicht lieferten"
     return {"quelle": quelle, "produkt": meta["produkt"], "snapshot": None, "schluss": u["schluss"],
             "historie": {d: k for d, k in u["historie"].items() if d >= ab}, "brief": u.get("brief"),
-            "hinweis": f"Kurse von {NAMEN[ersatz]}, weil onvista nicht lieferte ({grund})."}
+            "hinweis": f"Kurse von {NAMEN[von]}, weil {warum} ({grund})."}
 
 
 def lade_dax(sitzung, start):
@@ -241,5 +256,5 @@ def lade_wert(sitzung, art, isin, start, produkt=None):
 
 
 __all__ = ["Sitzung", "bei_vontobel", "bei_unicredit", "bei_jpmorgan", "ersatzquelle", "lade_zertifikat", "lade_dax",
-           "lade_wert", "VONTOBEL", "UNICREDIT", "JPMORGAN", "QUELLE_JPMORGAN", "ERSATZ", "ERSATZ_QUELLEN", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
+           "lade_wert", "VONTOBEL", "UNICREDIT", "JPMORGAN", "GETTEX", "BOERSE", "QUELLE_JPMORGAN", "QUELLE_GETTEX", "ERSATZ", "ERSATZ_QUELLEN", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
            "QUELLE_ONVISTA", "QUELLE_UNICREDIT"]
