@@ -1,5 +1,5 @@
 {
   "ok": true,
-  "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-  "letzter_lauf": "2026-12-07T19:06:40+01:00"
+  "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-07) gespeichert, die Kurse von heute folgen am Abend.",
+  "letzter_lauf": "2026-12-08T06:28:10+01:00"
 }
