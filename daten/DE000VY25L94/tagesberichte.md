@@ -4,7 +4,17 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Dienstag, 08.12.2026
 
-Zertifikat −0,78 % (−0,60 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat −0,78 % (−0,60 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Nvidia, Tesla, Fed“ (tagesschau.de, Prognose).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVEE3OTFKUmlWaDdZTDUtZ3BpcWJPSjlZWFNDWFB0VGxudkFQUlFER0Nhc3Y4amNoa3hxSlJPNnB0NVZaRi1UNThfVFpMTy1JODdvbDh0WlFzMFZXTnFnc1N5MFk?oc=5) (AktienCheck.de, 08.12. 12:11, Analyst/Kursziel, eher negativ)
+- [Beiersdorf-Aktie: Premiumaufschlag nicht gerechtfertigt - HSBC rät zum Verkauf und senkt Kursziel - Aktienanalyse](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMWthNmx6TEdDY1JrbHR1VnNXYWpUWGRRV0IwbUJkQ1ZkM2ZWR3NDeF9ZYjJZTHhZbUdZUXh2S0xKTld3cVlRbmlNTmJZWUhhV0tIaHFmbzd2eW16T1d1ZnVRRllvLUYyVXIyZVVFUy1UWmwyS0lLOXFnZHM0RmVCSzg0R1ltV3dNekY0SWVZQXUzbE5QY2duaHNDdEVXWUd0a0NHRW5XaVZ0Tm9UTkZ5WFJNUXJPQTA5WEJnVHg3eFdnLWViWmNmUS1OVV9XYWdrSmJjc2JLaGt4WDJBeGowUUgyRjZFZHZqQmZ3Q2Jn?oc=5) (AktienCheck.de, 07.12. 22:26, Analyst/Kursziel, eher negativ)
+- [Beiersdorf-Aktie ambitioniert bewertet! Barclays-Analyst Hales rät zum Verkauf und senkt Kursziel - Aktienanalyse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNX0hIOHFudllKd0hnLVo1cWZmelQtbmItOU5GMkR1d0ZoNHBzYVEtZlNVbnFvY0IzdnRuY1FlSHNqVEQxWjhITXdwa01CX2xPdjVubmhHSU9qREVzOFBsVGdjdGtPdnZ3YVFGbVEta0NQdWpTaWZLMGNYRjU3TWtTUVF2d0xPa0tXU0djNTFlWVRNcHVhOUVNSFNZaEVpZ1F5djdiYjFNTGN3V1d2RGg3QjE5aFJxNmNwZ0tjNlZjekRxcGNiNlhsUUZ1aVJCNFN1TF9ia091NVJoYVAybUhXMFk2NGgwVzNMVW1vNWg0bm4?oc=5) (AktienCheck.de, 07.12. 21:20, Analyst/Kursziel, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Börse: DAX-Ausblick, Nvidia, Tesla, Fed](https://news.google.com/rss/articles/CBMibkFVX3lxTE00OElTS2pKYVVpc1FmQ25IZGxyOXlSN19aUFBSVFhHTHUzNk5jSWNuRUZzNDBuMFNvRWx6bkQ4UHE5d1Q4dVM4ZDdfYXVLbUxRTHZmSUNvaHhIUDNNdVVzV0tlMDM2RkpQVkpaZThB?oc=5) (tagesschau.de, 08.12. 06:16, Prognose)
 
 ## Montag, 07.12.2026
 

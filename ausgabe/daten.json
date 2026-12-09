@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-08T23:52:42+01:00",
+  "stand": "2026-12-09T03:10:41+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-08T23:52:42+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -24,12 +24,12 @@
       },
       "aktuell": {
         "z_geld": 140.0,
-        "z_brief": null,
+        "z_brief": 140.4,
         "max_ertrag_eur": 2.5,
         "max_ertrag_pct": 1.7857142857142856,
         "delta": 0.09884708685354715,
         "delta_berechnet": true,
-        "discount_pct": 26.663174436877945,
+        "discount_pct": 26.453640649554742,
         "cap_abstand_pct": 33.96491228070176,
         "seit_start": {
           "bezug_datum": "2026-11-09",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 29,
+        "tag": 30,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -2358,7 +2358,7 @@
           "datum": "2026-12-08",
           "phase": "lauf",
           "z_geld": 140.0,
-          "z_brief": null,
+          "z_brief": 140.4,
           "z_quelle": "emittent",
           "basis": 190.9,
           "dax": 25753.5,
@@ -2507,12 +2507,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-08T23:52:42+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -2550,7 +2550,7 @@
         }
       },
       "fortschritt": {
-        "tag": 19,
+        "tag": 20,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -4251,12 +4251,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:52:42+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -4294,7 +4294,7 @@
         }
       },
       "fortschritt": {
-        "tag": 19,
+        "tag": 20,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -6247,12 +6247,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-08T23:52:42+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -6290,7 +6290,7 @@
         }
       },
       "fortschritt": {
-        "tag": 19,
+        "tag": 20,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -8243,12 +8243,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -8286,7 +8286,7 @@
         }
       },
       "fortschritt": {
-        "tag": 16,
+        "tag": 17,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -10083,12 +10083,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -10126,7 +10126,7 @@
         }
       },
       "fortschritt": {
-        "tag": 9,
+        "tag": 10,
         "tage_gesamt": 70,
         "woche": 2
       },
@@ -11652,7 +11652,35 @@
           "z_score": -1.476639,
           "text": "Das Zertifikat fiel von 76,64 € auf 76,04 € (−0,60 € oder −0,78 %). Die Beiersdorf-Aktie fiel um 2,03 %, der DAX fiel um 0,15 %; davon entfallen rechnerisch etwa −0,02 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,44 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,74 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,73 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-08T12:11:45+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVEE3OTFKUmlWaDdZTDUtZ3BpcWJPSjlZWFNDWFB0VGxudkFQUlFER0Nhc3Y4amNoa3hxSlJPNnB0NVZaRi1UNThfVFpMTy1JODdvbDh0WlFzMFZXTnFnc1N5MFk?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "Beiersdorf-Aktie: Premiumaufschlag nicht gerechtfertigt - HSBC rät zum Verkauf und senkt Kursziel - Aktienanalyse",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-07T22:26:06+01:00",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMWthNmx6TEdDY1JrbHR1VnNXYWpUWGRRV0IwbUJkQ1ZkM2ZWR3NDeF9ZYjJZTHhZbUdZUXh2S0xKTld3cVlRbmlNTmJZWUhhV0tIaHFmbzd2eW16T1d1ZnVRRllvLUYyVXIyZVVFUy1UWmwyS0lLOXFnZHM0RmVCSzg0R1ltV3dNekY0SWVZQXUzbE5QY2duaHNDdEVXWUd0a0NHRW5XaVZ0Tm9UTkZ5WFJNUXJPQTA5WEJnVHg3eFdnLWViWmNmUS1OVV9XYWdrSmJjc2JLaGt4WDJBeGowUUgyRjZFZHZqQmZ3Q2Jn?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "Beiersdorf-Aktie ambitioniert bewertet! Barclays-Analyst Hales rät zum Verkauf und senkt Kursziel - Aktienanalyse",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-07T21:20:13+01:00",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNX0hIOHFudllKd0hnLVo1cWZmelQtbmItOU5GMkR1d0ZoNHBzYVEtZlNVbnFvY0IzdnRuY1FlSHNqVEQxWjhITXdwa01CX2xPdjVubmhHSU9qREVzOFBsVGdjdGtPdnZ3YVFGbVEta0NQdWpTaWZLMGNYRjU3TWtTUVF2d0xPa0tXU0djNTFlWVRNcHVhOUVNSFNZaEVpZ1F5djdiYjFNTGN3V1d2RGg3QjE5aFJxNmNwZ0tjNlZjekRxcGNiNlhsUUZ1aVJCNFN1TF9ia091NVJoYVAybUhXMFk2NGgwVzNMVW1vNWg0bm4?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            }
+          ],
           "effekt_basis": -0.735069,
           "aktie_spez_pct": -2.016411,
           "cap_abstand_pct": 1.225,
@@ -11662,7 +11690,7 @@
           "iv": 26.263923338421623,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,78 % (−0,60 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat −0,78 % (−0,60 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Nvidia, Tesla, Fed“ (tagesschau.de, Prognose)."
         }
       ],
       "wochen": [
@@ -11703,12 +11731,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     },
     {
-      "stand": "2026-12-08T23:30:22+01:00",
+      "stand": "2026-12-09T03:10:41+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -11746,7 +11774,7 @@
         }
       },
       "fortschritt": {
-        "tag": 9,
+        "tag": 10,
         "tage_gesamt": 70,
         "woche": 2
       },
@@ -13132,7 +13160,35 @@
           "z_score": -1.482564,
           "text": "Das Zertifikat fiel von 73,09 € auf 72,77 € (−0,32 € oder −0,44 %). Die Beiersdorf-Aktie fiel um 2,03 %, der DAX fiel um 0,15 %; davon entfallen rechnerisch etwa −0,02 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,28 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,47 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,46 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-08T12:11:45+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVEE3OTFKUmlWaDdZTDUtZ3BpcWJPSjlZWFNDWFB0VGxudkFQUlFER0Nhc3Y4amNoa3hxSlJPNnB0NVZaRi1UNThfVFpMTy1JODdvbDh0WlFzMFZXTnFnc1N5MFk?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "Beiersdorf-Aktie: Premiumaufschlag nicht gerechtfertigt - HSBC rät zum Verkauf und senkt Kursziel - Aktienanalyse",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-07T22:26:06+01:00",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMWthNmx6TEdDY1JrbHR1VnNXYWpUWGRRV0IwbUJkQ1ZkM2ZWR3NDeF9ZYjJZTHhZbUdZUXh2S0xKTld3cVlRbmlNTmJZWUhhV0tIaHFmbzd2eW16T1d1ZnVRRllvLUYyVXIyZVVFUy1UWmwyS0lLOXFnZHM0RmVCSzg0R1ltV3dNekY0SWVZQXUzbE5QY2duaHNDdEVXWUd0a0NHRW5XaVZ0Tm9UTkZ5WFJNUXJPQTA5WEJnVHg3eFdnLWViWmNmUS1OVV9XYWdrSmJjc2JLaGt4WDJBeGowUUgyRjZFZHZqQmZ3Q2Jn?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "Beiersdorf-Aktie ambitioniert bewertet! Barclays-Analyst Hales rät zum Verkauf und senkt Kursziel - Aktienanalyse",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-07T21:20:13+01:00",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNX0hIOHFudllKd0hnLVo1cWZmelQtbmItOU5GMkR1d0ZoNHBzYVEtZlNVbnFvY0IzdnRuY1FlSHNqVEQxWjhITXdwa01CX2xPdjVubmhHSU9qREVzOFBsVGdjdGtPdnZ3YVFGbVEta0NQdWpTaWZLMGNYRjU3TWtTUVF2d0xPa0tXU0djNTFlWVRNcHVhOUVNSFNZaEVpZ1F5djdiYjFNTGN3V1d2RGg3QjE5aFJxNmNwZ0tjNlZjekRxcGNiNlhsUUZ1aVJCNFN1TF9ia091NVJoYVAybUhXMFk2NGgwVzNMVW1vNWg0bm4?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            }
+          ],
           "effekt_basis": -0.466055,
           "aktie_spez_pct": -2.016411,
           "cap_abstand_pct": 7.973333,
@@ -13142,7 +13198,7 @@
           "iv": 28.249374230554057,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,44 % (−0,32 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat −0,44 % (−0,32 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf News aktuell: Bernstein stuft ab und senkt das Kursziel auf 81 Euro“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Nvidia, Tesla, Fed“ (tagesschau.de, Prognose)."
         }
       ],
       "wochen": [
@@ -13183,43 +13239,43 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-08T23:30:22+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-09T03:10:41+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-08T23:52:42+01:00",
+    "letzter_lauf": "2026-12-09T03:10:41+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-08) gespeichert, die Kurse von heute folgen am Abend."
       }
     }
   },
