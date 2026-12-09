@@ -12,14 +12,14 @@
     "basis_art": null
   },
   "kennzahlen": {
-    "max_ertrag_eur": 2.15,
-    "max_ertrag_pct": 2.797657774886149,
-    "discount_pct": 4.902445048160042
+    "max_ertrag_eur": 2.14,
+    "max_ertrag_pct": 2.7842831121519653,
+    "discount_pct": 4.531385415376987
   },
   "abruf": {
     "datum": "2026-12-09",
-    "handelstag": "2026-12-08",
-    "zeit": "2026-12-09T03:10:41+01:00"
+    "handelstag": "2026-12-09",
+    "zeit": "2026-12-09T18:51:20+01:00"
   },
   "quelle": "vontobel"
 }

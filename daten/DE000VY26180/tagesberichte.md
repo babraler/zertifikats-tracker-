@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 09.12.2026
+
+Zertifikat +0,12 % (+0,18 €), SAP-Aktie +1,14 %, DAX +1,02 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Outperformer“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP Outperformer](https://news.google.com/rss/articles/CBMicEFVX3lxTE85dmI3NEJGdkEyZHRrcm0wWEZ6VktWdnFoRnJrV0c4THoxZzJ0TERGWm1kZDRYR214VXhmYVFCMnBpWWxLQjRrUUhBVWE1eWkwSFRIWjRMMTdqZG50aU5HQ2lOVlhXRE1OMVp0UGxVd2I?oc=5) (AktienCheck.de, 09.12. 14:55, Analyst/Kursziel)
+- [SAP Aktie Prognose: Cloud-Backlog bei 24,1 Mrd. Euro, Kursziele bis 275 Euro – wie viel Erholung steckt schon im Kurs?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1p2S04zaUZCMXh2clRKZFdWa01STDRBN3pIM012bDlQYnVrVzVxZDUtcS0ta0dZN1RqNkZVcEtOZkxLZGxVUVZsZWVaMWVfSlFHenlIWkhWRXdVV2NGYmJ2TnR5YnYxUGthenlnNUdSMEZWYXd4enlVdmNzdi1xNkUxYUVaMnkzOWhDTUxtRXhLU0NwWEt2bk5ZT0tKdl9fUHF3Z2JhQXVHTGM?oc=5) (AktienCheck.de, 09.12. 13:20, Analyst/Kursziel)
+- [DAX-Analyse am Mittag: Der Schwung erlahmt vor der Fed – DAX Gewinner MTU, Bayer, VW und SAP, DAX Verlierer RWE, Fresenius Medical Care und Infineon](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjdNYVFYT1VJblBqVE00Q1piQkE2ZURSU3NPOFcyUC1DdHpKdVREWkJ0eTBpRzAtQ2JMSmx1cjlGbm16elVvaHdGRXdGUXkyRG9zZ20zbW9RNElFak9vZHR4M0VhTnlYNHlVRUN6T3F3ZVBVTkRhcmVLeGc1LVZJWFNYNEk4NFc2MXpUUg?oc=5) (AktienCheck.de, 09.12. 12:49, Makro)
+
 ## Dienstag, 08.12.2026
 
 Zertifikat +0,10 % (+0,15 €), SAP-Aktie +0,72 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie: Analyse, Chart, Kursziele und News – Cloud-Rekorde gegen KI-Angst“ (AktienCheck.de, Analyst/Kursziel, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
