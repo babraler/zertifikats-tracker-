@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 09.12.2026
+
+Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie −0,26 %, DAX +1,02 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Bernstein stuft von Outperform auf Market Perform herab und senkt das Kursziel von 95 auf 81 EUR.“ (MarketScreener Schweiz, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax steigt vor Fed-Zinsentscheid“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf: Bernstein stuft von Outperform auf Market Perform herab und senkt das Kursziel von 95 auf 81 EUR.](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUHdHMlBFQ201ZUdBTmRid09OSlQteXdBazdnOTVPbGNKREVUcHU1NXBEWUtPWWI1eE1QU2RKaUNmY21EVm9GX2dnTENkZlBoRmhGSzBsUGI1UDIzcmd2cnBnRDNOb0U2ZXJ6M0lOS2diYWF0UnIwM2VDVVNCRlBoUzJ2aUgzRWtjZGlaMVNOY250c0p5cWJMenh4SV9DX1RjLTd1bmd2N3NiaGU0MmRPX0l4WG1wMXMwVmM1ekRLNmI3SGYxSlJSZmxPdGZOSTF3aUlUc0cxMTBkVmdub0xuaFpPWGhkdTJaN3BDd1RrYTFoRmNzSFp3Tg?oc=5) (MarketScreener Schweiz, 09.12. 12:45, Analyst/Kursziel, eher negativ)
+- [Beiersdorf Aktie: Bernstein senkt Rating und Kursziel auf 81 Euro](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzBDb0hfaFJBYTg1a3FrRUhRbDAzY0ozRlN0WEs4SFpfeWhvUGgtdk9PZElzRUdKUlNwWnNXc3l1RFpubWduaGItZGNMS1R4bjFxT3BCODNOMEZrVDUyZXRpcGRLblktbldRc2t6QVlRcHVTNTRDQzlSalpfdjRvRi1tNGU5cXFuak5Iem55azNvVlBqdGxPUkRFemM?oc=5) (Goldesel, 09.12. 11:08, Analyst/Kursziel, eher negativ)
+- [Beiersdorf Aktie DAX Verlierer am Mittag: Kurs fällt auf Bernsteins Zielmarke – wo liegt jetzt der Boden?](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmd5QmhqcXdDdkE4bWRiTkNOeTB1RnRuMmNsVFdXVUZ0Ui0zcVNiNVJGSWNkTVB5VmMzV2VjSzBKSG5QSWFvUzF4SDIwaTlIOUtmQXFLcDNOYTRpSG1mTnQ4V2N6T1d3cjNsTE1fcWNZaDhhamEteVJKOU9GTVlrODVIdXU4cFUzNkE?oc=5) (AktienCheck.de, 09.12. 13:20, Sonstiges, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Dax steigt vor Fed-Zinsentscheid](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdEw4dGs4b1BTVFFDQTZFUzZLVEpCZ3VwRXIyQ0dQb3JMVHk3bHVNbVRoTDR5OGozNEM2elVKa2lGN3FxMjBrUkFHNlJ1VDFFdXpmX3dzcDFKbDdLUkNScDZrX3BLYmdUUnlwNg?oc=5) (Hasepost, 09.12. 09:52, Makro, eher positiv)
+- [DAX zittert vor der Fed und den Broadcom-Zahlen: Deutsche Bank könnte durchstarten, wenn …](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHlaWHAxVW05V1V2dXhXbVM0UFoxRjczNGV2aWh2ZFREdnZ5cHgtWlphelUwRnItMnRlMVJneTdjYXJMcXloZkhnT2lsMlBtRWJlSnd2d1FoMzlyeEs4dktsY1NFSWpfa3AzWnNMdGtJY2ZlelZDb0VzamxZT0dmYzBMRDNQVmxndVFSMWdnSnZUSC10ak1YRnVkMFEyY2hsOGpFRW5zU2hfMlpfT2xFVW94X3g2bmhEWDdHZkgwVFNLMWR3aVpBQzk3eWN1ZmIyN2s0bjh3Wi1USmxzMUtuVjhaam1IOTM5YVFZ?oc=5) (BörsenNEWS.de, 09.12. 13:35, Makro)
+- [Der Börsen-Tag: Anleger warten auf die Fed - Dax zieht an](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUlEQnAtMGtDdEplSlltSnhQZ2JEeGJCN0FjakpOQUQzNWtfakhSOUpPbXNFMzdNMWt6V0ltVmEzRVdaYzg1bDJGRmVYZXJZNjVMZG8ySUhaV1RwYXluUkVjU0tYdEU4NEtBRG1oTE14ODNFOERST0luUTJ3bG5rdE9hbktPYi1uNm85VmdReWpZMGZKVVBkZkZNMWR1SDdLd2paSA?oc=5) (n-tv.de, 09.12. 13:11, Makro)
+
 ## Dienstag, 08.12.2026
 
 Zertifikat −0,30 % (−0,23 €), Beiersdorf-Aktie −2,03 %, DAX −0,15 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf-Aktie: Premiumaufschlag nicht gerechtfertigt - HSBC rät zum Verkauf und senkt Kursziel - Aktienanalyse“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Börse: DAX-Ausblick, Nvidia, Tesla, Fed“ (tagesschau.de, Prognose).

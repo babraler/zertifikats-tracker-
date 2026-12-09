@@ -1686,5 +1686,55 @@
   "nachrichten_markt": [],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-09": {
+  "datum": "2026-12-09",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +0,93 % (+1,79 €), SAP-Aktie +1,14 %, DAX +1,02 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Outperformer“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "kurse": {
+   "z_geld": 194.94,
+   "basis": 193.08,
+   "dax": 26016.81,
+   "z_pct": 0.926741,
+   "basis_pct": 1.141959,
+   "dax_pct": 1.022424,
+   "dz": 1.79,
+   "haupttreiber": "DAX-Bewegung",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP Outperformer",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-09T14:55:38+01:00",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85dmI3NEJGdkEyZHRrcm0wWEZ6VktWdnFoRnJrV0c4THoxZzJ0TERGWm1kZDRYR214VXhmYVFCMnBpWWxLQjRrUUhBVWE1eWkwSFRIWjRMMTdqZG50aU5HQ2lOVlhXRE1OMVp0UGxVd2I?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie Prognose: Cloud-Backlog bei 24,1 Mrd. Euro, Kursziele bis 275 Euro – wie viel Erholung steckt schon im Kurs?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-09T13:20:18+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1p2S04zaUZCMXh2clRKZFdWa01STDRBN3pIM012bDlQYnVrVzVxZDUtcS0ta0dZN1RqNkZVcEtOZkxLZGxVUVZsZWVaMWVfSlFHenlIWkhWRXdVV2NGYmJ2TnR5YnYxUGthenlnNUdSMEZWYXd4enlVdmNzdi1xNkUxYUVaMnkzOWhDTUxtRXhLU0NwWEt2bk5ZT0tKdl9fUHF3Z2JhQXVHTGM?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX-Analyse am Mittag: Der Schwung erlahmt vor der Fed – DAX Gewinner MTU, Bayer, VW und SAP, DAX Verlierer RWE, Fresenius Medical Care und Infineon",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-09T12:49:10+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjdNYVFYT1VJblBqVE00Q1piQkE2ZURSU3NPOFcyUC1DdHpKdVREWkJ0eTBpRzAtQ2JMSmx1cjlGbm16elVvaHdGRXdGUXkyRG9zZ20zbW9RNElFak9vZHR4M0VhTnlYNHlVRUN6T3F3ZVBVTkRhcmVLeGc1LVZJWFNYNEk4NFc2MXpUUg?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
