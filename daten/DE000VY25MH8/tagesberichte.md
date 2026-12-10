@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 10.12.2026
+
+Zertifikat −0,38 % (−0,28 €), Beiersdorf-Aktie −1,67 %, DAX −1,59 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: ResearchHUB senkt Kursziel auf 86 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Commerzbank Aktie trotzt dem Abwärtssog: Die Fed-Zinserhöhung wird zum Kaufargument – DAX Gewinner am Mittag mit UniCredit im Nacken“ (AktienCheck.de, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: ResearchHUB senkt Kursziel auf 86 Euro](https://news.google.com/rss/articles/CBMiugFBVV95cUxObVRJdV83NVFXQ29TRnZzMUxlWkVWYlRUQXIyTU1DOVBtX1dsUF9FckJrTl9MNnVnQ2tJbGRObGc0OTBrOGhVNk5vcEloSTJtcnFpR0RNeUY1RkZkcmlVeU1PWW1qZUhMZ3RJNGd4bDRVVEhlN2VhN2tzVldnV0ZIME9NTkx1dGVyYXNyMmM1WmtSVGhZZ1pXTFlsNzFVbmdrdGlKRnFZem1ydU4zbnR3X1N1QUh4R2FRMlE?oc=5) (ad-hoc-news.de, 10.12. 15:04, Analyst/Kursziel, eher negativ)
+- [Beiersdorf: MWB Research stuft von Buy auf Hold herab und senkt das Kursziel von 95 auf 86 EUR.](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWXc2V2Q3cUVrd25Tcnp5SmxCcnAtOFhYYmdpOTJYYVZJVVByc1RaM0dLcy1leWZ3QVVMRnUzNTY4RUY4M2VJMW5rRG04a2VaWFFGUnZITDVyQ3VDUmM5Q1U3bHRFV0g1cVFuWWNhVng5cVA2S2E2dTlZUzF6QWNvdzg0MWFkVHFWN0RrN0VZQ1NBTm5GdWdESFZJNjJjczFac1F6ZnJHOC1WNy1CM2d5cUFkemE1X0YtZUlDZi1NaXBYWWtMSnFJd1RQOTRoazFFaXZodE9rb2t1WWR6Nnd5Rjd0VjM4TmpTVkpCSl9fRTI?oc=5) (MarketScreener Schweiz, 10.12. 13:00, Analyst/Kursziel, eher negativ)
+- [Beiersdorf Aktie: MWB stuft auf Hold ab und senkt Kursziel auf 86 Euro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPallCV2N5WF9VS1NfVTdycVVLSm5LeURZT0RvWW5ibDFvV1FONDhFV0J5WFRDSlduMmZKUWhnSzl4T3hKQWhlTjROR21oa2NjY0xjb05rcXJ2RkhxbmpUUy1ha0hwNnktZDAxRl91RDB6TlE0RF9tUkhuMkdBQmlYTkEwbERibHpwRktyMXFwcjd0eVc2QTB2ZnhhdUNNa0s3cW9v?oc=5) (Goldesel, 10.12. 11:55, Analyst/Kursziel, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Commerzbank Aktie trotzt dem Abwärtssog: Die Fed-Zinserhöhung wird zum Kaufargument – DAX Gewinner am Mittag mit UniCredit im Nacken](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVlMM2UtM2hNSUNfR3JmcFNvSklETlNnNWJYWUdqaWJQbnRfNG9zckdsakxIRV9WUWpuU3ZMVlhieWgyd05tU3B1VmpGRmRURzVYMkdYZHRMRVNfSy1hdF9iOHo0aEJjQmVUOVZXUFYxVE9FV2stcHAyNzhvLURFV0FFMzBycVA3VHc?oc=5) (AktienCheck.de, 10.12. 13:22, Makro)
+- [DAX: Zündet die Jahresendrally trotz Konjunktursorgen?](https://news.google.com/rss/articles/CBMitAFBVV95cUxObW9jMURUMjIxX2M0VWZjbWpWWjdtdzF6N05PRWdBY0I2djByT0JsWEZJRjJtcWtNZzFTOGNjTU5CU2lGTmd4R3FIR1VxclpvUWJReWkwdlExWWNSRWkwa1BEUU5jWWhXaFd4M3o0aUVJSU1QV2hITExac09wTjNmZ01taTkwbkp0b1NfQWRILWwyaW1RSllsZDZiZ0dwc1hUbExiZk80bmdUTEk5Y0I1QnJNdVg?oc=5) (Der Aktionär, 10.12. 12:41, Makro)
+- [Fed schockt die Märkte: DAX, Wall Street unter Druck: Fed drückt Bitcoin klar unter 50.000 US-Dollar](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSzMtdDlqWDVVMzJzV1JjREFlM25NQ3djUGFYQ1R2dTNyUDhTTWw1WGtWM05QMzlrNUZuMEg3QllIVVBjQ0hzRUFuMkVSUnVzMzRlTk5BSTFGbElHYjlKN0NPMjJVbDZRWFNmei1nTGozRFpwcVpwX1Z4VFdqblVWZHRubUlqMldVM25yOFB6RU15QTNuRF9YYXUzanNBcXU4WXlpTU9tX3VCbHE2M1FXc2hjamZhSDNTeVB2eFZXTjFsZkktbkl4T3d2OHo0dEwzWWpPQ3dqdFA3NzR5d2p4RGVVTUNSaFdyUjRTWW1VR3o1eTloVGVQOTBIWmRsUQ?oc=5) (FinanzNachrichten.de, 10.12. 11:23, Makro)
+
 ## Mittwoch, 09.12.2026
 
 Zertifikat −0,04 % (−0,03 €), Beiersdorf-Aktie −0,26 %, DAX +1,02 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf: Bernstein stuft von Outperform auf Market Perform herab und senkt das Kursziel von 95 auf 81 EUR.“ (MarketScreener Schweiz, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax steigt vor Fed-Zinsentscheid“ (Hasepost, Makro, eher positiv, passt zur Bewegung des DAX).

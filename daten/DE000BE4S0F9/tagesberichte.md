@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 10.12.2026
+
+Zertifikat −3,04 % (−5,93 €), SAP-Aktie −3,54 %, DAX −1,59 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung; Kurssprung: Zertifikat −3,04 %. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt 244 Euro – was sagen die Kursziele nach dem Adobe-Schock?“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie Prognose: Analysten sehen im Schnitt 244 Euro – was sagen die Kursziele nach dem Adobe-Schock?](https://news.google.com/rss/articles/CBMirgFBVV95cUxPand3Z3JrdGdnMjgteVVSVUxxYUozMmJzUzFDbWU5NnNod05DVzJjQ012YkxUUHZzZTBzeVlRVU1Lcm9EVzJZbnZIcU1LZ2tSbjA0ZllVNVpfZHJYcDBvbmVsRDVFbWNLbWJBVlVNZGtjcVlDR2NvQUlfQ29PV0xqSFJsbVdLRzdReE5LR3N3cDhoZjRHbW9DN3BMcDYxZndkeWNmaFhRVEppVUNGbnc?oc=5) (AktienCheck.de, 10.12. 15:13, Analyst/Kursziel)
+- [SAP nach dem Börsenrückschlag: Warum die Dividende für Anleger interessant bleibt](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGxSUGI5SURKVHkycVVCbENhVUVrbVRBTGdCVFdyek13N1o0SjBUaVp4RERxNWh2SWJxcVZjdmZnT3FoU1plajNuXzF6NDJCemR6dXlBdmxnSEpza3F2eHRPTmNJMFU5T0VoeExadER5R2lldHFjTmw4VEFkLXR5U1VjcUtJcmNYN1lIYWRtMDBIRzFDRGtMeTYycC15bmcyZGF6ZjZBY1NaNUtISXBWTUZDNmY4YlREcHEzRzFHaUF4SGQ4MkNtQUEzTDN6TzFHMm9v?oc=5) (finanzen.ch, 10.12. 14:03, Dividende/Rückkauf)
+- [SAP SE Overweight (JP Morgan Chase & Co.) 10.12.2026 \| Analyse](https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3VWUDBWdFpsdjdpOE04Mm1aRGNpTFlZWGhCYU0zd2ZpQmJpdGQ4QVdaelljbVhpOXJHY196OGY3am5hODJfc0NsR0ZRQUlsb2t3U0E4azNMM1RhX3V3bkhHRDFGdTdPSmloZ0M5bVo3WDdrajJQNnMxbzNMR0tSZXpiai14QQ?oc=5) (Finanzen.net, 10.12. 13:16, Analyst/Kursziel)
+
 ## Mittwoch, 09.12.2026
 
 Zertifikat +0,93 % (+1,79 €), SAP-Aktie +1,14 %, DAX +1,02 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Outperformer“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.

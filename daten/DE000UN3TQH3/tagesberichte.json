@@ -1736,5 +1736,55 @@
   "nachrichten_markt": [],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-10": {
+  "datum": "2026-12-10",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,53 % (−0,83 €), SAP-Aktie −3,54 %, DAX −1,59 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt 244 Euro – was sagen die Kursziele nach dem Adobe-Schock?“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "kurse": {
+   "z_geld": 156.32,
+   "basis": 186.24,
+   "dax": 25602.24,
+   "z_pct": -0.528158,
+   "basis_pct": -3.542573,
+   "dax_pct": -1.59347,
+   "dz": -0.83,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP Aktie Prognose: Analysten sehen im Schnitt 244 Euro – was sagen die Kursziele nach dem Adobe-Schock?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-10T15:13:54+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPand3Z3JrdGdnMjgteVVSVUxxYUozMmJzUzFDbWU5NnNod05DVzJjQ012YkxUUHZzZTBzeVlRVU1Lcm9EVzJZbnZIcU1LZ2tSbjA0ZllVNVpfZHJYcDBvbmVsRDVFbWNLbWJBVlVNZGtjcVlDR2NvQUlfQ29PV0xqSFJsbVdLRzdReE5LR3N3cDhoZjRHbW9DN3BMcDYxZndkeWNmaFhRVEppVUNGbnc?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP nach dem Börsenrückschlag: Warum die Dividende für Anleger interessant bleibt",
+    "quelle": "finanzen.ch",
+    "zeit": "2026-12-10T14:03:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGxSUGI5SURKVHkycVVCbENhVUVrbVRBTGdCVFdyek13N1o0SjBUaVp4RERxNWh2SWJxcVZjdmZnT3FoU1plajNuXzF6NDJCemR6dXlBdmxnSEpza3F2eHRPTmNJMFU5T0VoeExadER5R2lldHFjTmw4VEFkLXR5U1VjcUtJcmNYN1lIYWRtMDBIRzFDRGtMeTYycC15bmcyZGF6ZjZBY1NaNUtISXBWTUZDNmY4YlREcHEzRzFHaUF4SGQ4MkNtQUEzTDN6TzFHMm9v?oc=5",
+    "kategorie": "Dividende/Rückkauf",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP SE Overweight (JP Morgan Chase & Co.) 10.12.2026 | Analyse",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-10T13:16:06+01:00",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3VWUDBWdFpsdjdpOE04Mm1aRGNpTFlZWGhCYU0zd2ZpQmJpdGQ4QVdaelljbVhpOXJHY196OGY3am5hODJfc0NsR0ZRQUlsb2t3U0E4azNMM1RhX3V3bkhHRDFGdTdPSmloZ0M5bVo3WDdrajJQNnMxbzNMR0tSZXpiai14QQ?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
