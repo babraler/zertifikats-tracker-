@@ -12,14 +12,14 @@
     "basis_art": "STOCK"
   },
   "kennzahlen": {
-    "max_ertrag_eur": 3.37,
-    "max_ertrag_pct": 2.298301848189323,
+    "max_ertrag_eur": 3.38,
+    "max_ertrag_pct": 2.30527895239394,
     "discount_pct": 21.107173539518897
   },
   "abruf": {
-    "datum": "2026-12-10",
-    "handelstag": "2026-12-10",
-    "zeit": "2026-12-10T20:32:23+01:00"
+    "datum": "2026-12-11",
+    "handelstag": "2026-12-11",
+    "zeit": "2026-12-11T09:15:10+01:00"
   },
   "quelle": "vontobel"
 }
