@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-11T18:10:55+01:00",
+  "stand": "2026-12-11T21:46:06+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-11T18:10:55+01:00",
+      "stand": "2026-12-11T21:46:06+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -2697,7 +2697,7 @@
       "status": {
         "ok": true,
         "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-11T18:10:55+01:00"
+        "letzter_lauf": "2026-12-11T21:46:06+01:00"
       }
     },
     {
@@ -14436,7 +14436,7 @@
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-11T18:10:55+01:00",
+    "letzter_lauf": "2026-12-11T21:46:06+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
