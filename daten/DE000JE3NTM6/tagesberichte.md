@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 11.12.2026
+
+Zertifikat −0,21 % (−0,29 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?“ (sharedeals.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1BEVzdaOUxmRnc4ZXZPaFFuRDk4c2VMZlFjSkt4UUhwaENlQ1BuT0hfeTlraE1yS2cyN19NWUhaY3NjWjNiUG9uTWkwSEgxVS1ZNmkwWkVuZUQtVlpTMUxZX09haXY5bmtHZ1RwanlyU1FXMk5fQzhJRkkzeXJHZg?oc=5) (sharedeals.de, 11.12. 12:02, Sonstiges, eher negativ)
+- [Oracle-Aktie vor dem Härtetest: Warum der Quartalsbericht auch zum Stimmungsbarometer für SAP wird](https://news.google.com/rss/articles/CBMiigJBVV95cUxQSlZqRzEzTXowbkhTX0tQTnM2NUpMd0JPT0tBaUZaVVVwY1B0VXNxNTdrRGdHcnFiSFJSdDB6SE5pSHE5OUkwbHVGdU1USnltMlRqQVk0QXlzMDBHNzZ2MklFRXNGTFVnX3Zfc3gzNmcycXlfYktQUGVCQ3ZrTmN2UXR2cVBpaEtSWGxCMU04Z2ZJUksxYUtrOFVPamR5cktzNWlpelpCbDFIY2tVdEFyYUp6MmU4QlBxY3dtLWZEVVZ2TE5lSGdLRUJEY2pzSWtBN0R3cExGeW5Dc24tZG9PZnJTd1JzejdoVS1xdXlhaXN1dEhCQWhQcWNoOE8xanJLRGdEblVJYkpvUQ?oc=5) (Finanzen.net, 11.12. 17:17, Quartalszahlen)
+- [EQS-DD: SAP SE: Sebastian Steinhäuser, Erhalt von 1374 SAP-Aktien im Rahmen der Teilnahme am SAP-Mitarbeiterbeteiligungsprogramm „MOVE SAP“.](https://news.google.com/rss/articles/CBMisAJBVV95cUxQUHJIbEJ5ejRuYTBuM3dmdFpsM0ctWjRQZ180emJCSTRZNkpfV0lzY0t3X2t1SUljTktHTWRVR3l3SUR5UmRuTWxrakxjd2xUZ1Eyd3Y0dGRQSzF2Y2xaU3NTTDRRWGcxc3p6WVBoY210M0tpUFRpZW5qelNKc2ZlN0F6c3haU2V6YUt1RXY2NjJjX2FoNzVaSm9qaE9rdWx1OWQ3NE5LeUh2WTVxejdjWTJ0aFc3aGlxSEJoT2JGek10T3NMeFJheHQwd1JqUWU4bFhWQ0lRVFV5b1BjZ2pZemtXeDlKejBPenlWRlZGNy1mWGZidlJNZzZJOHctSkhzcHNRbHpqVWNhSXFuSmlLb2pmRmJRYW0xMVNkV1hENE5EdWd1VTVqOFl5Q2otVzZ3?oc=5) (Finanzen.ch, 11.12. 16:52, Übernahme/Beteiligung)
+
 ## Donnerstag, 10.12.2026
 
 Zertifikat −0,25 % (−0,35 €), SAP-Aktie −3,54 %, DAX −1,59 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt 244 Euro – was sagen die Kursziele nach dem Adobe-Schock?“ (AktienCheck.de, Analyst/Kursziel). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.

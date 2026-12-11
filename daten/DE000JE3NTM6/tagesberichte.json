@@ -2451,5 +2451,55 @@
   "nachrichten_markt": [],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-11": {
+  "datum": "2026-12-11",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,21 % (−0,29 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?“ (sharedeals.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
+  "kurse": {
+   "z_geld": 139.41,
+   "basis": 182.6,
+   "dax": 25257.66,
+   "z_pct": -0.207588,
+   "basis_pct": -1.954467,
+   "dax_pct": -1.345898,
+   "dz": -0.29,
+   "haupttreiber": "DAX-Bewegung",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?",
+    "quelle": "sharedeals.de",
+    "zeit": "2026-12-11T12:02:10+01:00",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1BEVzdaOUxmRnc4ZXZPaFFuRDk4c2VMZlFjSkt4UUhwaENlQ1BuT0hfeTlraE1yS2cyN19NWUhaY3NjWjNiUG9uTWkwSEgxVS1ZNmkwWkVuZUQtVlpTMUxZX09haXY5bmtHZ1RwanlyU1FXMk5fQzhJRkkzeXJHZg?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Oracle-Aktie vor dem Härtetest: Warum der Quartalsbericht auch zum Stimmungsbarometer für SAP wird",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-11T17:17:06+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSlZqRzEzTXowbkhTX0tQTnM2NUpMd0JPT0tBaUZaVVVwY1B0VXNxNTdrRGdHcnFiSFJSdDB6SE5pSHE5OUkwbHVGdU1USnltMlRqQVk0QXlzMDBHNzZ2MklFRXNGTFVnX3Zfc3gzNmcycXlfYktQUGVCQ3ZrTmN2UXR2cVBpaEtSWGxCMU04Z2ZJUksxYUtrOFVPamR5cktzNWlpelpCbDFIY2tVdEFyYUp6MmU4QlBxY3dtLWZEVVZ2TE5lSGdLRUJEY2pzSWtBN0R3cExGeW5Dc24tZG9PZnJTd1JzejdoVS1xdXlhaXN1dEhCQWhQcWNoOE8xanJLRGdEblVJYkpvUQ?oc=5",
+    "kategorie": "Quartalszahlen",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "EQS-DD: SAP SE: Sebastian Steinhäuser, Erhalt von 1374 SAP-Aktien im Rahmen der Teilnahme am SAP-Mitarbeiterbeteiligungsprogramm „MOVE SAP“.",
+    "quelle": "Finanzen.ch",
+    "zeit": "2026-12-11T16:52:43+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUHJIbEJ5ejRuYTBuM3dmdFpsM0ctWjRQZ180emJCSTRZNkpfV0lzY0t3X2t1SUljTktHTWRVR3l3SUR5UmRuTWxrakxjd2xUZ1Eyd3Y0dGRQSzF2Y2xaU3NTTDRRWGcxc3p6WVBoY210M0tpUFRpZW5qelNKc2ZlN0F6c3haU2V6YUt1RXY2NjJjX2FoNzVaSm9qaE9rdWx1OWQ3NE5LeUh2WTVxejdjWTJ0aFc3aGlxSEJoT2JGek10T3NMeFJheHQwd1JqUWU4bFhWQ0lRVFV5b1BjZ2pZemtXeDlKejBPenlWRlZGNy1mWGZidlJNZzZJOHctSkhzcHNRbHpqVWNhSXFuSmlLb2pmRmJRYW0xMVNkV1hENE5EdWd1VTVqOFl5Q2otVzZ3?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
