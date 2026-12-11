@@ -12,14 +12,14 @@
     "basis_art": null
   },
   "kennzahlen": {
-    "max_ertrag_eur": 2.8,
-    "max_ertrag_pct": 2.004294917680753,
-    "discount_pct": 24.989261168384893
+    "max_ertrag_eur": 3.09,
+    "max_ertrag_pct": 2.2164837529589008,
+    "discount_pct": 23.65279299014239
   },
   "abruf": {
     "datum": "2026-12-11",
-    "handelstag": "2026-12-10",
-    "zeit": "2026-12-11T13:09:05+01:00"
+    "handelstag": "2026-12-11",
+    "zeit": "2026-12-11T18:10:55+01:00"
   },
   "quelle": "jpmorgan"
 }

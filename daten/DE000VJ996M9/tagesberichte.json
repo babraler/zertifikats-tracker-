@@ -1706,5 +1706,27 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-11": {
+  "datum": "2026-12-11",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +0,08 % (+0,06 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 76.71,
+   "basis": 79.79,
+   "dax": 25257.66,
+   "z_pct": 0.078278,
+   "basis_pct": 0.465878,
+   "dax_pct": -1.345898,
+   "dz": 0.06,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

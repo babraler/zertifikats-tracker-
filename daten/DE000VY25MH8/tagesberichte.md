@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 11.12.2026
+
+Zertifikat +0,15 % (+0,11 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Donnerstag, 10.12.2026
 
 Zertifikat −0,38 % (−0,28 €), Beiersdorf-Aktie −1,67 %, DAX −1,59 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: ResearchHUB senkt Kursziel auf 86 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Commerzbank Aktie trotzt dem Abwärtssog: Die Fed-Zinserhöhung wird zum Kaufargument – DAX Gewinner am Mittag mit UniCredit im Nacken“ (AktienCheck.de, Makro).
