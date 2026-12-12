@@ -1,5 +1,5 @@
 {
   "ok": true,
-  "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-  "letzter_lauf": "2026-12-11T21:46:06+01:00"
+  "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-12) kein Handelstag, letzter Handelstag 2026-12-11.",
+  "letzter_lauf": "2026-12-12T09:28:40+01:00"
 }

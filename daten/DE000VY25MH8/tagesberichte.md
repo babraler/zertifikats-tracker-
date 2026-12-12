@@ -4,7 +4,19 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 11.12.2026
 
-Zertifikat +0,15 % (+0,11 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat +0,15 % (+0,11 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie DAX Gewinner am Mittag: Nivea als Rettungsboot – doch die Analysten bleiben auf Abstand“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „BÖRSE AKTUELL: DAX fällt in Frankfurt wegen Zinsangst & KI-Finanzierungssorgen zeitweise unter 25.000 Punkte“ (Finanzen.net, Makro, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie DAX Gewinner am Mittag: Nivea als Rettungsboot – doch die Analysten bleiben auf Abstand](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFZOekVUa3pMdGJFSnljVUJKbWNPUmZqNFZidWpZTjhKeFV3Z1J3M254VkNobS1hRFNDdTFKSGJvWmdVM3E1WjVWRlVSY094X1BUZU9LT2Vqd2JLQWVJb0ZocXdnYWoyNm9ZRm5fX0dITUwwN2pJdW9FZHhQZDM1WG9KTUVENHEz?oc=5) (AktienCheck.de, 11.12. 13:15, Analyst/Kursziel)
+- [Beiersdorf-Aktie: MWB Research senkt Kursziel auf 86 Euro](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlZRYnZGMzBfLXJCZzd1TGc4b0Z5SnVCMGlXQlVtbXUxbjBSQWdrTzdhZWdVcWV4T2VETkVqSkxqeHVOZEhSSzVDT3NsU3ZkRl9VaWtGVl8tOFkzdk9NZ0lMR2RzMy1EUXRpd2RoOTYxSTVHTGtYRkxsdm02Q2hiWXh2eHNhWV9mVF83eV90RThubG9weXpqWEduVGhtVXJRemdncGZSQy1uRVpvdE5yeXZVNTdrUFJiTzE4?oc=5) (ad-hoc-news.de, 11.12. 09:02, Analyst/Kursziel, eher negativ)
+- [Beiersdorf-Aktie: Unternehmen erholt sich](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkZrbVlnRGF1S3A2dUlGdDloZ1AwX0ZvQjJ2QmRPSmFXQWI5VXczNEZsbktnb1U4dkN5M1ZqMi1udl8xUHRNUXBmbE5SOWpIcUduM0NNQ1dzNUdiamMzMFgyd0VqQm1HRDNQWGRud0M4SHF5OVdXTV9wcmNxZXNuREdoR1VhdzhsRmxxRnE4aTJvdG5SRE04dW8xVnRldXp3Y0pZTGxmRFh0OE55MjJKYndTNA?oc=5) (WELT, 11.12. 11:05, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [BÖRSE AKTUELL: DAX fällt in Frankfurt wegen Zinsangst & KI-Finanzierungssorgen zeitweise unter 25.000 Punkte](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWpzcXB2TjJGbUlRLVBVUXEwQWp5X253alFwbUZ4c29fSDhXcXhEZkdNbnZ4cDRKRGRxbVMxb05hZmVqNEM4dFNDRVpSMjRXSFVNdGxNc1NHY2hoVWtWSUVySGVJNUNwX2NVanA3ME1vOEVHWHczeG5nT2dDOFhEai10elNmN083dGh0eVNVLXNEdXZsaVlZVVFoN1hIeFpOS0dmRk53aXhRVG5qSXhib05IbU1nVTJmUzR6UGZHYUQ4anpRa2NPUTZxcGNJNERNVXB6Yi1NYkVTUW9yZ241Y0dqZG9obURGVU52YS1hTU5jUQ?oc=5) (Finanzen.net, 11.12. 16:06, Makro, eher negativ)
+- [Börse aktuell: Dax verliert fast drei Prozent – Ölpreis stürzt ab](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelR2dFh5SjJNVXZvdndEMldqMktNSENWaERtT1hUbGFxOFlOeUk2b0c1X1NlaUtPMVZQRlJQR2RjcEZJYUxTNnhsV2F5bHRwSGRxM3RtdUxRLTU1ZWQzVGFPZTVsbHpTTzhKUDJRNjlpVXViQjFPQ2YyOEVIVGkyR3Vsd0RBcTJXWFFFaDBFclllbDdXMFZkek1pVkFoTTZ4S3BISmxicXNyLTR2YzFNbXpjZ3BVUFpxTFdJdU83VFhNZVE?oc=5) (Capital.de, 11.12. 16:15, Sonstiges, eher negativ)
+- [Dax aktuell: Leitindex rutscht ab – Zins- und KI-Ängste belasten](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmt0RW1KbExsM2VCYnBtS1JHMXlZbmJEdVM4cXI4TFhiVGxvOUtlVzJoQTNvMzJOUkhLUVJNSXY5UjVfTTRsaVVTR2VteHo0RFJPTXA3QlE5bWpXbXc5SV9adlRJZDRHZXc2d04zQzVVY3h0ZDVaeUEwU2FVRlFmYTc5MnhUMmhXREdXNVNWMExheWFzaFM5SUxXUVpsWEpaU3RFVENyaHo4NG5HcjJaallB?oc=5) (WirtschaftsWoche, 11.12. 10:37, Makro)
 
 ## Donnerstag, 10.12.2026
 

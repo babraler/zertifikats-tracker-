@@ -4,7 +4,13 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 11.12.2026
 
-Zertifikat −0,31 % (−0,46 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat −0,31 % (−0,46 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?“ (sharedeals.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1BEVzdaOUxmRnc4ZXZPaFFuRDk4c2VMZlFjSkt4UUhwaENlQ1BuT0hfeTlraE1yS2cyN19NWUhaY3NjWjNiUG9uTWkwSEgxVS1ZNmkwWkVuZUQtVlpTMUxZX09haXY5bmtHZ1RwanlyU1FXMk5fQzhJRkkzeXJHZg?oc=5) (sharedeals.de, 11.12. 12:02, Sonstiges, eher negativ)
+- [Oracle-Aktie vor dem Härtetest: Warum der Quartalsbericht auch zum Stimmungsbarometer für SAP wird](https://news.google.com/rss/articles/CBMiigJBVV95cUxQSlZqRzEzTXowbkhTX0tQTnM2NUpMd0JPT0tBaUZaVVVwY1B0VXNxNTdrRGdHcnFiSFJSdDB6SE5pSHE5OUkwbHVGdU1USnltMlRqQVk0QXlzMDBHNzZ2MklFRXNGTFVnX3Zfc3gzNmcycXlfYktQUGVCQ3ZrTmN2UXR2cVBpaEtSWGxCMU04Z2ZJUksxYUtrOFVPamR5cktzNWlpelpCbDFIY2tVdEFyYUp6MmU4QlBxY3dtLWZEVVZ2TE5lSGdLRUJEY2pzSWtBN0R3cExGeW5Dc24tZG9PZnJTd1JzejdoVS1xdXlhaXN1dEhCQWhQcWNoOE8xanJLRGdEblVJYkpvUQ?oc=5) (Finanzen.net, 11.12. 17:17, Quartalszahlen)
+- [EQS-DD: SAP SE: Muhammad Alam, Erhalt von 444 SAP-Aktien im Rahmen der Teilnahme am SAP-Mitarbeiterbeteiligungsprogramm „MOVE SAP“.](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTGM5RENnN0dSU3k5Qm9OeFdqVHFfQVotbU9oUU9iWEpSbVJENllzTS12aXRVOThodkRaU1VvTnY1czFOeVN1RjNqX3dhdHkwS01OclFMY2k1ZmdqTUJrVDVCZjRsY2V3VjVKZTBJTEp4SjdkdUYzeDh1VlUzZ0FPMkZFb3pfU0UybXFJOHFGMUZta0NDTGZZQUxGc0lFS0hfYkhMUzBoaXhYS0FTQlZYUTN4aHlBN3g4QlViQzRyTmF5YTkzMTJ4czhqVWhNRnc3UHhtMVJ1cjZYREFMbXNSQmhJVW44Tk9JRmx5QmRkV2xqVkp1dWkwM29PaXHSAYICQVVfeXFMTTBZSU5EWEdsY21sVTlCaVVybEtCdmJBblBtcG9MU2dvaFhsTC1SNklIT1Q2TjNFSUYxVEVOTm1xMVlWVFQxMjZhbWtleEkwWDBCOXR3ZjZjZ2VmRnNNVmRTTkIybHJXUEVqbnA0d3Z0V0Yzb3ozWmFnWE9vYlZkUXB0UEwxbXFEcU1qUnFzSklFU24wcUNjUkdxYmY4emJMRjlLNTNFaGVxN0tpanA5WmJ6VUktcVA5VDJoOHk3eklQTmc4VFd3ODdzMHZka3pWMUFtSkl2Mm5yRncxbEtHVUlKcTBPMmt2R0IzTjRkUFF3VlBsNVhwVmtOSk1oVlZpdkR3?oc=5) (boerse.de, 11.12. 17:05, Übernahme/Beteiligung)
 
 ## Donnerstag, 10.12.2026
 

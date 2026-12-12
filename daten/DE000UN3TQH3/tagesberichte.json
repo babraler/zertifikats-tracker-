@@ -1790,7 +1790,7 @@
  "2026-12-11": {
   "datum": "2026-12-11",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat −0,28 % (−0,43 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "zusammenfassung": "Zertifikat −0,28 % (−0,43 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?“ (sharedeals.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
   "kurse": {
    "z_geld": 155.8899,
    "basis": 182.6,
@@ -1804,9 +1804,37 @@
    "auffaellig": false
   },
   "spruenge": [],
-  "nachrichten_unternehmen": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?",
+    "quelle": "sharedeals.de",
+    "zeit": "2026-12-11T12:02:10+01:00",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1BEVzdaOUxmRnc4ZXZPaFFuRDk4c2VMZlFjSkt4UUhwaENlQ1BuT0hfeTlraE1yS2cyN19NWUhaY3NjWjNiUG9uTWkwSEgxVS1ZNmkwWkVuZUQtVlpTMUxZX09haXY5bmtHZ1RwanlyU1FXMk5fQzhJRkkzeXJHZg?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Oracle-Aktie vor dem Härtetest: Warum der Quartalsbericht auch zum Stimmungsbarometer für SAP wird",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-11T17:17:06+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSlZqRzEzTXowbkhTX0tQTnM2NUpMd0JPT0tBaUZaVVVwY1B0VXNxNTdrRGdHcnFiSFJSdDB6SE5pSHE5OUkwbHVGdU1USnltMlRqQVk0QXlzMDBHNzZ2MklFRXNGTFVnX3Zfc3gzNmcycXlfYktQUGVCQ3ZrTmN2UXR2cVBpaEtSWGxCMU04Z2ZJUksxYUtrOFVPamR5cktzNWlpelpCbDFIY2tVdEFyYUp6MmU4QlBxY3dtLWZEVVZ2TE5lSGdLRUJEY2pzSWtBN0R3cExGeW5Dc24tZG9PZnJTd1JzejdoVS1xdXlhaXN1dEhCQWhQcWNoOE8xanJLRGdEblVJYkpvUQ?oc=5",
+    "kategorie": "Quartalszahlen",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "EQS-DD: SAP SE: Muhammad Alam, Erhalt von 444 SAP-Aktien im Rahmen der Teilnahme am SAP-Mitarbeiterbeteiligungsprogramm „MOVE SAP“.",
+    "quelle": "boerse.de",
+    "zeit": "2026-12-11T17:05:33+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTGM5RENnN0dSU3k5Qm9OeFdqVHFfQVotbU9oUU9iWEpSbVJENllzTS12aXRVOThodkRaU1VvTnY1czFOeVN1RjNqX3dhdHkwS01OclFMY2k1ZmdqTUJrVDVCZjRsY2V3VjVKZTBJTEp4SjdkdUYzeDh1VlUzZ0FPMkZFb3pfU0UybXFJOHFGMUZta0NDTGZZQUxGc0lFS0hfYkhMUzBoaXhYS0FTQlZYUTN4aHlBN3g4QlViQzRyTmF5YTkzMTJ4czhqVWhNRnc3UHhtMVJ1cjZYREFMbXNSQmhJVW44Tk9JRmx5QmRkV2xqVkp1dWkwM29PaXHSAYICQVVfeXFMTTBZSU5EWEdsY21sVTlCaVVybEtCdmJBblBtcG9MU2dvaFhsTC1SNklIT1Q2TjNFSUYxVEVOTm1xMVlWVFQxMjZhbWtleEkwWDBCOXR3ZjZjZ2VmRnNNVmRTTkIybHJXUEVqbnA0d3Z0V0Yzb3ozWmFnWE9vYlZkUXB0UEwxbXFEcU1qUnFzSklFU24wcUNjUkdxYmY4emJMRjlLNTNFaGVxN0tpanA5WmJ6VUktcVA5VDJoOHk3eklQTmc4VFd3ODdzMHZka3pWMUFtSkl2Mm5yRncxbEtHVUlKcTBPMmt2R0IzTjRkUFF3VlBsNVhwVmtOSk1oVlZpdkR3?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
   "nachrichten_markt": [],
-  "nachrichten_gesamt": 0,
+  "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
