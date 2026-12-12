@@ -1710,7 +1710,7 @@
  "2026-12-11": {
   "datum": "2026-12-11",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +0,08 % (+0,06 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "zusammenfassung": "Zertifikat +0,08 % (+0,06 €), Beiersdorf-Aktie +0,47 %, DAX −1,35 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie DAX Gewinner am Mittag: Nivea als Rettungsboot – doch die Analysten bleiben auf Abstand“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „BÖRSE AKTUELL: DAX fällt in Frankfurt wegen Zinsangst & KI-Finanzierungssorgen zeitweise unter 25.000 Punkte“ (Finanzen.net, Makro, eher negativ, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 76.71,
    "basis": 79.79,
@@ -1724,9 +1724,65 @@
    "auffaellig": false
   },
   "spruenge": [],
-  "nachrichten_unternehmen": [],
-  "nachrichten_markt": [],
-  "nachrichten_gesamt": 0,
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf Aktie DAX Gewinner am Mittag: Nivea als Rettungsboot – doch die Analysten bleiben auf Abstand",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-11T13:15:59+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFZOekVUa3pMdGJFSnljVUJKbWNPUmZqNFZidWpZTjhKeFV3Z1J3M254VkNobS1hRFNDdTFKSGJvWmdVM3E1WjVWRlVSY094X1BUZU9LT2Vqd2JLQWVJb0ZocXdnYWoyNm9ZRm5fX0dITUwwN2pJdW9FZHhQZDM1WG9KTUVENHEz?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf-Aktie: MWB Research senkt Kursziel auf 86 Euro",
+    "quelle": "ad-hoc-news.de",
+    "zeit": "2026-12-11T09:02:51+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlZRYnZGMzBfLXJCZzd1TGc4b0Z5SnVCMGlXQlVtbXUxbjBSQWdrTzdhZWdVcWV4T2VETkVqSkxqeHVOZEhSSzVDT3NsU3ZkRl9VaWtGVl8tOFkzdk9NZ0lMR2RzMy1EUXRpd2RoOTYxSTVHTGtYRkxsdm02Q2hiWXh2eHNhWV9mVF83eV90RThubG9weXpqWEduVGhtVXJRemdncGZSQy1uRVpvdE5yeXZVNTdrUFJiTzE4?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": false
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Unternehmen erholt sich",
+    "quelle": "WELT",
+    "zeit": "2026-12-11T11:05:58+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkZrbVlnRGF1S3A2dUlGdDloZ1AwX0ZvQjJ2QmRPSmFXQWI5VXczNEZsbktnb1U4dkN5M1ZqMi1udl8xUHRNUXBmbE5SOWpIcUduM0NNQ1dzNUdiamMzMFgyd0VqQm1HRDNQWGRud0M4SHF5OVdXTV9wcmNxZXNuREdoR1VhdzhsRmxxRnE4aTJvdG5SRE04dW8xVnRldXp3Y0pZTGxmRFh0OE55MjJKYndTNA?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "BÖRSE AKTUELL: DAX fällt in Frankfurt wegen Zinsangst & KI-Finanzierungssorgen zeitweise unter 25.000 Punkte",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-11T16:06:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWpzcXB2TjJGbUlRLVBVUXEwQWp5X253alFwbUZ4c29fSDhXcXhEZkdNbnZ4cDRKRGRxbVMxb05hZmVqNEM4dFNDRVpSMjRXSFVNdGxNc1NHY2hoVWtWSUVySGVJNUNwX2NVanA3ME1vOEVHWHczeG5nT2dDOFhEai10elNmN083dGh0eVNVLXNEdXZsaVlZVVFoN1hIeFpOS0dmRk53aXhRVG5qSXhib05IbU1nVTJmUzR6UGZHYUQ4anpRa2NPUTZxcGNJNERNVXB6Yi1NYkVTUW9yZ241Y0dqZG9obURGVU52YS1hTU5jUQ?oc=5",
+    "kategorie": "Makro",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Börse aktuell: Dax verliert fast drei Prozent – Ölpreis stürzt ab",
+    "quelle": "Capital.de",
+    "zeit": "2026-12-11T16:15:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelR2dFh5SjJNVXZvdndEMldqMktNSENWaERtT1hUbGFxOFlOeUk2b0c1X1NlaUtPMVZQRlJQR2RjcEZJYUxTNnhsV2F5bHRwSGRxM3RtdUxRLTU1ZWQzVGFPZTVsbHpTTzhKUDJRNjlpVXViQjFPQ2YyOEVIVGkyR3Vsd0RBcTJXWFFFaDBFclllbDdXMFZkek1pVkFoTTZ4S3BISmxicXNyLTR2YzFNbXpjZ3BVUFpxTFdJdU83VFhNZVE?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Dax aktuell: Leitindex rutscht ab – Zins- und KI-Ängste belasten",
+    "quelle": "WirtschaftsWoche",
+    "zeit": "2026-12-11T10:37:43+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmt0RW1KbExsM2VCYnBtS1JHMXlZbmJEdVM4cXI4TFhiVGxvOUtlVzJoQTNvMzJOUkhLUVJNSXY5UjVfTTRsaVVTR2VteHo0RFJPTXA3QlE5bWpXbXc5SV9adlRJZDRHZXc2d04zQzVVY3h0ZDVaeUEwU2FVRlFmYTc5MnhUMmhXREdXNVNWMExheWFzaFM5SUxXUVpsWEpaU3RFVENyaHo4NG5HcjJaallB?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
