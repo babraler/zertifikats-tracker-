@@ -1,8 +1,7 @@
 /** (a) Kapital im Zeitverlauf: AVD und ETF-Sparplan, Anspar- und Auszahlphase. */
 import type { Ergebnis } from '../../model/ergebnis'
-import { euro, euroMitVorzeichen, monatLang } from '../format'
+import { euro, euroDifferenz, monatLang } from '../format'
 import { alterTicks, kapitalVerlauf, zeitachse, type KapitalPunkt, type Wertart } from './daten'
-import { entzerren } from './skala'
 import { ZeitDiagramm, type TooltipInhalt, type Zeichenflaeche } from './ZeitDiagramm'
 
 interface Props {
@@ -47,7 +46,7 @@ export function KapitalDiagramm({ ergebnis, geburtsdatum, art }: Props) {
       zeilen.push({ klasse: 'serie--eigen', form: 'linie', name: 'Eigenes Geld eingezahlt', wert: euro(p.eigen) })
     }
     if (p.art !== 'start') {
-      zeilen.push({ klasse: '', form: 'linie', name: 'AVD gegenüber ETF', wert: euroMitVorzeichen(p.avd - p.etf), ohneSchluessel: true })
+      zeilen.push({ klasse: '', form: 'linie', name: 'AVD gegenüber ETF', wert: euroDifferenz(p.avd, p.etf), ohneSchluessel: true })
     }
     return { kopf: zeitpunkt(p, ergebnis), zeilen, fuss: p.art === 'auszahlung' ? 'Restkapital nach den Auszahlungen dieses Jahres' : undefined }
   }
@@ -88,14 +87,14 @@ export function KapitalDiagramm({ ergebnis, geburtsdatum, art }: Props) {
       yTitel={real ? 'Euro (heutige Kaufkraft)' : 'Euro (nominal)'}
       punkte={punkte.map((p) => p.x)}
       referenzen={[{ x: t.auszahlung, label: `Auszahlung ab ${t.alterBeiAuszahlung}` }]}
+      hindernisse={[
+        punkte.map((p) => [p.x, p.avd] as const),
+        punkte.map((p) => [p.x, p.etf] as const),
+        punkte.flatMap((p) => (p.eigen === null ? [] : [[p.x, p.eigen] as const])),
+      ]}
       stil="linie"
       zeichne={(f) => {
         const aktiv = f.aktiv !== null ? punkte[f.aktiv] : null
-        let label: { x: number; avd: number; etf: number } | null = null
-        if (beginn && f.breite >= 360) {
-          const [ya, ye] = entzerren(f.y(beginn.avd), f.y(beginn.etf))
-          label = { x: f.x(beginn.x), avd: ya, etf: ye }
-        }
         return (
           <g>
             <path class="linie serie--eigen" d={pfad(punkte, f, (p) => p.eigen)} />
@@ -105,16 +104,6 @@ export function KapitalDiagramm({ ergebnis, geburtsdatum, art }: Props) {
               <g>
                 <circle class="punkt serie--etf" cx={f.x(beginn.x)} cy={f.y(beginn.etf)} r={4} />
                 <circle class="punkt serie--avd" cx={f.x(beginn.x)} cy={f.y(beginn.avd)} r={4} />
-              </g>
-            ) : null}
-            {label && beginn ? (
-              <g class="direktlabel" aria-hidden="true">
-                <text x={label.x - 10} y={label.avd} dy="0.32em" text-anchor="end">
-                  AVD {euro(beginn.avd)}
-                </text>
-                <text x={label.x - 10} y={label.etf} dy="0.32em" text-anchor="end">
-                  ETF {euro(beginn.etf)}
-                </text>
               </g>
             ) : null}
             {aktiv ? (

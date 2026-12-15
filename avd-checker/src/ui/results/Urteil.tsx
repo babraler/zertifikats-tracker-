@@ -29,8 +29,9 @@ export function urteilSatz(avd: number, etf: number): string {
 
 export function Urteil({ ergebnis, werte, auszahlAlter, veraltet }: Props) {
   const real = werte !== 'nominal'
-  const avd = real ? ergebnis.avd.nettoMonatErstesJahrReal : ergebnis.avd.nettoMonatErstesJahr
-  const etf = real ? ergebnis.etf.nettoMonatErstesJahrReal : ergebnis.etf.nettoMonatErstesJahr
+  // Auf ganze Euro gerundet wie angezeigt, damit Satz, Prozentangabe und Beträge zusammenpassen.
+  const avd = Math.round(real ? ergebnis.avd.nettoMonatErstesJahrReal : ergebnis.avd.nettoMonatErstesJahr)
+  const etf = Math.round(real ? ergebnis.etf.nettoMonatErstesJahrReal : ergebnis.etf.nettoMonatErstesJahr)
   const r = relativ(avd, etf)
   const max = Math.max(avd, etf, 1)
   const reihen = [

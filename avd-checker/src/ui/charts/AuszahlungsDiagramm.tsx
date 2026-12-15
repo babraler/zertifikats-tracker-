@@ -1,8 +1,7 @@
 /** (b) Netto-Auszahlung je Monat, Kalenderjahr für Kalenderjahr: AVD und ETF-Sparplan. */
 import type { Ergebnis } from '../../model/ergebnis'
-import { euro, euroMitVorzeichen } from '../format'
+import { euro, euroDifferenz } from '../format'
 import { alterTicks, ratenVerlauf, zeitachse, type RatenJahr, type Wertart } from './daten'
-import { entzerren } from './skala'
 import { ZeitDiagramm, type TooltipInhalt, type Zeichenflaeche } from './ZeitDiagramm'
 
 interface Props {
@@ -39,7 +38,7 @@ export function AuszahlungsDiagramm({ ergebnis, geburtsdatum, art }: Props) {
     const zeilen: TooltipInhalt['zeilen'] = [
       { klasse: 'serie--avd', form: 'linie', name: 'AVD je Monat', wert: euro(j.avd) },
       { klasse: 'serie--etf', form: 'linie', name: 'ETF-Sparplan je Monat', wert: euro(j.etf) },
-      { klasse: '', form: 'linie', name: 'AVD gegenüber ETF', wert: euroMitVorzeichen(j.avd - j.etf), ohneSchluessel: true },
+      { klasse: '', form: 'linie', name: 'AVD gegenüber ETF', wert: euroDifferenz(j.avd, j.etf), ohneSchluessel: true },
     ]
     const hinweise: string[] = []
     if (j.monate < 12) hinweise.push(`${monateText(j.monate)} Auszahlung in diesem Jahr`)
@@ -77,7 +76,7 @@ export function AuszahlungsDiagramm({ ergebnis, geburtsdatum, art }: Props) {
           String(j.monate),
           euro(j.avd),
           euro(j.etf),
-          euroMitVorzeichen(j.avd - j.etf),
+          euroDifferenz(j.avd, j.etf),
         ]),
       }}
       xBereich={[t.auszahlung, t.ende]}
@@ -89,22 +88,10 @@ export function AuszahlungsDiagramm({ ergebnis, geburtsdatum, art }: Props) {
       stil="linie"
       zeichne={(f) => {
         const aktiv = f.aktiv !== null ? jahre[f.aktiv] : null
-        const [ya, ye] = entzerren(f.y(erstes.avd) - 10, f.y(erstes.etf) - 10, 15)
-        const lx = f.x(erstes.x0) + 4
         return (
           <g>
             <path class="linie serie--etf" d={treppe(jahre, f, (j) => j.etf)} />
             <path class="linie serie--avd" d={treppe(jahre, f, (j) => j.avd)} />
-            {f.breite >= 360 ? (
-              <g class="direktlabel" aria-hidden="true">
-                <text x={lx} y={Math.max(f.oben + 10, ya)} dy="0.32em">
-                  AVD {euro(erstes.avd)}
-                </text>
-                <text x={lx} y={Math.max(f.oben + 10, ye)} dy="0.32em">
-                  ETF {euro(erstes.etf)}
-                </text>
-              </g>
-            ) : null}
             {aktiv ? (
               <g>
                 <line class="hover-stueck serie--etf" x1={f.x(aktiv.x0)} x2={f.x(aktiv.x1)} y1={f.y(aktiv.etf)} y2={f.y(aktiv.etf)} />

@@ -16,6 +16,14 @@ interface Zeile {
   art?: 'euro' | 'rendite'
   /** Unterschied zeigen (bei gleichen Werten wie dem eigenen Geld nicht sinnvoll). */
   unterschied?: boolean
+  /** Unterschied auch in Prozent (nur bei Beträgen, die man sich wünscht, nicht bei Steuern oder Kosten). */
+  relativ?: boolean
+}
+
+/** Unterschiede aus den angezeigten (gerundeten) Werten, damit sie zu den Zahlen daneben passen. */
+function gerundet(wert: number, stellen = 0): number {
+  const f = 10 ** stellen
+  return Math.round(wert * f) / f
 }
 
 function zeilen(e: Ergebnis, alterEnde: number): Zeile[] {
@@ -29,15 +37,16 @@ function zeilen(e: Ergebnis, alterEnde: number): Zeile[] {
   const [stA, stE] = z((k) => k.steuernAnspar + k.steuernAuszahlung)
   const [koA, koE] = z((k) => k.kostenAnspar + k.kostenAuszahlung)
   const liste: Zeile[] = [
-    { titel: 'Netto je Monat im ersten Auszahlungsjahr', avd: monA, etf: monE, unterschied: true },
+    { titel: 'Netto je Monat im ersten Auszahlungsjahr', avd: monA, etf: monE, unterschied: true, relativ: true },
     {
       titel: 'Netto-Auszahlungen insgesamt',
       hilfe: `Bis zum Alter von ${alterEnde}${e.avd.teilkapitalNetto > 0 ? ', mit Teilkapital' : ''}.`,
       avd: sumA,
       etf: sumE,
       unterschied: true,
+      relativ: true,
     },
-    { titel: 'Kapital bei Auszahlungsbeginn', avd: kapA, etf: kapE, unterschied: true },
+    { titel: 'Kapital bei Auszahlungsbeginn', avd: kapA, etf: kapE, unterschied: true, relativ: true },
     { titel: 'Eigenes Geld eingezahlt', hilfe: 'Bei beiden gleich.', avd: { nominal: e.avd.eigenbeitraege }, etf: { nominal: e.etf.eigenbeitraege } },
     {
       titel: 'Förderung',
@@ -81,20 +90,26 @@ function Zahl({ w, art, werte }: { w: Wert; art: 'euro' | 'rendite'; werte: Wert
 function Unterschied({ z, werte }: { z: Zeile; werte: Werte }) {
   if (!z.etf || !z.unterschied) return <span class="kz__leer">–</span>
   if (z.art === 'rendite') {
-    const d = z.avd.nominal - z.etf.nominal
+    // Renditen werden mit einer Nachkommastelle angezeigt; der Abstand folgt diesen Werten.
+    const d = gerundet(z.avd.nominal * 100, 1) - gerundet(z.etf.nominal * 100, 1)
     if (!Number.isFinite(d)) return <span class="kz__leer">–</span>
-    const pp = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 1, signDisplay: 'exceptZero' })
-      .format(d * 100)
+    const pp = new Intl.NumberFormat('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' })
+      .format(gerundet(d, 1))
       .replace('-', '−')
-    return <span class="kz__haupt">{pp} Prozentpunkte</span>
+    return (
+      <>
+        <span class="kz__haupt">{pp}</span>
+        <span class="kz__neben">Prozentpunkte</span>
+      </>
+    )
   }
   const real = werte !== 'nominal' && z.avd.real !== undefined && z.etf.real !== undefined
-  const a = real ? z.avd.real! : z.avd.nominal
-  const b = real ? z.etf.real! : z.etf.nominal
+  const a = gerundet(real ? z.avd.real! : z.avd.nominal)
+  const b = gerundet(real ? z.etf.real! : z.etf.nominal)
   return (
     <>
       <span class="kz__haupt">{euroMitVorzeichen(a - b)}</span>
-      {b > 0 && Math.abs(a - b) >= 0.5 ? <span class="kz__neben">{prozent((a - b) / b, 0, true)}</span> : null}
+      {z.relativ && b > 0 && a !== b ? <span class="kz__neben">{prozent((a - b) / b, 0, true)}</span> : null}
     </>
   )
 }

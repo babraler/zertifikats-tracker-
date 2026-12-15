@@ -71,6 +71,19 @@
   background: transparent;
 }
 
+/* Auf breiten Bildschirmen scrollt die Ergebnisspalte für sich: der Hinweis auf
+   ungültige Angaben bleibt oben sichtbar, auch wenn man gerade bei den Diagrammen ist. */
+@media (min-width: 1024px) {
+  .banner--haftend {
+    position: sticky;
+    top: 8px;
+    z-index: 3;
+    box-shadow:
+      0 0 0 8px var(--blatt),
+      0 8px 18px rgb(0 0 0 / 0.1);
+  }
+}
+
 /* Das Urteil */
 .urteil {
   padding-bottom: 32px;

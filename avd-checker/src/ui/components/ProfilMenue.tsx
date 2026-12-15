@@ -26,6 +26,23 @@ interface Props {
 
 type Rueckfrage = 'loeschen' | 'zuruecksetzen' | null
 
+/**
+ * Prüfmeldungen des Imports lesbar machen: „✖ Meldung\n  → at pfad“ wird zu
+ * „Meldung (bei pfad)“, eine Zeile je Fehler, höchstens drei.
+ */
+function importFehlerText(fehler: string): string {
+  const meldungen: string[] = []
+  for (const roh of fehler.split('\n')) {
+    const zeile = roh.trim()
+    if (!zeile) continue
+    const pfad = /^→\s*at\s+(.+)$/.exec(zeile)
+    if (pfad && meldungen.length) meldungen[meldungen.length - 1] += ` (bei ${pfad[1]})`
+    else meldungen.push(zeile.replace(/^✖\s*/, ''))
+  }
+  const weitere = meldungen.length - 3
+  return [...meldungen.slice(0, 3), ...(weitere > 0 ? [`… und ${weitere} weitere`] : [])].join('\n')
+}
+
 export function ProfilMenue({
   profile,
   aktivId,
@@ -87,16 +104,15 @@ export function ProfilMenue({
     try {
       text = await f.text()
     } catch {
+      schliessen()
       dispatch({ typ: 'meldung', meldung: { art: 'fehler', text: 'Die Datei ließ sich nicht lesen.' } })
       return
     }
     const r = leseImport(text)
-    if (r.ok) {
-      dispatch({ typ: 'importieren', eingabe: r.eingabe })
-      setOffen(false)
-    } else {
-      dispatch({ typ: 'meldung', meldung: { art: 'fehler', text: `Import nicht möglich. ${r.fehler}` } })
-    }
+    // Panel schließen, damit die Meldung unter dem Kopf sichtbar ist; Fokus zurück auf „Verwalten“.
+    schliessen()
+    if (r.ok) dispatch({ typ: 'importieren', eingabe: r.eingabe })
+    else dispatch({ typ: 'meldung', meldung: { art: 'fehler', text: `Import nicht möglich:\n${importFehlerText(r.fehler)}` } })
   }
 
   const namen = profile.map((p) => (p.id === aktivId ? name : p.eingabe.profilName) || 'Ohne Namen')

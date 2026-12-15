@@ -2,10 +2,12 @@
  * (d) Von Finanzfluss zu deinem Ergebnis: Schritt für Schritt, was jede Abweichung
  * vom Finanzfluss-Rechner an der Netto-Monatsrate im ersten Jahr ändert.
  * Punktdiagramm je Schritt auf gemeinsamer Achse, alle Werte zusätzlich als Text.
+ * Die Achse zeigt nur den Ausschnitt mit den Werten (Punkte kodieren Lage, nicht Länge).
  */
 import type { BrueckenSchritt } from '../../model/ergebnis'
-import { achsenZahl, euro, euroMitVorzeichen } from '../format'
-import { achse, linear } from './skala'
+import { achsenZahl, euro, euroDifferenz } from '../format'
+import { textBreite } from './kollision'
+import { achseBereich, linear } from './skala'
 import { useBreite } from './useBreite'
 import { Schluessel } from './ZeitDiagramm'
 
@@ -17,11 +19,16 @@ interface Props {
 
 const RAND = 10
 
+/** Änderung zum Schritt davor; „±0 €“ macht sichtbar, dass sich nichts geändert hat. */
+function aenderung(jetzt: number, vorher: number): string {
+  return Math.round(jetzt) === Math.round(vorher) ? '±0 €' : euroDifferenz(jetzt, vorher)
+}
+
 export function UeberleitungsDiagramm({ schritte, titelId }: Props) {
   const [ref, breite] = useBreite<HTMLDivElement>()
   if (!schritte.length) return null
   const werte = schritte.flatMap((s) => [s.avdNettoMonat, s.etfNettoMonat])
-  const a = achse(0, Math.max(1, ...werte), breite > 0 && breite < 300 ? 2 : 4)
+  const a = achseBereich(Math.min(...werte), Math.max(...werte), breite > 0 && breite < 300 ? 2 : 4)
   const x = linear([a.min, a.max], [RAND, Math.max(RAND + 10, breite - RAND)])
   const erster = schritte[0]
   const letzter = schritte[schritte.length - 1]
@@ -49,18 +56,22 @@ export function UeberleitungsDiagramm({ schritte, titelId }: Props) {
           `Dein Ergebnis: AVD ${euro(letzter.avdNettoMonat)}, ETF-Sparplan ${euro(letzter.etfNettoMonat)}.`}
       </p>
       <div class="bruecke__achse" aria-hidden="true">
-        <span class="bruecke__achsentitel">Euro je Monat</span>
+        <span class="bruecke__achsentitel">Euro je Monat (Ausschnitt)</span>
         <div ref={ref} class="bruecke__achsenflaeche">
           {breite > 0 ? (
             <svg width={breite} height={22} viewBox={`0 0 ${breite} 22`} focusable="false">
-              {a.ticks.map((t) => (
-                <g key={t}>
-                  <text class="achse__text" x={x(t)} y={12} text-anchor="middle">
-                    {achsenZahl(t)}
-                  </text>
-                  <line class="achse__tick" x1={x(t)} x2={x(t)} y1={16} y2={22} />
-                </g>
-              ))}
+              {a.ticks.map((t) => {
+                const halb = textBreite(achsenZahl(t)) / 2
+                const anker = x(t) - halb < 0 ? 'start' : x(t) + halb > breite ? 'end' : 'middle'
+                return (
+                  <g key={t}>
+                    <text class="achse__text" x={x(t)} y={12} text-anchor={anker}>
+                      {achsenZahl(t)}
+                    </text>
+                    <line class="achse__tick" x1={x(t)} x2={x(t)} y1={16} y2={22} />
+                  </g>
+                )
+              })}
             </svg>
           ) : null}
         </div>
@@ -68,8 +79,6 @@ export function UeberleitungsDiagramm({ schritte, titelId }: Props) {
       <ol class="bruecke__liste">
         {schritte.map((s, i) => {
           const vor = i > 0 ? schritte[i - 1] : null
-          const dAvd = vor ? s.avdNettoMonat - vor.avdNettoMonat : null
-          const dEtf = vor ? s.etfNettoMonat - vor.etfNettoMonat : null
           const xa = x(s.avdNettoMonat)
           const xe = x(s.etfNettoMonat)
           return (
@@ -93,12 +102,12 @@ export function UeberleitungsDiagramm({ schritte, titelId }: Props) {
                   <span>
                     <Schluessel klasse="serie--avd" form="flaeche" />
                     AVD <strong>{euro(s.avdNettoMonat)}</strong>
-                    {dAvd !== null ? <span class="bruecke__delta"> ({euroMitVorzeichen(dAvd)})</span> : null}
+                    {vor ? <span class="bruecke__delta"> ({aenderung(s.avdNettoMonat, vor.avdNettoMonat)})</span> : null}
                   </span>
                   <span>
                     <Schluessel klasse="serie--etf" form="flaeche" />
                     ETF <strong>{euro(s.etfNettoMonat)}</strong>
-                    {dEtf !== null ? <span class="bruecke__delta"> ({euroMitVorzeichen(dEtf)})</span> : null}
+                    {vor ? <span class="bruecke__delta"> ({aenderung(s.etfNettoMonat, vor.etfNettoMonat)})</span> : null}
                   </span>
                 </p>
               </div>

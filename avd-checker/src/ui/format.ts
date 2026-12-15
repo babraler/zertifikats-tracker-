@@ -38,6 +38,11 @@ export function euroMitVorzeichen(n: number | null | undefined): string {
   return minus(euroVorzeichen.format(Math.round(n)))
 }
 
+/** Unterschied zweier angezeigter Beträge, aus den gerundeten Werten – passt so zu den Zahlen daneben. */
+export function euroDifferenz(a: number, b: number): string {
+  return euroMitVorzeichen(Math.round(a) - Math.round(b))
+}
+
 /** 55.000 */
 export function zahl(n: number | null | undefined, nachkomma = 0): string {
   if (!istZahl(n)) return '–'

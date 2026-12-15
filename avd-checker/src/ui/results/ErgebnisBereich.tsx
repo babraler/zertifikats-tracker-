@@ -42,7 +42,7 @@ export function ErgebnisBereich({ berechnung, entwurf, fehlerAnzahl, zumFehler, 
 
   const hinweisUngueltig =
     fehlerAnzahl > 0 ? (
-      <div class="banner banner--warnung" role="status">
+      <div class="banner banner--warnung banner--haftend" role="status">
         <Icon name="warnung" class="banner__icon" />
         <p class="banner__text">
           {fehlerAnzahl === 1 ? 'Eine Angabe ist ungültig.' : `${fehlerAnzahl} Angaben sind ungültig.`}{' '}

@@ -6,6 +6,7 @@
 import type { ComponentChildren } from 'preact'
 import { useState } from 'preact/hooks'
 import { achsenZahl } from '../format'
+import { textBreite, trifft, type Kasten, type Linienzug } from './kollision'
 import { achse, linear, type Skala } from './skala'
 import { useBreite } from './useBreite'
 
@@ -79,6 +80,8 @@ interface ZeitDiagrammProps {
   /** x-Positionen der ansteuerbaren Werte. */
   punkte: number[]
   referenzen?: Referenz[]
+  /** Linien in Datenkoordinaten, denen die Beschriftung der Bezugslinien ausweicht. */
+  hindernisse?: ReadonlyArray<ReadonlyArray<readonly [number, number]>>
   /** 'linie': Fadenkreuz; 'band': hervorgehobene Jahresspalte. */
   stil: 'linie' | 'band'
   bandBreite?: number
@@ -177,6 +180,36 @@ export function ZeitDiagramm(p: ZeitDiagrammProps) {
   const sx = linear(p.xBereich, [links, Math.max(links + 10, breite - rechts)])
   const sy = linear([y.min, y.max], [hoehe - unten, oben])
   const basis = sy(Math.max(0, y.min))
+  // Beschriftungen der x-Achse: am Rand bündig statt mittig (nicht in „Alter“/„Jahr“ hinein)
+  // und nie überlappend – eine Randmarke weicht, damit das gleichmäßige Raster bleibt.
+  const tickGrenze = p.xZeilen ? links - 4 : 0
+  const marken = xTicks.map((t) => {
+    const cx = sx(t.x)
+    const w = textBreite((t.unten ?? '').length > t.oben.length ? t.unten! : t.oben)
+    const anker = cx - w / 2 < tickGrenze ? 'start' : cx + w / 2 > breite - 2 ? 'end' : 'middle'
+    const x0 = anker === 'start' ? cx : anker === 'end' ? cx - w : cx - w / 2
+    return { ...t, cx, anker, x0, x1: x0 + w }
+  })
+  if (marken.length > 1 && marken[0].anker === 'start' && marken[0].x1 + 6 > marken[1].x0) marken.shift()
+  if (marken.length > 1 && marken[marken.length - 1].anker === 'end' && marken[marken.length - 2].x1 + 6 > marken[marken.length - 1].x0) {
+    marken.pop()
+  }
+
+  // Beschriftung der Bezugslinie dorthin, wo sie keine Datenlinie verdeckt.
+  const linienPx: Linienzug[] = (p.hindernisse ?? []).map((l) => l.map(([x, v]) => [sx(x), sy(v)] as const))
+  const referenzen = (p.referenzen ?? []).map((r) => {
+    const rx = sx(r.x)
+    const w = textBreite(r.label)
+    const y0 = oben - 8
+    const y1 = oben + 9
+    const nachRechts = { x: rx + 6, anker: 'start', kasten: { x0: rx + 2, x1: rx + 8 + w, y0, y1 } }
+    const nachLinks = { x: rx - 6, anker: 'end', kasten: { x0: rx - 8 - w, x1: rx - 2, y0, y1 } }
+    const reihenfolge = rx > breite * 0.72 ? [nachLinks, nachRechts] : [nachRechts, nachLinks]
+    const passt = (k: Kasten) => k.x0 >= 0 && k.x1 <= breite
+    const wahl =
+      reihenfolge.find((c) => passt(c.kasten) && !trifft(c.kasten, linienPx)) ?? reihenfolge.find((c) => passt(c.kasten)) ?? reihenfolge[0]
+    return { label: r.label, rx, x: wahl.x, anker: wahl.anker }
+  })
 
   const bewege = (i: number | null) => setAktiv(i === null ? null : Math.max(0, Math.min(p.punkte.length - 1, i)))
   const inhalt = aktiv !== null ? p.tooltip(aktiv) : null
@@ -269,33 +302,24 @@ export function ZeitDiagramm(p: ZeitDiagrammProps) {
                 height={basis - oben}
               />
             ) : null}
-            {(p.referenzen ?? []).map((r) => {
-              const rx = sx(r.x)
-              const rechtsBuendig = rx > breite * 0.72
-              return (
-                <g key={r.label}>
-                  <line class="referenz" x1={rx} x2={rx} y1={oben - 6} y2={basis} />
-                  <text
-                    class="referenz__text"
-                    x={rechtsBuendig ? rx - 6 : rx + 6}
-                    y={oben + 4}
-                    text-anchor={rechtsBuendig ? 'end' : 'start'}
-                  >
-                    {r.label}
-                  </text>
-                </g>
-              )
-            })}
+            {referenzen.map((r) => (
+              <g key={r.label}>
+                <line class="referenz" x1={r.rx} x2={r.rx} y1={oben - 6} y2={basis} />
+                <text class="referenz__text" x={r.x} y={oben + 4} text-anchor={r.anker}>
+                  {r.label}
+                </text>
+              </g>
+            ))}
             {p.zeichne({ x: sx, y: sy, breite, hoehe, oben, unten: basis, links, rechts, aktiv })}
             <line class="achse" x1={links} x2={breite - rechts} y1={basis} y2={basis} />
-            {xTicks.map((t) => (
+            {marken.map((t) => (
               <g key={t.x}>
-                <line class="achse__tick" x1={sx(t.x)} x2={sx(t.x)} y1={basis} y2={basis + 4} />
-                <text class="achse__text" x={sx(t.x)} y={basis + 17} text-anchor="middle">
+                <line class="achse__tick" x1={t.cx} x2={t.cx} y1={basis} y2={basis + 4} />
+                <text class="achse__text" x={t.cx} y={basis + 17} text-anchor={t.anker}>
                   {t.oben}
                 </text>
                 {t.unten ? (
-                  <text class="achse__text achse__text--leise" x={sx(t.x)} y={basis + 32} text-anchor="middle">
+                  <text class="achse__text achse__text--leise" x={t.cx} y={basis + 32} text-anchor={t.anker}>
                     {t.unten}
                   </text>
                 ) : null}

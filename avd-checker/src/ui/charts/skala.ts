@@ -33,17 +33,18 @@ export function achse(min: number, max: number, anzahl = 4): { min: number; max:
   return { min: start, max: ende, ticks }
 }
 
-/** Ganzzahliger Abstand zwischen Beschriftungen, damit etwa `platz` px je Beschriftung bleiben. */
-export function tickAbstand(anzahl: number, breitePx: number, platz = 56): number {
-  const maxLabels = Math.max(2, Math.floor(breitePx / platz))
-  const roh = Math.ceil(anzahl / maxLabels)
-  for (const k of [1, 2, 5, 10, 20]) if (roh <= k) return k
-  return Math.ceil(roh / 10) * 10
-}
-
-/** Zwei Beschriftungen senkrecht auseinanderschieben, bis sie sich nicht mehr überlappen. */
-export function entzerren(a: number, b: number, abstand = 16): [number, number] {
-  if (Math.abs(a - b) >= abstand) return [a, b]
-  const mitte = (a + b) / 2
-  return a <= b ? [mitte - abstand / 2, mitte + abstand / 2] : [mitte + abstand / 2, mitte - abstand / 2]
+/**
+ * Achsenwerte für einen Ausschnitt ohne Null (nur für Punkt-/Positionsdiagramme, nie für Balken).
+ * Die Spanne ist mindestens `minSpanne`, damit kleine Unterschiede nicht übertrieben wirken.
+ */
+export function achseBereich(min: number, max: number, anzahl = 4, minSpanne = 20): { min: number; max: number; ticks: number[] } {
+  const mitte = (min + max) / 2
+  const lo = Math.min(min, mitte - minSpanne / 2)
+  const hi = Math.max(max, mitte + minSpanne / 2)
+  const s = schritt(hi - lo, anzahl)
+  const start = Math.floor(lo / s) * s
+  const ende = Math.ceil(hi / s) * s
+  const ticks: number[] = []
+  for (let v = start; v <= ende + s / 2; v += s) ticks.push(Math.round(v * 1e6) / 1e6)
+  return { min: start, max: ende, ticks }
 }
