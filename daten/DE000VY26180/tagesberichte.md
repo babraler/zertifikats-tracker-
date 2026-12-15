@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 14.12.2026
+
+Zertifikat +0,28 % (+0,41 €), SAP-Aktie +0,88 %, DAX +0,65 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: 42 Warnungen in einem Monat sind Rekord“ (Börse Express, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Prognose: Erholung vor EZB und Hexensabbat“ (IG, Prognose).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: 42 Warnungen in einem Monat sind Rekord](https://news.google.com/rss/articles/CBMiowFBVV95cUxObG91QURDVXZ0aFNyRl8td2pPZVZrcWhuVGpyRWZFN3p6anltQk1qelJ5eGVCZERmUlFNQnNreTdabUhYNkJ5MGdlZ21XQkM0c00tc2F4Y2NHVmxwYTN3R1Z0eTkxUXlROE9Hdk9GMjhieXBWZlNMcERmWFY4TF9aVW0wNkN2djI0bmZjeU5PR0NZSzVkMFRWOGk1REQxQnNpM3F3?oc=5) (Börse Express, 14.12. 16:50, Sonstiges, eher positiv)
+- [SAP Aktie: Cloud wächst 26 % – Kurs ein Drittel unter Rekord](https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2E1VEdKNV9UWXN3czVNQzV1MjBvLTBOOWRVSDdxNmluNzNvazJtSFh5YTc5VDNWb3ZndGN6eU51eC1lTmZjVlVvd2JtbC1IamQybERBWl95OUxXd0I1dWgxaGtPQTJvMGVLcUtLc2V0ZzY3NGxfX29MZGRwX0FrTWpsT2s1YjZ6V0dld2RlZWc?oc=5) (AktienCheck.de, 14.12. 15:55, Sonstiges, eher positiv)
+- [SAP-Aktie: Champion mit AAA-Rating 14% unter dem Jahreshoch – Analysten sehen bis zu 275 Euro](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUVUTXBKOW5DU3Yya29UaWlsWjViT2c5SnVibTdZWU01djdaLTFPalMxeXZ6ekJuaVo1NHFXUFZoSEhNZlMtTkVSYXhNc0trRFFMSEI2ektXV1B2cThRcmw1Z2xKZndvN3U3X0d5ckpTaE1JalJaWjlpTG0zUlNPS2QzMnM4aDFzaHg5WTRZbnRJVXBmX1JUQUIwWFlWQThxbnpnYWtVSVRwX3FhMTh3U3dQNlF2MW5VcFlIcC03dDBwdktsV2I1YUVYQUxvUVN4ZXZnSnFB0gHbAUFVX3lxTE9Kci1aQ0ZiRjhJNW5IUk96MzFCbk9CUktmXzd3cjkxS3VBemdlVFJYYm5KOV9EMF9Sa2c5eVZWMEFxLTZtYWVJSzVmb0hWajB3MTlvM01MMElPck5hQ29TQWl0UDBFZjFvYVdXaXo2MFhWTzc4OEpjVWhvODFBZGh0dmpfMlJuM1pvZVRPSXJTWHhodE1qc0d4Y21VOWx2WHNkbE9OM0VycHQyUVFWelc3TTRWOXBJLWFKdkxCdEN3Wk03SjJVWDBVaFVzZU5LTlpSMnJHS2RKZjJ2Yw?oc=5) (boerse.de, 14.12. 17:24, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [DAX-Prognose: Erholung vor EZB und Hexensabbat](https://news.google.com/rss/articles/CBMiowFBVV95cUxNazlnYTdDWF9seENwbTQ0dXBuYlNJS3J1NGNzT0pueFMyMGY5RC1aSWgtT1VDVFlpUTVNV3ZTMkhId1VVNzV6UnpJQ0c0NW9nTkczd29qV2MydFBVSkdHMFNZTXd0czA3TG5ybXZORWx0VWg5UUtON1VvdHFEVU5HcE93czNMOGNneEswVFlMSUQ4a3ZvbEV5aUF2Y1JsQmZaY0Iw?oc=5) (IG, 14.12. 14:04, Prognose)
+- [Siemens Energy schmiert ab, MTU zieht an: DAX-Ausblick](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSXFQMk1wV1Mtb29mV0MybDVfUHdtdlM0bC1YT2dKekZSRC1JT2lsSVF5SWJrbS1NOXROM1JuRTVHQjdZVUN5WEpVTVNFZE5ibkgzSGdPQjlhSThmUjBXcTAyZ2NySkp6OGRLbEJVSUhyTU1kWDl4X01Ca2tJV2VDU09UOVZnQQ?oc=5) (sharedeals.de, 14.12. 07:30, Prognose)
+- [DAX-Prognose leicht schwächer: BMW, BASF, Puma, DHL, Infineon und Siemens Energy im Fokus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUN4d3Z0YzZvSXM0Yzg4SmV0RU5aZnc3N3hSX0tHRG94SzVKMFFKdVBVajRUOERmNmM1LVJGakNmVnA1MEpFcHNFbkhuSndsLXh4TEc0ZExUM1BnRHk3MkRDNVMwTjU2YzZqdXl6THBOY0o5bXF3RE1ydVVyZzFxbjF1Rk0xZmZNS2RMN2s4RzJlQ3V4alFlWWZBZ19FaHZHazZTNXFtMF9CVG5KYmQxSWdqNzFGS3paUERUVDNSSnNDVXhvMWpVTW4wcG5NUXhob0xtMUEtT0xTUQ?oc=5) (Der Aktionär, 14.12. 06:52, Prognose)
+
 ## Freitag, 11.12.2026
 
 Zertifikat −0,31 % (−0,46 €), SAP-Aktie −1,95 %, DAX −1,35 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Kurseinbruch – jetzt winken +47% Potenzial?“ (sharedeals.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
