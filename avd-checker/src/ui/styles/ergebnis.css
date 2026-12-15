@@ -1,0 +1,650 @@
+/* Ergebnis auf dem weißen Blatt: Urteil, Kennzahlen, Förderung, Hinweise, Tabellen. */
+.ergebnis__leiste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 20px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+.ergebnis__profil strong {
+  color: var(--tinte);
+}
+
+/* Hinweisbänder über dem Ergebnis */
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 12px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: var(--gr-14);
+  line-height: 1.45;
+}
+
+.banner__icon {
+  margin-top: 1px;
+}
+
+.banner__text {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.banner__titel {
+  font-weight: 700;
+}
+
+.banner__detail {
+  display: block;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+
+.banner__knopf {
+  flex: none;
+}
+
+.banner--warnung {
+  background: var(--warn-grund);
+  color: var(--warn-text);
+}
+
+.banner--fehler {
+  background: var(--fehler-grund);
+  color: var(--fehler);
+}
+
+.banner--ff {
+  background: var(--info-grund);
+  color: var(--info-text);
+}
+
+.banner .knopf--zweit {
+  border-color: currentColor;
+  color: inherit;
+  background: transparent;
+}
+
+/* Das Urteil */
+.urteil {
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--linie);
+  transition: opacity 0.2s;
+}
+
+.urteil:focus {
+  outline: none;
+}
+
+.urteil.ist-veraltet {
+  opacity: 0.55;
+}
+
+.urteil__satz {
+  max-width: 22ch;
+  font-size: var(--gr-28);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.urteil__rahmen {
+  max-width: 62ch;
+  margin-top: 10px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+.urteil__zahlen {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.urteil__reihe {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+}
+
+.urteil__name {
+  font-size: var(--gr-14);
+  font-weight: 650;
+}
+
+.urteil__wert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 6px;
+}
+
+.urteil__betrag {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.urteil__einheit {
+  font-size: var(--gr-16);
+  color: var(--tinte-2);
+}
+
+.urteil__nominal {
+  margin-left: auto;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.urteil__spur {
+  display: block;
+  flex: 1 0 100%;
+  height: 10px;
+  margin-top: 8px;
+  background: var(--raster);
+}
+
+.urteil__balken {
+  display: block;
+  height: 100%;
+  background: var(--farbe);
+  border-radius: 0 4px 4px 0;
+}
+
+@media (min-width: 720px) {
+  .urteil__satz {
+    font-size: 2rem;
+  }
+
+  .urteil__betrag {
+    font-size: var(--gr-48);
+  }
+}
+
+/* Blöcke */
+.block {
+  margin-top: 44px;
+}
+
+.block__kopf {
+  margin-bottom: 14px;
+}
+
+.block__kopf--steuerung {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.block__kopf--steuerung .block__text {
+  flex: 1 0 100%;
+}
+
+.block__kopf--steuerung .feld {
+  width: auto;
+}
+
+.block__titel {
+  font-size: var(--gr-18);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.block__text {
+  margin-top: 4px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+  max-width: 70ch;
+}
+
+.block__fuss {
+  margin-top: 12px;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+  max-width: 70ch;
+}
+
+/* Kennzahlen-Vergleich */
+.kz {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--gr-14);
+}
+
+.kz th,
+.kz td {
+  padding: 10px 0 10px 16px;
+  border-bottom: 1px solid var(--linie);
+  vertical-align: top;
+}
+
+.kz th:first-child,
+.kz td:first-child {
+  padding-left: 0;
+}
+
+.kz thead th {
+  padding-top: 0;
+  font-weight: 650;
+  text-align: right;
+  white-space: nowrap;
+  border-bottom-color: var(--linie-stark);
+}
+
+.kz thead .schluessel {
+  margin-right: 6px;
+  vertical-align: 1px;
+}
+
+.kz__titel {
+  text-align: left;
+  font-weight: 600;
+  width: 34%;
+}
+
+.kz__zusatz {
+  font-weight: 400;
+  color: var(--tinte-3);
+}
+
+.kz__hilfe {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--gr-12);
+  font-weight: 400;
+  color: var(--tinte-3);
+}
+
+.kz__wert {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.kz__haupt {
+  display: block;
+  font-size: var(--gr-16);
+  font-weight: 650;
+}
+
+.kz__neben {
+  display: block;
+  font-size: var(--gr-12);
+  color: var(--tinte-3);
+}
+
+.kz__leer {
+  color: var(--tinte-3);
+}
+
+.kz__mobil {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .kz thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .kz tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--linie);
+  }
+
+  .kz th,
+  .kz td {
+    padding: 0;
+    border: 0;
+  }
+
+  .kz__titel {
+    grid-column: 1 / -1;
+    width: auto;
+    margin-bottom: 4px;
+  }
+
+  .kz__wert {
+    text-align: left;
+    white-space: normal;
+  }
+
+  .kz__mobil {
+    display: block;
+    font-size: var(--gr-12);
+    color: var(--tinte-3);
+  }
+
+  .kz__haupt {
+    font-size: var(--gr-14);
+  }
+}
+
+/* Förderung */
+.anteile {
+  display: flex;
+  gap: 2px;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 0 4px 4px 0;
+}
+
+.anteile__stueck {
+  flex-basis: 0;
+  min-width: 3px;
+}
+
+.foerderung__liste {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+  margin-top: 16px;
+}
+
+.foerderung__posten dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+}
+
+.foerderung__posten dd {
+  margin-top: 2px;
+  font-size: var(--gr-18);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.foerderung__anteil {
+  font-size: var(--gr-13);
+  font-weight: 400;
+  color: var(--tinte-3);
+}
+
+@media (min-width: 720px) {
+  .foerderung__liste {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Hinweise */
+.hinweise {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hinweis {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: var(--gr-14);
+  line-height: 1.45;
+}
+
+.hinweis__icon {
+  margin-top: 1px;
+}
+
+.hinweis__stufe {
+  font-weight: 700;
+}
+
+.hinweis--warnung {
+  background: var(--warn-grund);
+  color: var(--warn-text);
+}
+
+.hinweis--info {
+  background: var(--info-grund);
+  color: var(--info-text);
+}
+
+/* Kein Ergebnis */
+.kein-ergebnis {
+  display: grid;
+  gap: 8px;
+  padding: 28px 24px;
+  border: 1px dashed var(--linie-stark);
+  border-radius: 10px;
+  color: var(--tinte-2);
+}
+
+.kein-ergebnis:focus {
+  outline: none;
+}
+
+.kein-ergebnis__titel {
+  font-size: var(--gr-18);
+  font-weight: 700;
+  color: var(--tinte);
+}
+
+.kein-ergebnis--fehler {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--fehler) 45%, transparent);
+  background: var(--fehler-grund);
+  color: var(--tinte);
+}
+
+.kein-ergebnis__icon {
+  color: var(--fehler);
+}
+
+.kein-ergebnis__detail {
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+  overflow-wrap: anywhere;
+}
+
+/* Tabellen */
+.tabelle-rahmen {
+  overflow: auto;
+  border: 1px solid var(--linie);
+  border-radius: 8px;
+}
+
+.tabelle-rahmen--jahre {
+  max-height: 460px;
+}
+
+.tabelle {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--gr-13);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabelle th,
+.tabelle td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--linie);
+  white-space: nowrap;
+}
+
+.tabelle tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.tabelle .zahl {
+  text-align: right;
+}
+
+.tabelle .text {
+  text-align: left;
+}
+
+.tabelle thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--blatt);
+  color: var(--tinte-2);
+  font-weight: 650;
+  border-bottom-color: var(--linie-stark);
+  vertical-align: bottom;
+}
+
+.tabelle tbody th {
+  position: sticky;
+  left: 0;
+  background: var(--blatt);
+  font-weight: 650;
+}
+
+.tabelle thead th:first-child {
+  left: 0;
+  z-index: 2;
+}
+
+.tabelle tbody tr:hover > * {
+  background: var(--schwach-grund);
+}
+
+.tabelle .gruppe--avd {
+  box-shadow: inset 0 3px 0 var(--avd);
+}
+
+.tabelle .gruppe--etf {
+  box-shadow: inset 0 3px 0 var(--etf);
+}
+
+/* Reiter und Werkzeugleiste der Jahrestabelle */
+.jahre__leiste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 12px;
+}
+
+.reiter {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--rahmen-feld);
+  border-radius: 8px;
+}
+
+.reiter__knopf {
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--tinte-2);
+  font-size: var(--gr-14);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.reiter__knopf:hover {
+  color: var(--tinte);
+}
+
+.reiter__knopf[aria-selected='true'] {
+  background: var(--tinte);
+  color: var(--blatt);
+}
+
+.jahre__aktionen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.kontrolle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--gr-14);
+  cursor: pointer;
+}
+
+.kontrolle input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--tinte);
+}
+
+/* Überleitung (aufklappbar) */
+.ueberleitung {
+  border: 1px solid var(--linie-stark);
+  border-radius: 10px;
+}
+
+.ueberleitung__kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.ueberleitung__kopf::-webkit-details-marker {
+  display: none;
+}
+
+.ueberleitung__titelzeile {
+  display: grid;
+  gap: 2px;
+}
+
+.ueberleitung__text {
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+.ueberleitung__pfeil {
+  color: var(--tinte-2);
+  transition: transform 0.15s;
+}
+
+.ueberleitung[open] .ueberleitung__pfeil {
+  transform: rotate(180deg);
+}
+
+.ueberleitung__inhalt {
+  padding: 4px 16px 16px;
+}
+
+.status {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+.status--fehler {
+  color: var(--fehler);
+}

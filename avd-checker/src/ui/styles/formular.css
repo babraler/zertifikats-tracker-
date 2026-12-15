@@ -1,0 +1,456 @@
+/* Eingabeformular auf dem Papier: Abschnitte, Felder, Auswahlen, Phasen- und Kinderlisten. */
+.formular__kopf {
+  padding: 12px 0 16px;
+}
+
+.formular__kopf .feld {
+  margin: 0;
+}
+
+/* Abschnitte (details/summary) */
+.abschnitt {
+  border-top: 1px solid var(--linie-stark);
+}
+
+.abschnitt:last-child {
+  border-bottom: 1px solid var(--linie-stark);
+}
+
+.abschnitt__kopf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  align-items: center;
+  padding: 14px 2px;
+  list-style: none;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+
+.abschnitt__kopf::-webkit-details-marker {
+  display: none;
+}
+
+.abschnitt__titelzeile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+
+.abschnitt__titel {
+  font-size: var(--gr-16);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.abschnitt__vorschau {
+  grid-column: 1;
+  min-width: 0;
+  margin-top: 2px;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.abschnitt[open] > .abschnitt__kopf .abschnitt__vorschau {
+  display: none;
+}
+
+.abschnitt__pfeil {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  color: var(--tinte-2);
+  transition: transform 0.15s;
+}
+
+.abschnitt[open] > .abschnitt__kopf .abschnitt__pfeil {
+  transform: rotate(180deg);
+}
+
+.abschnitt__inhalt {
+  padding: 2px 2px 24px;
+}
+
+.abschnitt__verborgen {
+  margin-top: 16px;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+}
+
+.marke {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 8px 1px 6px;
+  border-radius: 999px;
+  font-size: var(--gr-12);
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.marke--fehler {
+  background: var(--fehler-grund);
+  color: var(--fehler);
+}
+
+/* Feldraster: zwei Spalten, auf sehr schmalen Bildschirmen eine */
+.felder {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 12px;
+  align-items: start;
+}
+
+.feld {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.feld--voll {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 359px) {
+  .felder {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.feld__label {
+  display: block;
+  margin-bottom: 4px;
+  padding: 0;
+  font-size: var(--gr-14);
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+legend.feld__label {
+  float: left;
+  width: 100%;
+}
+
+legend.feld__label + * {
+  clear: both;
+}
+
+.feld__hilfe,
+.feld__hinweis {
+  margin-top: 4px;
+  font-size: var(--gr-13);
+  line-height: 1.45;
+  color: var(--tinte-2);
+}
+
+.feld__fehler {
+  margin-top: 4px;
+  font-size: var(--gr-13);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--fehler);
+}
+
+/* Eingabefelder: Rahmen am Container, damit Einheiten im Feld stehen können */
+.eingabe {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  background: var(--feld-grund);
+  border: 1px solid var(--rahmen-feld);
+  border-radius: var(--radius);
+}
+
+.eingabe:focus-within {
+  outline: 2px solid var(--fokus);
+  outline-offset: 1px;
+}
+
+.eingabe__feld {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 6px 10px;
+  background: var(--feld-grund);
+  border: 1px solid var(--rahmen-feld);
+  border-radius: var(--radius);
+  font-size: var(--gr-16);
+  line-height: 1.3;
+}
+
+.eingabe > .eingabe__feld {
+  flex: 1;
+  min-height: 38px;
+  border: 0;
+  background: transparent;
+}
+
+.eingabe > .eingabe__feld:focus,
+.eingabe > .eingabe__feld:focus-visible {
+  outline: none;
+}
+
+.eingabe__feld--zahl {
+  font-variant-numeric: tabular-nums;
+}
+
+.eingabe__feld--auswahl {
+  appearance: none;
+  padding-right: 32px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--tinte-2) 50%),
+    linear-gradient(135deg, var(--tinte-2) 50%, transparent 50%);
+  background-position:
+    calc(100% - 17px) 52%,
+    calc(100% - 12px) 52%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.eingabe > .eingabe__feld--auswahl {
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--tinte-2) 50%),
+    linear-gradient(135deg, var(--tinte-2) 50%, transparent 50%);
+  background-position:
+    calc(100% - 17px) 52%,
+    calc(100% - 12px) 52%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.eingabe__feld:disabled,
+.eingabe:has(.eingabe__feld:disabled) {
+  background-color: var(--schwach-grund);
+  color: var(--tinte-2);
+  cursor: not-allowed;
+}
+
+.eingabe__einheit {
+  flex: none;
+  padding: 0 10px 0 2px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+  white-space: nowrap;
+}
+
+.feld--fehler .eingabe,
+.feld--fehler .eingabe__feld:not(.eingabe > .eingabe__feld) {
+  border-color: var(--fehler);
+  box-shadow: inset 0 0 0 1px var(--fehler);
+}
+
+input[type='date'].eingabe__feld {
+  min-height: 38px;
+}
+
+/* Monat + Jahr */
+.monat {
+  display: flex;
+  gap: 8px;
+}
+
+.monat__monat {
+  flex: 1.5 1 0;
+}
+
+.monat__jahr {
+  flex: 1 1 0;
+}
+
+/* Segmente (kompakte Radiogruppe) */
+.segmente {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  max-width: 100%;
+  padding: 2px;
+  background: var(--feld-grund);
+  border: 1px solid var(--rahmen-feld);
+  border-radius: 8px;
+}
+
+.segment {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.segment__text {
+  display: block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: var(--gr-14);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--tinte-2);
+}
+
+.segment:hover .segment__text {
+  color: var(--tinte);
+  background: color-mix(in srgb, var(--tinte) 6%, transparent);
+}
+
+.segment.ist-gewaehlt .segment__text {
+  background: var(--tinte);
+  color: var(--blatt);
+}
+
+.segment__radio:focus-visible + .segment__text {
+  outline: 2px solid var(--fokus);
+  outline-offset: 1px;
+}
+
+/* Karten (Radiogruppe mit erklärendem Satz) */
+.karten {
+  display: grid;
+  gap: 8px;
+}
+
+.karte {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--feld-grund);
+  border: 1px solid var(--linie-stark);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.karte:hover {
+  border-color: var(--rahmen-feld);
+}
+
+.karte.ist-gewaehlt {
+  border-color: var(--tinte);
+  box-shadow: inset 0 0 0 1px var(--tinte);
+}
+
+.karte__radio {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 3px 0 0;
+  accent-color: var(--tinte);
+}
+
+.karte__inhalt {
+  display: grid;
+  gap: 2px;
+}
+
+.karte__titel {
+  font-size: var(--gr-14);
+  font-weight: 650;
+}
+
+.karte__text {
+  font-size: var(--gr-13);
+  line-height: 1.45;
+  color: var(--tinte-2);
+}
+
+/* Schalter (Kontrollkästchen) */
+.schalter {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.schalter__box {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--tinte);
+}
+
+.schalter__label {
+  font-size: var(--gr-14);
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.feld--schalter .feld__hilfe {
+  padding-left: 28px;
+}
+
+/* Erklärung Brutto/zvE */
+.erklaerung {
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  background: var(--info-grund);
+  color: var(--info-text);
+  font-size: var(--gr-13);
+  line-height: 1.5;
+}
+
+/* Phasenlisten und Kinder: Gruppen mit einer Randlinie statt Karten */
+.phasen__titel {
+  font-size: var(--gr-14);
+  font-weight: 700;
+}
+
+.phasen__liste,
+.kinder {
+  display: grid;
+  gap: 14px;
+  margin: 10px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.phase,
+.kind {
+  padding: 2px 0 6px 12px;
+  border-left: 3px solid var(--linie-stark);
+}
+
+.kind--fehler {
+  border-left-color: var(--fehler);
+}
+
+.phase__kopf,
+.kind__kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.phase__titel {
+  font-size: var(--gr-14);
+  font-weight: 650;
+}
+
+.phase__zeitraum {
+  font-weight: 400;
+  color: var(--tinte-2);
+}
+
+.kind__titel {
+  font-size: var(--gr-14);
+  font-weight: 700;
+}
+
+.leer {
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+.abschnitt__verborgen {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.abschnitt__verborgen .icon {
+  margin-top: 2px;
+}

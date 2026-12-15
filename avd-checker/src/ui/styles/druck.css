@@ -1,0 +1,138 @@
+/* Druck: nur Ergebnis und Jahrestabellen, immer helle Farben, beide Reiter. */
+@media print {
+  :root {
+    color-scheme: light;
+    --papier: #ffffff;
+    --blatt: #ffffff;
+    --tinte: #000000;
+    --tinte-2: #3c4650;
+    --tinte-3: #4f5963;
+    --linie: #c9cfca;
+    --linie-stark: #9aa39d;
+    --raster: #e3e6e3;
+    --achse: #8f9893;
+    --warn-text: #5c3800;
+    --warn-grund: #ffffff;
+    --info-text: #1c3f73;
+    --info-grund: #ffffff;
+    --fehler: #8c1d17;
+    --fehler-grund: #ffffff;
+    --avd: #0179a3;
+    --etf: #b46d10;
+    --eigen: #8a948e;
+    --f-grund: #9ca6f9;
+    --f-bonus: #703c80;
+    --f-kinder: #ef8d9a;
+    --f-steuer: #316a23;
+  }
+
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  body {
+    font-size: 11pt;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .sprunglink,
+  .profil,
+  .meldungen,
+  .spalte--eingabe,
+  .mobilleiste,
+  .ergebnis__drucken,
+  .banner__knopf,
+  .block__kopf--steuerung .feld,
+  .jahre__leiste,
+  .diagramm__tabelle,
+  .ueberleitung:not([open]),
+  .tooltip {
+    display: none !important;
+  }
+
+  .kopf {
+    padding: 0 0 8px;
+  }
+
+  .arbeitsflaeche {
+    display: block;
+  }
+
+  .spalte--ergebnis {
+    position: static;
+    height: auto;
+    overflow: visible;
+    padding: 0;
+    border: 0;
+  }
+
+  .ergebnis,
+  .fuss {
+    max-width: none;
+  }
+
+  .banner,
+  .hinweis {
+    border: 1px solid currentColor;
+  }
+
+  .urteil.ist-veraltet {
+    opacity: 1;
+  }
+
+  .block {
+    margin-top: 24px;
+  }
+
+  .diagramm,
+  .urteil,
+  .kz tr,
+  .foerderung,
+  .hinweis {
+    break-inside: avoid;
+  }
+
+  .reiterflaeche[hidden] {
+    display: block !important;
+  }
+
+  .reiterflaeche + .reiterflaeche {
+    margin-top: 16px;
+  }
+
+  .nur-druck {
+    display: block;
+    margin: 8px 0;
+    font-size: 12pt;
+  }
+
+  .tabelle-rahmen,
+  .tabelle-rahmen--jahre {
+    max-height: none;
+    overflow: visible;
+    border: 0;
+  }
+
+  .tabelle {
+    font-size: 8pt;
+  }
+
+  .tabelle th,
+  .tabelle td {
+    padding: 2px 6px;
+  }
+
+  .tabelle thead th,
+  .tabelle tbody th {
+    position: static;
+  }
+
+  .tabelle thead {
+    display: table-header-group;
+  }
+
+  .tabelle tr {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,330 @@
+/* Diagramme: dünne Marken, zurückhaltende Achsen, Text in Textfarben, Farbe nur an den Marken. */
+.diagramme .diagramm + .diagramm {
+  margin-top: 36px;
+}
+
+.diagramm__kopf {
+  display: grid;
+  gap: 2px;
+}
+
+.diagramm__titel {
+  font-size: var(--gr-16);
+  font-weight: 700;
+}
+
+.diagramm__untertitel {
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+  max-width: 70ch;
+}
+
+.legende {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 10px 0 6px;
+  padding: 0;
+  list-style: none;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+}
+
+.legende__eintrag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.diagramm__flaeche {
+  position: relative;
+  border-radius: 4px;
+  touch-action: pan-y;
+  outline-offset: 4px;
+}
+
+.diagramm__svg {
+  display: block;
+  overflow: visible;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Achsen und Raster */
+.raster {
+  stroke: var(--raster);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.achse,
+.achse__tick {
+  stroke: var(--achse);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.achse__text,
+.achse__titel {
+  font-size: 12px;
+  fill: var(--tinte-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.achse__text--leise {
+  fill: var(--tinte-3);
+}
+
+.referenz {
+  stroke: var(--tinte-2);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.referenz__text {
+  font-size: 12px;
+  font-weight: 650;
+  fill: var(--tinte-2);
+  paint-order: stroke;
+  stroke: var(--blatt);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+/* Marken */
+.linie {
+  fill: none;
+  stroke: var(--farbe);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.linie.serie--eigen {
+  stroke-width: 1.5;
+}
+
+.flaeche {
+  fill: var(--farbe);
+  background: var(--farbe);
+}
+
+.punkt {
+  fill: var(--farbe);
+  stroke: var(--blatt);
+  stroke-width: 2;
+}
+
+.hover-stueck {
+  stroke: var(--farbe);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.fadenkreuz {
+  stroke: var(--tinte-3);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.hover-band {
+  fill: var(--tinte);
+  opacity: 0.07;
+}
+
+.direktlabel text {
+  font-size: 12px;
+  font-weight: 650;
+  fill: var(--tinte);
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke;
+  stroke: var(--blatt);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  z-index: 5;
+  min-width: 190px;
+  max-width: 280px;
+  padding: 8px 10px;
+  transform: translateX(14px);
+  background: var(--blatt);
+  border: 1px solid var(--linie-stark);
+  border-radius: 8px;
+  box-shadow: var(--schatten);
+  font-size: var(--gr-13);
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.tooltip--links {
+  transform: translateX(calc(-100% - 14px));
+}
+
+.tooltip__kopf {
+  margin-bottom: 4px;
+  font-weight: 650;
+}
+
+.tooltip__zeilen {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tooltip__zeile {
+  display: grid;
+  grid-template-columns: 16px auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+}
+
+.tooltip__zeile .schluessel--linie {
+  width: 14px;
+}
+
+.tooltip__zeile--summe {
+  margin-top: 3px;
+  padding-top: 4px;
+  border-top: 1px solid var(--linie);
+}
+
+.tooltip__wert {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.tooltip__name {
+  color: var(--tinte-2);
+}
+
+.tooltip__fuss {
+  margin-top: 4px;
+  font-size: var(--gr-12);
+  color: var(--tinte-2);
+}
+
+/* Tabellen-Zwilling */
+.diagramm__tabelle {
+  margin-top: 8px;
+  font-size: var(--gr-13);
+}
+
+.diagramm__tabelle summary {
+  display: inline-block;
+  color: var(--link);
+  font-weight: 650;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.diagramm__tabelle[open] summary {
+  margin-bottom: 8px;
+}
+
+.diagramm__tabelle .tabelle-rahmen {
+  max-height: 320px;
+}
+
+/* Überleitung Finanzfluss → Ergebnis */
+.bruecke .legende {
+  margin-top: 8px;
+}
+
+.bruecke__achse,
+.bruecke__schritt {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+
+.bruecke__achse {
+  margin-top: 6px;
+  align-items: end;
+}
+
+.bruecke__achsentitel {
+  font-size: var(--gr-12);
+  color: var(--tinte-2);
+}
+
+.bruecke__achsenflaeche svg,
+.bruecke__svg {
+  display: block;
+  overflow: visible;
+}
+
+.bruecke__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: schritt;
+}
+
+.bruecke__schritt {
+  padding: 12px 0;
+  border-top: 1px solid var(--linie);
+  counter-increment: schritt;
+}
+
+.bruecke__titel {
+  font-size: var(--gr-14);
+  font-weight: 650;
+}
+
+.bruecke__titel::before {
+  content: counter(schritt) '. ';
+  color: var(--tinte-3);
+}
+
+.bruecke__schritt--rand .bruecke__titel {
+  font-weight: 750;
+}
+
+.bruecke__erklaerung {
+  margin-top: 2px;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+}
+
+.bruecke__verbindung {
+  stroke: var(--achse);
+  stroke-width: 2;
+}
+
+.bruecke__zahlen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin-top: 4px;
+  font-size: var(--gr-14);
+  font-variant-numeric: tabular-nums;
+}
+
+.bruecke__zahlen > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bruecke__delta {
+  color: var(--tinte-2);
+}
+
+@media (min-width: 720px) {
+  .bruecke__achse,
+  .bruecke__schritt {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    column-gap: 20px;
+  }
+
+  .bruecke__achsentitel {
+    text-align: right;
+  }
+}

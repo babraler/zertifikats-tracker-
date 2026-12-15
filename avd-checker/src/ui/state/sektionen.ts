@@ -92,7 +92,8 @@ export function feldId(schluessel: string): string {
   return `feld-${schluessel.replace(/[^a-zA-Z0-9]+/g, '-')}`
 }
 
-type Einstellung = readonly [titel: string, wert: (e: Eingabe) => unknown]
+/** Titel, Wert und optional: nur prüfen, wenn die Einstellung überhaupt wirkt. */
+type Einstellung = readonly [titel: string, wert: (e: Eingabe) => unknown, wirkt?: (e: Eingabe) => boolean]
 
 const p0 = <T,>(liste: readonly T[]) => liste[0]
 
@@ -144,10 +145,7 @@ const VERBORGEN: Record<SektionId, readonly Einstellung[]> = {
   ],
   auszahlung: [
     ['Teilkapital', (e) => e.auszahlung.teilkapitalProzent],
-    [
-      'Details des Auszahlplans',
-      (e) => (e.auszahlung.modell === 'auszahlplan' ? e.auszahlung.auszahlplan : 'aus'),
-    ],
+    ['Details des Auszahlplans', (e) => e.auszahlung.auszahlplan, (e) => e.auszahlung.modell === 'auszahlplan'],
     ['ETF-Entnahme', (e) => e.auszahlung.etfModell],
     ['weitere Ruhestandsphasen', (e) => e.auszahlung.ruhestand.phasen.length > 1],
     ['zvE nominal statt in heutiger Kaufkraft', (e) => e.auszahlung.ruhestand.inHeutigerKaufkraft],
@@ -166,7 +164,8 @@ const VERBORGEN: Record<SektionId, readonly Einstellung[]> = {
 /** Titel der im einfachen Modus verborgenen Einstellungen, die vom Standard abweichen. */
 export function verborgeneAbweichungen(sektion: SektionId, e: Eingabe, standard: Eingabe): string[] {
   const out: string[] = []
-  for (const [titel, wert] of VERBORGEN[sektion]) {
+  for (const [titel, wert, wirkt] of VERBORGEN[sektion]) {
+    if (wirkt && !wirkt(e)) continue
     let a: string
     let b: string
     try {

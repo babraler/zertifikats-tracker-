@@ -39,7 +39,7 @@ function BruttoZveErklaerung() {
 }
 
 function betragsLabel(art: EinkommensPhase['art']): string {
-  return art === 'brutto' ? 'Bruttogehalt pro Jahr' : 'Zu versteuerndes Einkommen pro Jahr'
+  return art === 'brutto' ? 'Bruttogehalt pro Jahr' : 'zvE pro Jahr'
 }
 
 function EinfacheFelder() {
