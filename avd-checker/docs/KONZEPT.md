@@ -1,4 +1,4 @@
-# Konzept: Persönlicher Rechner für das Altersvorsorgedepot (AVD)
+# Konzept: AVD-Checker – persönlicher Rechner für das Altersvorsorgedepot (AVD)
 
 **Stand:** 15.12.2026 · **Rechtsstand:** Altersvorsorgereformgesetz (AltVRefG) vom 26.05.2026, BGBl. 2026 I Nr. 156 · **Grundlage:** [finanzfluss/calculators](https://github.com/finanzfluss/calculators) v2.1.1 (Lizenz AGPL-3.0)
 
@@ -596,7 +596,7 @@ Beitragssätze und Beitragsbemessungsgrenze kommen aus der Rechtsparameter-Datei
 
 **Repository**
 
-- Empfehlung: ein **eigenes Repository** (z. B. `avd-rechner`) statt eines Unterordners im Zertifikats-Tracker. Dieses Konzept liegt vorerst im Ordner `altersvorsorgedepot-rechner/` und kann mitwandern.
+- Empfehlung: ein **eigenes Repository** (z. B. `avd-rechner`) statt eines Unterordners im Zertifikats-Tracker. Das Projekt liegt vorerst im Ordner `avd-checker/` und kann vollständig in ein eigenes Repository umziehen.
 - Inhalt: `README` (Zweck, Annahmen, Grenzen), `LICENSE` (AGPL-3.0), `NOTICE` (Herkunft, Änderungen), `CHANGELOG`, Quellenliste der Rechtsparameter, Hinweise für Fehlermeldungen (Issues).
 
 **Pflegekalender**
@@ -667,6 +667,19 @@ Die gesetzliche Regel teilt nur das Kapital durch die Restlaufzeit, ohne künfti
 | 7 | Erbfall-Szenario nötig? | Ja, aber erst Phase 3 |
 | 8 | Technik TypeScript-Fork oder Python? | TypeScript-Fork |
 | 9 | Eigenes Repository und Name? | Eigenes Repository, Name ohne „Finanzfluss" |
+
+**Entscheidungen vom 15.12.2026**
+
+| # | Entscheidung |
+|---|---|
+| 1 | Zielgruppe sind vor allem **Ledige** (Einzelveranlagung, Grundtarif). Zusammenveranlagung bleibt als einfache Option (Splittingtarif) erhalten; Ehegatten-Sonderfälle (mittelbare Förderung, zwei Verträge) folgen später. |
+| 2 | Eingabe standardmäßig als **Bruttogehalt**; das zvE wird geschätzt und kann je Phase direkt eingegeben werden. Der AVD-Beitrag wird nicht vom Brutto abgezogen (anders als bei der Entgeltumwandlung), sondern aus dem Netto gezahlt; der Steuervorteil entsteht über den Sonderausgabenabzug in der Steuererklärung. |
+| 4 | Ergebnisse real und nominal nebeneinander. |
+| 5 | **Beide Auszahlungsmodelle wählbar** (konstante Rate wie FF, gesetzlicher Auszahlplan). |
+| 6 | Kindergeld standardmäßig **bis 18**, je Kind änderbar (Alter, letzter Monat oder unbegrenzt). |
+| 9 | Name: **AVD-Checker**. |
+
+Noch offene Rechtsfragen (Tarif 2027, Basiszins 2027, KV/PV auf Auszahlungen, BMF-Anwendungsschreiben) werden nachgetragen, sobald sie feststehen; alle betroffenen Werte stehen zentral in `src/model/recht.ts`.
 
 ---
 

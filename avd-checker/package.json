@@ -1,0 +1,33 @@
+{
+  "name": "avd-checker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AVD-Checker: persönlicher Rechner für das Altersvorsorgedepot im Vergleich zum ETF-Sparplan",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "preact": "^11.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@finanzfluss/calculators": "^2.1.1",
+    "@formulajs/formulajs": "^4.6.1",
+    "@preact/preset-vite": "^2.10.6",
+    "bignumber.js": "^11.1.5",
+    "dinero.js": "^2.0.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
