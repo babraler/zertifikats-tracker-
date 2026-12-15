@@ -1,0 +1,219 @@
+/* Grundlagen: Satz, Fokus, Knöpfe, Hilfsklassen. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font-family: var(--schrift);
+  font-size: var(--gr-16);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fokus);
+  outline-offset: 2px;
+}
+
+strong {
+  font-weight: 650;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.nur-druck {
+  display: none;
+}
+
+.sprunglink {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  z-index: 50;
+  padding: 8px 14px;
+  background: var(--tinte);
+  color: var(--blatt);
+  border-radius: var(--radius);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.sprunglink:focus {
+  top: 12px;
+}
+
+.icon {
+  flex: none;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Knöpfe */
+.knopf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: var(--gr-14);
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.knopf--haupt {
+  background: var(--tinte);
+  color: var(--blatt);
+}
+
+.knopf--haupt:hover {
+  background: color-mix(in srgb, var(--tinte) 86%, var(--blatt));
+}
+
+.knopf--zweit {
+  background: var(--feld-grund);
+  border-color: var(--rahmen-feld);
+  color: var(--tinte);
+}
+
+.knopf--zweit:hover {
+  background: var(--schwach-grund);
+}
+
+.knopf--gefahr {
+  color: var(--fehler);
+  border-color: var(--fehler);
+  background: var(--feld-grund);
+}
+
+.textknopf {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font-size: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.18em;
+}
+
+.textknopf:hover {
+  text-decoration-color: currentColor;
+}
+
+.symbolknopf {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--tinte-2);
+  cursor: pointer;
+}
+
+.symbolknopf:hover {
+  background: color-mix(in srgb, var(--tinte) 8%, transparent);
+  color: var(--tinte);
+}
+
+.ist-gedreht {
+  transform: rotate(180deg);
+}
+
+/* Farbschlüssel (Legende, Tooltips, Tabellenköpfe) */
+.schluessel {
+  display: inline-block;
+  flex: none;
+  background: var(--farbe, var(--tinte-3));
+  vertical-align: middle;
+}
+
+.schluessel--linie {
+  width: 16px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.schluessel--flaeche {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.schluessel--leer {
+  width: 10px;
+  height: 10px;
+  background: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'none'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12161b" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="AVD-Checker: Rechne nach, ob sich das Altersvorsorgedepot für dich lohnt, im Vergleich zum ETF-Sparplan mit demselben eigenen Geld. Alles bleibt in deinem Browser."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>AVD-Checker: Altersvorsorgedepot oder ETF-Sparplan</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Der AVD-Checker rechnet in deinem Browser und braucht dafür JavaScript.</noscript>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>

@@ -1,14 +1,19 @@
 /**
  * Öffentliche Schnittstelle des Rechenkerns. Reine Funktionen, keine Seiteneffekte.
- * PLATZHALTER – wird durch die Implementierung ersetzt.
+ * Modell, Formeln und Vereinfachungen: docs/RECHENKERN.md.
  */
 import type { Eingabe } from '../model/eingabe'
 import type { BrueckenSchritt, Ergebnis } from '../model/ergebnis'
+import { bruecke } from './bruecke'
+import { EIGENE_SCHALTER, FF_SCHALTER } from './schalter'
+import { simuliere } from './simulation'
 
-export function berechne(_eingabe: Eingabe): Ergebnis {
-  throw new Error('Rechenkern noch nicht implementiert')
+/** Vollständige Rechnung: eigene Rechenweise oder – mit `ffKompatibel` – die des Finanzfluss-Rechners. */
+export function berechne(eingabe: Eingabe): Ergebnis {
+  return simuliere(eingabe, eingabe.ffKompatibel ? FF_SCHALTER : EIGENE_SCHALTER)
 }
 
-export function ffBruecke(_eingabe: Eingabe): BrueckenSchritt[] {
-  throw new Error('Rechenkern noch nicht implementiert')
+/** Überleitung vom Finanzfluss-Ergebnis zum eigenen Ergebnis in kumulativen Schritten. */
+export function ffBruecke(eingabe: Eingabe): BrueckenSchritt[] {
+  return bruecke(eingabe)
 }

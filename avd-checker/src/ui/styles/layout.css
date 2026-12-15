@@ -1,0 +1,304 @@
+/* Seitenaufbau: Kopf, zwei Spalten (Eingabe auf Papier, Ergebnis auf dem Blatt), Fuß, mobile Leiste. */
+.seite {
+  min-height: 100vh;
+}
+
+.kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--linie-stark);
+}
+
+.kopf__marke {
+  min-width: 0;
+}
+
+.wortmarke {
+  font-size: var(--gr-21);
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.kopf__satz {
+  margin-top: 2px;
+  font-size: var(--gr-14);
+  color: var(--tinte-2);
+}
+
+/* Profile */
+.profil {
+  position: relative;
+  flex: 1 1 100%;
+}
+
+.profil__wahl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profil__label {
+  font-size: var(--gr-14);
+  font-weight: 650;
+}
+
+.profil__select {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 260px;
+  min-height: 36px;
+}
+
+.profil__knopf .icon {
+  transition: transform 0.15s;
+}
+
+.profil__panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 30;
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  background: var(--blatt);
+  border: 1px solid var(--linie-stark);
+  border-radius: 10px;
+  box-shadow: var(--schatten);
+}
+
+.profil__panel .feld {
+  margin: 0;
+}
+
+.profil__aktionen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.profil__datenschutz {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+}
+
+.profil__datenschutz .icon {
+  margin-top: 1px;
+}
+
+.profil__schliessen {
+  justify-self: start;
+}
+
+.rueckfrage {
+  display: grid;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--fehler-grund);
+  font-size: var(--gr-14);
+}
+
+.rueckfrage__knoepfe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rueckfrage .knopf--gefahr {
+  background: var(--fehler);
+  border-color: var(--fehler);
+  color: var(--blatt);
+}
+
+@media (min-width: 640px) {
+  .profil {
+    flex: 0 1 auto;
+  }
+
+  .profil__panel {
+    left: auto;
+    width: 440px;
+  }
+}
+
+/* Rückmeldungen nach Profilaktionen */
+.meldungen:empty {
+  display: none;
+}
+
+.meldung {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 16px 0;
+  padding: 8px 8px 8px 14px;
+  border-radius: 8px;
+  font-size: var(--gr-14);
+}
+
+.meldung__text {
+  flex: 1;
+  padding-top: 7px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.meldung__icon {
+  margin-top: 8px;
+}
+
+.meldung--ok {
+  background: var(--ok-grund);
+  color: var(--ok-text);
+}
+
+.meldung--info {
+  background: var(--info-grund);
+  color: var(--info-text);
+}
+
+.meldung--fehler {
+  background: var(--fehler-grund);
+  color: var(--fehler);
+}
+
+.meldung .symbolknopf {
+  color: inherit;
+}
+
+/* Arbeitsfläche */
+.spalte--eingabe {
+  padding: 8px 16px 32px;
+}
+
+.spalte--ergebnis {
+  background: var(--blatt);
+  border-top: 1px solid var(--linie-stark);
+  padding: 24px 16px 112px;
+}
+
+.ergebnis,
+.fuss {
+  max-width: 920px;
+}
+
+@media (min-width: 1024px) {
+  .kopf {
+    padding: 16px 24px;
+  }
+
+  .profil__select {
+    max-width: 280px;
+  }
+
+  .arbeitsflaeche {
+    display: grid;
+    grid-template-columns: minmax(400px, 460px) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .spalte--eingabe {
+    padding: 8px 24px 48px;
+  }
+
+  .spalte--ergebnis {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-top: 0;
+    border-left: 1px solid var(--linie-stark);
+    padding: 28px 40px 40px;
+  }
+
+  .meldung {
+    margin: 12px 24px 0;
+  }
+}
+
+@media (min-width: 1440px) {
+  .arbeitsflaeche {
+    grid-template-columns: 480px minmax(0, 1fr);
+  }
+
+  .spalte--ergebnis {
+    padding: 32px 56px 48px;
+  }
+}
+
+/* Fuß */
+.fuss {
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--linie);
+  font-size: var(--gr-13);
+  color: var(--tinte-2);
+  display: grid;
+  gap: 4px;
+}
+
+.fuss__klein {
+  color: var(--tinte-3);
+}
+
+/* Mobile Leiste mit den beiden Monatsbeträgen */
+.mobilleiste {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--blatt);
+  border-top: 1px solid var(--linie-stark);
+  box-shadow: 0 -6px 18px rgb(20 30 40 / 0.1);
+  transform: translateY(110%);
+  visibility: hidden;
+  transition:
+    transform 0.2s ease,
+    visibility 0.2s;
+}
+
+.mobilleiste.ist-sichtbar {
+  transform: none;
+  visibility: visible;
+}
+
+.mobilleiste__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  font-size: var(--gr-14);
+  font-variant-numeric: tabular-nums;
+}
+
+.mobilleiste__trenner {
+  width: 8px;
+}
+
+.mobilleiste__einheit {
+  color: var(--tinte-2);
+}
+
+@media (min-width: 1024px) {
+  .mobilleiste {
+    display: none;
+  }
+}

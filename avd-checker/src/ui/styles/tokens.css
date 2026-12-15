@@ -1,0 +1,102 @@
+/*
+ * Farb- und Schrift-Token. Hell: graues Umweltpapier für die Eingaben, weißes Blatt für das Ergebnis.
+ * Diagrammfarben mit dem dataviz-Validator geprüft (Hell gegen #ffffff, Dunkel gegen #1b2027).
+ * Textpaare erfüllen WCAG AA; --tinte-3 nur auf dem Blatt verwenden.
+ */
+:root {
+  color-scheme: light dark;
+
+  --papier: #eef0ec;
+  --blatt: #ffffff;
+  --tinte: #1c2530;
+  --tinte-2: #56616c;
+  --tinte-3: #6b7580;
+  --linie: #dde2de;
+  --linie-stark: #c4cbc6;
+  --rahmen-feld: #7a847e;
+  --feld-grund: #ffffff;
+  --schwach-grund: #f4f6f3;
+
+  --fokus: #1d5fd1;
+  --link: #1a56b8;
+  --fehler: #b3261e;
+  --fehler-grund: #fbeceb;
+  --warn-text: #7a4b00;
+  --warn-grund: #fdf3dc;
+  --info-text: #1c3f73;
+  --info-grund: #e8f0fb;
+  --ok-text: #1f6b2d;
+  --ok-grund: #e6f3e8;
+
+  --achse: #b3bab5;
+  --raster: #e6e9e6;
+  --schatten: 0 10px 28px rgb(20 30 40 / 0.14);
+
+  /* Reihen: AVD und ETF-Sparplan; neutrale Linie für das eigene Geld. */
+  --avd: #0179a3;
+  --etf: #b46d10;
+  --eigen: #8a948e;
+  /* Förderteile, von unten nach oben gestapelt. */
+  --f-grund: #9ca6f9;
+  --f-bonus: #703c80;
+  --f-kinder: #ef8d9a;
+  --f-steuer: #316a23;
+
+  --schrift: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Liberation Sans', Arial, sans-serif;
+  --gr-12: 0.75rem;
+  --gr-13: 0.8125rem;
+  --gr-14: 0.875rem;
+  --gr-16: 1rem;
+  --gr-18: 1.125rem;
+  --gr-21: 1.3125rem;
+  --gr-28: 1.75rem;
+  --gr-48: 3rem;
+  --radius: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #12161b;
+    --blatt: #1b2027;
+    --tinte: #e6eaee;
+    --tinte-2: #a4aeb8;
+    --tinte-3: #8d97a2;
+    --linie: #2e353d;
+    --linie-stark: #3b434c;
+    --rahmen-feld: #6e7883;
+    --feld-grund: #1b2027;
+    --schwach-grund: #20262e;
+
+    --fokus: #7fb0ff;
+    --link: #8db8ff;
+    --fehler: #ff8a80;
+    --fehler-grund: #3a1d1b;
+    --warn-text: #f5c26b;
+    --warn-grund: #2e2617;
+    --info-text: #b7cff5;
+    --info-grund: #18253a;
+    --ok-text: #7fd08f;
+    --ok-grund: #17291b;
+
+    --achse: #4a535d;
+    --raster: #262c33;
+    --schatten: 0 10px 28px rgb(0 0 0 / 0.45);
+
+    --avd: #2f99c0;
+    --etf: #c68128;
+    --eigen: #6f7983;
+    --f-grund: #5d53ae;
+    --f-bonus: #b574c9;
+    --f-kinder: #9d3a67;
+    --f-steuer: #428731;
+  }
+}
+
+/* Reihen-Zuordnung: Farbe folgt dem Objekt, nie dem Rang. */
+.serie--avd { --farbe: var(--avd); }
+.serie--etf { --farbe: var(--etf); }
+.serie--eigen { --farbe: var(--eigen); }
+.serie--grund { --farbe: var(--f-grund); }
+.serie--bonus { --farbe: var(--f-bonus); }
+.serie--kinder { --farbe: var(--f-kinder); }
+.serie--steuer { --farbe: var(--f-steuer); }
