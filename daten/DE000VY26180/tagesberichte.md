@@ -2,6 +2,16 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 15.12.2026
+
+Zertifikat −0,08 % (−0,12 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+
+**Schlagzeilen zu SAP**
+
+- [Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVp2cmw3UW1XZC1nVnoyTzlvbVZ3ckR4bHljTHJwdGRPVFRQSl9BcTBYMjVKQWpmMWFWMWMyNGdYODEwN3hrLXhvYTIwSEg4cXVOTmVWTGF2dHR6QWJNOEF6WHBQN0IxeDJXQktUQ3RCUzNPMUdtVl9YOEl5SHVGd2xpbW54OHlKYjlZ?oc=5) (AktienCheck.de, 15.12. 10:37, Quartalszahlen, eher positiv)
+- [SAP Aktie: ODDO BHF erhöht Kursziel auf 250 Euro](https://news.google.com/rss/articles/CBMihgFBVV95cUxNU1dHeHROSnZxVmp6RFNWV3l4cXFGYlFlXzRBak9vRno5TS1lWjRnelRzblNuLWs5cm9FQ19oUnpmY0xoekZaWTV0RmoxU3d5eVBnaDVrMS0zbW9PN1BoWUcyT1ptUTBEV3VZZktFTEhzRW9ycjdsdndOYjVmVjJEb0FGN2JBdw?oc=5) (Goldesel.de, 14.12. 22:51, Analyst/Kursziel, eher positiv)
+- [SAP Aktie: ODDO BHF hebt Kursziel auf 250 Euro](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGVPQUhTaEZzR3ZzZWwyZFliQXVjTUYwaG15RXg4VUVXejFUWWRKblMxZWpldmFKSHdKZ0pQQW9udXZpWmRoZllqamNkU2pNcjc1QWo1NTJObHI1aFNMVkZhaDk4T0FPQWlQNWQ1bG9SalVMM3p5MkFKei10eGZTU29pUEtVMFk?oc=5) (Goldesel.de, 14.12. 22:51, Analyst/Kursziel, eher positiv)
+
 ## Montag, 14.12.2026
 
 Zertifikat +0,28 % (+0,41 €), SAP-Aktie +0,88 %, DAX +0,65 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: 42 Warnungen in einem Monat sind Rekord“ (Börse Express, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Prognose: Erholung vor EZB und Hexensabbat“ (IG, Prognose).

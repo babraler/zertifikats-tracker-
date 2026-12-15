@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 15.12.2026
+
+Zertifikat −0,03 % (−0,02 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: Jefferies senkt Kursziel auf 74 Euro](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzJfUzNzQ0pYX0htNjFVTXVIbVVTOE9NV2VjSlpUVW1VSXNJTDU1blBNZklqNzF3NF81ajhaX3hKeHFLZzBDcklzdkMwNzNzUkZMZmtMVzhTUzlJSGhMX09fbmNzZ3h6X2tDNG1qWm1WQkc5NWlzSmE1VDlWbmNsT2tacVlLNFJTejdQak1FMmp6dlNha1BHenNCMURNb2QySEVNUG9iZnI3ajQ3cW9CLWRJdEY5RkU?oc=5) (AD HOC NEWS, 15.12. 15:23, Analyst/Kursziel, eher negativ)
+- [Beiersdorf: Jefferies bestätigt seine Empfehlung Hold und senkt das Kursziel von 78 EUR auf 74 EUR.](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRDZpYnRWLWJKM0ZvN0VDV0UxcHFWakctaFJsbTFKLUZzNDlQQm5EUTdiOFU5MjRlNDVyVVlhaXVDTUtnclBNT1FjSDZpVkY4WTlqQ1VtRDM4Nm5ybWhJSlQzal9oVHMyTGJGWXEyekt0SEZOZi1zZFpmenhhQmJELUZlaGVxcWNUSG02bDlneGZlenhLSjF3V2ZvMkxhQjJNZzM3ejMxUU9uaEZ6UVNqWnA4cWR4RHk0cDBLdklSNDVkd2swZTFxUzd0dnBrMVdmZ0hFbFZfOEJuXzJyV2h4NmxCQjJ6czkwbWtKanlrdVBMU0NxYWVj?oc=5) (MarketScreener Deutschland, 15.12. 14:30, Analyst/Kursziel, eher negativ)
+- [Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Y1pfQ1hjVk0tT1ZCSHFQazE5UGNJd2pYcTlmcHRCcWJHZjNyMGw5blRZSThyeHJFUXVfZnhITDBmQTI1aUU2bHBqYk1oX3lBd3dDM21MdVU5ZjU5cGowSU4xV0NSS3JBbFI4alh3?oc=5) (AktienCheck.de, 15.12. 13:18, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2xTY1R1ejQ2SnliTUlxazVteTczOElEZGlvTE9uQ0VyNlVIVVFPRmJjV1pRYWxPdmlZd3BfN3BBQWJ4X2Jka2M4cDRGMmNYY3BYcmRGZGpBRHotWGRXT2Vmb2ZOSFhUR0h2TUtWYXVINnFMaWszd1dVNHhsSUx2aUF2dTNqWG43cTFmVQ?oc=5) (AktienCheck.de, 15.12. 11:23, Makro)
+- [DAX vor Gap-Close – UBS senkt SUSS-Kursziel radikal](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWhHcFZFem52dnFLTDRXaVJvblJ2MmM3TjE3Zk9iaEpXSXR3THgxbFZHeUQtcFcwZU5pZ3NucHl5ckl4bG1NbWVLVUpfbERqTHZ6OFBGWFlveFlyZEtoWEdrbWIyWG5PYTNMWlRuNmpITC1lWThHV3Fmbk5XZ3c0RWl3NU5ERTdnVVlYZmNIZ0Rad3RvMXVlSXdwUTUwMkh5OExoUFZFNkRmNGluMl82THlnRzNoU21yUnd4Vw?oc=5) (Der Aktionär, 15.12. 09:02, Analyst/Kursziel, eher negativ)
+- [Trump trifft Xi: Welche DAX-Werte am China-Geschäft hängen – und wie stark](https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0RJU0N6Y0Zwa1ZqRlN2bkZDQ1RSQTNaMUxIUTBwRktTbzhTU3ZDR1FpRDVib3pBNTg2N0RqZW5XbllMNmtMSHZIMldPalFKMzJ2X2tHZ3BJZ1hmWkF1M2ZHM0lyTEMwXzNQZC1vUmRSdDNUNTRHQlVGa285Q2NaUFFJakY0LUY2OS1Od1FKSGVpZTVOVE8weUQ0VGQybkNuNXo1VUhKNndJaER3MlBNYWxXUFhjWkVZVlpGU2pvTWRWODgw?oc=5) (Investing.com, 15.12. 08:43, Makro, eher positiv)
+
 ## Montag, 14.12.2026
 
 Zertifikat +0,40 % (+0,29 €), Beiersdorf-Aktie +1,24 %, DAX +0,65 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „EQS-NVR: Beiersdorf AG: Veröffentlichung der Gesamtzahl der Stimmrechte nach § 41 WpHG mit dem Ziel der europaweiten Verbreitung“ (boerse.de). Gesamtmarkt: „DAX-Prognose: Erholung vor EZB und Hexensabbat“ (IG, Prognose).

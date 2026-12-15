@@ -1545,5 +1545,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-15": {
+  "datum": "2026-12-15",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,03 % (−0,02 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro).",
+  "kurse": {
+   "z_geld": 72.84,
+   "basis": 80.87,
+   "dax": 25171.18,
+   "z_pct": -0.02745,
+   "basis_pct": 0.111414,
+   "dax_pct": -0.981329,
+   "dz": -0.02,
+   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf-Aktie: Jefferies senkt Kursziel auf 74 Euro",
+    "quelle": "AD HOC NEWS",
+    "zeit": "2026-12-15T15:23:44+01:00",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzJfUzNzQ0pYX0htNjFVTXVIbVVTOE9NV2VjSlpUVW1VSXNJTDU1blBNZklqNzF3NF81ajhaX3hKeHFLZzBDcklzdkMwNzNzUkZMZmtMVzhTUzlJSGhMX09fbmNzZ3h6X2tDNG1qWm1WQkc5NWlzSmE1VDlWbmNsT2tacVlLNFJTejdQak1FMmp6dlNha1BHenNCMURNb2QySEVNUG9iZnI3ajQ3cW9CLWRJdEY5RkU?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": false
+   },
+   {
+    "titel": "Beiersdorf: Jefferies bestätigt seine Empfehlung Hold und senkt das Kursziel von 78 EUR auf 74 EUR.",
+    "quelle": "MarketScreener Deutschland",
+    "zeit": "2026-12-15T14:30:05+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRDZpYnRWLWJKM0ZvN0VDV0UxcHFWakctaFJsbTFKLUZzNDlQQm5EUTdiOFU5MjRlNDVyVVlhaXVDTUtnclBNT1FjSDZpVkY4WTlqQ1VtRDM4Nm5ybWhJSlQzal9oVHMyTGJGWXEyekt0SEZOZi1zZFpmenhhQmJELUZlaGVxcWNUSG02bDlneGZlenhLSjF3V2ZvMkxhQjJNZzM3ejMxUU9uaEZ6UVNqWnA4cWR4RHk0cDBLdklSNDVkd2swZTFxUzd0dnBrMVdmZ0hFbFZfOEJuXzJyV2h4NmxCQjJ6czkwbWtKanlrdVBMU0NxYWVj?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": false
+   },
+   {
+    "titel": "Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-15T13:18:27+01:00",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Y1pfQ1hjVk0tT1ZCSHFQazE5UGNJd2pYcTlmcHRCcWJHZjNyMGw5blRZSThyeHJFUXVfZnhITDBmQTI1aUU2bHBqYk1oX3lBd3dDM21MdVU5ZjU5cGowSU4xV0NSS3JBbFI4alh3?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-15T11:23:35+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2xTY1R1ejQ2SnliTUlxazVteTczOElEZGlvTE9uQ0VyNlVIVVFPRmJjV1pRYWxPdmlZd3BfN3BBQWJ4X2Jka2M4cDRGMmNYY3BYcmRGZGpBRHotWGRXT2Vmb2ZOSFhUR0h2TUtWYXVINnFMaWszd1dVNHhsSUx2aUF2dTNqWG43cTFmVQ?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX vor Gap-Close – UBS senkt SUSS-Kursziel radikal",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-15T09:02:05+01:00",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWhHcFZFem52dnFLTDRXaVJvblJ2MmM3TjE3Zk9iaEpXSXR3THgxbFZHeUQtcFcwZU5pZ3NucHl5ckl4bG1NbWVLVUpfbERqTHZ6OFBGWFlveFlyZEtoWEdrbWIyWG5PYTNMWlRuNmpITC1lWThHV3Fmbk5XZ3c0RWl3NU5ERTdnVVlYZmNIZ0Rad3RvMXVlSXdwUTUwMkh5OExoUFZFNkRmNGluMl82THlnRzNoU21yUnd4Vw?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Trump trifft Xi: Welche DAX-Werte am China-Geschäft hängen – und wie stark",
+    "quelle": "Investing.com",
+    "zeit": "2026-12-15T08:43:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0RJU0N6Y0Zwa1ZqRlN2bkZDQ1RSQTNaMUxIUTBwRktTbzhTU3ZDR1FpRDVib3pBNTg2N0RqZW5XbllMNmtMSHZIMldPalFKMzJ2X2tHZ3BJZ1hmWkF1M2ZHM0lyTEMwXzNQZC1vUmRSdDNUNTRHQlVGa285Q2NaUFFJakY0LUY2OS1Od1FKSGVpZTVOVE8weUQ0VGQybkNuNXo1VUhKNndJaER3MlBNYWxXUFhjWkVZVlpGU2pvTWRWODgw?oc=5",
+    "kategorie": "Makro",
+    "richtung": "positiv",
+    "passt": false
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
