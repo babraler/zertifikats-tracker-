@@ -443,7 +443,7 @@ class Lauf {
       if (anspruch.bonus > 0) this.bonusGewaehrt = true
       ersparnis = steuerersparnis(zve, anspruch, p.bonusImAbzug, st)
       if (beitrag > 0 && anspruch.foerderfaehig === 0) this.diagnose.jahreUnter120.push(jahr)
-      if (beitrag > FOERDERUNG.grundzulageStufe2Bis * g) this.diagnose.jahreUeber1800.push(jahr)
+      if (b.eigen > FOERDERUNG.grundzulageStufe2Bis * g) this.diagnose.jahreUeber1800.push(jahr)
       if (anspruch.kinder > 0) {
         const ohneKinder = zulagen(beitrag, g, 0, anspruch.bonus > 0)
         this.diagnose.kinderzulageErsetzt += steuerersparnis(zve, ohneKinder, p.bonusImAbzug, st) - ersparnis

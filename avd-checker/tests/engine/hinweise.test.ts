@@ -12,15 +12,25 @@ describe('Hinweise', () => {
     expect(hinweis('rechtsstand-offen', () => {})!.stufe).toBe('info')
   })
 
-  it('Beitrag unter 120 € (Warnung)', () => {
+  it('Beitrag unter 120 € (Warnung), auch im angebrochenen letzten Jahr', () => {
     const h = hinweis('beitrag-unter-120', (e) => (e.avd.beitragsphasen = [{ abJahr: 2027, monatsbeitrag: 5 }]))
     expect(h?.stufe).toBe('warnung')
-    expect(codes((e) => (e.avd.beitragsphasen = [{ abJahr: 2027, monatsbeitrag: 10 }]))).not.toContain('beitrag-unter-120')
+    // 10 €/Monat: volle Jahre erreichen 120 €; 2059 (nur Januar) nicht
+    const zehn = (e: Eingabe) => (e.avd.beitragsphasen = [{ abJahr: 2027, monatsbeitrag: 10 }])
+    expect(hinweis('beitrag-unter-120', zehn)?.text).toContain('2059')
+    expect(
+      codes((e) => {
+        zehn(e)
+        e.person.geburtsdatum = '1992-12-15'
+      }),
+    ).not.toContain('beitrag-unter-120')
   })
 
-  it('über 1.800 € (Info)', () => {
+  it('über 1.800 € eigener Beitrag (Info); die reinvestierte Erstattung allein löst ihn nicht aus', () => {
     expect(hinweis('ueber-1800', (e) => (e.avd.beitragsphasen = [{ abJahr: 2027, monatsbeitrag: 200 }]))?.stufe).toBe('info')
-    expect(codes()).not.toContain('ueber-1800')
+    const r = berechne(eingabe())
+    expect(r.anspar[2]!.reinvestiert).toBeGreaterThan(0)
+    expect(r.hinweise.map((h) => h.code)).not.toContain('ueber-1800')
   })
 
   it('über der Einzahlungsgrenze je Vertrag (Warnung)', () => {

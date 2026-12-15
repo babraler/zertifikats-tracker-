@@ -11,7 +11,7 @@ import { monatIndex, parseDatum, parseMonat } from './zeitachse'
 export interface Diagnose {
   /** Beitragsjahre mit Beitrag, aber unter dem Mindesteigenbeitrag. */
   jahreUnter120: number[]
-  /** Beitragsjahre mit mehr als 1.800 € Beitrag. */
+  /** Beitragsjahre mit mehr als 1.800 € eigenem Beitrag. */
   jahreUeber1800: number[]
   /** Eigenes Geld, das wegen der Einzahlungsgrenze in keines der beiden Produkte floss. */
   nichtAngelegt: number
@@ -55,7 +55,7 @@ export function erstelleHinweise(p: Plan, d: Diagnose): Hinweis[] {
   if (e.person.auszahlungAbAlter < AUSZAHLUNG.fruehestensAlter && !e.person.fruehereGesetzlicheRente) {
     warnung(
       'auszahlung-vor-65',
-      `Eine Auszahlung vor ${AUSZAHLUNG.fruehestensAlter} ist nur möglich, wenn Sie vorher eine gesetzliche Altersrente beziehen (frühestens mit ${AUSZAHLUNG.fruehestensAlterMitGesetzlicherRente}).`,
+      `Eine Auszahlung vor ${AUSZAHLUNG.fruehestensAlter} ist nur möglich, wenn du vorher eine gesetzliche Altersrente beziehst (frühestens mit ${AUSZAHLUNG.fruehestensAlterMitGesetzlicherRente}).`,
     )
   }
   if (!p.foerderberechtigt) {
@@ -73,7 +73,7 @@ export function erstelleHinweise(p: Plan, d: Diagnose): Hinweis[] {
   if (d.jahreUeber1800.length > 0) {
     info(
       'ueber-1800',
-      `Gefördert werden höchstens ${euro(FOERDERUNG.grundzulageStufe2Bis)} im Jahr. Beiträge darüber (${jahresliste(d.jahreUeber1800)}) sind ungefördert: Im Alter wird nur ihr Ertrag besteuert, ab 62 und nach 12 Jahren Laufzeit zur Hälfte.`,
+      `Gefördert werden höchstens ${euro(FOERDERUNG.grundzulageStufe2Bis)} im Jahr. Eigene Beiträge darüber (${jahresliste(d.jahreUeber1800)}) sind ungefördert: Im Alter wird nur ihr Ertrag besteuert, ab 62 und nach 12 Jahren Laufzeit zur Hälfte.`,
     )
   }
   if (d.nichtAngelegt > 0.005) {
@@ -108,14 +108,14 @@ export function erstelleHinweise(p: Plan, d: Diagnose): Hinweis[] {
   if (d.kinderzulageErsetzt > 0.5) {
     info(
       'kinderzulage-ersetzt-steuerersparnis',
-      `Die Kinderzulage wird bei der Günstigerprüfung angerechnet. Ein Teil davon ersetzt nur die Steuerersparnis, die Sie sonst bekämen: insgesamt ${euro(d.kinderzulageErsetzt)} von ${euro(d.kinderzulageSumme)} Kinderzulage.`,
+      `Die Kinderzulage wird bei der Günstigerprüfung angerechnet. Ein Teil davon ersetzt nur die Steuerersparnis, die du sonst bekämst: insgesamt ${euro(d.kinderzulageErsetzt)} von ${euro(d.kinderzulageSumme)} Kinderzulage.`,
     )
   }
 
   if (s.steuermerkmale && e.einkommen.veranlagung === 'zusammen' && e.einkommen.phasen.some((x) => x.art === 'brutto')) {
     warnung(
       'brutto-zusammen',
-      'Bei Zusammenveranlagung wird aus dem Brutto nur Ihr eigenes zvE geschätzt. Geben Sie besser das gemeinsame zvE ein.',
+      'Bei Zusammenveranlagung wird aus dem Brutto nur dein eigenes zvE geschätzt. Gib besser das gemeinsame zvE ein.',
     )
   }
 
