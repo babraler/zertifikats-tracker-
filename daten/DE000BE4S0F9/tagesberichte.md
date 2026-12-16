@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 16.12.2026
+
+Zertifikat −2,57 % (−4,78 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung; Kurssprung: Zertifikat −2,57 %. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5) (Finanztrends, 16.12. 16:19, Analyst/Kursziel)
+- [SAP-Aktie: Es geht wieder stark bergab](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5) (WELT, 16.12. 17:13, Sonstiges, eher positiv)
+- [SAP SE Aktie News: SAP SE verzeichnet am Nachmittag Verluste](https://news.google.com/rss/articles/CBMikAFBVV95cUxORzFfU2lXYm1GdVMtU0dwOUtWWll0VmpCeDhkWndKRVBzSnpaNUo5UHZmWFUweXcxandhcU5acF95VEUySDA5NHJWdjFuVHplU1RwY0tkMlJ5TV9faDNRdGlJWFRxRU5NRFhyM0NObTBrVHhBNG9VSkxyUUx6OGx5dlJPemJVRUU4dXpGSjRiQzg?oc=5) (finanzen.ch, 16.12. 16:29, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5) (WirtschaftsWoche, 16.12. 14:15, Makro, eher negativ)
+- [Konjunktursorgen bremsen DAX - Heidelberg Materials, Nordex, Rheinmetall, Secunet, Siemens, Singulus im Fokus](https://news.google.com/rss/articles/CBMigwJBVV95cUxQdWREQnJ4V0J2cTVfQ1RBbU56U3V3RG5hT3Fqd1cySndCMjl3MVpRV2doNHMwczJ1WW9DaXJ3d3R5S0tUZVVfakoxM0p4Zjk5OU11bnQ4aDhINWpmX1p4ZUxLUGl0SkVXbm9PdHNDNVNzNlJkV1FNb0JsbFdRendBU0t3QlZqMUZOUnJjQ2NhSVpPZkxwSlZWUnVRZE80T1ZiSDFkLTZ6ZmRQZ2lEekVzRXJBdDluNVhnR0sxQ2FSc05DVTBaVktXc3dLUlptRmlFZjJVb0NBa2lFa3ZJaHpRNkc3YmxzN2tVTUwxYW9zU3cydXdiRjVzWFRkQUd6RFFrUkdJ?oc=5) (Der Aktionär, 16.12. 09:05, Makro)
+- [Dax: Wynaendts weiter bestbezahlter Aufsichtsrat](https://news.google.com/rss/articles/CBMickFVX3lxTE1RZ19OQjhhOXJqQVlvUHZja0VCZXFjSGN2dTF0SkFlWTlIMW1QX21XMnZPWjYwWDVnWVdLaVF0dk55YmRvZmtWX0U5WDZNWjdJR2JGbnAzWlFkQ1NxY19TbkxkS2lYS2l2clgzX19xb282QQ?oc=5) (FinanzBusiness, 16.12. 08:09, Personalie)
+
 ## Dienstag, 15.12.2026
 
 Zertifikat −0,37 % (−0,69 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
