@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-16T01:14:30+01:00",
+  "stand": "2026-12-17T00:15:34+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -23,24 +23,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 139.76,
-        "z_brief": 139.91,
-        "max_ertrag_eur": 2.74,
-        "max_ertrag_pct": 1.960503720664002,
-        "delta": 0.1170176152364848,
+        "z_geld": 139.65,
+        "z_brief": 139.95,
+        "max_ertrag_eur": 2.85,
+        "max_ertrag_pct": 2.040816326530608,
+        "delta": 0.12961485301887676,
         "delta_berechnet": true,
-        "discount_pct": 23.696553228621298,
-        "cap_abstand_pct": 28.673684210526325,
+        "discount_pct": 21.666853240792573,
+        "cap_abstand_pct": 25.37543859649122,
         "seit_start": {
           "bezug_datum": "2026-11-09",
-          "z_eur": -0.38,
-          "z_pct": -0.271157,
-          "basis_pct": -13.35822,
-          "dax_pct": -4.165502
+          "z_eur": -0.49,
+          "z_pct": -0.34965,
+          "basis_pct": -15.579077,
+          "dax_pct": -5.5372
         }
       },
       "fortschritt": {
-        "tag": 37,
+        "tag": 38,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -2731,6 +2731,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,04 % (+0,06 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 139.65,
+          "z_brief": 139.95,
+          "z_quelle": "historie",
+          "basis": 178.66,
+          "dax": 24810.9,
+          "z_pct": -0.078706,
+          "basis_pct": -2.563264,
+          "dax_pct": -1.431319,
+          "dz": -0.11,
+          "delta": 0.129615,
+          "beta": 0.845608,
+          "effekt_markt": -0.287651,
+          "effekt_aktie": -0.321539,
+          "effekt_zeit": 0.045086,
+          "effekt_rest": 0.454104,
+          "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+          "auffaellig": false,
+          "z_score": -0.804112,
+          "text": "Das Zertifikat fiel von 139,76 € auf 139,65 € (−0,11 € oder −0,08 %). Die SAP-Aktie fiel um 2,56 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −1,21 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,13); der Zeitwert trug +0,05 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (+0,45 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro",
+              "quelle": "Finanztrends",
+              "zeit": "2026-12-16T16:19:08+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte",
+              "quelle": "WirtschaftsWoche",
+              "zeit": "2026-12-16T14:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5",
+              "kategorie": "Makro",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie: Es geht wieder stark bergab",
+              "quelle": "WELT",
+              "zeit": "2026-12-16T17:13:48+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": false
+            }
+          ],
+          "effekt_basis": -0.60919,
+          "aktie_spez_pct": -1.352928,
+          "cap_abstand_pct": 25.375439,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.04508589535484475,
+          "iv": 44.0504910824588,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,08 % (−0,11 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -2822,29 +2885,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 139.73,
-          "basis_schnitt": 183.785,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": -0.048642,
-          "z_schluss": 139.76,
-          "z_woche_pct": 0.251058,
-          "basis_schluss": 183.36,
-          "basis_woche_pct": 0.41621,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 139.703333,
+          "basis_schnitt": 182.076667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -0.067717,
+          "z_schluss": 139.65,
+          "z_woche_pct": 0.172154,
+          "basis_schluss": 178.66,
+          "basis_woche_pct": -2.157722,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -2865,24 +2928,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 186.07,
-        "z_brief": 186.96,
-        "max_ertrag_eur": 33.74,
-        "max_ertrag_pct": 18.1329607137099,
+        "z_geld": 181.29,
+        "z_brief": 181.67,
+        "max_ertrag_eur": 38.52,
+        "max_ertrag_pct": 21.247724640079436,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -1.963350785340312,
-        "cap_abstand_pct": -16.582503070833894,
+        "discount_pct": -1.6847643568789872,
+        "cap_abstand_pct": -18.72071334334198,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": -3.86,
-          "z_pct": -2.032328,
-          "basis_pct": -2.228858,
-          "dax_pct": -1.297038
+          "z_eur": -8.64,
+          "z_pct": -4.549044,
+          "basis_pct": -4.73499,
+          "dax_pct": -2.709793
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -4830,6 +4893,75 @@
           "kz_berechnet": false,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,37 % (−0,69 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 181.29,
+          "z_brief": 181.67,
+          "z_quelle": "emittent",
+          "basis": 178.66,
+          "dax": 24810.9,
+          "z_pct": -2.568926,
+          "basis_pct": -2.563264,
+          "dax_pct": -1.431319,
+          "dz": -4.78,
+          "delta": 1.0,
+          "beta": 1.0,
+          "effekt_markt": -2.624467,
+          "effekt_aktie": -2.075533,
+          "effekt_zeit": 0.0,
+          "effekt_rest": -0.08,
+          "haupttreiber": "DAX-Bewegung",
+          "auffaellig": false,
+          "z_score": null,
+          "text": "Das Zertifikat fiel von 186,07 € auf 181,29 € (−4,78 € oder −2,57 %). Die SAP-Aktie fiel um 2,56 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −1,43 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −4,70 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (−2,62 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro",
+              "quelle": "Finanztrends",
+              "zeit": "2026-12-16T16:19:08+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte",
+              "quelle": "WirtschaftsWoche",
+              "zeit": "2026-12-16T14:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5",
+              "kategorie": "Makro",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie: Es geht wieder stark bergab",
+              "quelle": "WELT",
+              "zeit": "2026-12-16T17:13:48+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": false
+            }
+          ],
+          "effekt_basis": -4.7,
+          "aktie_spez_pct": -1.131944,
+          "cap_abstand_pct": -18.720713,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": true,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [
+            {
+              "wert": "Zertifikat",
+              "pct": -2.568926,
+              "schwelle": 2.0
+            }
+          ],
+          "zusammenfassung": "Zertifikat −2,57 % (−4,78 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung; Kurssprung: Zertifikat −2,57 %. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -4904,29 +5036,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 186.415,
-          "basis_schnitt": 183.785,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": -2.30129,
-          "z_schluss": 186.07,
-          "z_woche_pct": 0.415542,
-          "basis_schluss": 183.36,
-          "basis_woche_pct": 0.41621,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 184.706667,
+          "basis_schnitt": 182.076667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -3.196615,
+          "z_schluss": 181.29,
+          "z_woche_pct": -2.164058,
+          "basis_schluss": 178.66,
+          "basis_woche_pct": -2.157722,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -4947,24 +5079,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 156.21,
-        "z_brief": 156.32,
-        "max_ertrag_eur": 3.79,
-        "max_ertrag_pct": 2.4262211126048214,
-        "delta": 0.1944261419056128,
+        "z_geld": 155.46,
+        "z_brief": 155.98,
+        "max_ertrag_eur": 4.54,
+        "max_ertrag_pct": 2.9203653672970487,
+        "delta": 0.23288628174853998,
         "delta_berechnet": true,
-        "discount_pct": 14.746945898778375,
-        "cap_abstand_pct": 14.600000000000007,
+        "discount_pct": 12.694503526250989,
+        "cap_abstand_pct": 11.662499999999998,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 1.0401,
-          "z_pct": 0.670298,
-          "basis_pct": -2.228858,
-          "dax_pct": -1.297038
+          "z_eur": 0.2901,
+          "z_pct": 0.186956,
+          "basis_pct": -4.73499,
+          "dax_pct": -2.709793
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -7158,6 +7290,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,12 % (+0,18 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 155.46,
+          "z_brief": 155.98,
+          "z_quelle": "emittent",
+          "basis": 178.66,
+          "dax": 24810.9,
+          "z_pct": -0.480123,
+          "basis_pct": -2.563264,
+          "dax_pct": -1.431319,
+          "dz": -0.75,
+          "delta": 0.232886,
+          "beta": 0.845608,
+          "effekt_markt": -0.516838,
+          "effekt_aktie": -0.577728,
+          "effekt_zeit": 0.072179,
+          "effekt_rest": 0.272387,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -0.803578,
+          "text": "Das Zertifikat fiel von 156,21 € auf 155,46 € (−0,75 € oder −0,48 %). Die SAP-Aktie fiel um 2,56 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −1,21 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,23 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −1,09 € an, der Zeitwert trug +0,07 € bei. Haupttreiber des Tages: Aktie selbst (−0,58 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro",
+              "quelle": "Finanztrends",
+              "zeit": "2026-12-16T16:19:08+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte",
+              "quelle": "WirtschaftsWoche",
+              "zeit": "2026-12-16T14:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5",
+              "kategorie": "Makro",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie: Es geht wieder stark bergab",
+              "quelle": "WELT",
+              "zeit": "2026-12-16T17:13:48+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": false
+            }
+          ],
+          "effekt_basis": -1.094566,
+          "aktie_spez_pct": -1.352928,
+          "cap_abstand_pct": 11.6625,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.07217872016857996,
+          "iv": 40.609915818622056,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,48 % (−0,75 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -7232,29 +7427,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 156.12,
-          "basis_schnitt": 183.785,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": -0.29504,
-          "z_schluss": 156.21,
-          "z_woche_pct": 0.205337,
-          "basis_schluss": 183.36,
-          "basis_woche_pct": 0.41621,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 155.9,
+          "basis_schnitt": 182.076667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -0.435542,
+          "z_schluss": 155.46,
+          "z_woche_pct": -0.275772,
+          "basis_schluss": 178.66,
+          "basis_woche_pct": -2.157722,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -7275,24 +7470,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 146.45,
-        "z_brief": 146.74,
-        "max_ertrag_eur": 3.55,
-        "max_ertrag_pct": 2.424035506998984,
-        "delta": 0.15288598637680573,
+        "z_geld": 145.92,
+        "z_brief": 145.98,
+        "max_ertrag_eur": 4.08,
+        "max_ertrag_pct": 2.7960526315789562,
+        "delta": 0.17787385675508616,
         "delta_berechnet": true,
-        "discount_pct": 19.971640488656195,
-        "cap_abstand_pct": 22.24000000000001,
+        "discount_pct": 18.291727303257588,
+        "cap_abstand_pct": 19.106666666666662,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 0.72,
-          "z_pct": 0.494064,
-          "basis_pct": -2.228858,
-          "dax_pct": -1.297038
+          "z_eur": 0.19,
+          "z_pct": 0.130378,
+          "basis_pct": -4.73499,
+          "dax_pct": -2.709793
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -9486,6 +9681,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,08 % (−0,12 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 145.92,
+          "z_brief": 145.98,
+          "z_quelle": "emittent",
+          "basis": 178.66,
+          "dax": 24810.9,
+          "z_pct": -0.361898,
+          "basis_pct": -2.563264,
+          "dax_pct": -1.431319,
+          "dz": -0.53,
+          "delta": 0.177874,
+          "beta": 0.845608,
+          "effekt_markt": -0.39475,
+          "effekt_aktie": -0.441257,
+          "effekt_zeit": 0.053627,
+          "effekt_rest": 0.25238,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -0.803578,
+          "text": "Das Zertifikat fiel von 146,45 € auf 145,92 € (−0,53 € oder −0,36 %). Die SAP-Aktie fiel um 2,56 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −1,21 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,18 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,84 € an, der Zeitwert trug +0,05 € bei. Haupttreiber des Tages: Aktie selbst (−0,44 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [
+            {
+              "titel": "SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro",
+              "quelle": "Finanztrends",
+              "zeit": "2026-12-16T16:19:08+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte",
+              "quelle": "WirtschaftsWoche",
+              "zeit": "2026-12-16T14:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5",
+              "kategorie": "Makro",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie: Es geht wieder stark bergab",
+              "quelle": "WELT",
+              "zeit": "2026-12-16T17:13:48+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": false
+            }
+          ],
+          "effekt_basis": -0.836007,
+          "aktie_spez_pct": -1.352928,
+          "cap_abstand_pct": 19.106667,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.0536272106600677,
+          "iv": 42.428541827371,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,36 % (−0,53 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -9560,29 +9818,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 146.51,
-          "basis_schnitt": 183.785,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": -0.122708,
-          "z_schluss": 146.45,
-          "z_woche_pct": 0.198413,
-          "basis_schluss": 183.36,
-          "basis_woche_pct": 0.41621,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 146.313333,
+          "basis_schnitt": 182.076667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -0.256777,
+          "z_schluss": 145.92,
+          "z_woche_pct": -0.164204,
+          "basis_schluss": 178.66,
+          "basis_woche_pct": -2.157722,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -9603,24 +9861,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 76.97,
-        "z_brief": 77.28,
-        "max_ertrag_eur": 2.03,
-        "max_ertrag_pct": 2.637391191373264,
-        "delta": 0.3801919918538341,
+        "z_geld": 76.68,
+        "z_brief": 76.84,
+        "max_ertrag_eur": 2.32,
+        "max_ertrag_pct": 3.0255607720396362,
+        "delta": 0.4896688847036169,
         "delta_berechnet": true,
-        "discount_pct": 4.439223445035245,
-        "cap_abstand_pct": 2.3670886075949427,
+        "discount_pct": 2.6602482898403834,
+        "cap_abstand_pct": -0.07594936708861048,
         "seit_start": {
           "bezug_datum": "2026-11-20",
-          "z_eur": 0.51,
-          "z_pct": 0.667015,
-          "basis_pct": 1.889883,
-          "dax_pct": 1.344962
+          "z_eur": 0.22,
+          "z_pct": 0.287732,
+          "basis_pct": -0.541766,
+          "dax_pct": -0.105608
         }
       },
       "fortschritt": {
-        "tag": 24,
+        "tag": 25,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -11675,6 +11933,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,08 % (−0,06 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro)."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 76.68,
+          "z_brief": 76.84,
+          "z_quelle": "emittent",
+          "basis": 78.94,
+          "dax": 24810.9,
+          "z_pct": -0.37677,
+          "basis_pct": -2.386546,
+          "dax_pct": -1.431319,
+          "dz": -0.29,
+          "delta": 0.489669,
+          "beta": 0.102445,
+          "effekt_markt": -0.058065,
+          "effekt_aktie": -0.886996,
+          "effekt_zeit": 0.012338,
+          "effekt_rest": 0.642723,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": true,
+          "z_score": -1.637138,
+          "text": "Das Zertifikat fiel von 76,97 € auf 76,68 € (−0,29 € oder −0,38 %). Die Beiersdorf-Aktie fiel um 2,39 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −0,15 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,49 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,95 € an, der Zeitwert trug +0,01 € bei. Haupttreiber des Tages: Aktie selbst (−0,89 €).",
+          "verdikt": "Wahrscheinlicher Zusammenhang",
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf-Aktie: Barclays senkt Kursziel auf 67 Euro",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-16T15:37:28+01:00",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdE9IM0EzaHhGOGllX0ZmdnUwS2g2SXJZOFBXSnVlX05fX3RrRzFOX1BvQjdYSWxsMjNIZk1pYTExNlFMSGdvMkpjOGQzSk5QNE40OWlvZkNGenhuVXdDc1BwOGctTGxtcF9PbmRaUXBXMFFMR2VuQ0N1T2s2c3JxdllDd0c1cVc1WTlianB5NFdHc0M3S2Z5bkhzRVZqZE4xNW4xNkZtTHdmUWVCQlM3UDc3c1FBZw?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "ANALYSE-FLASH: Barclays senkt Ziel für Beiersdorf auf 67 Euro - 'Underweight'",
+              "quelle": "boerse.de",
+              "zeit": "2026-12-16T12:40:04+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnB3UGpBb0tBSlRvMTJFYjVoWm0zTlduUTZJMlZ1RkdsZ1JIdkw3bWpLaXpGY1JvVGx1UEJRT044czlBTWZZUXRwYmMxWG5ySjI5N3Q5VklfLWtSanVYWmlPVEVPODJWQlNTQnYxa2NWa19uRDVJb1AwRHFBVDNqanQ5TGc4YUhUUlFEV1hGaE51U05iU0s4S0M0Ukotb251VjVFNTduMnBiemdsem91UmdFbEk2VW9i?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            },
+            {
+              "titel": "Barclays senkt Ziel für Beiersdorf auf 67 Euro - 'Underweight'",
+              "quelle": "MarketScreener Deutschland",
+              "zeit": "2026-12-16T12:36:10+01:00",
+              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNOWdFVU1XRUdaTXlSeGQyMENmZXIxRDUyOUJjU083ZkFRbzN5STFUWE5neEJZSWJQaGg2T2pqZnpFYjRBSmRramh4Ykx5ZHJwMUEzb295RXNjM0VrZVBIaXZVTVFacXFnQ0pieXhoR0d5U1pPQmp1WjdJUDV0d0NpZDFhVmx4Z0I0d1FSb3hnTHhkYWlpZmd6ODRlek1LMld5ZUdsNXJoTTVldTBnTU5GMUJ2dFc4LXdBbXd5YkdfSkJNQk9wVE1OQS05Vkp5ampmSk1VZlp2WlBzZkc1cGJ4aGdwcDBXSzlSWFM3NjlPaFhlR1dBbHZabnpReGlvcjRzWVFYVjRzYkUtX3lLR2w1cTdiVEt2aUx1M1E?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "negativ",
+              "passt": true
+            }
+          ],
+          "effekt_basis": -0.945061,
+          "aktie_spez_pct": -2.239915,
+          "cap_abstand_pct": -0.075949,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.012338359022223244,
+          "iv": 14.402575584337434,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,38 % (−0,29 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf-Aktie: Barclays senkt Kursziel auf 67 Euro“ (AD HOC NEWS, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -11732,29 +12053,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 77.0,
-          "basis_schnitt": 80.825,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": 0.221268,
-          "z_schluss": 76.97,
-          "z_woche_pct": 0.338939,
-          "basis_schluss": 80.87,
-          "basis_woche_pct": 1.353553,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 76.893333,
+          "basis_schnitt": 80.196667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": 0.082433,
+          "z_schluss": 76.68,
+          "z_woche_pct": -0.039108,
+          "basis_schluss": 78.94,
+          "basis_woche_pct": -1.065296,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -11775,24 +12096,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 76.14,
-        "z_brief": 76.15,
-        "max_ertrag_eur": 3.86,
-        "max_ertrag_pct": 5.069608615707906,
-        "delta": 0.4412621596870916,
+        "z_geld": 75.33,
+        "z_brief": 75.36,
+        "max_ertrag_eur": 4.67,
+        "max_ertrag_pct": 6.19938935351122,
+        "delta": 0.5150023789513762,
         "delta_berechnet": true,
-        "discount_pct": 5.836527760603438,
-        "cap_abstand_pct": 1.0875000000000057,
+        "discount_pct": 4.535089941727888,
+        "cap_abstand_pct": -1.3250000000000028,
         "seit_start": {
           "bezug_datum": "2026-11-27",
-          "z_eur": -0.22,
-          "z_pct": -0.288109,
-          "basis_pct": -2.01139,
-          "dax_pct": -1.004928
+          "z_eur": -1.03,
+          "z_pct": -1.348874,
+          "basis_pct": -4.349933,
+          "dax_pct": -2.421864
         }
       },
       "fortschritt": {
-        "tag": 17,
+        "tag": 18,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -13672,6 +13993,41 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro)."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 75.33,
+          "z_brief": 75.36,
+          "z_quelle": "emittent",
+          "basis": 78.94,
+          "dax": 24810.9,
+          "z_pct": -1.06383,
+          "basis_pct": -2.386546,
+          "dax_pct": -1.431319,
+          "dz": -0.81,
+          "delta": 0.515002,
+          "beta": 0.102445,
+          "effekt_markt": -0.06107,
+          "effekt_aktie": -0.932885,
+          "effekt_zeit": 0.022053,
+          "effekt_rest": 0.161902,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": true,
+          "z_score": -1.636337,
+          "text": "Das Zertifikat fiel von 76,14 € auf 75,33 € (−0,81 € oder −1,06 %). Die Beiersdorf-Aktie fiel um 2,39 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −0,15 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,52 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,99 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,93 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [],
+          "effekt_basis": -0.993955,
+          "aktie_spez_pct": -2.239915,
+          "cap_abstand_pct": -1.325,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.022053088520223696,
+          "iv": 25.752691391456384,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −1,06 % (−0,81 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen."
         }
       ],
       "wochen": [
@@ -13712,29 +14068,29 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 76.135,
-          "basis_schnitt": 80.825,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": 0.240942,
-          "z_schluss": 76.14,
-          "z_woche_pct": 0.674336,
-          "basis_schluss": 80.87,
-          "basis_woche_pct": 1.353553,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 75.866667,
+          "basis_schnitt": 80.196667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -0.112352,
+          "z_schluss": 75.33,
+          "z_woche_pct": -0.396668,
+          "basis_schluss": 78.94,
+          "basis_woche_pct": -1.065296,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     },
     {
-      "stand": "2026-12-16T01:14:30+01:00",
+      "stand": "2026-12-17T00:15:34+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -13755,24 +14111,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 72.84,
-        "z_brief": 72.86,
-        "max_ertrag_eur": 2.16,
-        "max_ertrag_pct": 2.9654036243822026,
-        "delta": 0.27675282735214,
+        "z_geld": 72.41,
+        "z_brief": 72.44,
+        "max_ertrag_eur": 2.59,
+        "max_ertrag_pct": 3.5768540256870645,
+        "delta": 0.3310117592908297,
         "delta_berechnet": true,
-        "discount_pct": 9.904785458142706,
-        "cap_abstand_pct": 7.826666666666672,
+        "discount_pct": 8.23410184950596,
+        "cap_abstand_pct": 5.25333333333333,
         "seit_start": {
           "bezug_datum": "2026-11-27",
-          "z_eur": -0.02,
-          "z_pct": -0.02745,
-          "basis_pct": -2.01139,
-          "dax_pct": -1.004928
+          "z_eur": -0.45,
+          "z_pct": -0.617623,
+          "basis_pct": -4.349933,
+          "dax_pct": -2.421864
         }
       },
       "fortschritt": {
-        "tag": 17,
+        "tag": 18,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -15512,6 +15868,41 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,03 % (−0,02 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro)."
+        },
+        {
+          "datum": "2026-12-16",
+          "phase": "lauf",
+          "z_geld": 72.41,
+          "z_brief": 72.44,
+          "z_quelle": "emittent",
+          "basis": 78.94,
+          "dax": 24810.9,
+          "z_pct": -0.590335,
+          "basis_pct": -2.386546,
+          "dax_pct": -1.431319,
+          "dz": -0.43,
+          "delta": 0.331012,
+          "beta": 0.102445,
+          "effekt_markt": -0.039252,
+          "effekt_aktie": -0.599601,
+          "effekt_zeit": 0.021493,
+          "effekt_rest": 0.18736,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": true,
+          "z_score": -1.642668,
+          "text": "Das Zertifikat fiel von 72,84 € auf 72,41 € (−0,43 € oder −0,59 %). Die Beiersdorf-Aktie fiel um 2,39 %, der DAX fiel um 1,43 %; davon entfallen rechnerisch etwa −0,15 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,33 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,64 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,60 €).",
+          "verdikt": "Marktbewegung",
+          "nachrichten": [],
+          "effekt_basis": -0.638853,
+          "aktie_spez_pct": -2.239915,
+          "cap_abstand_pct": 5.253333,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.021492676560455948,
+          "iv": 27.60410283187347,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,59 % (−0,43 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen."
         }
       ],
       "wochen": [
@@ -15552,60 +15943,60 @@
         {
           "woche": "2026-W51",
           "von": "2026-12-14",
-          "bis": "2026-12-15",
-          "tage": 2,
+          "bis": "2026-12-16",
+          "tage": 3,
           "unvollstaendig": true,
-          "z_schnitt": 72.85,
-          "basis_schnitt": 80.825,
-          "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": 0.170503,
-          "z_schluss": 72.84,
-          "z_woche_pct": 0.372055,
-          "basis_schluss": 80.87,
-          "basis_woche_pct": 1.353553,
-          "dax_schluss": 25171.18,
-          "dax_woche_pct": -0.342391
+          "z_schnitt": 72.703333,
+          "basis_schnitt": 80.196667,
+          "dax_schnitt": 25134.24,
+          "z_vorwoche_pct": -0.031167,
+          "z_schluss": 72.41,
+          "z_woche_pct": -0.220477,
+          "basis_schluss": 78.94,
+          "basis_woche_pct": -1.065296,
+          "dax_schluss": 24810.9,
+          "dax_woche_pct": -1.76881
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-16T01:14:30+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-17T00:15:34+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-16T01:14:30+01:00",
+    "letzter_lauf": "2026-12-17T00:15:34+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-16) gespeichert, die Kurse von heute folgen am Abend."
       }
     }
   },

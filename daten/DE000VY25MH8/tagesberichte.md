@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 16.12.2026
+
+Zertifikat −0,59 % (−0,43 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Dienstag, 15.12.2026
 
 Zertifikat −0,03 % (−0,02 €), Beiersdorf-Aktie +0,11 %, DAX −0,98 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Kosmetik-Aktien 2026: Shiseido +94 %, Beiersdorf hinten“ (AktienCheck.de). Gesamtmarkt: „Superwahljahr 2027: Frankreich, Spanien, Italien und die neue EZB-Spitze – was heißt das für den DAX?“ (AktienCheck.de, Makro).

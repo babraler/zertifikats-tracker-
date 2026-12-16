@@ -2629,5 +2629,83 @@
   "nachrichten_markt": [],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-16": {
+  "datum": "2026-12-16",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,08 % (−0,11 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX).",
+  "kurse": {
+   "z_geld": 139.65,
+   "basis": 178.66,
+   "dax": 24810.9,
+   "z_pct": -0.078706,
+   "basis_pct": -2.563264,
+   "dax_pct": -1.431319,
+   "dz": -0.11,
+   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro",
+    "quelle": "Finanztrends",
+    "zeit": "2026-12-16T16:19:08+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVFoV3ZqUHVLbmU0MGUwNl9aei0tWHllOUNTVGU0SnVRdmlvem02b2owa1hDMDNPMWQwUHhka0owZVlsNDlSa2FfR29NVlU4cUlLanMzc1dJMzQ2ckUybHktb2xzQXFsZW5VTXg3S3Q5N1VpRTRXUk1wUm1BaXVuMnZPNHJUdUdwTVE?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP-Aktie: Es geht wieder stark bergab",
+    "quelle": "WELT",
+    "zeit": "2026-12-16T17:13:48+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFZcGVYRjdneDVTdEhKRHZTWnRtczVuVzFocTROOE5WanFYbUFySG5vSm1BSFF6Tk5rUDlRMGdUVEtPallGVjM1TmVpd01KYndJeDNYQ200cEtKdFlGdXlRZGlSTDNtd2IwUVN3Q1VJOC1Ic3ZYbU5tMGNMallnRXFmbk41NGEtOEkwa0ZwQkRINzVCTTJoMnRBM0Fxc29zNGdnRE5mV2pfMWRwcHQ4?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": false
+   },
+   {
+    "titel": "SAP SE Aktie News: SAP SE verzeichnet am Nachmittag Verluste",
+    "quelle": "finanzen.ch",
+    "zeit": "2026-12-16T16:29:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzFfU2lXYm1GdVMtU0dwOUtWWll0VmpCeDhkWndKRVBzSnpaNUo5UHZmWFUweXcxandhcU5acF95VEUySDA5NHJWdjFuVHplU1RwY0tkMlJ5TV9faDNRdGlJWFRxRU5NRFhyM0NObTBrVHhBNG9VSkxyUUx6OGx5dlJPemJVRUU4dXpGSjRiQzg?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte",
+    "quelle": "WirtschaftsWoche",
+    "zeit": "2026-12-16T14:15:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5",
+    "kategorie": "Makro",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Konjunktursorgen bremsen DAX - Heidelberg Materials, Nordex, Rheinmetall, Secunet, Siemens, Singulus im Fokus",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-16T09:05:03+01:00",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdWREQnJ4V0J2cTVfQ1RBbU56U3V3RG5hT3Fqd1cySndCMjl3MVpRV2doNHMwczJ1WW9DaXJ3d3R5S0tUZVVfakoxM0p4Zjk5OU11bnQ4aDhINWpmX1p4ZUxLUGl0SkVXbm9PdHNDNVNzNlJkV1FNb0JsbFdRendBU0t3QlZqMUZOUnJjQ2NhSVpPZkxwSlZWUnVRZE80T1ZiSDFkLTZ6ZmRQZ2lEekVzRXJBdDluNVhnR0sxQ2FSc05DVTBaVktXc3dLUlptRmlFZjJVb0NBa2lFa3ZJaHpRNkc3YmxzN2tVTUwxYW9zU3cydXdiRjVzWFRkQUd6RFFrUkdJ?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Dax: Wynaendts weiter bestbezahlter Aufsichtsrat",
+    "quelle": "FinanzBusiness",
+    "zeit": "2026-12-16T08:09:08+01:00",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RZ19OQjhhOXJqQVlvUHZja0VCZXFjSGN2dTF0SkFlWTlIMW1QX21XMnZPWjYwWDVnWVdLaVF0dk55YmRvZmtWX0U5WDZNWjdJR2JGbnAzWlFkQ1NxY19TbkxkS2lYS2l2clgzX19xb282QQ?oc=5",
+    "kategorie": "Personalie",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
