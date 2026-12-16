@@ -4,7 +4,7 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Dienstag, 15.12.2026
 
-Zertifikat −0,31 % (−0,57 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
+Zertifikat −0,37 % (−0,69 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.
 
 **Schlagzeilen zu SAP**
 

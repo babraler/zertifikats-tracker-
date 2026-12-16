@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-15T21:55:05+01:00",
+  "stand": "2026-12-16T01:14:30+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-15T21:55:05+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -24,12 +24,12 @@
       },
       "aktuell": {
         "z_geld": 139.76,
-        "z_brief": null,
+        "z_brief": 139.91,
         "max_ertrag_eur": 2.74,
         "max_ertrag_pct": 1.960503720664002,
         "delta": 0.1170176152364848,
         "delta_berechnet": true,
-        "discount_pct": 23.778359511343815,
+        "discount_pct": 23.696553228621298,
         "cap_abstand_pct": 28.673684210526325,
         "seit_start": {
           "bezug_datum": "2026-11-09",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 36,
+        "tag": 37,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -2673,7 +2673,7 @@
           "datum": "2026-12-15",
           "phase": "lauf",
           "z_geld": 139.76,
-          "z_brief": null,
+          "z_brief": 139.91,
           "z_quelle": "emittent",
           "basis": 183.36,
           "dax": 25171.18,
@@ -2839,12 +2839,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-15T21:55:05+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -2865,24 +2865,24 @@
         }
       },
       "aktuell": {
-        "z_geld": 186.19,
+        "z_geld": 186.07,
         "z_brief": 186.96,
-        "max_ertrag_eur": 33.62,
-        "max_ertrag_pct": 18.05682367474086,
+        "max_ertrag_eur": 33.74,
+        "max_ertrag_pct": 18.1329607137099,
         "delta": null,
         "delta_berechnet": false,
         "discount_pct": -1.963350785340312,
         "cap_abstand_pct": -16.582503070833894,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": -3.74,
-          "z_pct": -1.969147,
+          "z_eur": -3.86,
+          "z_pct": -2.032328,
           "basis_pct": -2.228858,
           "dax_pct": -1.297038
         }
       },
       "fortschritt": {
-        "tag": 26,
+        "tag": 27,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -4771,25 +4771,25 @@
         {
           "datum": "2026-12-15",
           "phase": "lauf",
-          "z_geld": 186.19,
+          "z_geld": 186.07,
           "z_brief": 186.96,
           "z_quelle": "emittent",
           "basis": 183.36,
           "dax": 25171.18,
-          "z_pct": -0.305205,
+          "z_pct": -0.369458,
           "basis_pct": -0.46143,
           "dax_pct": -0.981329,
-          "dz": -0.57,
+          "dz": -0.69,
           "delta": 1.0,
           "beta": 1.0,
           "effekt_markt": -1.807705,
           "effekt_aktie": 0.957705,
           "effekt_zeit": 0.0,
-          "effekt_rest": 0.28,
+          "effekt_rest": 0.16,
           "haupttreiber": "DAX-Bewegung",
           "auffaellig": false,
           "z_score": null,
-          "text": "Das Zertifikat fiel von 186,76 € auf 186,19 € (−0,57 € oder −0,31 %). Die SAP-Aktie fiel um 0,46 %, der DAX fiel um 0,98 %; davon entfallen rechnerisch etwa −0,98 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,85 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (−1,81 €).",
+          "text": "Das Zertifikat fiel von 186,76 € auf 186,07 € (−0,69 € oder −0,37 %). Die SAP-Aktie fiel um 0,46 %, der DAX fiel um 0,98 %; davon entfallen rechnerisch etwa −0,98 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,85 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (−1,81 €).",
           "verdikt": "Marktbewegung",
           "nachrichten": [
             {
@@ -4829,7 +4829,7 @@
           "iv": null,
           "kz_berechnet": false,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,31 % (−0,57 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
+          "zusammenfassung": "Zertifikat −0,37 % (−0,69 €), SAP-Aktie −0,46 %, DAX −0,98 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „Deutschland: Dienstleistungsumsatz steigt - Rückenwind für SAP und DHL“ (AktienCheck.de, Quartalszahlen, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
         }
       ],
       "wochen": [
@@ -4907,12 +4907,12 @@
           "bis": "2026-12-15",
           "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 186.475,
+          "z_schnitt": 186.415,
           "basis_schnitt": 183.785,
           "dax_schnitt": 25295.91,
-          "z_vorwoche_pct": -2.269845,
-          "z_schluss": 186.19,
-          "z_woche_pct": 0.480302,
+          "z_vorwoche_pct": -2.30129,
+          "z_schluss": 186.07,
+          "z_woche_pct": 0.415542,
           "basis_schluss": 183.36,
           "basis_woche_pct": 0.41621,
           "dax_schluss": 25171.18,
@@ -4921,12 +4921,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -4964,7 +4964,7 @@
         }
       },
       "fortschritt": {
-        "tag": 26,
+        "tag": 27,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -7249,12 +7249,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -7292,7 +7292,7 @@
         }
       },
       "fortschritt": {
-        "tag": 26,
+        "tag": 27,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -9577,12 +9577,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -9620,7 +9620,7 @@
         }
       },
       "fortschritt": {
-        "tag": 23,
+        "tag": 24,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -11749,12 +11749,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -11792,7 +11792,7 @@
         }
       },
       "fortschritt": {
-        "tag": 16,
+        "tag": 17,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -13729,12 +13729,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     },
     {
-      "stand": "2026-12-15T17:52:42+01:00",
+      "stand": "2026-12-16T01:14:30+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -13772,7 +13772,7 @@
         }
       },
       "fortschritt": {
-        "tag": 16,
+        "tag": 17,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -15569,43 +15569,43 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-15T17:52:42+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-16T01:14:30+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-15T21:55:05+01:00",
+    "letzter_lauf": "2026-12-16T01:14:30+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-15) gespeichert, die Kurse von heute folgen am Abend."
       }
     }
   },
