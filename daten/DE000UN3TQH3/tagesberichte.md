@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 17.12.2026
+
+Zertifikat +0,55 % (+0,86 €), SAP-Aktie +2,57 %, DAX +1,44 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Accenture übertrifft die Erwartungen – Entwarnung für IT-Budgets“ (Investing.com Deutsch, Prognose, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Accenture übertrifft die Erwartungen – Entwarnung für IT-Budgets](https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0V0RDJSWXdZbFRXWThNVHRtNFVZa0VXczBnYkM5eTZiaXFxRlVoaGw5OV9QVVNJcUc3dUFvcHJFelM4UlJFaVExMzkwNnNzOUtFQUFTTmlET2ZtWS05enFKQXR2alFLekx5NmJlSmpMOUdhRDZxRXZBTTBxV2ZBWmlWODZ6dnBZcUVBelluYW91a1V6aXdyem1ma21yNEVPcm0zU0d5VmhCbm1JbERuVnJ1WHlEejBwcWhEV1ZfZGdUT0JXU3c?oc=5) (Investing.com Deutsch, 17.12. 13:17, Prognose, eher positiv)
+- [SAP-Aktie: Es geht wieder stark bergauf](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb0YtQkFwb24wemNuZGNJakhNUG1wRTBhNU1nZHZNbTU1dGJiSTV1NldWYkVpSGZRRUhQLXFmOEhfSmh2V1RfUGdPaHc5SFRnSngyamk5a2t5dERmTjFBNk9QdHZwLWhpcXE1WlpzOTBsSEVqSWhyd3cyNm5qYjRzRWJFNHM2SVBQZFZtNDZPa1dIRGxka0dBaEdGVkt1elJnUVNsNEYwMENXXzZrcnRpRw?oc=5) (WELT, 17.12. 13:06, Sonstiges, eher positiv)
+- [Warum steigt die SAP-Aktie heute? Tech-Rally erfasst Software](https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVQ0ZFdidk1JUEVkdDRmOHVRcUdRdHN2MHp1a1FjRE43Z1pjdkJLOXpTQmtPMXppcGhaMzdsaXNhelVyMDFVYzlKaE93ZTdQd3hPOS1PY0djRWJnUFNheVVocXVMR3NzNE8wTi1jMXlWQUt6a0RVQWxLa0tiRzlmOUFn?oc=5) (AktienCheck.de, 17.12. 10:07, Sonstiges, eher positiv)
+
+**Schlagzeilen zum Markt**
+
+- [Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRF85OWJaLXBJUEN4Z08xVGhJWWJkOFpzaW1vOWM0ZXpvbjZ1cXZURFJTcjFwYnZWVEFhc09wN3lydW03cGFNc0RKNXBvTHJJWHRjaUZUQk9VUXRXQ2xVSDFrNzFidTMzWFJsbjFqSm5USHV0Qm9CVGUyQ1NiRmdfemk2YUlsN25heDV6S3hOWWVBRG12T1hvZExZMlBmY19fNHpaYV9LeHJSc2l1NDc2Zk4zY2VGeHh4dVY4akVaQmF4Q2VWbTdUcXR5dEhOQ2hKaGNYQ1hR?oc=5) (Handelsblatt, 17.12. 14:29, Makro, eher positiv)
+- [Konjunktursorgen bremsen DAX - Heidelberg Materials, Nordex, Rheinmetall, Secunet, Siemens, Singulus im Fokus](https://news.google.com/rss/articles/CBMigwJBVV95cUxQdWREQnJ4V0J2cTVfQ1RBbU56U3V3RG5hT3Fqd1cySndCMjl3MVpRV2doNHMwczJ1WW9DaXJ3d3R5S0tUZVVfakoxM0p4Zjk5OU11bnQ4aDhINWpmX1p4ZUxLUGl0SkVXbm9PdHNDNVNzNlJkV1FNb0JsbFdRendBU0t3QlZqMUZOUnJjQ2NhSVpPZkxwSlZWUnVRZE80T1ZiSDFkLTZ6ZmRQZ2lEekVzRXJBdDluNVhnR0sxQ2FSc05DVTBaVktXc3dLUlptRmlFZjJVb0NBa2lFa3ZJaHpRNkc3YmxzN2tVTUwxYW9zU3cydXdiRjVzWFRkQUd6RFFrUkdJ?oc=5) (Der Aktionär, 17.12. 14:39, Makro)
+- [25.000 Punkte im Visier: DAX nimmt neuen Anlauf an Börse Frankfurt - Leitzinsen im Fokus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQi05NFhRUUpRS3pGRVI1alBuQU9vb0VOVjN5QkdGaUw2YkFXSFQzQmU4Z0tuRTBJSEN3WFZKWjdKSWhVQkFTRkFCLWFsX0hNNEk0STVyRzdfLTRxN1JUNkZyTWFzU2J5SEFzWU5JNm5CWHZ5UVFRVW43ZkZMbjVGS25EdGUyN2RGWWZUNHNYOHdlQm9pWDBBa3c4aGZTNnhNWGVLTXpVUTlxTHVETTR3WXd4TndqR25iTzQwLS1EZGJNWW5DMFRsbWJGRXh1a24xbTM5SW80bFV2QlFIeG1pX242ZlhLcE9jemFDdy1R?oc=5) (Finanzen.net, 17.12. 14:17, Makro)
+
 ## Mittwoch, 16.12.2026
 
 Zertifikat −0,48 % (−0,75 €), SAP-Aktie −2,56 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: ODDO BHF schiebt Kursziel auf 250 Euro“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX).

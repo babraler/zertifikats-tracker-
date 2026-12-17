@@ -2,9 +2,37 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Donnerstag, 17.12.2026
+
+Zertifikat −1,57 % (−1,18 €), Beiersdorf-Aktie −3,04 %, DAX +1,44 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf plant 200-Millionen-Rückkauf – Barclays senkt Kursziel“ (wallstreetONLINE, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf plant 200-Millionen-Rückkauf – Barclays senkt Kursziel](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbC1HNUdlT1NuOFotbFlDZXlHc1dQYVp5MEZSendjYk9CSlZ3MU1TV2dvS1VPa0hWSVBzN0xlYjQ1cGlaTC1GdVFCQVdWczFpMUpGbHJmMVFIRkhwWWZIWDVobzJKRUpVNzFWMW9KUTJtRjl2WVhzVHhxMWV3eFFlWE8tWGF3YjRpaTRFN1NSWnhlMzJ2dkdFbnhBMnFpTDJxS09BRkNLX2JqN1VWVnNz?oc=5) (wallstreetONLINE, 17.12. 07:55, Analyst/Kursziel, eher negativ)
+- [Beiersdorf Aktie: Nächste Rückkauf-Runde ist angesetzt](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTZHRFZ6MkJVNm1mdnhOSV9GcVBlVHZSdEtxcVBjNUZqajRzSmxaRjJkV1RpYmxXZG13SHJxWVJ4dnhROTRSX3Y1TUNOWWMzNS1naDZ1a2hGSm1HRUtvaVBJanUwR0F2ZnR1SWJad3BPelp5QlhCWXlFVkV0THNxRF93R2pEcGlyUS1HS1gtQU5xSzZsTE1qbmVhU0VySXZueTJMa3h3M1ZqcDg?oc=5) (Börse Express, 17.12. 16:28, Dividende/Rückkauf)
+- [Beiersdorf Aktie: Zweite Rückkauftranche umfasst bis zu 200 Mio. Euro](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnZFTFpkMDZ4WFlHWlcwQmFiV0E1VFdBeEZvZ0Q4SDRYam5GQ2NHV3BhelhseXAzWUNnVHFOdkpKUEpnbDRDRlhXQzdHRXZEOWJqUmVJLXZaNGw0LV9wY2xIeGplU2N6WXdWTEYzdF9iY2FjcTl4MlJBNVZYZEFzRHF6cHpyU0JhWFZUVGhvVEdlVng0X2lVa2dtMjQ0Sk13?oc=5) (Goldesel.de, 17.12. 12:18, Übernahme/Beteiligung)
+
+**Schlagzeilen zum Markt**
+
+- [Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRF85OWJaLXBJUEN4Z08xVGhJWWJkOFpzaW1vOWM0ZXpvbjZ1cXZURFJTcjFwYnZWVEFhc09wN3lydW03cGFNc0RKNXBvTHJJWHRjaUZUQk9VUXRXQ2xVSDFrNzFidTMzWFJsbjFqSm5USHV0Qm9CVGUyQ1NiRmdfemk2YUlsN25heDV6S3hOWWVBRG12T1hvZExZMlBmY19fNHpaYV9LeHJSc2l1NDc2Zk4zY2VGeHh4dVY4akVaQmF4Q2VWbTdUcXR5dEhOQ2hKaGNYQ1hR?oc=5) (Handelsblatt, 17.12. 14:29, Makro, eher positiv)
+- [Konjunktursorgen bremsen DAX - Heidelberg Materials, Nordex, Rheinmetall, Secunet, Siemens, Singulus im Fokus](https://news.google.com/rss/articles/CBMigwJBVV95cUxQdWREQnJ4V0J2cTVfQ1RBbU56U3V3RG5hT3Fqd1cySndCMjl3MVpRV2doNHMwczJ1WW9DaXJ3d3R5S0tUZVVfakoxM0p4Zjk5OU11bnQ4aDhINWpmX1p4ZUxLUGl0SkVXbm9PdHNDNVNzNlJkV1FNb0JsbFdRendBU0t3QlZqMUZOUnJjQ2NhSVpPZkxwSlZWUnVRZE80T1ZiSDFkLTZ6ZmRQZ2lEekVzRXJBdDluNVhnR0sxQ2FSc05DVTBaVktXc3dLUlptRmlFZjJVb0NBa2lFa3ZJaHpRNkc3YmxzN2tVTUwxYW9zU3cydXdiRjVzWFRkQUd6RFFrUkdJ?oc=5) (Der Aktionär, 17.12. 14:39, Makro)
+- [25.000 Punkte im Visier: DAX nimmt neuen Anlauf an Börse Frankfurt - Leitzinsen im Fokus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQi05NFhRUUpRS3pGRVI1alBuQU9vb0VOVjN5QkdGaUw2YkFXSFQzQmU4Z0tuRTBJSEN3WFZKWjdKSWhVQkFTRkFCLWFsX0hNNEk0STVyRzdfLTRxN1JUNkZyTWFzU2J5SEFzWU5JNm5CWHZ5UVFRVW43ZkZMbjVGS25EdGUyN2RGWWZUNHNYOHdlQm9pWDBBa3c4aGZTNnhNWGVLTXpVUTlxTHVETTR3WXd4TndqR25iTzQwLS1EZGJNWW5DMFRsbWJGRXh1a24xbTM5SW80bFV2QlFIeG1pX242ZlhLcE9jemFDdy1R?oc=5) (Finanzen.net, 17.12. 14:17, Makro)
+
 ## Mittwoch, 16.12.2026
 
-Zertifikat −1,06 % (−0,81 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat −1,06 % (−0,81 €), Beiersdorf-Aktie −2,39 %, DAX −1,43 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf-Aktie: Barclays senkt Kursziel auf 67 Euro“ (AD HOC NEWS, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte“ (WirtschaftsWoche, Makro, eher negativ, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: Barclays senkt Kursziel auf 67 Euro](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdE9IM0EzaHhGOGllX0ZmdnUwS2g2SXJZOFBXSnVlX05fX3RrRzFOX1BvQjdYSWxsMjNIZk1pYTExNlFMSGdvMkpjOGQzSk5QNE40OWlvZkNGenhuVXdDc1BwOGctTGxtcF9PbmRaUXBXMFFMR2VuQ0N1T2s2c3JxdllDd0c1cVc1WTlianB5NFdHc0M3S2Z5bkhzRVZqZE4xNW4xNkZtTHdmUWVCQlM3UDc3c1FBZw?oc=5) (AD HOC NEWS, 16.12. 15:37, Analyst/Kursziel, eher negativ)
+- [ANALYSE-FLASH: Barclays senkt Ziel für Beiersdorf auf 67 Euro - 'Underweight'](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHg5WkREeG9KV2M5bDIwVHktRnA4S2VJQjYwajZqZ0l3Y2VDSDU1S3NNMDRCbjV2Unh6UEluVFJ0VXFQV2ltWmI4ZERJY2tEY08zT1M1aVY0dlJOcWdvRUZBNzNUOE5vc1k2Q3RGekNnc1Y2MllDRlBJX1BZT29UX05ZZE44N1dfWW1NNGNLQ19JbTFzN2MtMVlheU1RTTd5am9TX21GTGVSZzhNM1Z1X3Q5SjRNUlnSAbwBQVVfeXFMUGVzc0NqUEpaV3ZQRWJ6WWkyUnFFU3dqUlBINDBjQ1d4c3BUUFVmV1BmeVgzUHpNaF9EY0VoekpCSWNNYm82cXQ2RWZNQmFnVDA4bDh6eFpWeGpZNU1TV1lqVXVtakpGZFFnaTBuazFiLTZzVF8zajFTaFVLXzBYWE9LZ1F1NlBoMEt1QnhsTUZ6YW9xZEFkTHJuN0JTSWROdTlvWXFDU1Bob2FaaDFKdGE3RHJ2b0JTaU1GX0Y?oc=5) (boerse.de, 16.12. 12:40, Analyst/Kursziel, eher negativ)
+- [Barclays senkt Ziel für Beiersdorf auf 67 Euro - 'Underweight'](https://news.google.com/rss/articles/CBMimgJBVV95cUxNOWdFVU1XRUdaTXlSeGQyMENmZXIxRDUyOUJjU083ZkFRbzN5STFUWE5neEJZSWJQaGg2T2pqZnpFYjRBSmRramh4Ykx5ZHJwMUEzb295RXNjM0VrZVBIaXZVTVFacXFnQ0pieXhoR0d5U1pPQmp1WjdJUDV0d0NpZDFhVmx4Z0I0d1FSb3hnTHhkYWlpZmd6ODRlek1LMld5ZUdsNXJoTTVldTBnTU5GMUJ2dFc4LXdBbXd5YkdfSkJNQk9wVE1OQS05Vkp5ampmSk1VZlp2WlBzZkc1cGJ4aGdwcDBXSzlSWFM3NjlPaFhlR1dBbHZabnpReGlvcjRzWVFYVjRzYkUtX3lLR2w1cTdiVEt2aUx1M1E?oc=5) (MarketScreener Deutschland, 16.12. 12:36, Analyst/Kursziel, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNVN1ZQeEtEd0w2M1NQRTdYeHk1UFBnZnJhRUtsanhxdWZJOEdzV19rSl9tcXVWbUs1MHFUT2NTdTZySEVEQkdDdWZMVlJDa051NGNrWHhnZ0x1VnYyRE9rRU5KUEVwUEJ1VE1XbmpJT2JmN29UVE40azFydnZid1lGMWtIb2w4ODh3OWxpMWo3NXNWTjdmTERQWDBTZENqai1BdDk4bnVVUUt0bXZKWTV0X2FyM3Vt?oc=5) (WirtschaftsWoche, 16.12. 14:15, Makro, eher negativ)
+- [Dax aktuell: Dax schließt nach schwachen Konjunkturdaten im Minus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUzdFVmpMQkx6UzBoekRmOHo3d3ZXbEtDd3RPVDVvTTA5MHNzN0VzZ1R2NlRpQmh2Q1NieFQxMzBDVUNFUnBtRFljUEdjcFZKd3RRMjBGOVprc0p2UVVvQ093cUlYWXpDYzZxdngyWVNIREhlLTl6Wk52dVlVaFUwYlAxaVhRaS1VMFRsM2hJNXFhSndUMGNZT2JjaElNS1hUWTFLQWJnVUFxYTRWRHNORFM2WXZhc1hQZ2RETTlWXzM1MXZSVUZUdk00SHJ1ZEg0a0tlVDVyYw?oc=5) (Handelsblatt, 15.12. 18:13, Makro, eher negativ)
+- [Dax fällt kurzzeitig unter die 25.000-Punkte-Marke](https://news.google.com/rss/articles/CBMingFBVV95cUxPZzR6Z2txWG5mNTdIcjlBV2xEandzblhHVUZ2NXo4VW9IdTdjaldxSG91UEZfVngtNENXX0xKbTRhdmRiT1dER2tSaXJfbmpLRzZnbVNndGJ4UmZOUW1JVXJrNlBOaU1kUE1mUEkyaEtHNmNaMlJoOVkxOTNydl84dHVnZF9YR1VXSk5jS0dzVE9mZHR1V2phaXBfTVFmdw?oc=5) (Börsen-Zeitung, 16.12. 10:19, Sonstiges, eher negativ)
 
 ## Dienstag, 15.12.2026
 
