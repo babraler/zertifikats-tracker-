@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-17T23:55:32+01:00",
+  "stand": "2026-12-18T00:52:56+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-17T23:55:32+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -24,12 +24,12 @@
       },
       "aktuell": {
         "z_geld": 139.82,
-        "z_brief": null,
+        "z_brief": 140.09,
         "max_ertrag_eur": 2.68,
         "max_ertrag_pct": 1.9167501072807946,
         "delta": 0.11589252038013886,
         "delta_berechnet": true,
-        "discount_pct": 23.699863574351987,
+        "discount_pct": 23.552523874488408,
         "cap_abstand_pct": 28.596491228070175,
         "seit_start": {
           "bezug_datum": "2026-11-09",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 38,
+        "tag": 39,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -2799,7 +2799,7 @@
           "datum": "2026-12-17",
           "phase": "lauf",
           "z_geld": 139.82,
-          "z_brief": null,
+          "z_brief": 140.09,
           "z_quelle": "emittent",
           "basis": 183.25,
           "dax": 25167.87,
@@ -2965,12 +2965,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-17T23:55:32+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -3008,9 +3008,9 @@
         }
       },
       "fortschritt": {
-        "tag": 28,
+        "tag": 29,
         "tage_gesamt": 70,
-        "woche": 4
+        "woche": 5
       },
       "tage": [
         {
@@ -5185,12 +5185,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -5228,9 +5228,9 @@
         }
       },
       "fortschritt": {
-        "tag": 28,
+        "tag": 29,
         "tage_gesamt": 70,
-        "woche": 4
+        "woche": 5
       },
       "tage": [
         {
@@ -7639,12 +7639,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -7682,9 +7682,9 @@
         }
       },
       "fortschritt": {
-        "tag": 28,
+        "tag": 29,
         "tage_gesamt": 70,
-        "woche": 4
+        "woche": 5
       },
       "tage": [
         {
@@ -10093,12 +10093,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -10136,7 +10136,7 @@
         }
       },
       "fortschritt": {
-        "tag": 25,
+        "tag": 26,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -12391,12 +12391,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -12434,7 +12434,7 @@
         }
       },
       "fortschritt": {
-        "tag": 18,
+        "tag": 19,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -14497,12 +14497,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     },
     {
-      "stand": "2026-12-17T21:49:53+01:00",
+      "stand": "2026-12-18T00:52:56+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -14540,7 +14540,7 @@
         }
       },
       "fortschritt": {
-        "tag": 18,
+        "tag": 19,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -16463,43 +16463,43 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-17T21:49:53+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-18T00:52:56+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-17T23:55:32+01:00",
+    "letzter_lauf": "2026-12-18T00:52:56+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-17) gespeichert, die Kurse von heute folgen am Abend."
       }
     }
   },
