@@ -2018,5 +2018,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-17": {
+  "datum": "2026-12-17",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,55 % (−0,42 €), Beiersdorf-Aktie −3,04 %, DAX +1,44 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf plant 200-Millionen-Rückkauf – Barclays senkt Kursziel“ (wallstreetONLINE, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).",
+  "kurse": {
+   "z_geld": 76.26,
+   "basis": 76.54,
+   "dax": 25167.87,
+   "z_pct": -0.547731,
+   "basis_pct": -3.040284,
+   "dax_pct": 1.438763,
+   "dz": -0.42,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Wahrscheinlicher Zusammenhang",
+   "auffaellig": true
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf plant 200-Millionen-Rückkauf – Barclays senkt Kursziel",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-17T07:55:51+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbC1HNUdlT1NuOFotbFlDZXlHc1dQYVp5MEZSendjYk9CSlZ3MU1TV2dvS1VPa0hWSVBzN0xlYjQ1cGlaTC1GdVFCQVdWczFpMUpGbHJmMVFIRkhwWWZIWDVobzJKRUpVNzFWMW9KUTJtRjl2WVhzVHhxMWV3eFFlWE8tWGF3YjRpaTRFN1NSWnhlMzJ2dkdFbnhBMnFpTDJxS09BRkNLX2JqN1VWVnNz?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Beiersdorf Aktie: Nächste Rückkauf-Runde ist angesetzt",
+    "quelle": "Börse Express",
+    "zeit": "2026-12-17T16:28:08+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTZHRFZ6MkJVNm1mdnhOSV9GcVBlVHZSdEtxcVBjNUZqajRzSmxaRjJkV1RpYmxXZG13SHJxWVJ4dnhROTRSX3Y1TUNOWWMzNS1naDZ1a2hGSm1HRUtvaVBJanUwR0F2ZnR1SWJad3BPelp5QlhCWXlFVkV0THNxRF93R2pEcGlyUS1HS1gtQU5xSzZsTE1qbmVhU0VySXZueTJMa3h3M1ZqcDg?oc=5",
+    "kategorie": "Dividende/Rückkauf",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Aktie: Zweite Rückkauftranche umfasst bis zu 200 Mio. Euro",
+    "quelle": "Goldesel.de",
+    "zeit": "2026-12-17T12:18:29+01:00",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnZFTFpkMDZ4WFlHWlcwQmFiV0E1VFdBeEZvZ0Q4SDRYam5GQ2NHV3BhelhseXAzWUNnVHFOdkpKUEpnbDRDRlhXQzdHRXZEOWJqUmVJLXZaNGw0LV9wY2xIeGplU2N6WXdWTEYzdF9iY2FjcTl4MlJBNVZYZEFzRHF6cHpyU0JhWFZUVGhvVEdlVng0X2lVa2dtMjQ0Sk13?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins",
+    "quelle": "Handelsblatt",
+    "zeit": "2026-12-17T14:29:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRF85OWJaLXBJUEN4Z08xVGhJWWJkOFpzaW1vOWM0ZXpvbjZ1cXZURFJTcjFwYnZWVEFhc09wN3lydW03cGFNc0RKNXBvTHJJWHRjaUZUQk9VUXRXQ2xVSDFrNzFidTMzWFJsbjFqSm5USHV0Qm9CVGUyQ1NiRmdfemk2YUlsN25heDV6S3hOWWVBRG12T1hvZExZMlBmY19fNHpaYV9LeHJSc2l1NDc2Zk4zY2VGeHh4dVY4akVaQmF4Q2VWbTdUcXR5dEhOQ2hKaGNYQ1hR?oc=5",
+    "kategorie": "Makro",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Konjunktursorgen bremsen DAX - Heidelberg Materials, Nordex, Rheinmetall, Secunet, Siemens, Singulus im Fokus",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-17T14:39:22+01:00",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdWREQnJ4V0J2cTVfQ1RBbU56U3V3RG5hT3Fqd1cySndCMjl3MVpRV2doNHMwczJ1WW9DaXJ3d3R5S0tUZVVfakoxM0p4Zjk5OU11bnQ4aDhINWpmX1p4ZUxLUGl0SkVXbm9PdHNDNVNzNlJkV1FNb0JsbFdRendBU0t3QlZqMUZOUnJjQ2NhSVpPZkxwSlZWUnVRZE80T1ZiSDFkLTZ6ZmRQZ2lEekVzRXJBdDluNVhnR0sxQ2FSc05DVTBaVktXc3dLUlptRmlFZjJVb0NBa2lFa3ZJaHpRNkc3YmxzN2tVTUwxYW9zU3cydXdiRjVzWFRkQUd6RFFrUkdJ?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "25.000 Punkte im Visier: DAX nimmt neuen Anlauf an Börse Frankfurt - Leitzinsen im Fokus",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-17T14:17:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQi05NFhRUUpRS3pGRVI1alBuQU9vb0VOVjN5QkdGaUw2YkFXSFQzQmU4Z0tuRTBJSEN3WFZKWjdKSWhVQkFTRkFCLWFsX0hNNEk0STVyRzdfLTRxN1JUNkZyTWFzU2J5SEFzWU5JNm5CWHZ5UVFRVW43ZkZMbjVGS25EdGUyN2RGWWZUNHNYOHdlQm9pWDBBa3c4aGZTNnhNWGVLTXpVUTlxTHVETTR3WXd4TndqR25iTzQwLS1EZGJNWW5DMFRsbWJGRXh1a24xbTM5SW80bFV2QlFIeG1pX242ZlhLcE9jemFDdy1R?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
