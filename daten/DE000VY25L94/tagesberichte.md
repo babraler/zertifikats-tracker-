@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 18.12.2026
+
+Zertifikat +0,57 % (+0,42 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Donnerstag, 17.12.2026
 
 Zertifikat −1,57 % (−1,18 €), Beiersdorf-Aktie −3,04 %, DAX +1,44 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Wahrscheinlicher Zusammenhang. Zu Beiersdorf: „Beiersdorf plant 200-Millionen-Rückkauf – Barclays senkt Kursziel“ (wallstreetONLINE, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).

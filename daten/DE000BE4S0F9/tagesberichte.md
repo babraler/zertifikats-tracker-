@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 18.12.2026
+
+Zertifikat +1,97 % (+3,67 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Donnerstag, 17.12.2026
 
 Zertifikat +2,57 % (+4,66 €), SAP-Aktie +2,57 %, DAX +1,44 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung; Kurssprung: Zertifikat +2,57 %. Zu SAP: „SAP-Aktie: Accenture übertrifft die Erwartungen – Entwarnung für IT-Budgets“ (Investing.com Deutsch, Prognose, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).

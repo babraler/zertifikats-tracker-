@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Freitag, 18.12.2026
+
+Zertifikat +0,24 % (+0,34 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „WOCHENAUSBLICK: Letzte Chance für Dax-Endspurt - Feiertags-Schwankungen möglich“ (T-Online, Prognose).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkd3VUt6ajNqMkNQVUl3Q3FUUWJoQWcwNkJuNVk0T0JMRnNNLXI0aVRGLWl3VU8zNG9sNFJvb2psTEI3eC16ODZlN2pLYTlOSVhjT2xYaV9xd0Q2ZmdScU9sR2xCVkN4Vmh6enl5bXRhZFZFckx1dlk0U3B4M2hBNVBpeVBHTGF6VE9OMWNxU2g3dUJsXy1KNUtBZE5PN0xJUGgxbUlzTQ?oc=5) (AktienCheck.de, 18.12. 10:52, Sonstiges, eher positiv)
+- [Aktien von SAP, Siemens & Coca-Cola: Morningstars Burggrabenliste 2027 für Langfristanleger](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTUhLTVBpUnNVOFhVUlhzcHN5NWg4Q2ZlRlh3dUdoMUViWlVyV1hhRmlfb1VhOUNGOGc1UDFLcXRiR2Zwc00zclJiR2FDdFpaZm5weEF2ZUozSmUtZXNwVG1mSGpYVWJ2X18xVDJJT1Axc1FjLTlFQmIzcDlXTkRKZk80N3dSSldycEJKUnNSU21ndWFQVy1SbVpMb1JOUWhzckE3THE4SVI5V2hpTDBXa2I2ZnlOckFMd0xPR2RsSnJWeEZmOTU3c3N3aUhNNF9JVTZkSnJ6eElSMTViWGc?oc=5) (Finanzen.net, 18.12. 17:35, Sonstiges)
+- [SAP SE Aktie News: SAP SE am Freitagnachmittag mit Aufschlag](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYzhsek4zcWcyTHVMelJQX0E5MF9NbVhCZVRWelJlZkp0VGpfNVNqendoUmx2WWJQZkhORndjdktzd2V2MlVXSGVJVnphUXZoTlBNMzZiVmw2Tjd3S0NBTTQ0RW0xYmtqcmNYZ29MMmZUbTJ4SzhlQmRRRl9uWklqX2VOYzE1VUpFbjRVQmQyYUY?oc=5) (finanzen.ch, 18.12. 16:29, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [WOCHENAUSBLICK: Letzte Chance für Dax-Endspurt - Feiertags-Schwankungen möglich](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMURZcVFIWUI2NFVKUFB3YWJvYzVuSVJtaGlLNEFVdXppcDJ5RExpa04xQ2tBMDdXbWU4U3dtbUZIWlFKVnFVMTJiYVZxTFR5cmtmS2xTN1JINk94MFViUGpFRGNNTzdPTFB1LXJTMkFjUTZYaGtIVmxzQW5FdktPYU5UdnVGVmdRUDQ0QnE4UFVpdXZ6NHIwRzFjTmpQZGFnWDUwbVJXUnNxaldzeGs4ZXFrY0l1T0JfRXM0YXppdVlUZEcwYnVraWY0eW5XcXlCUFRNRlRNb2hPSTQ?oc=5) (T-Online, 18.12. 15:41, Prognose)
+- [DAX-Prognose 2027: Was wirklich hinter den Kurszielen der Banken steckt](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3ptSXc2UVJjc2ltc05sVnJKaEdzNTJrbktUeXdxRVRGSzBadW94WHNQXzktY0x0YkhTYnRlb0kySjZwN08wZEJuX28yX1BKWjh2c09fTkhpMWNVNVo5OG9zbi1VVU5lb0tRYnJMNUF2OElSMjdrdXdsRk92RklfRHdOdGhIQmFqMlU0UXJCcElucXhrNk5YNUNxTExIaHFqUkxaZV9BTkJ0dk0?oc=5) (Finanzen.net, 18.12. 09:09, Analyst/Kursziel)
+- [Einkommensteuerreform 2027: Teilbeschluss gescheitert – was heißt das fürs Januar-Netto und den DAX?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVlF5OWRfXzJXSWhhUnAxWEhISkhCemljbzhlZEc2V2dSSDlJcVlxOHVoczhpNDgtaXZ3VDFzV1N1QWwtblZZSFVGbl9pN054cE9rLWRTMTZLTExiRFhQeTMyeWpTMW1vblU3SkhLbkhMaER4Z2p5WnZJSkRuRnFlbWdNbXZzVnNiYXdJcEx6Smw3dWZCTU1WVDFKU2RKai1ZSmNGeFdMZlE2X04xa01Gdg?oc=5) (AktienCheck.de, 18.12. 07:10, Sonstiges)
+
 ## Donnerstag, 17.12.2026
 
 Zertifikat +0,12 % (+0,17 €), SAP-Aktie +2,57 %, DAX +1,44 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Accenture übertrifft die Erwartungen – Entwarnung für IT-Budgets“ (Investing.com Deutsch, Prognose, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax aktuell: Dax notiert über 25.000 Punkte – EZB hebt Leitzins“ (Handelsblatt, Makro, eher positiv, passt zur Bewegung des DAX).
