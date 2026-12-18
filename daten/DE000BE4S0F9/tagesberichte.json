@@ -2138,5 +2138,27 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-18": {
+  "datum": "2026-12-18",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +1,97 % (+3,67 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 189.62,
+   "basis": 186.77,
+   "dax": 25483.5,
+   "z_pct": 1.973649,
+   "basis_pct": 1.920873,
+   "dax_pct": 1.254099,
+   "dz": 3.67,
+   "haupttreiber": "DAX-Bewegung",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
