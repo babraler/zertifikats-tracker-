@@ -4,7 +4,19 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Freitag, 18.12.2026
 
-Zertifikat +0,40 % (+0,29 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat +0,40 % (+0,29 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: DAX-Schlusslicht, Nivea unter Druck – wo bleibt die Wende?“ (AktienCheck.de). Gesamtmarkt: „Börse Frankfurt: DAX steigt am Freitagnachmittag“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf-Aktie: DAX-Schlusslicht, Nivea unter Druck – wo bleibt die Wende?](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUZXa0hPMVh6QVd2RmFjYlB6aHAtaEFrWEtjdExhc0lDNGlUbHlPaGFiU0FMTjdzOUN0NzJWcmw5c2RCcFR4Z1hUSE5UaVcyaFFTNERYNFJvNXZZYV8tMDhDSW1RTGlCX05idVBEQmw2c0FaeWs5NFYxbnYzbEo5aDZ0LUkxNWo3MVpaWGxTeGhOcy1BT0NCVThUZU42eXRWaXNGVg?oc=5) (AktienCheck.de, 18.12. 10:52, Sonstiges)
+- [Beiersdorf-Aktie unter 200-Tage-Linie](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFItYXcwNWU0RXUyYkdHNTY4Uy1vaG5zZEhDWTFUZm1BeDdhM1NjSDVfVnFySDU3N3RrUFBpbjJscU00TzFXU21kS1pQY3BsTVhma1BfQkRoZzc4LW80U0V6NHAxN0VfMFdidTI3aDhfMFF4Yk02dDFZWm5VVEk3SFgwNWR6RlU?oc=5) (boerse.de, 18.12. 08:36, Sonstiges)
+- [Beiersdorf gibt im schwachen Branchenumfeld um 3,39 % nach](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmZVa1hSS0hDTTZNNm9VRkdRM2N1Y1VYME56NDlMVTdkTWVaTHlSbFItcmRrcEhyMHRBcmhGMmVEOWRDQ2M2WjlTTHlIOXpjRUlZU2l5LVJuTDU3VHdYSHlIeU5mNmlKN0wyQWFnUngwUjNhQlBIX2I0V2g3OXdpMThXY3Nva1RHaFg3bXMtR0l2VWp5WDg5cGdVVE42anVrM1JfVUtKWjhCM3VaZEpn?oc=5) (wallstreetONLINE, 17.12. 20:00, Sonstiges, eher negativ)
+
+**Schlagzeilen zum Markt**
+
+- [Börse Frankfurt: DAX steigt am Freitagnachmittag](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWR2cjhsdkttMWYxOF81M2VLcV9INGhjaFEzak84a0JVRjBLenByQjlrLVk3OHdaeDlXc0REcGRrZmZvbjloWmE3RFZzdUc0Tl9sVi1Xc1ZXenh1WGZLUzhWeUpndFVfWTNPLVRMWnUySHVXUGdnWm1RNUNJaTNtMm12dEZQT1NSRmgxUU1FNGNOZEdURkN6cDJGeFQweUNR?oc=5) (Finanzen.net, 18.12. 15:57, Sonstiges, eher positiv)
+- [Dax aktuell: Dax öffnet unverändert bei über 25.000 Punkten](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHJmX1FmSlFGQmU4VVdhVTljMnFQS0RBQUtGaGpvUkxmR216NHhfSW9pdVJkVHU0eHU5SVNQT2xUYVpwYVFhbVFRYlNQNlJSRU9GcGtSQXlmcnhHaGY2YTk1a0ZhUUMySUQ1Mm1aOG4zU09MSDB4dlJkeUtUNjhUNnNfNzRkZ0ZOOGpDai1FRUg0U3JSRUFyOUlUdmVtLXVyOW5BWWVjMVJzTXE1aHZkeXRua1FJWWtxQzhRR2g0M0xfeTd1enlKV3J6SE9tcEF2RWc?oc=5) (Handelsblatt, 18.12. 16:30, Sonstiges)
+- [DAX auf Erholungskurs](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwcGh4dXYzeGhrVmVBTlQ3YW5OUTdjc3V6dVZIS2owS3ZCdk5xaExOUGJMVEVySlZ5X3lKSEU1ME9rQ3BzV1RlTzFKdmQtc1lJZUJmZXIwb1JjZF9VTExLYUdyWTZuTVBpYnlXX193?oc=5) (tagesschau.de, 18.12. 16:12, Sonstiges)
 
 ## Donnerstag, 17.12.2026
 

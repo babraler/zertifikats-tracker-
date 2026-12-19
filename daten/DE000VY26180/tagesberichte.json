@@ -2124,7 +2124,7 @@
  "2026-12-18": {
   "datum": "2026-12-18",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +0,30 % (+0,44 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "zusammenfassung": "Zertifikat +0,30 % (+0,44 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „EZB erhöht die Zinsen – und die Börse steigt! So handelt ein Trading-Profi“ (Finanzen.net, Makro, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 146.94,
    "basis": 186.77,
@@ -2138,9 +2138,65 @@
    "auffaellig": false
   },
   "spruenge": [],
-  "nachrichten_unternehmen": [],
-  "nachrichten_markt": [],
-  "nachrichten_gesamt": 0,
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-18T10:52:41+01:00",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkd3VUt6ajNqMkNQVUl3Q3FUUWJoQWcwNkJuNVk0T0JMRnNNLXI0aVRGLWl3VU8zNG9sNFJvb2psTEI3eC16ODZlN2pLYTlOSVhjT2xYaV9xd0Q2ZmdScU9sR2xCVkN4Vmh6enl5bXRhZFZFckx1dlk0U3B4M2hBNVBpeVBHTGF6VE9OMWNxU2g3dUJsXy1KNUtBZE5PN0xJUGgxbUlzTQ?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "SAP-Aktienprognose: Überkaufte Oszillatoren könnten das weitere Aufwärtspotenzial nahe dem Widerstand bei 185,5 € begrenzen",
+    "quelle": "Traders Union",
+    "zeit": "2026-12-18T09:42:30+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWdDVHB2c2tVbThjUm5tWElsdTdYZkJURkxiRDZCWU1vaDkwOTg2Tmx6X2g4NjdTZE94aElDTXUwODhNZXV2Q2pFVkg2VTJDTENXX0c3bWhocjhBa256Zm9acVJzQ1M0aVhVbER1U0VERHJpblZia0c0cWZTVURTZVVCbGpsRmhvNEhkeg?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Aktien von SAP, Siemens & Coca-Cola: Morningstars Burggrabenliste 2027 für Langfristanleger",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-18T17:35:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTUhLTVBpUnNVOFhVUlhzcHN5NWg4Q2ZlRlh3dUdoMUViWlVyV1hhRmlfb1VhOUNGOGc1UDFLcXRiR2Zwc00zclJiR2FDdFpaZm5weEF2ZUozSmUtZXNwVG1mSGpYVWJ2X18xVDJJT1Axc1FjLTlFQmIzcDlXTkRKZk80N3dSSldycEJKUnNSU21ndWFQVy1SbVpMb1JOUWhzckE3THE4SVI5V2hpTDBXa2I2ZnlOckFMd0xPR2RsSnJWeEZmOTU3c3N3aUhNNF9JVTZkSnJ6eElSMTViWGc?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "EZB erhöht die Zinsen – und die Börse steigt! So handelt ein Trading-Profi",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-18T10:30:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmd0UC1vUVRQUU9VeVd2ajNObW9lYkI1S2RpeHlyUlhKendsU0FWYVZUbV9MNVpKRERnUXhiUGoxamZOdUZ1cVdVd0oyQ3pLNVYzMFo3YUNwdEMtb0xlc05HYUhRTlJnUUpHMnNWcy1EYnFsVm9KRmdaSU9VNzdxU0xNRXdtN2FOYVcway03dktKZk1RNHZDWm1Zd0RVRUdaaFBhU2ZyX0hZc0lVRDlTd2UwcUdDRGswUWpBVXpTNkNxdw?oc=5",
+    "kategorie": "Makro",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "WOCHENAUSBLICK: Letzte Chance für Dax-Endspurt - Feiertags-Schwankungen möglich",
+    "quelle": "T-Online",
+    "zeit": "2026-12-18T15:41:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMURZcVFIWUI2NFVKUFB3YWJvYzVuSVJtaGlLNEFVdXppcDJ5RExpa04xQ2tBMDdXbWU4U3dtbUZIWlFKVnFVMTJiYVZxTFR5cmtmS2xTN1JINk94MFViUGpFRGNNTzdPTFB1LXJTMkFjUTZYaGtIVmxzQW5FdktPYU5UdnVGVmdRUDQ0QnE4UFVpdXZ6NHIwRzFjTmpQZGFnWDUwbVJXUnNxaldzeGs4ZXFrY0l1T0JfRXM0YXppdVlUZEcwYnVraWY0eW5XcXlCUFRNRlRNb2hPSTQ?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX-Prognose 2027: Was wirklich hinter den Kurszielen der Banken steckt",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-18T09:09:02+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3ptSXc2UVJjc2ltc05sVnJKaEdzNTJrbktUeXdxRVRGSzBadW94WHNQXzktY0x0YkhTYnRlb0kySjZwN08wZEJuX28yX1BKWjh2c09fTkhpMWNVNVo5OG9zbi1VVU5lb0tRYnJMNUF2OElSMjdrdXdsRk92RklfRHdOdGhIQmFqMlU0UXJCcElucXhrNk5YNUNxTExIaHFqUkxaZV9BTkJ0dk0?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
