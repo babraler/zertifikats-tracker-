@@ -2109,7 +2109,7 @@
  "2026-12-18": {
   "datum": "2026-12-18",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +0,57 % (+0,42 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "zusammenfassung": "Zertifikat +0,57 % (+0,42 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: DAX-Schlusslicht, Nivea unter Druck – wo bleibt die Wende?“ (AktienCheck.de). Gesamtmarkt: „Börse Frankfurt: DAX steigt am Freitagnachmittag“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 74.57,
    "basis": 77.43,
@@ -2123,9 +2123,65 @@
    "auffaellig": false
   },
   "spruenge": [],
-  "nachrichten_unternehmen": [],
-  "nachrichten_markt": [],
-  "nachrichten_gesamt": 0,
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf-Aktie: DAX-Schlusslicht, Nivea unter Druck – wo bleibt die Wende?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-18T10:52:41+01:00",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUZXa0hPMVh6QVd2RmFjYlB6aHAtaEFrWEtjdExhc0lDNGlUbHlPaGFiU0FMTjdzOUN0NzJWcmw5c2RCcFR4Z1hUSE5UaVcyaFFTNERYNFJvNXZZYV8tMDhDSW1RTGlCX05idVBEQmw2c0FaeWs5NFYxbnYzbEo5aDZ0LUkxNWo3MVpaWGxTeGhOcy1BT0NCVThUZU42eXRWaXNGVg?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf-Aktie unter 200-Tage-Linie",
+    "quelle": "boerse.de",
+    "zeit": "2026-12-18T08:36:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFItYXcwNWU0RXUyYkdHNTY4Uy1vaG5zZEhDWTFUZm1BeDdhM1NjSDVfVnFySDU3N3RrUFBpbjJscU00TzFXU21kS1pQY3BsTVhma1BfQkRoZzc4LW80U0V6NHAxN0VfMFdidTI3aDhfMFF4Yk02dDFZWm5VVEk3SFgwNWR6RlU?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf gibt im schwachen Branchenumfeld um 3,39 % nach",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-17T20:00:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmZVa1hSS0hDTTZNNm9VRkdRM2N1Y1VYME56NDlMVTdkTWVaTHlSbFItcmRrcEhyMHRBcmhGMmVEOWRDQ2M2WjlTTHlIOXpjRUlZU2l5LVJuTDU3VHdYSHlIeU5mNmlKN0wyQWFnUngwUjNhQlBIX2I0V2g3OXdpMThXY3Nva1RHaFg3bXMtR0l2VWp5WDg5cGdVVE42anVrM1JfVUtKWjhCM3VaZEpn?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": false
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Börse Frankfurt: DAX steigt am Freitagnachmittag",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-18T15:57:41+01:00",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWR2cjhsdkttMWYxOF81M2VLcV9INGhjaFEzak84a0JVRjBLenByQjlrLVk3OHdaeDlXc0REcGRrZmZvbjloWmE3RFZzdUc0Tl9sVi1Xc1ZXenh1WGZLUzhWeUpndFVfWTNPLVRMWnUySHVXUGdnWm1RNUNJaTNtMm12dEZQT1NSRmgxUU1FNGNOZEdURkN6cDJGeFQweUNR?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Dax aktuell: Dax öffnet unverändert bei über 25.000 Punkten",
+    "quelle": "Handelsblatt",
+    "zeit": "2026-12-18T16:30:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHJmX1FmSlFGQmU4VVdhVTljMnFQS0RBQUtGaGpvUkxmR216NHhfSW9pdVJkVHU0eHU5SVNQT2xUYVpwYVFhbVFRYlNQNlJSRU9GcGtSQXlmcnhHaGY2YTk1a0ZhUUMySUQ1Mm1aOG4zU09MSDB4dlJkeUtUNjhUNnNfNzRkZ0ZOOGpDai1FRUg0U3JSRUFyOUlUdmVtLXVyOW5BWWVjMVJzTXE1aHZkeXRua1FJWWtxQzhRR2g0M0xfeTd1enlKV3J6SE9tcEF2RWc?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX auf Erholungskurs",
+    "quelle": "tagesschau.de",
+    "zeit": "2026-12-18T16:12:54+01:00",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwcGh4dXYzeGhrVmVBTlQ3YW5OUTdjc3V6dVZIS2owS3ZCdk5xaExOUGJMVEVySlZ5X3lKSEU1ME9rQ3BzV1RlTzFKdmQtc1lJZUJmZXIwb1JjZF9VTExLYUdyWTZuTVBpYnlXX193?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
