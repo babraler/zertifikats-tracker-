@@ -9,8 +9,8 @@ Zertifikat +0,30 % (+0,44 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber bei
 **Schlagzeilen zu SAP**
 
 - [SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkd3VUt6ajNqMkNQVUl3Q3FUUWJoQWcwNkJuNVk0T0JMRnNNLXI0aVRGLWl3VU8zNG9sNFJvb2psTEI3eC16ODZlN2pLYTlOSVhjT2xYaV9xd0Q2ZmdScU9sR2xCVkN4Vmh6enl5bXRhZFZFckx1dlk0U3B4M2hBNVBpeVBHTGF6VE9OMWNxU2g3dUJsXy1KNUtBZE5PN0xJUGgxbUlzTQ?oc=5) (AktienCheck.de, 18.12. 10:52, Sonstiges, eher positiv)
+- [SAP-Aktienprognose: Überkaufte Oszillatoren könnten das weitere Aufwärtspotenzial nahe dem Widerstand bei 185,5 € begrenzen](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWdDVHB2c2tVbThjUm5tWElsdTdYZkJURkxiRDZCWU1vaDkwOTg2Tmx6X2g4NjdTZE94aElDTXUwODhNZXV2Q2pFVkg2VTJDTENXX0c3bWhocjhBa256Zm9acVJzQ1M0aVhVbER1U0VERHJpblZia0c0cWZTVURTZVVCbGpsRmhvNEhkeg?oc=5) (Traders Union, 18.12. 09:42, Prognose)
 - [Aktien von SAP, Siemens & Coca-Cola: Morningstars Burggrabenliste 2027 für Langfristanleger](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTUhLTVBpUnNVOFhVUlhzcHN5NWg4Q2ZlRlh3dUdoMUViWlVyV1hhRmlfb1VhOUNGOGc1UDFLcXRiR2Zwc00zclJiR2FDdFpaZm5weEF2ZUozSmUtZXNwVG1mSGpYVWJ2X18xVDJJT1Axc1FjLTlFQmIzcDlXTkRKZk80N3dSSldycEJKUnNSU21ndWFQVy1SbVpMb1JOUWhzckE3THE4SVI5V2hpTDBXa2I2ZnlOckFMd0xPR2RsSnJWeEZmOTU3c3N3aUhNNF9JVTZkSnJ6eElSMTViWGc?oc=5) (Finanzen.net, 18.12. 17:35, Sonstiges)
-- [SAP SE Aktie News: SAP SE am Freitagnachmittag mit Aufschlag](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYzhsek4zcWcyTHVMelJQX0E5MF9NbVhCZVRWelJlZkp0VGpfNVNqendoUmx2WWJQZkhORndjdktzd2V2MlVXSGVJVnphUXZoTlBNMzZiVmw2Tjd3S0NBTTQ0RW0xYmtqcmNYZ29MMmZUbTJ4SzhlQmRRRl9uWklqX2VOYzE1VUpFbjRVQmQyYUY?oc=5) (finanzen.ch, 18.12. 16:29, Sonstiges)
 
 **Schlagzeilen zum Markt**
 
