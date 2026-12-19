@@ -9,7 +9,7 @@ Eintragen nur über den Workflow „Kurse abrufen“ (Eingabe nachtraege), damit
   python -m tracker.nachtrag eintragen "ISIN;DATUM;FELD;WERT;QUELLE | ISIN;DATUM;FELD;WERT;QUELLE"
 FELD ist z_geld (Geldkurs des Zertifikats), basis (Basiswert, Xetra) oder dax. WERT mit Punkt oder Komma.
 QUELLE: woher der Wert stammt (Seite, Uhrzeit), Pflicht. Geprüft wird: Zertifikat in config.json, Handelstag im
-Laufzeitraum und nicht in der Zukunft, Wert plausibel zu den Nachbartagen (sonst abgelehnt, Exit 1).
+Laufzeitraum und abgeschlossen (heute erst ab 17:35), Wert plausibel zu den Nachbartagen (sonst abgelehnt, Exit 1).
 """
 import csv
 import io
@@ -19,7 +19,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tracker import daten as daten_modul
-from tracker import kalender, konfig, speicher
+from tracker import kalender, konfig, luecken, speicher
 
 BERLIN = ZoneInfo("Europe/Berlin")
 DATEI = "nachtrag.csv"
@@ -94,8 +94,8 @@ def pruefe(z, meta, rows, datum, feld, wert, quelle, jetzt):
         return f"{datum} ist kein Xetra-Handelstag."
     if not daten_modul.lauf_start(z) <= tag <= daten_modul.lauf_ende(z):
         return f"{datum} liegt außerhalb des Laufs ({z['start']} bis {daten_modul.lauf_ende(z)})."
-    if tag >= jetzt.astimezone(BERLIN).date():
-        return f"{datum} ist noch nicht abgeschlossen (nur Tage vor heute)."
+    if tag > luecken.abgeschlossen_bis(jetzt):
+        return f"{datum} ist noch nicht abgeschlossen (heute erst ab 17:35)."
     if feld == "dax" and not DAX_BEREICH[0] <= wert <= DAX_BEREICH[1]:
         return f"DAX {wert} unplausibel."
     p = meta.get("produkt") or {}

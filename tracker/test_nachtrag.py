@@ -42,9 +42,9 @@ class TestEintragen(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def main(self, text):
+    def main(self, text, jetzt=JETZT):
         with contextlib.redirect_stdout(io.StringIO()) as out:
-            code = nachtrag.main(["eintragen", text], jetzt=JETZT, wurzel=self.w)
+            code = nachtrag.main(["eintragen", text], jetzt=jetzt, wurzel=self.w)
         self.out = out.getvalue()
         return code
 
@@ -54,6 +54,12 @@ class TestEintragen(unittest.TestCase):
         e = nachtrag.lies(self.ordner / nachtrag.DATEI)
         self.assertEqual([(x["datum"], x["feld"], x["wert"], x["quelle"]) for x in e],
                          [("2026-12-01", "dax", 25100.0, "Xetra-Schluss laut boerse.de")])
+
+    def test_heute_erst_nach_xetra_schluss(self):
+        text = f"{VONTOBEL_ISIN};2026-12-07;dax;25100;Xetra-Schluss laut boerse.de"
+        self.assertEqual(self.main(text), 1, self.out)
+        self.assertEqual(self.main(text, datetime(2026, 12, 7, 18, 0, tzinfo=BERLIN)), 0, self.out)
+        self.assertEqual(speicher.lies_kurse(self.ordner / "kurse.csv")["2026-12-07"]["dax"], 25100.0)
 
     def test_vorhandener_wert_wird_nicht_ueberschrieben(self):
         self.assertEqual(self.main(f"{VONTOBEL_ISIN};2026-11-30;dax;25010;Test"), 0, self.out)
