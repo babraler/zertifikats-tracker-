@@ -90,6 +90,25 @@ class TestSichern(Basis):
         self.assertEqual(berichte, {"2026-12-01": {"t": 1}, "2026-12-03": {"t": 33}})
 
 
+    def test_nur_schlagzeilen_fehlen_ist_eine_warnung_kein_exit_3(self):
+        # 19.12.2026: Ein Lauf sicherte Schlagzeilen, sein Push scheiterte; der nächste holte andere für denselben Tag
+        self.schreibe(self.daten, "nachrichten.jsonl", '{"datum": "2026-12-18", "titel": "A"}\n')
+        self.cli("sichern", self.daten, self.bk)
+        self.schreibe(self.daten, "nachrichten.jsonl", '{"datum": "2026-12-18", "titel": "B"}\n')
+        self.assertEqual(self.cli("sichern", self.daten, self.bk), backup.EXIT_OK)
+        self.assertIn("::warning::", self.out)
+        self.assertEqual(len(self.lies(self.bk, "nachrichten.jsonl").splitlines()), 2)
+
+    def test_nachtraege_werden_vereinigt_und_verlust_meldet_exit_3(self):
+        kopf = "datum,feld,wert,quelle,eingetragen\n"
+        a, b = "2026-12-01,dax,25100.0,x,2026-12-07T10:00:00+01:00\n", "2026-12-02,dax,25200.0,y,2026-12-08T10:00:00+01:00\n"
+        self.schreibe(self.daten, "nachtrag.csv", kopf + a)
+        self.cli("sichern", self.daten, self.bk)
+        self.schreibe(self.daten, "nachtrag.csv", kopf + b)
+        self.assertEqual(self.cli("sichern", self.daten, self.bk), backup.EXIT_LUECKE)
+        self.assertEqual(self.lies(self.bk, "nachtrag.csv"), kopf + b + a)
+
+
 class TestWiederherstellen(Basis):
     def test_bringt_verlorene_tage_zurueck_und_aendert_vorhandenes_nicht(self):
         self.cli("sichern", self.daten, self.bk)

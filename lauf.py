@@ -3,6 +3,9 @@
 Je Zertifikat aus config.json: Kurse (Emittent Vontobel, sonst onvista) → Basiswert (Vontobel oder onvista)
 → DAX (Vontobel, sonst onvista)
 → heutige Zeile → Nachrichten. Quellenwahl, Sperren je Quelle und Marktdaten-Zwischenspeicher: tracker/quellen.py.
+Lücken (tracker/luecken.py): Fehlt an einem Handelstag seit dem Start Geldkurs, Basiswert oder DAX, ruft jeder Lauf
+ab, auch wenn heute schon erledigt ist (höchstens stündlich), und füllt die Lücke aus allen Quellen, zuletzt aus
+Yahoo (DAX, Basiswert) und den Nachträgen in daten/<ISIN>/nachtrag.csv (tracker/nachtrag.py).
 Danach entsteht die Ausgabe für alle Zertifikate aus den gespeicherten Daten.
 --neu-bauen: ohne Netz, nur Auswertung und Ausgabe.  --isin: nur dieses Zertifikat abrufen.
 Ein Fehler bei einem Zertifikat oder einer Quelle hält die anderen nicht auf; was ankam, wird gespeichert
@@ -19,7 +22,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tracker import daten as daten_modul
-from tracker import excel, kalender, konfig, nachrichten, onvista, quellen, seite, speicher, tagesbericht, vontobel
+from tracker import (excel, kalender, konfig, luecken, nachrichten, nachtrag, onvista, quellen, seite, speicher,
+                     tagesbericht, vontobel, yahoo)
 from tracker.konfig import ConfigFehler
 
 WURZEL = Path(__file__).resolve().parent
@@ -330,35 +334,176 @@ def _grund_erledigt(z, rows, meta, jetzt):
 def verarbeite(z, wurzel, jetzt, sitzung, schlafen):
     """Ein Zertifikat abrufen und speichern. Rückgabe "erledigt", "abgerufen" oder "fehler".
 
-    "fehler" heißt: mindestens ein Teil fehlte. Was ankam, ist trotzdem gespeichert.
+    "fehler" heißt: mindestens ein Teil fehlte oder ein Handelstag hat nach Fristende noch eine Lücke. Was ankam, ist
+    trotzdem gespeichert. Ist heute schon erledigt (oder das Laufende erreicht), aber seit dem Start fehlt an einem
+    Handelstag ein Kurs, ruft der Lauf trotzdem ab (höchstens einmal je luecken.LUECKEN_PAUSE) und füllt nur die
+    Lücken.
     """
     ordner = _ordner(wurzel, z)
     rows, meta = speicher.lies_kurse(ordner / "kurse.csv"), speicher.lies_meta(ordner / "meta.json")
-    grund = _grund_erledigt(z, rows, meta, jetzt)
-    if grund:
-        print(f"{z['isin']}: {grund}")
+    grund, offen = _grund_erledigt(z, rows, meta, jetzt), luecken.finde(z, rows, jetzt)
+    if grund and not (offen and luecken.versuch_faellig(speicher.lies_meta(ordner / "status.json"), jetzt)):
+        zusatz = f" Lücken: {luecken.text(offen)}; nächster Versuch frühestens eine Stunde nach dem letzten." if offen else ""
+        print(f"{z['isin']}: {grund}{zusatz}")
         return "erledigt"
-    ok, meldung = _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen)
+    if grund:
+        print(f"{z['isin']}: {grund} Es fehlen aber Kurse ({luecken.text(offen)}), hole sie nach.")
+    ok, meldung = _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen, nur_luecken=bool(grund))
     speicher.schreibe_json(ordner / "status.json",
                            {"ok": ok, "meldung": meldung, "letzter_lauf": jetzt.isoformat(timespec="seconds")})
     return "abgerufen" if ok else "fehler"
 
 
-def _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen):
-    """Netzabruf und Speichern eines Zertifikats. Rückgabe (ok, meldung)."""
+def _nur_luecken(alt, neu, offen):
+    """alt, nur an den Lücken (offen: {Datum: [Felder]}) mit den Werten aus neu gefüllt."""
+    erg = {d: dict(z) for d, z in alt.items()}
+    for d, felder in offen.items():
+        n = neu.get(d) or {}
+        for f in felder:
+            if n.get(f) is not None:
+                ziel = erg.setdefault(d, speicher._leer_zeile(d))
+                ziel[f] = n[f]
+                if f == "z_geld":
+                    ziel["z_quelle"] = n.get("z_quelle")
+    return erg
+
+
+def _ersatz_reihen_z(z, meta, sitzung, start):
+    """Zertifikatskurse {Datum: Geldkurs} der Quellen, die der normale Abruf nicht gefragt hat.
+
+    Vontobel-Zertifikate: onvista-Historie. UniCredit, J.P. Morgan: die Tagesreihe beim Emittenten, wenn onvista
+    lieferte, sonst onvista. Fehler (Sperre, Netz) werden nur gemeldet.
+    """
+    isin, quelle, ersatz = z["isin"], meta.get("quelle"), quellen.ersatzquelle(meta)
+    versuche = []
+    if quelle != quellen.QUELLE_ONVISTA:
+        versuche.append(("onvista", lambda: sitzung.hole(quellen.ONVISTA_ZERTIFIKATE, onvista.lade_zertifikat, isin,
+                                                         start, sitzung.heute)[1]))
+    if ersatz and quelle not in quellen.ERSATZ_QUELLEN:
+        modul, _ = quellen.ERSATZ[ersatz]
+        versuche.append((quellen.NAMEN[ersatz], lambda: sitzung.hole(ersatz, modul.lade, isin, sitzung.jetzt,
+                                                                     meta.get("produkt"))["historie"]))
+    for name, holen in versuche:
+        try:
+            yield name, holen()
+        except onvista.AbrufFehler as e:
+            print(f"{isin}: Ersatzquelle {name} für Lücken lieferte nicht ({e}).")
+
+
+def ersatz_fuellen(z, rows, meta, jetzt, sitzung):
+    """Lücken (luecken.finde) aus Quellen füllen, die der normale Abruf nicht gefragt hat; nur leere Felder.
+
+    DAX und Basiswert: Yahoo (Xetra-Schluss, Tage vor heute), wenn die Reihe zu den gespeicherten Werten passt.
+    Geldkurs: _ersatz_reihen_z, erst wenn die Lücke überfällig ist. Rückgabe rows.
+    """
+    offen = luecken.finde(z, rows, jetzt)
+    if not offen:
+        return rows
+    p, isin = (meta or {}).get("produkt") or {}, z["isin"]
+    tage = {f: sorted(d for d, felder in offen.items() if f in felder) for f in luecken.FELDER}
+    heute = jetzt.astimezone(BERLIN).date().isoformat()
+    for feld, wert_isin in (("dax", onvista.DAX_ISIN), ("basis", p.get("basis_isin"))):
+        tage[feld] = [d for d in tage[feld] if d < heute]          # Yahoo kennt nur abgeschlossene Vortage
+        if not tage[feld] or not wert_isin:
+            continue
+        try:
+            reihe = sitzung.yahoo(wert_isin)
+        except onvista.AbrufFehler as e:
+            print(f"{isin}: Ersatzquelle Yahoo ({feld}) lieferte nicht ({e}).")
+            continue
+        bekannt = {d: r[feld] for d, r in rows.items() if r.get(feld) is not None}
+        neu = {d: reihe[d] for d in tage[feld] if d in reihe}
+        if not yahoo.passt_zur_reihe(reihe, bekannt):
+            print(f"{isin}: Yahoo-Reihe ({feld}) passt nicht zu den gespeicherten Werten, nicht übernommen.")
+        elif feld == "basis" and p.get("cap") and neu and not quellen._basis_plausibel(neu, p):
+            print(f"{isin}: Yahoo-Basiswert passt nicht zum Cap, nicht übernommen.")
+        else:
+            rows = speicher.fuelle_historie(rows, {feld: neu})
+    # Geldkurs erst nach Fristende: Bis zum nächsten Handelsbeginn zeigt der Emittent den Tag noch (17:30-Kurs).
+    tage["z_geld"] = [d for d in tage["z_geld"] if luecken.ueberfaellig(date.fromisoformat(d), jetzt)]
+    if tage["z_geld"]:
+        start = onvista.historie_start(daten_modul.lauf_start(z), sitzung.heute)
+        for name, reihe in _ersatz_reihen_z(z, meta or {}, sitzung, start):
+            neu = {d: reihe[d] for d in tage["z_geld"] if d in reihe}
+            rows = speicher.fuelle_historie(rows, {"z": neu})
+            tage["z_geld"] = [d for d in tage["z_geld"] if rows.get(d, {}).get("z_geld") is None]
+            if not tage["z_geld"]:
+                break
+    return rows
+
+
+def _ersatz_sicher(z, rows, meta, jetzt, sitzung):
+    """ersatz_fuellen, aber ein Fehler dort kostet nie die Kurse, die der normale Abruf schon brachte."""
     try:
-        rows, meta, hinweis, probleme = abruf(z, rows, meta, jetzt, sitzung)
-        if meta is not None:
-            speicher.schreibe_kurse(ordner / "kurse.csv", rows)
-            speicher.schreibe_meta(ordner / "meta.json", meta)
+        return ersatz_fuellen(z, rows, meta, jetzt, sitzung)
+    except Exception as e:  # bewusst breit: Ersatzquellen sind Zugabe, das Speichern geht vor
+        print(f"{z['isin']}: Ersatzquellen für Lücken übersprungen ({type(e).__name__}).")
+        return rows
+
+
+def _gefuellt(vorher, nachher):
+    """{Datum: [Felder]}, die vorher fehlten und nachher da sind."""
+    erg = {}
+    for d, felder in vorher.items():
+        da = [f for f in felder if f not in nachher.get(d, [])]
+        if da:
+            erg[d] = da
+    return erg
+
+
+def _abruf_speichern(z, ordner, rows, meta, jetzt, sitzung, schlafen, nur_luecken=False):
+    """Netzabruf und Speichern eines Zertifikats. Rückgabe (ok, meldung).
+
+    nur_luecken: Heute ist schon erledigt; vom Abruf zählen nur Werte für die Lücken, meta.json bleibt.
+    """
+    vorher = luecken.finde(z, rows, jetzt)
+    rows_neu = rows
+    try:
+        rows_neu, meta_neu, hinweis, probleme = abruf(z, rows, meta, jetzt, sitzung)
+        if nur_luecken:
+            rows_neu, meta_neu, hinweis = _nur_luecken(rows, rows_neu, vorher), None, ""
+        rows_neu = _ersatz_sicher(z, rows_neu, meta_neu or meta, jetzt, sitzung)
+        if meta_neu is not None or rows_neu != rows:
+            speicher.schreibe_kurse(ordner / "kurse.csv", rows_neu)
+        if meta_neu is not None:
+            speicher.schreibe_meta(ordner / "meta.json", meta_neu)
             fetch = lambda url: sitzung.hole(quellen.NACHRICHTEN, onvista.hole_bytes, url,  # noqa: E731
                                              max_bytes=nachrichten.MAX_RSS_BYTES)
-            hole_nachrichten(z, meta, rows, ordner / "nachrichten.jsonl", jetzt.date(), fetch, schlafen)
+            hole_nachrichten(z, meta_neu, rows_neu, ordner / "nachrichten.jsonl", jetzt.date(), fetch, schlafen)
     except Exception as e:  # bewusst breit: Das Dashboard darf nie "alles gut" zeigen, wenn der Lauf kaputt ist
         probleme, hinweis = [f"Unerwarteter Fehler beim Abruf ({type(e).__name__})."], ""
+        rows_neu = speicher.lies_kurse(ordner / "kurse.csv")   # was wirklich gespeichert ist
+    nachher = luecken.finde(z, rows_neu, jetzt)
+    # Als nachgeholte Lücke gemeldet wird nur, was schon überfällig war (nicht der erste Abruf eines Zertifikats).
+    war_luecke = luecken.nur_ueberfaellige(vorher, jetzt) if rows else {}
+    rest, gefuellt = luecken.nur_ueberfaellige(nachher, jetzt), _gefuellt(war_luecke, nachher)
+    if gefuellt:
+        hinweis = " ".join(t for t in (f"Lücken nachgeholt: {luecken.text(gefuellt)}.", hinweis) if t)
+        print(f"{z['isin']}: Lücken nachgeholt: {luecken.text(gefuellt)}.")
+    if nur_luecken and not rest:
+        probleme = []          # Störungen anderer Teile zählen hier nicht, der Tag selbst war schon erledigt
+    if rest:
+        probleme = [f"Es fehlen Kurse: {luecken.text(rest)}. Jeder Lauf versucht es weiter (stündlich), die geplante "
+                    "Prüfung sucht sie zusätzlich von Hand."] + probleme
     if probleme:
         print(f"{z['isin']}: Probleme beim Abruf: {'; '.join(probleme)}")
     return not probleme, "; ".join(probleme) or hinweis
+
+
+def nachtraege_anwenden(cfg, wurzel):
+    """Leere Felder in kurse.csv aus daten/<ISIN>/nachtrag.csv füllen. Rückgabe: True, wenn sich etwas änderte."""
+    geaendert = False
+    for z in cfg["zertifikate"]:
+        ordner = _ordner(wurzel, z)
+        eintraege = nachtrag.lies(ordner / nachtrag.DATEI)
+        if not eintraege:
+            continue
+        rows, n = nachtrag.anwenden(speicher.lies_kurse(ordner / "kurse.csv"), eintraege)
+        if n:
+            speicher.schreibe_kurse(ordner / "kurse.csv", rows)
+            print(f"{z['isin']}: {n} Werte aus {nachtrag.DATEI} eingetragen.")
+            geaendert = True
+    return geaendert
 
 
 def _daten_je_zertifikat(z, wurzel, jetzt):
@@ -441,6 +586,15 @@ def _abrufen(ziele, wurzel, jetzt, kw, schlafen):
     return ergebnisse
 
 
+def _luecken_melden(cfg, wurzel, jetzt):
+    """Überfällige Lücken aller Zertifikate ins Log (GitHub zeigt ::warning:: in der Übersicht des Laufs)."""
+    for z in cfg["zertifikate"]:
+        rest = luecken.nur_ueberfaellige(
+            luecken.finde(z, speicher.lies_kurse(_ordner(wurzel, z) / "kurse.csv"), jetzt), jetzt)
+        if rest:
+            print(f"::warning::{z['isin']}: Es fehlen Kurse: {luecken.text(rest)}")
+
+
 def main(argv=None, *, jetzt=None, oeffnen=None, schlafen=time.sleep, wurzel=WURZEL):
     p = argparse.ArgumentParser(description="Täglicher Kursspeicher für Discount-Zertifikate")
     p.add_argument("--neu-bauen", action="store_true", help="ohne Netz nur Auswertung und Ausgabe neu bauen")
@@ -455,11 +609,13 @@ def main(argv=None, *, jetzt=None, oeffnen=None, schlafen=time.sleep, wurzel=WUR
         print(f"Fehler: {e}")
         return EXIT_CONFIG
     jetzt = jetzt or datetime.now(BERLIN)
+    nachgetragen = nachtraege_anwenden(cfg, wurzel)
     ergebnisse = [] if args.neu_bauen else _abrufen(ziele, wurzel, jetzt, {"oeffnen": oeffnen, "schlafen": schlafen},
                                                     schlafen)
+    _luecken_melden(cfg, wurzel, jetzt)
     if args.neu_bauen:
         print("Neu bauen ohne Netz.")
-    elif all(e == "erledigt" for e in ergebnisse) and _ausgabe_passt(wurzel, cfg):
+    elif all(e == "erledigt" for e in ergebnisse) and not nachgetragen and _ausgabe_passt(wurzel, cfg):
         print("Heute schon abgerufen. Kein neuer Abruf.")
         return EXIT_OK
     try:

@@ -13,7 +13,7 @@ Der DAX kommt zuerst von Vontobel (Wert vor 17:30 wie die Zertifikate), sonst vo
 Basiswert (Aktie) der übrigen Zertifikate ebenso zuerst von Vontobel (Suche nach der ISIN), sonst von onvista (Aktien).
 Je Wert eine Abfrage für alle Zertifikate des Laufs.
 """
-from tracker import gettex, jpmorgan, onvista, unicredit, vontobel
+from tracker import gettex, jpmorgan, onvista, unicredit, vontobel, yahoo
 
 VONTOBEL = "vontobel"
 UNICREDIT = "unicredit"
@@ -23,8 +23,9 @@ ONVISTA_ZERTIFIKATE = "onvista-zertifikate"
 ONVISTA_AKTIEN = "onvista-aktien"
 ONVISTA_INDIZES = "onvista-indizes"
 NACHRICHTEN = "nachrichten"
+YAHOO = "yahoo"   # nur für Lücken bei DAX und Basiswert (luecken.py, yahoo.py)
 NAMEN = {VONTOBEL: "Vontobel", UNICREDIT: "UniCredit", JPMORGAN: "J.P. Morgan", GETTEX: "gettex", ONVISTA_ZERTIFIKATE: "onvista (Zertifikate)",
-         ONVISTA_AKTIEN: "onvista (Aktien)", ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News"}
+         ONVISTA_AKTIEN: "onvista (Aktien)", ONVISTA_INDIZES: "onvista (Indizes)", NACHRICHTEN: "Google News", YAHOO: "Yahoo"}
 QUELLE_VONTOBEL, QUELLE_ONVISTA = "vontobel", "onvista.de"   # Wert von "quelle" in meta.json
 QUELLE_UNICREDIT, QUELLE_JPMORGAN, QUELLE_GETTEX = "unicredit", "jpmorgan", "gettex"
 # Emittenten als Ersatz, wenn onvista ablehnt: Quelle (Sperre) → (Modul, Wert von "quelle" in meta.json)
@@ -41,7 +42,7 @@ class Sitzung:
 
     def __init__(self, start, jetzt, **kw):
         self.start, self.jetzt, self.heute, self.kw = start, jetzt, jetzt.date(), kw
-        self.sperren, self._markt, self._dax, self._aktien = {}, {}, None, {}
+        self.sperren, self._markt, self._dax, self._aktien, self._yahoo = {}, {}, None, {}, {}
 
     def hole(self, quelle, abruf, *args, **extra):
         """abruf(*args, **kw, **extra) über quelle. Nach einer Sperre dieser Quelle: Fehler ohne Anfrage."""
@@ -87,6 +88,18 @@ class Sitzung:
         if isinstance(self._dax, Exception):
             raise self._dax
         return self._dax
+
+    def yahoo(self, isin):
+        """Xetra-Schlusskurse {Datum: Kurs} ab start von Yahoo (nur für Lücken). Ergebnis oder Fehler je Lauf."""
+        if isin not in self._yahoo:
+            try:
+                self._yahoo[isin] = self.hole(YAHOO, yahoo.lade, isin, self.start, self.heute)
+            except onvista.AbrufFehler as e:
+                self._yahoo[isin] = e
+        erg = self._yahoo[isin]
+        if isinstance(erg, Exception):
+            raise erg
+        return erg
 
     def aktie_vontobel(self, isin):
         """Aktie bei Vontobel {"kurse", "tag"} für den ganzen Lauf; Fehler ebenso (dann fragt niemand erneut)."""
@@ -256,5 +269,5 @@ def lade_wert(sitzung, art, isin, start, produkt=None):
 
 
 __all__ = ["Sitzung", "bei_vontobel", "bei_unicredit", "bei_jpmorgan", "ersatzquelle", "lade_zertifikat", "lade_dax",
-           "lade_wert", "VONTOBEL", "UNICREDIT", "JPMORGAN", "GETTEX", "BOERSE", "QUELLE_JPMORGAN", "QUELLE_GETTEX", "ERSATZ", "ERSATZ_QUELLEN", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
+           "lade_wert", "VONTOBEL", "UNICREDIT", "JPMORGAN", "GETTEX", "YAHOO", "BOERSE", "QUELLE_JPMORGAN", "QUELLE_GETTEX", "ERSATZ", "ERSATZ_QUELLEN", "ONVISTA_ZERTIFIKATE", "ONVISTA_AKTIEN", "ONVISTA_INDIZES", "NACHRICHTEN", "QUELLE_VONTOBEL",
            "QUELLE_ONVISTA", "QUELLE_UNICREDIT"]

@@ -63,12 +63,18 @@ class Router:
             return (DATEN / "vontobel_intraday.json").read_bytes()
         return (DATEN / "vontobel_produkt.html").read_bytes()
 
+    def yahoo(self, url):
+        """Yahoo (Ersatzquelle für Lücken, tracker/yahoo.py) kennt in den Fixtures nichts: HTTP 404."""
+        raise urllib.error.HTTPError(url, 404, "x", {}, io.BytesIO(b""))
+
     def antwort(self, url):
         for teil, code in self.fehler.items():
             if teil in url:
                 raise urllib.error.HTTPError(url, code, "x", {}, io.BytesIO(b""))
         if "news.google.com" in url:
             return self.news
+        if "finance.yahoo.com" in url:
+            return self.yahoo(url)
         if url.startswith("https://markets.vontobel.com/"):
             return self.vontobel(url)
         tabelle = [("/derivatives/", "zertifikat_snapshot.json"), ("/stocks/", "aktie_snapshot.json"),
@@ -85,6 +91,10 @@ class Router:
 
 
 class Basis(unittest.TestCase):
+    # Die Fixtures kennen nur Tage bis zum 09.11.2026: Für die Lückenprüfung (tracker/luecken.py) fehlten danach
+    # überall Kurse. Diese Tests prüfen den Abruf selbst; die Lücken prüft test_luecken.py (LUECKEN = True).
+    LUECKEN = False
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.w = Path(self.tmp.name)
@@ -94,7 +104,8 @@ class Basis(unittest.TestCase):
         self.tmp.cleanup()
 
     def lauf(self, router, args=(), jetzt=datetime(2026, 11, 9, 18, 40, tzinfo=BERLIN)):
-        with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(out):
+        ohne_luecken = contextlib.nullcontext() if self.LUECKEN else mock.patch("tracker.luecken.finde", return_value={})
+        with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(out), ohne_luecken:
             code = lauf.main(list(args), jetzt=jetzt, oeffnen=router, schlafen=lambda s: None, wurzel=self.w)
         self.out = out.getvalue()
         return code

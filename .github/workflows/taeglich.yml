@@ -8,6 +8,9 @@ on:
     # Handelsbeginn (Geldkurs 17:30, letzter Brief); jeder Lauf bis dahin trägt sie nach. Daher zusätzlich
     # Termine in der Nacht (00:23, 02:47, 05:13 Berlin) und am Wochenende (11:37 Berlin) für den Freitag.
     # Erledigte Tage kosten keinen Abruf; ein unvollständiger Tag wird frühestens nach einer Stunde erneut versucht.
+    # 09:13 Berlin: Ab 9:00 gilt ein fehlender Kurs des Vortags als Lücke (Widget rot); dieser Lauf holt sie nach.
+    # Lücken an früheren Tagen holt jeder Lauf nach (tracker/luecken.py), höchstens einmal je Stunde.
+    - cron: "13 8 * * 1-5"
     - cron: "50 16 * * 1-5"
     - cron: "10 18 * * 1-5"
     - cron: "30 19 * * 1-5"
@@ -17,6 +20,13 @@ on:
     - cron: "13 4 * * 2-6"
     - cron: "37 10 * * 0,6"
   workflow_dispatch:
+    inputs:
+      nachtraege:
+        description: >-
+          Optional: recherchierte Kurse für Lücken, je Eintrag ISIN;DATUM;FELD;WERT;QUELLE, mehrere durch |
+          getrennt (FELD: z_geld, basis oder dax). Landen in daten/<ISIN>/nachtrag.csv (tracker/nachtrag.py).
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -28,7 +38,12 @@ concurrency:
 jobs:
   abruf:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
+    env:
+      # Hängende Übertragungen nach 60 s abbrechen (19.12.2026: Push hing 5 Minuten, die Daten des Laufs fehlten
+      # danach in main); die Schritte versuchen es dann erneut.
+      GIT_HTTP_LOW_SPEED_LIMIT: "1000"
+      GIT_HTTP_LOW_SPEED_TIME: "60"
     steps:
       - uses: actions/checkout@v4
 
@@ -40,6 +55,32 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
 
+      # Was main fehlt, das Backup aber hat (z. B. weil ein Push scheiterte), kommt vor dem Abruf zurück.
+      # Ergänzt nur Leeres, ändert nichts Vorhandenes (tracker/backup.py). Ein Fehler hier hält den Lauf nicht auf.
+      - name: Kurse aus dem Backup ergänzen
+        id: rueckholen
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          B="$RUNNER_TEMP/backup-lesen"
+          if git fetch --depth=1 origin refs/heads/kurse-backup; then
+            git worktree add --detach "$B" FETCH_HEAD
+            python -m tracker.backup wiederherstellen "$B/daten" daten
+            git worktree remove --force "$B"
+          else
+            echo "::warning::Backup-Branch nicht lesbar, ohne Rückholung weiter."
+          fi
+
+      # Recherchierte Kurse (Eingabe beim manuellen Start, z. B. von der geplanten Claude-Prüfung).
+      # Über env übergeben, nie direkt in den Befehl eingesetzt.
+      - name: Nachträge eintragen
+        id: nachtrag
+        if: inputs.nachtraege
+        continue-on-error: true
+        env:
+          NACHTRAEGE: ${{ inputs.nachtraege }}
+        run: python -m tracker.nachtrag eintragen "$NACHTRAEGE"
+
       - name: Kurse abrufen und auswerten
         id: lauf
         continue-on-error: true
@@ -47,18 +88,30 @@ jobs:
         run: python lauf.py
 
       - name: Daten committen
+        timeout-minutes: 25
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add daten ausgabe
           if git diff --cached --quiet; then
             echo "Keine Änderung."
-          else
-            git commit -m "daten: Kurse $(TZ=Europe/Berlin date +%F)"
-            # Falls zwischendurch jemand gepusht hat. Bei Konflikten in Daten gewinnt dieser Lauf.
-            git pull --rebase -X theirs
-            git push
+            exit 0
           fi
+          git commit -q -m "daten: Kurse $(TZ=Europe/Berlin date +%F)"
+          # Bis zu fünf Versuche (19.12.2026: Zeitüberschreitung beim Pull, der Lauf ging für main verloren).
+          # Falls zwischendurch jemand gepusht hat: Bei Konflikten in Daten gewinnt dieser Lauf. Nachträge stehen
+          # zusätzlich in nachtrag.csv, die nur dieser Workflow schreibt; jeder Lauf trägt sie wieder ein.
+          for versuch in 1 2 3 4 5; do
+            if git pull --rebase -X theirs && git push; then
+              echo "In main gespeichert (Versuch $versuch)."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "::warning::Speichern in main, Versuch $versuch fehlgeschlagen; nächster in $((versuch * 20)) s."
+            sleep $((versuch * 20))
+          done
+          echo "::error::Daten konnten nicht in main gespeichert werden. Das Backup (nächster Schritt) behält sie, der nächste Lauf holt sie automatisch zurück."
+          exit 1
 
       # Zweite Kopie an einem anderen Ort, damit keine Kurse verloren gehen:
       # 1) Branch "kurse-backup" mit eigener Historie: wird nur ergänzt, nie gekürzt (tracker/backup.py)
@@ -111,7 +164,12 @@ jobs:
             echo "Backup-Branch unverändert."
           else
             git -C "$B" commit -q -m "backup: Kurse $(TZ=Europe/Berlin date +%F)"
-            git -C "$B" push origin HEAD:refs/heads/kurse-backup
+            for versuch in 1 2 3 4 5; do
+              if git -C "$B" push origin HEAD:refs/heads/kurse-backup; then break; fi
+              [ "$versuch" != 5 ] || exit 1
+              echo "::warning::Backup-Push, Versuch $versuch fehlgeschlagen; nächster in $((versuch * 20)) s."
+              sleep $((versuch * 20))
+            done
           fi
           (cd "$B" && python -m zipfile -c "$RUNNER_TEMP/kurse-backup.zip" daten config.json LIESMICH.md)
           if ! gh release view kurse-backup >/dev/null 2>&1; then
@@ -127,14 +185,18 @@ jobs:
           python -m unittest discover -s tracker -t .
           node --test tracker/app/logik.test.mjs
 
-      - name: Job rot machen, wenn Abruf oder Backup fehlgeschlagen ist
-        if: steps.lauf.outcome == 'failure' || steps.backup.outcome == 'failure' || steps.backup.outputs.luecke == '3'
+      - name: Job rot machen, wenn Abruf, Nachtrag oder Backup fehlgeschlagen ist
+        if: >-
+          steps.lauf.outcome == 'failure' || steps.backup.outcome == 'failure' || steps.backup.outputs.luecke == '3'
+          || steps.nachtrag.outcome == 'failure'
         env:
           LAUF: ${{ steps.lauf.outcome }}
           BACKUP: ${{ steps.backup.outcome }}
           LUECKE: ${{ steps.backup.outputs.luecke }}
+          NACHTRAG: ${{ steps.nachtrag.outcome }}
         run: |
-          [ "$LAUF" != failure ] || echo "Abruf fehlgeschlagen, siehe ausgabe/status.json"
+          [ "$LAUF" != failure ] || echo "Abruf fehlgeschlagen oder Kurse fehlen, siehe ausgabe/status.json"
+          [ "$NACHTRAG" != failure ] || echo "Nachtrag abgelehnt, siehe Schritt 'Nachträge eintragen'."
           [ "$BACKUP" != failure ] || echo "Backup fehlgeschlagen, siehe Schritt 'Backup der Kurse'. Die Kurse in main sind gespeichert."
           [ "$LUECKE" != 3 ] || echo "In daten/ fehlen Kurse, die das Backup noch hat. Zurückholen: siehe LIESMICH.md im Branch kurse-backup."
           exit 1

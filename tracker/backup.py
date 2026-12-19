@@ -6,8 +6,10 @@ Es wird nie eine Datei, ein Tag oder ein Wert gelöscht.
   Sichern:          python -m tracker.backup sichern daten <backup>/daten
   Wiederherstellen: python -m tracker.backup wiederherstellen <backup>/daten daten
 
-Beim Sichern meldet Exit 3, dass dem Backup Tage oder Werte bekannt sind, die in daten/ fehlen
-(die Kopie hat sie behalten; mit "wiederherstellen" kommen sie zurück).
+Beim Sichern meldet Exit 3, dass dem Backup Kurse bekannt sind (kurse.csv, nachtrag.csv), die in daten/ fehlen
+(die Kopie hat sie behalten; mit "wiederherstellen" kommen sie zurück, das macht der Workflow vor jedem Lauf).
+Fehlen in daten/ nur Schlagzeilen oder Tagesberichte, ist das nur eine Warnung: Je Tag speichert der Lauf höchstens
+30 Schlagzeilen, und ein Lauf, dessen Push scheiterte (19.12.2026: Zeitüberschreitung), hatte schon andere gesichert.
 """
 import json
 import sys
@@ -16,7 +18,8 @@ from pathlib import Path
 from tracker import speicher
 
 EXIT_OK, EXIT_AUFRUF, EXIT_LUECKE = 0, 2, 3
-KURSE, NACHRICHTEN, BERICHTE = "kurse.csv", "nachrichten.jsonl", "tagesberichte.json"
+KURSE, NACHRICHTEN, BERICHTE, NACHTRAG = "kurse.csv", "nachrichten.jsonl", "tagesberichte.json", "nachtrag.csv"
+KURSDATEIEN = (KURSE, NACHTRAG)   # nur hier ist ein fehlender Eintrag ein verlorener Kurs (Exit 3)
 
 
 def _dateien(ordner):
@@ -75,7 +78,7 @@ def _eine_datei(rel, haupt, reserve, ziel):
     if rel.name == KURSE:
         rows, fehlend = kurse_zusammen(speicher.lies_kurse(h), speicher.lies_kurse(r))
         speicher.schreibe_kurse(z, rows)
-    elif rel.name == NACHRICHTEN:
+    elif rel.name in (NACHRICHTEN, NACHTRAG):   # Zeilen vereinigen (nachtrag.csv: gleiche Kopfzeile)
         zeilen, fehlend = zeilen_zusammen(_zeilen(h), _zeilen(r))
         _schreibe_text(z, "".join(x + "\n" for x in zeilen))
     elif rel.name == BERICHTE:
@@ -115,7 +118,7 @@ def main(argv=None):
         for rel, n in luecken:
             print(f"::warning::{quelle}/{rel}: {n} Einträge fehlen dort, das Backup hat sie behalten.")
         print(f"Backup aktuell: {len(_dateien(ziel))} Dateien in {ziel}.")
-        return EXIT_LUECKE if luecken else EXIT_OK
+        return EXIT_LUECKE if any(Path(rel).name in KURSDATEIEN for rel, _ in luecken) else EXIT_OK
     luecken = fuehre_zusammen(haupt=ziel, reserve=quelle, ziel=ziel)
     for rel, n in luecken:
         print(f"{ziel}/{rel}: {n} Einträge aus dem Backup ergänzt.")
