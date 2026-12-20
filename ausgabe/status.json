@@ -1,35 +1,35 @@
 {
   "ok": true,
   "meldung": "",
-  "letzter_lauf": "2026-12-19T03:21:11+01:00",
+  "letzter_lauf": "2026-12-20T16:46:42+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
-      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000BE4S0F9": {
       "ok": true,
-      "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000UN3TQH3": {
       "ok": true,
-      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000VY26180": {
       "ok": true,
-      "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000VJ996M9": {
       "ok": true,
-      "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000VY25L94": {
       "ok": true,
-      "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     },
     "DE000VY25MH8": {
       "ok": true,
-      "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+      "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
     }
   }
 }

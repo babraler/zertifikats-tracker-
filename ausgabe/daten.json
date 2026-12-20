@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-19T03:21:11+01:00",
+  "stand": "2026-12-20T16:46:42+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 40,
+        "tag": 41,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -3028,12 +3028,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -3071,7 +3071,7 @@
         }
       },
       "fortschritt": {
-        "tag": 30,
+        "tag": 31,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -5311,12 +5311,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -5354,7 +5354,7 @@
         }
       },
       "fortschritt": {
-        "tag": 30,
+        "tag": 31,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -7828,12 +7828,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -7871,7 +7871,7 @@
         }
       },
       "fortschritt": {
-        "tag": 30,
+        "tag": 31,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -10345,12 +10345,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -10388,7 +10388,7 @@
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -12706,12 +12706,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -12749,7 +12749,7 @@
         }
       },
       "fortschritt": {
-        "tag": 20,
+        "tag": 21,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -14875,12 +14875,12 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     },
     {
-      "stand": "2026-12-19T03:21:11+01:00",
+      "stand": "2026-12-20T16:46:42+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -14918,7 +14918,7 @@
         }
       },
       "fortschritt": {
-        "tag": 20,
+        "tag": 21,
         "tage_gesamt": 70,
         "woche": 3
       },
@@ -16904,43 +16904,43 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18.",
-        "letzter_lauf": "2026-12-19T03:21:11+01:00"
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18.",
+        "letzter_lauf": "2026-12-20T16:46:42+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-19T03:21:11+01:00",
+    "letzter_lauf": "2026-12-20T16:46:42+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": "Heute (2026-12-19) kein Handelstag, letzter Handelstag 2026-12-18."
+        "meldung": "Heute (2026-12-20) kein Handelstag, letzter Handelstag 2026-12-18."
       }
     }
   },
