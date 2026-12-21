@@ -2183,5 +2183,83 @@
   ],
   "nachrichten_gesamt": 31,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-21": {
+  "datum": "2026-12-21",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,32 % (−0,24 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX).",
+  "kurse": {
+   "z_geld": 74.33,
+   "basis": 76.81,
+   "dax": 25789.63,
+   "z_pct": -0.321845,
+   "basis_pct": -0.800723,
+   "dax_pct": 1.201287,
+   "dz": -0.24,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-21T13:15:04+01:00",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWtBQnZfS1lBMnlSbHVGZzB1Q1V1bmNVcFVIUHZueTR4WWtWanJBMGdibS1XM1VqYlJUMDFHRzA0d2hlenR6eGdVa1pKbzZZckVRYTUtR3BCaWtwT2s3U1ZnMFJzcTFTUW9MaGtoT2Jrd3JfM0kwdE51czlWd2NMTWl4RGdnWnU0ZTN4cEFmY25GLUxLT2NF?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX Check am Mittag: MTU und Daimler Truck heben ab – Beiersdorf und Vonovia unter Druck",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-21T12:37:07+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGJqeFVManBId1FTQ0hjZHNaUDZzWThtc1M3WDVPdy11LW1uaVYtMWVfRS1NbDlNQk9xZW9BbElvRDRDVzBJZnF2cXRlbzdQYTY4Q3lyX01XVG9qaDRGVklvclZPdjdyNjJxZFpUSnRLdUJfVkVGZnlOZnFWejZQOUItWEtRekRZbWpDdE4tWk1mTmdYdFNIYWJDLW5MQ0lwT2dYX1otampRcVBXRld3?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Mit leichtem Minus",
+    "quelle": "WELT",
+    "zeit": "2026-12-21T11:01:47+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ05UV0cydXFONXVfSlBibHhoUnlYUENleVE1UkQtMGk1ajZFbjdjV0RvZWtIcWd0eVZaY2o2QnN3SThfcVhwZUFuQU85SE1Ya1ljY24tNUIwdUxWbnBySUJ5RHhhaEtoZjZlLVlwcTM3RFhtUGVNd2k4dVlUV2R1a2VWVTI4U2YyUERzTExxNi1GYTJxNnNZZl9HNlBxeWhwZGpyekJIZjY0VkNx?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Börsen Update Europa - 21.12. - MDAX stark +1,33 %",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-21T14:00:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUxWNWdhNHExd3phd3dYS2prbnd1aS1JQk1BUzgwWkJCdXROSXNPeDNoZFlPY21hb0lWNXVnWUtRSVcySXNIUTdaTXdDcXRVWHQxMXh3eGZBY05NbDNLSlczLVVKVE1vM3Z1aUJHTDdieTBwX1JrR1dmQzFPQ1dyUWlkbEtwUHd5aWQyR3VVY1l3N3YzNlc2NGhnam9QRUtIbUVwRWg3TjlkX2ZqeEln?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Börsenstart Europa - 21.12. - TecDAX stark +0,92 %",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-21T10:00:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGluQ2JTbjl1Vk9hSFV5akVoMVZKMVA1N01zU254WE1malVSRWR5SEdaMTJYazdDcTJCNnljRFpzNU1xa1c2a0RTQVhzRlpZcGkxdlNwY1l3ampsY1dxbHpfQ0J1RzNvTUFEVC1LLVNHUmxPOXk1Tl9KSkxfMERNTmgwLWFHdXdjWjJ4OHJlTEtwanVwNTBQeFFMZFcyUmhYYjVtcXVTMVhGSHVJVC1FR3hPQTRPdmM?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Jenoptik Aktie fast verdoppelt: Kein DAX-Wert hält mit",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-21T17:29:36+01:00",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWo3Q2JnVmRnUzJYVDNfd0xabUotVDRHSHB0OEFwLWs5YUQzcGRkZGhfZjlVbkRZeG5BNzFtWXBUQ2w4clhfckNkTHRTVkxTQV9vRXpkSG1nQlh2ZzNoaFVSdGF4RVF3cjlwTzJKWVZYN0c2ZmZrRkhsR09yOXRXMHZFWVBTdw?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

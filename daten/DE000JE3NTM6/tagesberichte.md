@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 21.12.2026
+
+Zertifikat +0,21 % (+0,29 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUG52TDBGcGVoZXdNdm9iZVJCcjRQZTVROFlneERGZldXTFgwWWJ4NVRrSWZ2LUVDdDdXcnZrUlJHdEVpMlI0b3FNUmJSWGJIaERvbkRmNFlxeU9xRWx5YXZBWTRUZ0QzY1VQOHhhc2dhNjhLa3JreFcyN05tN2J6VEp6STVpbDNPYWxReUFjTFYyWEMwU1pWdkJDVEpYZW5yVDNzRWNfaThHaEk3WGlYR2YtcVBrTjJWdy0yZzFRbC1uNzVpMDR5SEUxT3lCUkRsYkZyNjU2aw?oc=5) (Investor-Verlag, 21.12. 14:44, Analyst/Kursziel)
+- [SAP Aktie: KI greift das Modell an, die Bilanz hält stand](https://news.google.com/rss/articles/CBMic0FVX3lxTE4tMzRNV2hqTlByMHZIVk0zSVZOdU9fRnFFUUFoM1pQandaRFFYaWhvZGdQSlplemdUdlNVQ2YxbVNIemctRUtsTDlvSEthYlZvRl9sMl9hVG93WDZQaXJMRnQ1T1dMQlBFTXdRTk0xUHl2SWs?oc=5) (AktienCheck.de, 21.12. 09:58, Quartalszahlen)
+- [SAP Aktie Prognose: Konsens-Kursziel 244 Euro, die Aktie kostet 187 – was glauben die Analysten, was der Markt nicht glaubt?](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFp5dzZEaWhSbHdaaVNhNlo0RjN3dFE0T1hkU2FnOVdfcXl4VGZiTWJfZTktVjlRcmthUmY5d0ZyMUVoQUlwSWRwYk80MVpwT3YzNWd5b1duSHRfUVVVS3lkMTl5LVI3NS1NVTlhYUYwQmV3QXllZ2p3WG1iSlVTOGRBZGVQcC0tellYdUxkRVBLNEVVNmFGQ3dkU25NSDRVOXF6SmViX2QwWk5D?oc=5) (AktienCheck.de, 21.12. 07:14, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNUjk3TXZicDJzeEgtZ1pKbEN2dmoya0VOa1lNNEg1U2NKelpobFNPR002cHRvR2d4XzFDS0VCQTY3dHJGbTlmZzB2OFEyMThOb3B4NnI2ZGVZaVF0OXd0ZkNQSEIzS2pjaTQ4bDZxdGdLalZfbDZmd1lPX1p1LWRIRnAzd2IzcGZGc3dOYTBCdE80eWtwTVpUckZNdjhUNzhqTVp6ei1MY3VIZ0lubGhYTHNObEpILXNjT0dhUUJZajczTWxkZDZhWi1JRzdzQkt0bDJFcXgwd3pqX0o0NDBWdHloSl9XdGUxSGZhTnlWSUp2eDB4cXFJOExsYlNxY01QR1cwS2RKRUJtS2xnOVlyeHN2WGdZUGp4Z1Robk1oZzM1bkNfYnpqTl9ubEw1MUdSSVcxZ2xPWGt2ckoyMFNiSW5iWFR6WkMtVm14emd0dnlHYnNjR2Y0aktYUnhGN1FIRHlBSW81YmdIUQ?oc=5) (Handelsblatt, 21.12. 16:07, Quartalszahlen)
+- [DAX-Prognose: Fest – ASML, Infineon, MTU, Rheinmetall, Gerresheimer, SUSS, Anthropic im Fokus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSWtabWpkRk1KYVlfaUFTN19FVzVZZW00QjYyRHkwSnlZbnA4Ym5USkxIZVpvX2dGajZpa3NyMVJ3QVpUZGZZRF9PWGlZQXVhQ2V3WGh4V19laFF3bVVlUmNCVGRFTWxHTmpFRENDMW5tcTNXSWhXUmttTzBKTHpqNHhzOUxBcGxQc2ZoTXRHVTBmU2xLblBiV3NiT29lVDV2RDVtQjNlUTlRQ1pURXV6OVRQMjYtWkpkdWxQQlMzS1ZZRVpWVnlNb093RUZSazlYdkRIU2xpUGNQZw?oc=5) (Der Aktionär, 21.12. 06:55, Prognose)
+- [Ausblick auf den Tag - DAX leicht höher erwartet](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CZDdveEl5eHh5R01PbzBjd3FRQ2FPQ1NHVDl2NUN6WWJndGpiYWJBSFJ2c2d0WEJKWWpVVmxoQzR2d3Y5amtHX1dJX3pQU295T1hDeHdMUTJzbS1EYXdKeEwtMTQ5NWxLdDlERHlR?oc=5) (tagesschau.de, 21.12. 06:44, Prognose)
+
 ## Freitag, 18.12.2026
 
 Zertifikat +0,24 % (+0,34 €), SAP-Aktie +1,92 %, DAX +1,25 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Cloud-Rekord, KI-Angst, Micron-Dämpfer – wer gewinnt das Tauziehen?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „WOCHENAUSBLICK: Letzte Chance für Dax-Endspurt - Feiertags-Schwankungen möglich“ (T-Online, Prognose).

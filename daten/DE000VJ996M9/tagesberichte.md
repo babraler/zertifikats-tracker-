@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 21.12.2026
+
+Zertifikat +0,05 % (+0,04 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWtBQnZfS1lBMnlSbHVGZzB1Q1V1bmNVcFVIUHZueTR4WWtWanJBMGdibS1XM1VqYlJUMDFHRzA0d2hlenR6eGdVa1pKbzZZckVRYTUtR3BCaWtwT2s3U1ZnMFJzcTFTUW9MaGtoT2Jrd3JfM0kwdE51czlWd2NMTWl4RGdnWnU0ZTN4cEFmY25GLUxLT2NF?oc=5) (AktienCheck.de, 21.12. 13:15, Analyst/Kursziel)
+- [DAX Check am Mittag: MTU und Daimler Truck heben ab – Beiersdorf und Vonovia unter Druck](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGJqeFVManBId1FTQ0hjZHNaUDZzWThtc1M3WDVPdy11LW1uaVYtMWVfRS1NbDlNQk9xZW9BbElvRDRDVzBJZnF2cXRlbzdQYTY4Q3lyX01XVG9qaDRGVklvclZPdjdyNjJxZFpUSnRLdUJfVkVGZnlOZnFWejZQOUItWEtRekRZbWpDdE4tWk1mTmdYdFNIYWJDLW5MQ0lwT2dYX1otampRcVBXRld3?oc=5) (AktienCheck.de, 21.12. 12:37, Sonstiges)
+- [Beiersdorf-Aktie: Mit leichtem Minus](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ05UV0cydXFONXVfSlBibHhoUnlYUENleVE1UkQtMGk1ajZFbjdjV0RvZWtIcWd0eVZaY2o2QnN3SThfcVhwZUFuQU85SE1Ya1ljY24tNUIwdUxWbnBySUJ5RHhhaEtoZjZlLVlwcTM3RFhtUGVNd2k4dVlUV2R1a2VWVTI4U2YyUERzTExxNi1GYTJxNnNZZl9HNlBxeWhwZGpyekJIZjY0VkNx?oc=5) (WELT, 21.12. 11:01, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Börsen Update Europa - 21.12. - MDAX stark +1,33 %](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUxWNWdhNHExd3phd3dYS2prbnd1aS1JQk1BUzgwWkJCdXROSXNPeDNoZFlPY21hb0lWNXVnWUtRSVcySXNIUTdaTXdDcXRVWHQxMXh3eGZBY05NbDNLSlczLVVKVE1vM3Z1aUJHTDdieTBwX1JrR1dmQzFPQ1dyUWlkbEtwUHd5aWQyR3VVY1l3N3YzNlc2NGhnam9QRUtIbUVwRWg3TjlkX2ZqeEln?oc=5) (wallstreetONLINE, 21.12. 14:00, Sonstiges, eher positiv)
+- [Börsenstart Europa - 21.12. - TecDAX stark +0,92 %](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGluQ2JTbjl1Vk9hSFV5akVoMVZKMVA1N01zU254WE1malVSRWR5SEdaMTJYazdDcTJCNnljRFpzNU1xa1c2a0RTQVhzRlpZcGkxdlNwY1l3ampsY1dxbHpfQ0J1RzNvTUFEVC1LLVNHUmxPOXk1Tl9KSkxfMERNTmgwLWFHdXdjWjJ4OHJlTEtwanVwNTBQeFFMZFcyUmhYYjVtcXVTMVhGSHVJVC1FR3hPQTRPdmM?oc=5) (wallstreetONLINE, 21.12. 10:00, Sonstiges, eher positiv)
+- [Jenoptik Aktie fast verdoppelt: Kein DAX-Wert hält mit](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWo3Q2JnVmRnUzJYVDNfd0xabUotVDRHSHB0OEFwLWs5YUQzcGRkZGhfZjlVbkRZeG5BNzFtWXBUQ2w4clhfckNkTHRTVkxTQV9vRXpkSG1nQlh2ZzNoaFVSdGF4RVF3cjlwTzJKWVZYN0c2ZmZrRkhsR09yOXRXMHZFWVBTdw?oc=5) (AktienCheck.de, 21.12. 17:29, Sonstiges)
+
 ## Freitag, 18.12.2026
 
 Zertifikat +0,07 % (+0,05 €), Beiersdorf-Aktie +1,16 %, DAX +1,25 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf-Aktie: DAX-Schlusslicht, Nivea unter Druck – wo bleibt die Wende?“ (AktienCheck.de). Gesamtmarkt: „Börse Frankfurt: DAX steigt am Freitagnachmittag“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).

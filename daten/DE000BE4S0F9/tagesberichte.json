@@ -2216,5 +2216,83 @@
   ],
   "nachrichten_gesamt": 33,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-21": {
+  "datum": "2026-12-21",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat +1,34 % (+2,55 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen).",
+  "kurse": {
+   "z_geld": 192.17,
+   "basis": 190.01,
+   "dax": 25789.63,
+   "z_pct": 1.344795,
+   "basis_pct": 1.734754,
+   "dax_pct": 1.201287,
+   "dz": 2.55,
+   "haupttreiber": "DAX-Bewegung",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen",
+    "quelle": "Investor-Verlag",
+    "zeit": "2026-12-21T14:44:16+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUG52TDBGcGVoZXdNdm9iZVJCcjRQZTVROFlneERGZldXTFgwWWJ4NVRrSWZ2LUVDdDdXcnZrUlJHdEVpMlI0b3FNUmJSWGJIaERvbkRmNFlxeU9xRWx5YXZBWTRUZ0QzY1VQOHhhc2dhNjhLa3JreFcyN05tN2J6VEp6STVpbDNPYWxReUFjTFYyWEMwU1pWdkJDVEpYZW5yVDNzRWNfaThHaEk3WGlYR2YtcVBrTjJWdy0yZzFRbC1uNzVpMDR5SEUxT3lCUkRsYkZyNjU2aw?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie: KI greift das Modell an, die Bilanz hält stand",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-21T09:58:04+01:00",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tMzRNV2hqTlByMHZIVk0zSVZOdU9fRnFFUUFoM1pQandaRFFYaWhvZGdQSlplemdUdlNVQ2YxbVNIemctRUtsTDlvSEthYlZvRl9sMl9hVG93WDZQaXJMRnQ1T1dMQlBFTXdRTk0xUHl2SWs?oc=5",
+    "kategorie": "Quartalszahlen",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie Prognose: Konsens-Kursziel 244 Euro, die Aktie kostet 187 – was glauben die Analysten, was der Markt nicht glaubt?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-21T07:14:08+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFp5dzZEaWhSbHdaaVNhNlo0RjN3dFE0T1hkU2FnOVdfcXl4VGZiTWJfZTktVjlRcmthUmY5d0ZyMUVoQUlwSWRwYk80MVpwT3YzNWd5b1duSHRfUVVVS3lkMTl5LVI3NS1NVTlhYUYwQmV3QXllZ2p3WG1iSlVTOGRBZGVQcC0tellYdUxkRVBLNEVVNmFGQ3dkU25NSDRVOXF6SmViX2QwWk5D?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken",
+    "quelle": "Handelsblatt",
+    "zeit": "2026-12-21T16:07:01+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNUjk3TXZicDJzeEgtZ1pKbEN2dmoya0VOa1lNNEg1U2NKelpobFNPR002cHRvR2d4XzFDS0VCQTY3dHJGbTlmZzB2OFEyMThOb3B4NnI2ZGVZaVF0OXd0ZkNQSEIzS2pjaTQ4bDZxdGdLalZfbDZmd1lPX1p1LWRIRnAzd2IzcGZGc3dOYTBCdE80eWtwTVpUckZNdjhUNzhqTVp6ei1MY3VIZ0lubGhYTHNObEpILXNjT0dhUUJZajczTWxkZDZhWi1JRzdzQkt0bDJFcXgwd3pqX0o0NDBWdHloSl9XdGUxSGZhTnlWSUp2eDB4cXFJOExsYlNxY01QR1cwS2RKRUJtS2xnOVlyeHN2WGdZUGp4Z1Robk1oZzM1bkNfYnpqTl9ubEw1MUdSSVcxZ2xPWGt2ckoyMFNiSW5iWFR6WkMtVm14emd0dnlHYnNjR2Y0aktYUnhGN1FIRHlBSW81YmdIUQ?oc=5",
+    "kategorie": "Quartalszahlen",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX-Prognose: Fest – ASML, Infineon, MTU, Rheinmetall, Gerresheimer, SUSS, Anthropic im Fokus",
+    "quelle": "Der Aktionär",
+    "zeit": "2026-12-21T06:55:05+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSWtabWpkRk1KYVlfaUFTN19FVzVZZW00QjYyRHkwSnlZbnA4Ym5USkxIZVpvX2dGajZpa3NyMVJ3QVpUZGZZRF9PWGlZQXVhQ2V3WGh4V19laFF3bVVlUmNCVGRFTWxHTmpFRENDMW5tcTNXSWhXUmttTzBKTHpqNHhzOUxBcGxQc2ZoTXRHVTBmU2xLblBiV3NiT29lVDV2RDVtQjNlUTlRQ1pURXV6OVRQMjYtWkpkdWxQQlMzS1ZZRVpWVnlNb093RUZSazlYdkRIU2xpUGNQZw?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Ausblick auf den Tag - DAX leicht höher erwartet",
+    "quelle": "tagesschau.de",
+    "zeit": "2026-12-21T06:44:31+01:00",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CZDdveEl5eHh5R01PbzBjd3FRQ2FPQ1NHVDl2NUN6WWJndGpiYWJBSFJ2c2d0WEJKWWpVVmxoQzR2d3Y5amtHX1dJX3pQU295T1hDeHdMUTJzbS1EYXdKeEwtMTQ5NWxLdDlERHlR?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
