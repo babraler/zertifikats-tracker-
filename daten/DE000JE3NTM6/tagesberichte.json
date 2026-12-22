@@ -2941,5 +2941,65 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-22": {
+  "datum": "2026-12-22",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,07 % (−0,10 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel).",
+  "kurse": {
+   "z_geld": 140.35,
+   "basis": 187.59,
+   "dax": 25963.41,
+   "z_pct": -0.0712,
+   "basis_pct": -1.273617,
+   "dax_pct": 0.673837,
+   "dz": -0.1,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-22T17:34:27+01:00",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie: Pigment-Übernahme kommt auf den Tisch",
+    "quelle": "Börse Express",
+    "zeit": "2026-12-22T17:07:11+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment",
+    "quelle": "AD HOC NEWS",
+    "zeit": "2026-12-22T12:26:52+01:00",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5",
+    "kategorie": "Übernahme/Beteiligung",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
+    "quelle": "Börse Online",
+    "zeit": "2026-12-22T17:15:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

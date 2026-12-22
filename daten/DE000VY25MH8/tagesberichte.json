@@ -1935,5 +1935,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-22": {
+  "datum": "2026-12-22",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,15 % (−0,11 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro).",
+  "kurse": {
+   "z_geld": 71.77,
+   "basis": 76.31,
+   "dax": 25963.41,
+   "z_pct": -0.153033,
+   "basis_pct": -0.650957,
+   "dax_pct": 0.673837,
+   "dz": -0.11,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf Aktie Prognose 2027: Banken sind gespalten",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-22T10:29:47+01:00",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNlBoU3RzS3EzWWVHSWJQRnhuVlZSdkc2WFJERnJNWk5ORDF1ZVBLMzRCRDZYWDNrWnhYNzE2RmNZbkVkQ2dMN3BlbjZFeGpyT0lpcWJyMVA4ZkVWVUhQb3FLOW1sQmQ3TWU1STNB?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Aktie: Jefferies kappt das Kursziel auf 74 Euro",
+    "quelle": "Börse Express",
+    "zeit": "2026-12-22T05:22:07+01:00",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUtvQXgyRXFCNDRWZVNlZURDRklCS1kxdDBZN2xld1NZd3NVbHdIVXE5MGNEanRSekJoVDI2ME1nX3ZNUGRqbS1lN09nQWxCb0F2SHhVMUwyVGNBbGEzR3BRYllhVUdFREh2Z0RKRHJJNzRFWFdVWVkySVRiZjJBSmpodGJwQWtSUVFrenhEQ2w5NGRjS3ZPTHlfOFNLSWxScTBaa2VTcUNGUWZ5U1E?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Market-Perform (Bernstein Research) 22.12.2026 | Analyse",
+    "quelle": "Finanzen.net",
+    "zeit": "2026-12-22T15:44:50+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9pOEJoNjJaa2lzRHBnbWZFVDU0UzYxRWtjTEFsTEhrZjN5eUFTa1FrZlgwaEl4T3YtY1JGQlRKenRoWnJONzcwRFUyRjlHN3VxcDJwdDBlQ1NBblVqdWZhcy1tOElDa1lZQ25mTHpBSHVvcjZNSEliN3p3ZFBRdVVPNFRYdVJTYUxlQUtR?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "Was bewegt den DAX? Zinsen, Wall Street und Nerven",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-22T12:11:20+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16QlplQUpFYm52NElEaFZDUjBKa0VkdURRX2NmSVNrRlppNHVmazB2clRvakJDT1owUW5iMW5vT0lwTUpEd0g2NzN2RnNSVjMzY3BDY1VXYUc3b2JGVlE?oc=5",
+    "kategorie": "Makro",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Börsenstart Europa - 22.12. - AT 20 stark +0,95 %",
+    "quelle": "wallstreetONLINE",
+    "zeit": "2026-12-22T10:00:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0owd1JWb2NzOURRYjJuNVhpRWFta1RiTlZyWlIwZVFEVUlDUVRtUVdOczVOTTYyN1RETG9rNU1YakZ3TC0xeHJqUENmN1FTSjE0a3ZRbUtWRXJqWldRVnMxZHBYdktGTGVDcmJNR1U2Wnl5LWliUGpXYzUwMG1sbHlkX2VQS0JzY3JaaXQ0Q0o1a2ZoYWxuYi03emp4VTE5QTZ4VmxwVnpuMFB6STVFQVpFUUx4QQ?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
+    "quelle": "Börse Online",
+    "zeit": "2026-12-22T17:15:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

@@ -2,6 +2,20 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 22.12.2026
+
+Zertifikat −0,07 % (−0,10 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel).
+
+**Schlagzeilen zu SAP**
+
+- [SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?](https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5) (AktienCheck.de, 22.12. 17:34, Übernahme/Beteiligung)
+- [SAP Aktie: Pigment-Übernahme kommt auf den Tisch](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5) (Börse Express, 22.12. 17:07, Übernahme/Beteiligung)
+- [SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment](https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5) (AD HOC NEWS, 22.12. 12:26, Übernahme/Beteiligung)
+
+**Schlagzeilen zum Markt**
+
+- [DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5) (Börse Online, 22.12. 17:15, Analyst/Kursziel)
+
 ## Montag, 21.12.2026
 
 Zertifikat +0,21 % (+0,29 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen).

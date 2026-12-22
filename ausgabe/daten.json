@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-22T00:17:17+01:00",
+  "stand": "2026-12-22T22:42:39+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -23,20 +23,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 140.45,
-        "z_brief": 140.65,
-        "max_ertrag_eur": 2.05,
-        "max_ertrag_pct": 1.4595941616233616,
-        "delta": 0.08972878155173603,
+        "z_geld": 140.35,
+        "z_brief": null,
+        "max_ertrag_eur": 2.15,
+        "max_ertrag_pct": 1.5318845742785934,
+        "delta": 0.09577892609176786,
         "delta_berechnet": true,
-        "discount_pct": 25.977580127361712,
-        "cap_abstand_pct": 33.340350877192975,
+        "discount_pct": 25.182579028732878,
+        "cap_abstand_pct": 31.642105263157898,
         "seit_start": {
           "bezug_datum": "2026-11-09",
-          "z_eur": 0.31,
-          "z_pct": 0.221207,
-          "basis_pct": -10.215943,
-          "dax_pct": -1.810871
+          "z_eur": 0.21,
+          "z_pct": 0.14985,
+          "basis_pct": -11.359448,
+          "dax_pct": -1.149237
         }
       },
       "fortschritt": {
@@ -2983,6 +2983,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,21 % (+0,29 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 140.35,
+          "z_brief": null,
+          "z_quelle": "emittent",
+          "basis": 187.59,
+          "dax": 25963.41,
+          "z_pct": -0.0712,
+          "basis_pct": -1.273617,
+          "dax_pct": 0.673837,
+          "dz": -0.1,
+          "delta": 0.095779,
+          "beta": 0.935118,
+          "effekt_markt": 0.114675,
+          "effekt_aktie": -0.34646,
+          "effekt_zeit": 0.042282,
+          "effekt_rest": 0.089503,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -1.142134,
+          "text": "Das Zertifikat fiel von 140,45 € auf 140,35 € (−0,10 € oder −0,07 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,63 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,10); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (−0,35 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T17:34:27+01:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP Aktie: Pigment-Übernahme kommt auf den Tisch",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T17:07:11+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-22T12:26:52+01:00",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.231785,
+          "aktie_spez_pct": -1.903734,
+          "cap_abstand_pct": 31.642105,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.04228197037068071,
+          "iv": 47.29876540631556,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,07 % (−0,10 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel)."
         }
       ],
       "wochen": [
@@ -3091,29 +3154,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 140.45,
-          "basis_schnitt": 190.01,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": 0.452016,
-          "z_schluss": 140.45,
-          "z_woche_pct": 0.206906,
-          "basis_schluss": 190.01,
-          "basis_woche_pct": 1.734754,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 140.4,
+          "basis_schnitt": 188.8,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": 0.416255,
+          "z_schluss": 140.35,
+          "z_woche_pct": 0.135559,
+          "basis_schluss": 187.59,
+          "basis_woche_pct": 0.439043,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -3134,20 +3197,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 192.17,
-        "z_brief": 192.71,
-        "max_ertrag_eur": 27.64,
-        "max_ertrag_pct": 14.38309829838165,
+        "z_geld": 189.89,
+        "z_brief": 190.28,
+        "max_ertrag_eur": 29.92,
+        "max_ertrag_pct": 15.756490599820957,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -1.4209778432714204,
-        "cap_abstand_pct": -13.557163004412907,
+        "discount_pct": -1.4339783570552767,
+        "cap_abstand_pct": -14.658113825576633,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 2.24,
-          "z_pct": 1.179382,
-          "basis_pct": 1.317052,
-          "dax_pct": 1.128071
+          "z_eur": -0.04,
+          "z_pct": -0.02106,
+          "basis_pct": 0.026661,
+          "dax_pct": 1.809509
         }
       },
       "fortschritt": {
@@ -5363,6 +5426,69 @@
           "kz_berechnet": false,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +1,34 % (+2,55 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 189.89,
+          "z_brief": 190.28,
+          "z_quelle": "emittent",
+          "basis": 187.59,
+          "dax": 25963.41,
+          "z_pct": -1.186449,
+          "basis_pct": -1.273617,
+          "dax_pct": 0.673837,
+          "dz": -2.28,
+          "delta": 1.0,
+          "beta": 1.012031,
+          "effekt_markt": 1.295762,
+          "effekt_aktie": -3.715762,
+          "effekt_zeit": 0.0,
+          "effekt_rest": 0.14,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -1.468493,
+          "text": "Das Zertifikat fiel von 192,17 € auf 189,89 € (−2,28 € oder −1,19 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,68 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −2,42 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (−3,72 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T17:34:27+01:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP Aktie: Pigment-Übernahme kommt auf den Tisch",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T17:07:11+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-22T12:26:52+01:00",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -2.42,
+          "aktie_spez_pct": -1.955561,
+          "cap_abstand_pct": -14.658114,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −1,19 % (−2,28 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel)."
         }
       ],
       "wochen": [
@@ -5454,29 +5580,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 192.17,
-          "basis_schnitt": 190.01,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": 3.351655,
-          "z_schluss": 192.17,
-          "z_woche_pct": 1.344795,
-          "basis_schluss": 190.01,
-          "basis_woche_pct": 1.734754,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 191.03,
+          "basis_schnitt": 188.8,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": 2.738547,
+          "z_schluss": 189.89,
+          "z_woche_pct": 0.14239,
+          "basis_schluss": 187.59,
+          "basis_woche_pct": 0.439043,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -5497,20 +5623,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 157.51,
-        "z_brief": 157.6,
-        "max_ertrag_eur": 2.49,
-        "max_ertrag_pct": 1.5808520093962348,
-        "delta": 0.1387117822714996,
+        "z_geld": 157.24,
+        "z_brief": 157.38,
+        "max_ertrag_eur": 2.76,
+        "max_ertrag_pct": 1.7552785550750387,
+        "delta": 0.1536062346662732,
         "delta_berechnet": true,
-        "discount_pct": 17.05699700015788,
-        "cap_abstand_pct": 18.756249999999994,
+        "discount_pct": 16.1042699504238,
+        "cap_abstand_pct": 17.243750000000002,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 2.3401,
-          "z_pct": 1.508089,
-          "basis_pct": 1.317052,
-          "dax_pct": 1.128071
+          "z_eur": 2.0701,
+          "z_pct": 1.334086,
+          "basis_pct": 0.026661,
+          "dax_pct": 1.809509
         }
       },
       "fortschritt": {
@@ -7960,6 +8086,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,35 % (+0,55 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 157.24,
+          "z_brief": 157.38,
+          "z_quelle": "emittent",
+          "basis": 187.59,
+          "dax": 25963.41,
+          "z_pct": -0.171418,
+          "basis_pct": -1.273617,
+          "dax_pct": 0.673837,
+          "dz": -0.27,
+          "delta": 0.153606,
+          "beta": 0.935118,
+          "effekt_markt": 0.18391,
+          "effekt_aktie": -0.555638,
+          "effekt_zeit": 0.064028,
+          "effekt_rest": 0.0377,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -1.141294,
+          "text": "Das Zertifikat fiel von 157,51 € auf 157,24 € (−0,27 € oder −0,17 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,63 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,15 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,37 € an, der Zeitwert trug +0,06 € bei. Haupttreiber des Tages: Aktie selbst (−0,56 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T17:34:27+01:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP Aktie: Pigment-Übernahme kommt auf den Tisch",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T17:07:11+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-22T12:26:52+01:00",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.371727,
+          "aktie_spez_pct": -1.903734,
+          "cap_abstand_pct": 17.24375,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.06402750750123687,
+          "iv": 42.26869202377158,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,17 % (−0,27 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel)."
         }
       ],
       "wochen": [
@@ -8051,29 +8240,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 157.51,
-          "basis_schnitt": 190.01,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": 0.841251,
-          "z_schluss": 157.51,
-          "z_woche_pct": 0.350408,
-          "basis_schluss": 190.01,
-          "basis_woche_pct": 1.734754,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 157.375,
+          "basis_schnitt": 188.8,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": 0.754821,
+          "z_schluss": 157.24,
+          "z_woche_pct": 0.178389,
+          "basis_schluss": 187.59,
+          "basis_woche_pct": 0.439043,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -8094,20 +8283,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 147.32,
-        "z_brief": 147.59,
-        "max_ertrag_eur": 2.68,
-        "max_ertrag_pct": 1.8191691555796954,
-        "delta": 0.11833733381378353,
+        "z_geld": 147.19,
+        "z_brief": 147.25,
+        "max_ertrag_eur": 2.81,
+        "max_ertrag_pct": 1.909097085399825,
+        "delta": 0.12644149763488588,
         "delta_berechnet": true,
-        "discount_pct": 22.3251407820641,
-        "cap_abstand_pct": 26.673333333333325,
+        "discount_pct": 21.504344581267667,
+        "cap_abstand_pct": 25.060000000000006,
         "seit_start": {
           "bezug_datum": "2026-11-19",
-          "z_eur": 1.59,
-          "z_pct": 1.091059,
-          "basis_pct": 1.317052,
-          "dax_pct": 1.128071
+          "z_eur": 1.46,
+          "z_pct": 1.001853,
+          "basis_pct": 0.026661,
+          "dax_pct": 1.809509
         }
       },
       "fortschritt": {
@@ -10557,6 +10746,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,26 % (+0,38 €), SAP-Aktie +1,73 %, DAX +1,20 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP-Aktie: Warum Großbanken Kursziele bis 275 Euro bestätigen“ (Investor-Verlag, Analyst/Kursziel). Gesamtmarkt: „Russland: In Bilanzen der Dax-Konzerne lauern Milliardenrisiken“ (Handelsblatt, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 147.19,
+          "z_brief": 147.25,
+          "z_quelle": "emittent",
+          "basis": 187.59,
+          "dax": 25963.41,
+          "z_pct": -0.088243,
+          "basis_pct": -1.273617,
+          "dax_pct": 0.673837,
+          "dz": -0.13,
+          "delta": 0.126441,
+          "beta": 0.935118,
+          "effekt_markt": 0.151387,
+          "effekt_aktie": -0.457375,
+          "effekt_zeit": 0.048309,
+          "effekt_rest": 0.127679,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -1.141294,
+          "text": "Das Zertifikat fiel von 147,32 € auf 147,19 € (−0,13 € oder −0,09 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,63 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,13); der Zeitwert trug +0,05 € bei. Haupttreiber des Tages: Aktie selbst (−0,46 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T17:34:27+01:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmVtTDIwUHZMS2x6dnh1emxvY3JMeEdJT0JxazhRdTVRd2NZRE1nbUpnakN5N2hsOVFKTUh0UFNLcl9vTGFLR1JhV3hxY1UxUkhjSDRoeFZpcjdkeUJqQ0U5MS1GUUhJdnd0SzRhdFE5U3VpeEFtVDdvcVBvVThfbA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP Aktie: Pigment-Übernahme kommt auf den Tisch",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T17:07:11+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NKTkRvQ1NWb3M1c1VySGlTRjljcUtIMXZUWVExLVZKYlVuUFlCZGpfY3hnMU5mU0t3Vkp2NkFJTDk4ajVBc0R0ZU5JeWVROXF6UndQWE1XMUZ5Mkd5SS1wdFZqQ1lnR0pVOElDZDhGNHU3ZnpfVlIyLXFJalB0a0tTWVFNbXZ6dlJrR2FNUFU1RzhvYWtLQjJSSjVTbTVfWWc?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "SAP-Aktie: Exklusive Gespräche über Übernahme von Pigment",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-22T12:26:52+01:00",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDlYYUpsX216OTZQZXdKelNSbDhlZGtwSlFpSnRBRzhFcndlMS01bmxFc1g0X01WdW5MN0hvajhSRkJwMWN1a2JXZHFkRktZaEFGYzlLQmIyVzlHOVFWcTF1YzYtZlEyTTBjZml1NDVlZFJDbUVkdi1ILXBYYlladEJqMG1CRXhabWpsQjhuVkExQ1R6QUNib2sxVGVKYkktcWFiMjBvb0pORGc5Mi1hZVRPZjlpUmNfVUU3NktHMA?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.305988,
+          "aktie_spez_pct": -1.903734,
+          "cap_abstand_pct": 25.06,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.04830893877974063,
+          "iv": 44.23871995977081,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,09 % (−0,13 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel)."
         }
       ],
       "wochen": [
@@ -10648,29 +10900,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 147.32,
-          "basis_schnitt": 190.01,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": 0.576204,
-          "z_schluss": 147.32,
-          "z_woche_pct": 0.258609,
-          "basis_schluss": 190.01,
-          "basis_woche_pct": 1.734754,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 147.255,
+          "basis_schnitt": 188.8,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": 0.531828,
+          "z_schluss": 147.19,
+          "z_woche_pct": 0.170137,
+          "basis_schluss": 187.59,
+          "basis_woche_pct": 0.439043,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -10691,20 +10943,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 76.35,
-        "z_brief": 76.68,
-        "max_ertrag_eur": 2.65,
-        "max_ertrag_pct": 3.4708578912901187,
-        "delta": 0.7487132687973197,
+        "z_geld": 76.26,
+        "z_brief": 76.42,
+        "max_ertrag_eur": 2.74,
+        "max_ertrag_pct": 3.5929714135850963,
+        "delta": 0.9338969041173315,
         "delta_berechnet": true,
-        "discount_pct": 0.16924879572971507,
-        "cap_abstand_pct": -2.7721518987341742,
+        "discount_pct": -0.1441488664657209,
+        "cap_abstand_pct": -3.4050632911392373,
         "seit_start": {
           "bezug_datum": "2026-11-20",
-          "z_eur": -0.11,
-          "z_pct": -0.143866,
-          "basis_pct": -3.2254,
-          "dax_pct": 3.834984
+          "z_eur": -0.2,
+          "z_pct": -0.261575,
+          "basis_pct": -3.855361,
+          "dax_pct": 4.534662
         }
       },
       "fortschritt": {
@@ -13015,6 +13267,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,05 % (+0,04 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 76.26,
+          "z_brief": 76.42,
+          "z_quelle": "emittent",
+          "basis": 76.31,
+          "dax": 25963.41,
+          "z_pct": -0.117878,
+          "basis_pct": -0.650957,
+          "dax_pct": 0.673837,
+          "dz": -0.09,
+          "delta": 0.933897,
+          "beta": 0.094136,
+          "effekt_markt": 0.045501,
+          "effekt_aktie": -0.51245,
+          "effekt_zeit": 0.001282,
+          "effekt_rest": 0.375667,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -0.500981,
+          "text": "Das Zertifikat fiel von 76,35 € auf 76,26 € (−0,09 € oder −0,12 %). Die Beiersdorf-Aktie fiel um 0,65 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,06 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,93 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,47 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (−0,51 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose 2027: Banken sind gespalten",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T10:29:47+01:00",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNlBoU3RzS3EzWWVHSWJQRnhuVlZSdkc2WFJERnJNWk5ORDF1ZVBLMzRCRDZYWDNrWnhYNzE2RmNZbkVkQ2dMN3BlbjZFeGpyT0lpcWJyMVA4ZkVWVUhQb3FLOW1sQmQ3TWU1STNB?oc=5",
+              "kategorie": "Prognose",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Jefferies kappt das Kursziel auf 74 Euro",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T05:22:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUtvQXgyRXFCNDRWZVNlZURDRklCS1kxdDBZN2xld1NZd3NVbHdIVXE5MGNEanRSekJoVDI2ME1nX3ZNUGRqbS1lN09nQWxCb0F2SHhVMUwyVGNBbGEzR3BRYllhVUdFREh2Z0RKRHJJNzRFWFdVWVkySVRiZjJBSmpodGJwQWtSUVFrenhEQ2w5NGRjS3ZPTHlfOFNLSWxScTBaa2VTcUNGUWZ5U1E?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
+              "quelle": "Börse Online",
+              "zeit": "2026-12-22T17:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.466948,
+          "aktie_spez_pct": -0.714389,
+          "cap_abstand_pct": -3.405063,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.001281841712952314,
+          "iv": 4.678023528140063,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro)."
         }
       ],
       "wochen": [
@@ -13089,29 +13404,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 76.35,
-          "basis_schnitt": 76.81,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": -0.391389,
-          "z_schluss": 76.35,
-          "z_woche_pct": 0.052418,
-          "basis_schluss": 76.81,
-          "basis_woche_pct": -0.800723,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 76.305,
+          "basis_schnitt": 76.56,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": -0.450098,
+          "z_schluss": 76.26,
+          "z_woche_pct": -0.065522,
+          "basis_schluss": 76.31,
+          "basis_woche_pct": -1.446468,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -13132,20 +13447,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 74.33,
-        "z_brief": 74.39,
-        "max_ertrag_eur": 5.67,
-        "max_ertrag_pct": 7.628144759854704,
-        "delta": 0.6052568187862254,
+        "z_geld": 74.07,
+        "z_brief": 74.1,
+        "max_ertrag_eur": 5.93,
+        "max_ertrag_pct": 8.00594032671798,
+        "delta": 0.6276887709658294,
         "delta_berechnet": true,
-        "discount_pct": 3.1506314281994574,
-        "cap_abstand_pct": -3.987499999999997,
+        "discount_pct": 2.8960817717206266,
+        "cap_abstand_pct": -4.612499999999997,
         "seit_start": {
           "bezug_datum": "2026-11-27",
-          "z_eur": -2.03,
-          "z_pct": -2.65846,
-          "basis_pct": -6.930813,
-          "dax_pct": 1.427358
+          "z_eur": -2.29,
+          "z_pct": -2.998952,
+          "basis_pct": -7.536653,
+          "dax_pct": 2.110813
         }
       },
       "fortschritt": {
@@ -15281,6 +15596,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,32 % (−0,24 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 74.07,
+          "z_brief": 74.1,
+          "z_quelle": "emittent",
+          "basis": 76.31,
+          "dax": 25963.41,
+          "z_pct": -0.349791,
+          "basis_pct": -0.650957,
+          "dax_pct": 0.673837,
+          "dz": -0.26,
+          "delta": 0.627689,
+          "beta": 0.094136,
+          "effekt_markt": 0.030582,
+          "effekt_aktie": -0.344427,
+          "effekt_zeit": 0.020307,
+          "effekt_rest": 0.033537,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -0.500815,
+          "text": "Das Zertifikat fiel von 74,33 € auf 74,07 € (−0,26 € oder −0,35 %). Die Beiersdorf-Aktie fiel um 0,65 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,06 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,63 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,31 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,34 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose 2027: Banken sind gespalten",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T10:29:47+01:00",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNlBoU3RzS3EzWWVHSWJQRnhuVlZSdkc2WFJERnJNWk5ORDF1ZVBLMzRCRDZYWDNrWnhYNzE2RmNZbkVkQ2dMN3BlbjZFeGpyT0lpcWJyMVA4ZkVWVUhQb3FLOW1sQmQ3TWU1STNB?oc=5",
+              "kategorie": "Prognose",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Jefferies kappt das Kursziel auf 74 Euro",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T05:22:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUtvQXgyRXFCNDRWZVNlZURDRklCS1kxdDBZN2xld1NZd3NVbHdIVXE5MGNEanRSekJoVDI2ME1nX3ZNUGRqbS1lN09nQWxCb0F2SHhVMUwyVGNBbGEzR3BRYllhVUdFREh2Z0RKRHJJNzRFWFdVWVkySVRiZjJBSmpodGJwQWtSUVFrenhEQ2w5NGRjS3ZPTHlfOFNLSWxScTBaa2VTcUNGUWZ5U1E?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
+              "quelle": "Börse Online",
+              "zeit": "2026-12-22T17:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.313844,
+          "aktie_spez_pct": -0.714389,
+          "cap_abstand_pct": -4.6125,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.02030737913747771,
+          "iv": 25.007436055499678,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,35 % (−0,26 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro)."
         }
       ],
       "wochen": [
@@ -15338,29 +15716,29 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 74.33,
-          "basis_schnitt": 76.81,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": -1.240965,
-          "z_schluss": 74.33,
-          "z_woche_pct": -0.321845,
-          "basis_schluss": 76.81,
-          "basis_woche_pct": -0.800723,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 74.2,
+          "basis_schnitt": 76.56,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": -1.41369,
+          "z_schluss": 74.07,
+          "z_woche_pct": -0.670511,
+          "basis_schluss": 76.31,
+          "basis_woche_pct": -1.446468,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     },
     {
-      "stand": "2026-12-22T00:17:17+01:00",
+      "stand": "2026-12-22T22:42:39+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -15381,20 +15759,20 @@
         }
       },
       "aktuell": {
-        "z_geld": 71.88,
-        "z_brief": 71.93,
-        "max_ertrag_eur": 3.12,
-        "max_ertrag_pct": 4.34056761268782,
-        "delta": 0.4021948169462384,
+        "z_geld": 71.77,
+        "z_brief": 71.8,
+        "max_ertrag_eur": 3.23,
+        "max_ertrag_pct": 4.500487668942461,
+        "delta": 0.4209419111494831,
         "delta_berechnet": true,
-        "discount_pct": 6.353339408931125,
-        "cap_abstand_pct": 2.413333333333336,
+        "discount_pct": 5.910103525095012,
+        "cap_abstand_pct": 1.7466666666666697,
         "seit_start": {
           "bezug_datum": "2026-11-27",
-          "z_eur": -0.98,
-          "z_pct": -1.345045,
-          "basis_pct": -6.930813,
-          "dax_pct": 1.427358
+          "z_eur": -1.09,
+          "z_pct": -1.49602,
+          "basis_pct": -7.536653,
+          "dax_pct": 2.110813
         }
       },
       "fortschritt": {
@@ -17390,6 +17768,69 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat −0,18 % (−0,13 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-22",
+          "phase": "lauf",
+          "z_geld": 71.77,
+          "z_brief": 71.8,
+          "z_quelle": "emittent",
+          "basis": 76.31,
+          "dax": 25963.41,
+          "z_pct": -0.153033,
+          "basis_pct": -0.650957,
+          "dax_pct": 0.673837,
+          "dz": -0.11,
+          "delta": 0.420942,
+          "beta": 0.094136,
+          "effekt_markt": 0.020509,
+          "effekt_aktie": -0.23098,
+          "effekt_zeit": 0.021954,
+          "effekt_rest": 0.078517,
+          "haupttreiber": "Aktie selbst",
+          "auffaellig": false,
+          "z_score": -0.503428,
+          "text": "Das Zertifikat fiel von 71,88 € auf 71,77 € (−0,11 € oder −0,15 %). Die Beiersdorf-Aktie fiel um 0,65 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,06 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,42 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,21 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,23 €).",
+          "verdikt": "Im normalen Rauschen",
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose 2027: Banken sind gespalten",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-22T10:29:47+01:00",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNlBoU3RzS3EzWWVHSWJQRnhuVlZSdkc2WFJERnJNWk5ORDF1ZVBLMzRCRDZYWDNrWnhYNzE2RmNZbkVkQ2dMN3BlbjZFeGpyT0lpcWJyMVA4ZkVWVUhQb3FLOW1sQmQ3TWU1STNB?oc=5",
+              "kategorie": "Prognose",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Jefferies kappt das Kursziel auf 74 Euro",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-22T05:22:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUtvQXgyRXFCNDRWZVNlZURDRklCS1kxdDBZN2xld1NZd3NVbHdIVXE5MGNEanRSekJoVDI2ME1nX3ZNUGRqbS1lN09nQWxCb0F2SHhVMUwyVGNBbGEzR3BRYllhVUdFREh2Z0RKRHJJNzRFWFdVWVkySVRiZjJBSmpodGJwQWtSUVFrenhEQ2w5NGRjS3ZPTHlfOFNLSWxScTBaa2VTcUNGUWZ5U1E?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
+              "quelle": "Börse Online",
+              "zeit": "2026-12-22T17:15:00+01:00",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
+          "effekt_basis": -0.210471,
+          "aktie_spez_pct": -0.714389,
+          "cap_abstand_pct": 1.746667,
+          "delta_geschaetzt": false,
+          "beta_geschaetzt": false,
+          "theta_tag": 0.021953692591978324,
+          "iv": 26.14315358526522,
+          "kz_berechnet": true,
+          "spruenge": [],
+          "zusammenfassung": "Zertifikat −0,15 % (−0,11 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro)."
         }
       ],
       "wochen": [
@@ -17447,60 +17888,60 @@
         {
           "woche": "2026-W52",
           "von": "2026-12-21",
-          "bis": "2026-12-21",
-          "tage": 1,
+          "bis": "2026-12-22",
+          "tage": 2,
           "unvollstaendig": true,
-          "z_schnitt": 71.88,
-          "basis_schnitt": 76.81,
-          "dax_schnitt": 25789.63,
-          "z_vorwoche_pct": -0.674331,
-          "z_schluss": 71.88,
-          "z_woche_pct": -0.18053,
-          "basis_schluss": 76.81,
-          "basis_woche_pct": -0.800723,
-          "dax_schluss": 25789.63,
-          "dax_woche_pct": 1.201287
+          "z_schnitt": 71.825,
+          "basis_schnitt": 76.56,
+          "dax_schnitt": 25876.52,
+          "z_vorwoche_pct": -0.750332,
+          "z_schluss": 71.77,
+          "z_woche_pct": -0.333287,
+          "basis_schluss": 76.31,
+          "basis_woche_pct": -1.446468,
+          "dax_schluss": 25963.41,
+          "dax_woche_pct": 1.883219
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-22T00:17:17+01:00"
+        "meldung": "",
+        "letzter_lauf": "2026-12-22T22:42:39+01:00"
       }
     }
   ],
   "status": {
     "ok": true,
     "meldung": "",
-    "letzter_lauf": "2026-12-22T00:17:17+01:00",
+    "letzter_lauf": "2026-12-22T22:42:39+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": ""
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": ""
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": ""
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": ""
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-21) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": ""
       }
     }
   },
