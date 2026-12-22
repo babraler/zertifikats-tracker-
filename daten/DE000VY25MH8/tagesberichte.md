@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 22.12.2026
+
+Zertifikat −0,15 % (−0,11 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie Prognose 2027: Banken sind gespalten](https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNlBoU3RzS3EzWWVHSWJQRnhuVlZSdkc2WFJERnJNWk5ORDF1ZVBLMzRCRDZYWDNrWnhYNzE2RmNZbkVkQ2dMN3BlbjZFeGpyT0lpcWJyMVA4ZkVWVUhQb3FLOW1sQmQ3TWU1STNB?oc=5) (AktienCheck.de, 22.12. 10:29, Prognose)
+- [Beiersdorf Aktie: Jefferies kappt das Kursziel auf 74 Euro](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUtvQXgyRXFCNDRWZVNlZURDRklCS1kxdDBZN2xld1NZd3NVbHdIVXE5MGNEanRSekJoVDI2ME1nX3ZNUGRqbS1lN09nQWxCb0F2SHhVMUwyVGNBbGEzR3BRYllhVUdFREh2Z0RKRHJJNzRFWFdVWVkySVRiZjJBSmpodGJwQWtSUVFrenhEQ2w5NGRjS3ZPTHlfOFNLSWxScTBaa2VTcUNGUWZ5U1E?oc=5) (Börse Express, 22.12. 05:22, Analyst/Kursziel)
+- [Beiersdorf Market-Perform (Bernstein Research) 22.12.2026 \| Analyse](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9pOEJoNjJaa2lzRHBnbWZFVDU0UzYxRWtjTEFsTEhrZjN5eUFTa1FrZlgwaEl4T3YtY1JGQlRKenRoWnJONzcwRFUyRjlHN3VxcDJwdDBlQ1NBblVqdWZhcy1tOElDa1lZQ25mTHpBSHVvcjZNSEliN3p3ZFBRdVVPNFRYdVJTYUxlQUtR?oc=5) (Finanzen.net, 22.12. 15:44, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Was bewegt den DAX? Zinsen, Wall Street und Nerven](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16QlplQUpFYm52NElEaFZDUjBKa0VkdURRX2NmSVNrRlppNHVmazB2clRvakJDT1owUW5iMW5vT0lwTUpEd0g2NzN2RnNSVjMzY3BDY1VXYUc3b2JGVlE?oc=5) (AktienCheck.de, 22.12. 12:11, Makro)
+- [Börsenstart Europa - 22.12. - AT 20 stark +0,95 %](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0owd1JWb2NzOURRYjJuNVhpRWFta1RiTlZyWlIwZVFEVUlDUVRtUVdOczVOTTYyN1RETG9rNU1YakZ3TC0xeHJqUENmN1FTSjE0a3ZRbUtWRXJqWldRVnMxZHBYdktGTGVDcmJNR1U2Wnl5LWliUGpXYzUwMG1sbHlkX2VQS0JzY3JaaXQ0Q0o1a2ZoYWxuYi03emp4VTE5QTZ4VmxwVnpuMFB6STVFQVpFUUx4QQ?oc=5) (wallstreetONLINE, 22.12. 10:00, Sonstiges, eher positiv)
+- [DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnBLWUVFUmthVExWUlZwbUxvM0kzTXhjVE1uMUFyTGtEOFdWZm5za0x2Q0dGMmJVVldYUW9pQkZDZEwzcDl2NkpaV0pfRmx0dExhbk13ZTAxUXE1ZEd3c3gydFVNbG9mYTQ2ZEJ6ODdQVU5iMFZsRnNZTE9yLWdQaG11TDRtQ0NEQ09seWxHdjludWtiNkRaWVRRVi1vMmVkWl92d19QRjJkMGpCaEI1ZXJLMVpuZ3FEYi01Rm9ScVg4LWlOak9lSHZzRnBWdw?oc=5) (Börse Online, 22.12. 17:15, Analyst/Kursziel)
+
 ## Montag, 21.12.2026
 
 Zertifikat −0,18 % (−0,13 €), Beiersdorf-Aktie −0,80 %, DAX +1,20 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Kursziele von 67 bis 82 Euro – wie viel Nivea-Erholung steckt im Kurs von 76 Euro?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Börsen Update Europa - 21.12. - MDAX stark +1,33 %“ (wallstreetONLINE, eher positiv, passt zur Bewegung des DAX).
