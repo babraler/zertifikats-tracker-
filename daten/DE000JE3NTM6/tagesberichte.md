@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 23.12.2026
+
+Zertifikat +0,04 % (+0,06 €), SAP-Aktie +1,25 %, DAX +1,36 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: Analyst Dickson rät Kunden zum Abwarten“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen“ (T-Online, Prognose, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu SAP**
+
+- [SAP Aktie: Analyst Dickson rät Kunden zum Abwarten](https://news.google.com/rss/articles/CBMijAFBVV95cUxNR1hUTVBaRGdNUmRQbUNJQV83OGVneXN5bmFybGVzeUhhb19IeTBUb04tUUtOMEpVZ1lMYkNEWHBya2QzMmppSC1ncmJPR2lkV2xYa0VRbDh3NG1NemhwOWV5R0FKWG1ZNUZsc3lsRUtwV2NPNjBVUVoxZlVKN05YaVFOR0d0S1ZiUlB1dQ?oc=5) (Finanztrends, 23.12. 13:14, Analyst/Kursziel)
+- [SAP-Aktie: Pigment-Übernahme könnte neuen Wachstumsschub bringen](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVRKNWRNVFFtdlpLNTZ0cmVoVXZYS0ZodHhPYlNkTmJmaHZ6YW9XbnpIWUpBbHVEOGtqNEhGM1NnNWhuLWFFUW82NkhCUzl3Wl9WWlliMWZZU0NRczc2T2ttbDJFQlR2Z2s4NTZQVW0zVzd1d0hGcUdtYV9kV1czVWJiT1YwS25pV3RVWmVkNmhzaUVtYnZB?oc=5) (sharedeals.de, 23.12. 10:59, Übernahme/Beteiligung)
+- [SAP-Aktie bleibt in der Handelsspanne, während überverkaufte Signale auf eine nachlassende Verkaufsdynamik hindeuten](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMThfVnNVT0I2dXJFb1FvTFJsNXd6MVhvNjVpVXQybU5ocHpaWk03WWtnWGRRTmg2SGllckVpQWZ3WWM0cGpqc0YwSzZZdXRNd0xtSzJET1l3ODNQU2RkZnRPd0htdzczblRLTWhDc3U2cy1naVlRWE9jRDVMdkI4TGFWQ0VDR1VuN0ZUaml1STZMdw?oc=5) (Traders Union, 23.12. 09:41, Übernahme/Beteiligung)
+
+**Schlagzeilen zum Markt**
+
+- [WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkVfT2xfbEp1ODNjX3E5VUpBb1p2MWNNZVZxLXVMeTRHSndEQk1fVlRIcExKVlVQczJTejc2S0FJVFVBbzZyU2NYWFNjRVBjNy1NXzdPRVg5MUdIeU10Y2xvV2FQX3R6T2xCS2h5QVh6X2xEZzUzMmVTb0JXRDlQdzdzcDZXWmJFb28wTXJ1ajBNaGZUZkdULUFmVXZ3cUdlZmd1WnE2UjVhYmw4R1kzdVZPRWdsRVhoYnNFY2gybkZ4STBDanptTDFudTBaS21OcXc?oc=5) (T-Online, 23.12. 15:38, Prognose, eher positiv)
+- [Geldregen für Aktionäre: Dax-Konzerne planen Rekord-Dividenden von 66,8 Milliarden Euro](https://news.google.com/rss/articles/CBMipwFBVV95cUxORnhHcVVWYlJoZGxTSFRRaWdPN3M5OHdWTEpMQXdaV0pKX1pNa1dCTV9XYVJBRE5pZ3dMNXp6d04wU1RyQnNHWjBlMnMwejBURnM0UVRCakxUTWdLU21uWFBhLTU0RGEtMUNFb1p4UHhDOHVCSzdyV1BPRkdUMU5lRFFoTE9HTmpZMlZPTXhoOGNTTDNOaUZHVmMteDU0WG1FNHFtTDVWNA?oc=5) (Frankfurter Rundschau, 23.12. 12:40, Dividende/Rückkauf, eher positiv)
+- [Dividenden-Rekord für Dax-Aktionäre erwartet für Geschäftsjahr 2026](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTQxMlZDRjM3ejJWNV9VZzIxOEVOdmw0UVFCQm82WmFJbXJHMUdpNHVEVVpGU3hTV1ZrNmNIQk9QaERkOUhXWF9PbGdFUVFqa2YzNU4zVVlielBDaXF2SUhYM09oNURBT0NEd1M1VDJYdlRNR1hYMTM4QVNDOUx0SmdCMHIzUkZGSDJoLWxWXzFDN25EZEs2SHBIaVUzMmgzdjloSko0OVA0RFVxZHY4OGV4aksybmZyUUo3Zmhkd1pnUkFmWS1nUS1YeTRzTGg1U3VsTXp6Z0E0cFNWRTFJUHZYNUpxM0JWUnRySFVB?oc=5) (Manager Magazin, 23.12. 12:11, Dividende/Rückkauf, eher positiv)
+
 ## Dienstag, 22.12.2026
 
 Zertifikat −0,07 % (−0,10 €), SAP-Aktie −1,27 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP-Übernahmepoker: Bringt Pigment 2027 den KI-Schub?“ (AktienCheck.de, Übernahme/Beteiligung). Gesamtmarkt: „DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein“ (Börse Online, Analyst/Kursziel).

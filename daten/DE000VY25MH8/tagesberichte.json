@@ -2013,5 +2013,83 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-23": {
+  "datum": "2026-12-23",
+  "phase": "lauf",
+  "zusammenfassung": "Zertifikat −0,01 % (−0,01 €), Beiersdorf-Aktie −0,13 %, DAX +1,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie DAX Verlierer: Schwacher Lauf geht weiter – Hält die 200-Tage-Linie?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen“ (T-Online, Prognose, eher positiv, passt zur Bewegung des DAX).",
+  "kurse": {
+   "z_geld": 71.76,
+   "basis": 76.21,
+   "dax": 26315.72,
+   "z_pct": -0.013933,
+   "basis_pct": -0.131044,
+   "dax_pct": 1.356948,
+   "dz": -0.01,
+   "haupttreiber": "Aktie selbst",
+   "verdikt": "Marktbewegung",
+   "auffaellig": false
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Beiersdorf Aktie DAX Verlierer: Schwacher Lauf geht weiter – Hält die 200-Tage-Linie?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-22T18:09:32+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFlwSVpvVXVWOXhEX1pFZTdlRUhHU1M3TGIzMmxyNF9salcxcW9hY3FKcjVLVEl6RnFhaXd0aC13alNxNjBhTWFyemZlN1RBLUdiUTFIOWx4QkVkNnNuLW15bzY1U04zc1M1QkxrWTNYaWNGR1RMRXBkeWtVRThicWFVNW5DLVM3TU1hU00tVl9ZdHBLdVRXSUNMVFZ3QUcybGFYTl8tblJETGc?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": true
+   },
+   {
+    "titel": "Beiersdorf-Aktie: Unveränderter Start in den Handelstag",
+    "quelle": "WELT",
+    "zeit": "2026-12-23T11:02:22+01:00",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHJnZnQteVQ2aENFT1BzUGlzcUFlSzBNb05tdTZqcjRMZW0za1I2azAzaEU5X0J6eUZrZ05UOWhZMjUzem5PNHZHZnVQMEtmT2tJYmdIWS1YNEcxaGd1Y0ExeW94aENCd0FkZnhDdnVmSEktdWdxZnhqeERzZGFWcTZtX3g4MkhNMUlWbVZQTlhSREFLVEp6OE83c2J3cjMxZHp4SkxNVkJ3WDdLdmdUSFd1ZGVqXzROMHhCV0lSamFYcjNwT3VJ?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Beiersdorf Porträt: Geschichte, Eigentümer und Aktie",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-23T09:38:33+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMWhkUUZwUnpzQVhOUXNoR0lUWmFHbElNQ1BxeDVXb0p5ZEpfRG15LTQ2eWlLSE00b09HUjA2WWdWQl9ydDNYZTNGNGM2X1NmaFdDS2RiOHdKb1lPbmRN?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen",
+    "quelle": "T-Online",
+    "zeit": "2026-12-23T15:38:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkVfT2xfbEp1ODNjX3E5VUpBb1p2MWNNZVZxLXVMeTRHSndEQk1fVlRIcExKVlVQczJTejc2S0FJVFVBbzZyU2NYWFNjRVBjNy1NXzdPRVg5MUdIeU10Y2xvV2FQX3R6T2xCS2h5QVh6X2xEZzUzMmVTb0JXRDlQdzdzcDZXWmJFb28wTXJ1ajBNaGZUZkdULUFmVXZ3cUdlZmd1WnE2UjVhYmw4R1kzdVZPRWdsRVhoYnNFY2gybkZ4STBDanptTDFudTBaS21OcXc?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Dax-Rekord 2027 erwartet: Analysten sehen Index bei 28.900 Punkten",
+    "quelle": "sharedeals.de",
+    "zeit": "2026-12-23T13:04:41+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakhzbVdwTHdkX3lUWEZ1bUt5ZzJfYU52WmxYQjBSNWpkUWRXaFJqQkpZdmtMeEtNTGplZ2cyWUMzR2NKcG5BT3hBZW9OMlpacjF6WWJiNUtKbFhIVXdsSDRvUlI0am82WnNWNzVWRTZ6Q1RDWDZkTVBVOU5UbW5YdjFaX1VNZnpVbzlCTnZmbXdpQm9CR0J1MjFCWEY3bG5MNEE?oc=5",
+    "kategorie": "Analyst/Kursziel",
+    "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Unternehmenserfolge: Studie: Rekord-Dividenden für DAX-Aktionäre",
+    "quelle": "n-tv.de",
+    "zeit": "2026-12-23T12:58:32+01:00",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQU9EakNUVHM1U0F6b3p4SFdwOXlYdE0wM0NvMUhQZWZRRXUxZjgwNlBBVGNHQUt1Z1ROZjBxemVEX2xhaVJ1aTlYWEJDbjlGakFwaHdhcGtpSW5PNFdtSHRINThKdlRrN2NMSGUtYTl5YnR0TGpxTHA1aHlBeDRDMFlCOVFoZjBZcDRrRkVibE0?oc=5",
+    "kategorie": "Dividende/Rückkauf",
+    "richtung": "positiv",
+    "passt": true
+   }
+  ],
+  "nachrichten_gesamt": 30,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

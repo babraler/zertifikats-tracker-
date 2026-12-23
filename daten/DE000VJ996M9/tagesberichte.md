@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 23.12.2026
+
+Zertifikat +0,08 % (+0,06 €), Beiersdorf-Aktie −0,13 %, DAX +1,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie DAX Verlierer: Schwacher Lauf geht weiter – Hält die 200-Tage-Linie?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen“ (T-Online, Prognose, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie DAX Verlierer: Schwacher Lauf geht weiter – Hält die 200-Tage-Linie?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFlwSVpvVXVWOXhEX1pFZTdlRUhHU1M3TGIzMmxyNF9salcxcW9hY3FKcjVLVEl6RnFhaXd0aC13alNxNjBhTWFyemZlN1RBLUdiUTFIOWx4QkVkNnNuLW15bzY1U04zc1M1QkxrWTNYaWNGR1RMRXBkeWtVRThicWFVNW5DLVM3TU1hU00tVl9ZdHBLdVRXSUNMVFZ3QUcybGFYTl8tblJETGc?oc=5) (AktienCheck.de, 22.12. 18:09, Sonstiges, eher negativ)
+- [Beiersdorf-Aktie: Unveränderter Start in den Handelstag](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHJnZnQteVQ2aENFT1BzUGlzcUFlSzBNb05tdTZqcjRMZW0za1I2azAzaEU5X0J6eUZrZ05UOWhZMjUzem5PNHZHZnVQMEtmT2tJYmdIWS1YNEcxaGd1Y0ExeW94aENCd0FkZnhDdnVmSEktdWdxZnhqeERzZGFWcTZtX3g4MkhNMUlWbVZQTlhSREFLVEp6OE83c2J3cjMxZHp4SkxNVkJ3WDdLdmdUSFd1ZGVqXzROMHhCV0lSamFYcjNwT3VJ?oc=5) (WELT, 23.12. 11:02, Sonstiges)
+- [Beiersdorf Porträt: Geschichte, Eigentümer und Aktie](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMWhkUUZwUnpzQVhOUXNoR0lUWmFHbElNQ1BxeDVXb0p5ZEpfRG15LTQ2eWlLSE00b09HUjA2WWdWQl9ydDNYZTNGNGM2X1NmaFdDS2RiOHdKb1lPbmRN?oc=5) (AktienCheck.de, 23.12. 09:38, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkVfT2xfbEp1ODNjX3E5VUpBb1p2MWNNZVZxLXVMeTRHSndEQk1fVlRIcExKVlVQczJTejc2S0FJVFVBbzZyU2NYWFNjRVBjNy1NXzdPRVg5MUdIeU10Y2xvV2FQX3R6T2xCS2h5QVh6X2xEZzUzMmVTb0JXRDlQdzdzcDZXWmJFb28wTXJ1ajBNaGZUZkdULUFmVXZ3cUdlZmd1WnE2UjVhYmw4R1kzdVZPRWdsRVhoYnNFY2gybkZ4STBDanptTDFudTBaS21OcXc?oc=5) (T-Online, 23.12. 15:38, Prognose, eher positiv)
+- [Dax-Rekord 2027 erwartet: Analysten sehen Index bei 28.900 Punkten](https://news.google.com/rss/articles/CBMiogFBVV95cUxNakhzbVdwTHdkX3lUWEZ1bUt5ZzJfYU52WmxYQjBSNWpkUWRXaFJqQkpZdmtMeEtNTGplZ2cyWUMzR2NKcG5BT3hBZW9OMlpacjF6WWJiNUtKbFhIVXdsSDRvUlI0am82WnNWNzVWRTZ6Q1RDWDZkTVBVOU5UbW5YdjFaX1VNZnpVbzlCTnZmbXdpQm9CR0J1MjFCWEY3bG5MNEE?oc=5) (sharedeals.de, 23.12. 13:04, Analyst/Kursziel, eher positiv)
+- [Unternehmenserfolge: Studie: Rekord-Dividenden für DAX-Aktionäre](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQU9EakNUVHM1U0F6b3p4SFdwOXlYdE0wM0NvMUhQZWZRRXUxZjgwNlBBVGNHQUt1Z1ROZjBxemVEX2xhaVJ1aTlYWEJDbjlGakFwaHdhcGtpSW5PNFdtSHRINThKdlRrN2NMSGUtYTl5YnR0TGpxTHA1aHlBeDRDMFlCOVFoZjBZcDRrRkVibE0?oc=5) (n-tv.de, 23.12. 12:58, Dividende/Rückkauf, eher positiv)
+
 ## Dienstag, 22.12.2026
 
 Zertifikat −0,12 % (−0,09 €), Beiersdorf-Aktie −0,65 %, DAX +0,67 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose 2027: Banken sind gespalten“ (AktienCheck.de, Prognose). Gesamtmarkt: „Was bewegt den DAX? Zinsen, Wall Street und Nerven“ (AktienCheck.de, Makro).
