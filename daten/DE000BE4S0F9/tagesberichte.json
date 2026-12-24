@@ -5,7 +5,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie Prognose 2026 & Kursziel von Analysten“ (Börse Express, Analyst/Kursziel). Gesamtmarkt: „DAX: Rücksetzer nach dem Rekordhoch“ (AktienCheck.de, eher positiv).",
   "kurse": {
    "z_geld": null,
-   "basis": 210.75,
+   "basis": 210.4,
    "dax": 25779.88,
    "z_pct": null,
    "basis_pct": null,
@@ -83,7 +83,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie: JPMorgan setzt auf produktive KI und hebt Kursziel an“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv). Gesamtmarkt: „Börse: DAX-Ausblick, Was diese Woche wichtig wird“ (tagesschau.de, Prognose).",
   "kurse": {
    "z_geld": null,
-   "basis": 211.65,
+   "basis": 211.63,
    "dax": 26265.26,
    "z_pct": null,
    "basis_pct": null,
@@ -161,7 +161,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie: JPMorgan hebt Kursziel auf 275 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv). Gesamtmarkt: „DAX aktuell: Enge Spanne nach Kurssprung – Ausbruch voraus?“ (IG, eher positiv).",
   "kurse": {
    "z_geld": null,
-   "basis": 209.95,
+   "basis": 210.13,
    "dax": 26395.49,
    "z_pct": null,
    "basis_pct": null,
@@ -239,7 +239,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie: JPMorgan erhöht Kursziel auf 275 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv). Gesamtmarkt: „US-Inflationsdaten können DAX nicht stoppen: Steht die Rheinmetall-Aktie vor dem nächsten Abverkauf?“ (BörsenNEWS.de, Makro).",
   "kurse": {
    "z_geld": null,
-   "basis": 210.95,
+   "basis": 210.68,
    "dax": 26647.95,
    "z_pct": null,
    "basis_pct": null,
@@ -317,7 +317,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: Rückkauf-Maschine läuft weiter!“ (Kapitalmarktexperten, Dividende/Rückkauf). Gesamtmarkt: „Woher kommt die Rekordlaune beim DAX?“ (tagesschau.de, eher positiv).",
   "kurse": {
    "z_geld": null,
-   "basis": 212.55,
+   "basis": 212.1,
    "dax": 26813.26,
    "z_pct": null,
    "basis_pct": null,
@@ -395,7 +395,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie: Kurs erholt sich“ (WELT). Gesamtmarkt: „Dax-Kurs trotzt dem Nvidia-Crash: Drei Favoriten nach dem Rekord“ (WirtschaftsWoche, eher positiv).",
   "kurse": {
    "z_geld": null,
-   "basis": 213.45,
+   "basis": 213.48,
    "dax": 26747.74,
    "z_pct": null,
    "basis_pct": null,
@@ -473,7 +473,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktie: UBS hebt Kursziel auf 215 Euro“ (ad-hoc-news.de, Analyst/Kursziel, eher positiv). Gesamtmarkt: „So startet der DAX in die Woche - Gold, Bitcoin, Nvidia, Trump, Amazon, SpaceX, Toyota“ (Börse Online, Makro).",
   "kurse": {
    "z_geld": null,
-   "basis": 213.4,
+   "basis": 213.38,
    "dax": 26641.07,
    "z_pct": null,
    "basis_pct": null,
@@ -551,7 +551,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP Aktienanalyse: Rekord-Auftragsbestand, Vorstandsabgang, KI-Angst – wer gewinnt das Tauziehen um Europas Softwareriesen?“ (AktienCheck.de, Personalie, eher positiv). Gesamtmarkt: „Zalando trotzt dem DAX-Abverkauf: BlackRock erhöht Beteiligung“ (BörsenNEWS.de, Übernahme/Beteiligung, eher positiv).",
   "kurse": {
    "z_geld": null,
-   "basis": 201.5,
+   "basis": 201.3,
    "dax": 26079.62,
    "z_pct": null,
    "basis_pct": null,
@@ -629,7 +629,7 @@
   "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie fällt auf Vierwochentief – doch Analysten sehen 243 Euro“ (Investing.com Deutsch, Analyst/Kursziel, eher negativ). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum.",
   "kurse": {
    "z_geld": 193.715,
-   "basis": 193.92,
+   "basis": 194.36,
    "dax": 25751.72,
    "z_pct": null,
    "basis_pct": null,
@@ -676,13 +676,13 @@
  "2026-11-19": {
   "datum": "2026-11-19",
   "phase": "vorlauf",
-  "zusammenfassung": "Zertifikat −1,95 % (−3,79 €), SAP-Aktie −3,29 %, DAX −0,97 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie).",
+  "zusammenfassung": "Zertifikat −1,95 % (−3,79 €), SAP-Aktie −3,51 %, DAX −0,97 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie).",
   "kurse": {
    "z_geld": 189.93,
    "basis": 187.54,
    "dax": 25501.95,
    "z_pct": -1.953901,
-   "basis_pct": -3.290017,
+   "basis_pct": -3.508952,
    "dax_pct": -0.969916,
    "dz": -3.785,
    "haupttreiber": "Aktie selbst",

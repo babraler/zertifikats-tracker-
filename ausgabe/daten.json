@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-24T00:46:56+01:00",
+  "stand": "2026-12-24T22:38:12+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-24T00:46:56+01:00",
+      "stand": "2026-12-24T22:38:12+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -3234,8 +3234,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-24T00:46:56+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-24) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "letzter_lauf": "2026-12-24T22:38:12+01:00"
       }
     },
     {
@@ -3288,7 +3288,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 208.65,
+          "basis": 208.5,
           "dax": 25633.79,
           "z_pct": null,
           "basis_pct": null,
@@ -3323,7 +3323,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 215.35,
+          "basis": 216.4,
           "dax": 25383.62,
           "z_pct": null,
           "basis_pct": null,
@@ -3358,7 +3358,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 214.4,
+          "basis": 214.3,
           "dax": 25150.5,
           "z_pct": null,
           "basis_pct": null,
@@ -3393,7 +3393,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 212.25,
+          "basis": 212.6,
           "dax": 25445.62,
           "z_pct": null,
           "basis_pct": null,
@@ -3463,7 +3463,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 211.2,
+          "basis": 211.55,
           "dax": 25691.63,
           "z_pct": null,
           "basis_pct": null,
@@ -3498,7 +3498,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 208.9,
+          "basis": 208.78,
           "dax": 26061.8,
           "z_pct": null,
           "basis_pct": null,
@@ -3533,7 +3533,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 211.25,
+          "basis": 211.8,
           "dax": 25804.73,
           "z_pct": null,
           "basis_pct": null,
@@ -3603,7 +3603,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 206.65,
+          "basis": 206.23,
           "dax": 25917.71,
           "z_pct": null,
           "basis_pct": null,
@@ -3638,7 +3638,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 214.3,
+          "basis": 214.88,
           "dax": 26473.38,
           "z_pct": null,
           "basis_pct": null,
@@ -3673,7 +3673,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 215.75,
+          "basis": 216.78,
           "dax": 26334.9,
           "z_pct": null,
           "basis_pct": null,
@@ -3708,7 +3708,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 210.75,
+          "basis": 210.4,
           "dax": 25779.88,
           "z_pct": null,
           "basis_pct": null,
@@ -3743,7 +3743,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 211.65,
+          "basis": 211.63,
           "dax": 26265.26,
           "z_pct": null,
           "basis_pct": null,
@@ -3778,7 +3778,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 209.95,
+          "basis": 210.13,
           "dax": 26395.49,
           "z_pct": null,
           "basis_pct": null,
@@ -3813,7 +3813,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 210.95,
+          "basis": 210.68,
           "dax": 26647.95,
           "z_pct": null,
           "basis_pct": null,
@@ -3848,7 +3848,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 212.55,
+          "basis": 212.1,
           "dax": 26813.26,
           "z_pct": null,
           "basis_pct": null,
@@ -3883,7 +3883,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 213.45,
+          "basis": 213.48,
           "dax": 26747.74,
           "z_pct": null,
           "basis_pct": null,
@@ -3918,7 +3918,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 213.4,
+          "basis": 213.38,
           "dax": 26641.07,
           "z_pct": null,
           "basis_pct": null,
@@ -3953,7 +3953,7 @@
           "z_geld": null,
           "z_brief": null,
           "z_quelle": null,
-          "basis": 201.5,
+          "basis": 201.3,
           "dax": 26079.62,
           "z_pct": null,
           "basis_pct": null,
@@ -3988,13 +3988,13 @@
           "z_geld": 193.715,
           "z_brief": null,
           "z_quelle": "historie",
-          "basis": 193.92,
+          "basis": 194.36,
           "dax": 25751.72,
           "z_pct": null,
           "basis_pct": null,
           "dax_pct": null,
           "dz": null,
-          "delta": 0.961248,
+          "delta": 0.914222,
           "beta": null,
           "effekt_markt": null,
           "effekt_aktie": null,
@@ -4011,8 +4011,8 @@
           "cap_abstand_pct": null,
           "delta_geschaetzt": null,
           "beta_geschaetzt": null,
-          "theta_tag": 0.006123776436680828,
-          "iv": 13.866092722431183,
+          "theta_tag": 0.014395365271610672,
+          "iv": 17.372614164484546,
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „SAP-Aktie fällt auf Vierwochentief – doch Analysten sehen 243 Euro“ (Investing.com Deutsch, Analyst/Kursziel, eher negativ). Zum Gesamtmarkt gab es keine Schlagzeile im Zeitraum."
@@ -4026,19 +4026,19 @@
           "basis": 187.54,
           "dax": 25501.95,
           "z_pct": -1.953901,
-          "basis_pct": -3.290017,
+          "basis_pct": -3.508952,
           "dax_pct": -0.969916,
           "dz": -3.785,
-          "delta": 0.961248,
+          "delta": 0.914222,
           "beta": 1.0,
-          "effekt_markt": -1.807973,
-          "effekt_aktie": -4.324788,
-          "effekt_zeit": 0.006124,
-          "effekt_rest": 2.341637,
+          "effekt_markt": -1.723425,
+          "effekt_aktie": -4.511566,
+          "effekt_zeit": 0.014395,
+          "effekt_rest": 2.435595,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
           "z_score": null,
-          "text": "Das Zertifikat fiel von 193,72 € auf 189,93 € (−3,78 € oder −1,95 %). Die SAP-Aktie fiel um 3,29 %, der DAX fiel um 0,97 %; davon entfallen rechnerisch etwa −0,97 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,96 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −6,13 € an, der Zeitwert trug +0,01 € bei. Haupttreiber des Tages: Aktie selbst (−4,32 €).",
+          "text": "Das Zertifikat fiel von 193,72 € auf 189,93 € (−3,78 € oder −1,95 %). Die SAP-Aktie fiel um 3,51 %, der DAX fiel um 0,97 %; davon entfallen rechnerisch etwa −0,97 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,91 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −6,23 € an, der Zeitwert trug +0,01 € bei. Haupttreiber des Tages: Aktie selbst (−4,51 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -4069,8 +4069,8 @@
               "passt": null
             }
           ],
-          "effekt_basis": -6.132761,
-          "aktie_spez_pct": -2.320101,
+          "effekt_basis": -6.234991,
+          "aktie_spez_pct": -2.539037,
           "cap_abstand_pct": -14.680861,
           "delta_geschaetzt": false,
           "beta_geschaetzt": true,
@@ -4078,7 +4078,7 @@
           "iv": null,
           "kz_berechnet": false,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −1,95 % (−3,79 €), SAP-Aktie −3,29 %, DAX −0,97 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie)."
+          "zusammenfassung": "Zertifikat −1,95 % (−3,79 €), SAP-Aktie −3,51 %, DAX −0,97 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „SAP Aktie Prognose: Analysten sehen im Schnitt rund 244 Euro, die Aktie fällt auf 194 - Wie viel KI-Angst steckt jetzt im Kurs?“ (AktienCheck.de, Analyst/Kursziel, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Vorstandsgehälter: Frauen holen auf, doch im DAX bleibt die Lücke“ (Merkur, Personalie)."
         },
         {
           "datum": "2026-11-20",
@@ -5308,15 +5308,15 @@
           "dax_pct": 1.438763,
           "dz": 4.66,
           "delta": 1.0,
-          "beta": 0.882991,
-          "effekt_markt": 2.269724,
-          "effekt_aktie": 2.320276,
+          "beta": 0.888825,
+          "effekt_markt": 2.284719,
+          "effekt_aktie": 2.305281,
           "effekt_zeit": 0.0,
           "effekt_rest": 0.07,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
-          "z_score": 0.947296,
-          "text": "Das Zertifikat stieg von 181,29 € auf 185,95 € (+4,66 € oder +2,57 %). Die SAP-Aktie stieg um 2,57 %, der DAX stieg um 1,44 %; davon entfallen rechnerisch etwa +1,27 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +4,59 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (+2,32 €).",
+          "z_score": 0.928685,
+          "text": "Das Zertifikat stieg von 181,29 € auf 185,95 € (+4,66 € oder +2,57 %). Die SAP-Aktie stieg um 2,57 %, der DAX stieg um 1,44 %; davon entfallen rechnerisch etwa +1,28 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +4,59 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (+2,31 €).",
           "verdikt": "Marktbewegung",
           "nachrichten": [
             {
@@ -5348,7 +5348,7 @@
             }
           ],
           "effekt_basis": 4.59,
-          "aktie_spez_pct": 1.298711,
+          "aktie_spez_pct": 1.290317,
           "cap_abstand_pct": -16.632546,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
@@ -5377,15 +5377,15 @@
           "dax_pct": 1.254099,
           "dz": 3.67,
           "delta": 1.0,
-          "beta": 0.956448,
-          "effekt_markt": 2.198049,
-          "effekt_aktie": 1.321951,
+          "beta": 0.962354,
+          "effekt_markt": 2.211622,
+          "effekt_aktie": 1.308378,
           "effekt_zeit": 0.0,
           "effekt_rest": 0.15,
           "haupttreiber": "DAX-Bewegung",
           "auffaellig": false,
-          "z_score": 0.524072,
-          "text": "Das Zertifikat stieg von 185,95 € auf 189,62 € (+3,67 € oder +1,97 %). Die SAP-Aktie stieg um 1,92 %, der DAX stieg um 1,25 %; davon entfallen rechnerisch etwa +1,20 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +3,52 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,20 €).",
+          "z_score": 0.512149,
+          "text": "Das Zertifikat stieg von 185,95 € auf 189,62 € (+3,67 € oder +1,97 %). Die SAP-Aktie stieg um 1,92 %, der DAX stieg um 1,25 %; davon entfallen rechnerisch etwa +1,21 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +3,52 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,21 €).",
           "verdikt": "Marktbewegung",
           "nachrichten": [
             {
@@ -5417,7 +5417,7 @@
             }
           ],
           "effekt_basis": 3.52,
-          "aktie_spez_pct": 0.721392,
+          "aktie_spez_pct": 0.713985,
           "cap_abstand_pct": -15.031163,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
@@ -5440,15 +5440,15 @@
           "dax_pct": 1.201287,
           "dz": 2.55,
           "delta": 1.0,
-          "beta": 0.989895,
-          "effekt_markt": 2.220971,
-          "effekt_aktie": 1.019029,
+          "beta": 0.995893,
+          "effekt_markt": 2.234429,
+          "effekt_aktie": 1.005571,
           "effekt_zeit": 0.0,
           "effekt_rest": -0.69,
           "haupttreiber": "DAX-Bewegung",
           "auffaellig": false,
-          "z_score": 0.402382,
-          "text": "Das Zertifikat stieg von 189,62 € auf 192,17 € (+2,55 € oder +1,34 %). Die SAP-Aktie stieg um 1,73 %, der DAX stieg um 1,20 %; davon entfallen rechnerisch etwa +1,19 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +3,24 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,22 €).",
+          "z_score": 0.392123,
+          "text": "Das Zertifikat stieg von 189,62 € auf 192,17 € (+2,55 € oder +1,34 %). Die SAP-Aktie stieg um 1,73 %, der DAX stieg um 1,20 %; davon entfallen rechnerisch etwa +1,20 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +3,24 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,23 €).",
           "verdikt": "Marktbewegung",
           "nachrichten": [
             {
@@ -5480,7 +5480,7 @@
             }
           ],
           "effekt_basis": 3.24,
-          "aktie_spez_pct": 0.545606,
+          "aktie_spez_pct": 0.538401,
           "cap_abstand_pct": -13.557163,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
@@ -5503,15 +5503,15 @@
           "dax_pct": 0.673837,
           "dz": -2.28,
           "delta": 1.0,
-          "beta": 1.012031,
-          "effekt_markt": 1.295762,
-          "effekt_aktie": -3.715762,
+          "beta": 1.018114,
+          "effekt_markt": 1.303549,
+          "effekt_aktie": -3.723549,
           "effekt_zeit": 0.0,
           "effekt_rest": 0.14,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
-          "z_score": -1.468493,
-          "text": "Das Zertifikat fiel von 192,17 € auf 189,89 € (−2,28 € oder −1,19 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,68 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −2,42 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (−3,72 €).",
+          "z_score": -1.453351,
+          "text": "Das Zertifikat fiel von 192,17 € auf 189,89 € (−2,28 € oder −1,19 %). Die SAP-Aktie fiel um 1,27 %, der DAX stieg um 0,67 %; davon entfallen rechnerisch etwa +0,69 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −2,42 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (−3,72 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -5543,7 +5543,7 @@
             }
           ],
           "effekt_basis": -2.42,
-          "aktie_spez_pct": -1.955561,
+          "aktie_spez_pct": -1.95966,
           "cap_abstand_pct": -14.658114,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
@@ -5566,15 +5566,15 @@
           "dax_pct": 1.356948,
           "dz": 2.29,
           "delta": 1.0,
-          "beta": 0.979057,
-          "effekt_markt": 2.492189,
-          "effekt_aktie": -0.152189,
+          "beta": 0.985237,
+          "effekt_markt": 2.507919,
+          "effekt_aktie": -0.167919,
           "effekt_zeit": 0.0,
           "effekt_rest": -0.05,
           "haupttreiber": "DAX-Bewegung",
           "auffaellig": false,
-          "z_score": -0.059753,
-          "text": "Das Zertifikat stieg von 189,89 € auf 192,18 € (+2,29 € oder +1,21 %). Die SAP-Aktie stieg um 1,25 %, der DAX stieg um 1,36 %; davon entfallen rechnerisch etwa +1,33 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +2,34 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,49 €).",
+          "z_score": -0.065194,
+          "text": "Das Zertifikat stieg von 189,89 € auf 192,18 € (+2,29 € oder +1,21 %). Die SAP-Aktie stieg um 1,25 %, der DAX stieg um 1,36 %; davon entfallen rechnerisch etwa +1,34 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +2,34 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+2,51 €).",
           "verdikt": "Marktbewegung",
           "nachrichten": [
             {
@@ -5606,7 +5606,7 @@
             }
           ],
           "effekt_basis": 2.34,
-          "aktie_spez_pct": -0.081129,
+          "aktie_spez_pct": -0.089514,
           "cap_abstand_pct": -13.593558,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
@@ -5722,13 +5722,13 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-24T00:46:56+01:00"
       }
     },
     {
-      "stand": "2026-12-24T00:46:56+01:00",
+      "stand": "2026-12-24T22:38:12+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -8446,8 +8446,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-24T00:46:56+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-24) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "letzter_lauf": "2026-12-24T22:38:12+01:00"
       }
     },
     {
@@ -11168,8 +11168,8 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-24T00:46:56+01:00"
       }
     },
@@ -13735,8 +13735,8 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-24T00:46:56+01:00"
       }
     },
@@ -16110,8 +16110,8 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-24T00:46:56+01:00"
       }
     },
@@ -18345,44 +18345,44 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-24T00:46:56+01:00"
       }
     }
   ],
   "status": {
-    "ok": true,
-    "meldung": "",
-    "letzter_lauf": "2026-12-24T00:46:56+01:00",
+    "ok": false,
+    "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
+    "letzter_lauf": "2026-12-24T22:38:12+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-24) kein Handelstag, letzter Handelstag 2026-12-23."
       },
       "DE000BE4S0F9": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-24) kein Handelstag, letzter Handelstag 2026-12-23."
       },
       "DE000VY26180": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VJ996M9": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VY25L94": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VY25MH8": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-23) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       }
     }
   },
