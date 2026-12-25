@@ -1,5 +1,5 @@
 {
   "ok": true,
-  "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-25) kein Handelstag, letzter Handelstag 2026-12-23.",
-  "letzter_lauf": "2026-12-25T22:39:24+01:00"
+  "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23.",
+  "letzter_lauf": "2026-12-26T00:29:03+01:00"
 }
