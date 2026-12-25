@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-25T22:39:24+01:00",
+  "stand": "2026-12-26T00:29:03+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-25T22:39:24+01:00",
+      "stand": "2026-12-26T00:29:03+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 46,
+        "tag": 47,
         "tage_gesamt": 70,
         "woche": 7
       },
@@ -3234,8 +3234,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-25) kein Handelstag, letzter Handelstag 2026-12-23.",
-        "letzter_lauf": "2026-12-25T22:39:24+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "letzter_lauf": "2026-12-26T00:29:03+01:00"
       }
     },
     {
@@ -3277,7 +3277,7 @@
         }
       },
       "fortschritt": {
-        "tag": 36,
+        "tag": 37,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -5728,7 +5728,7 @@
       }
     },
     {
-      "stand": "2026-12-25T22:39:24+01:00",
+      "stand": "2026-12-26T00:29:03+01:00",
       "produkt": {
         "isin": "DE000UN3TQH3",
         "wkn": "UN3TQH",
@@ -5766,7 +5766,7 @@
         }
       },
       "fortschritt": {
-        "tag": 36,
+        "tag": 37,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -8446,8 +8446,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-25) kein Handelstag, letzter Handelstag 2026-12-23.",
-        "letzter_lauf": "2026-12-25T22:39:24+01:00"
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "letzter_lauf": "2026-12-26T00:29:03+01:00"
       }
     },
     {
@@ -8489,7 +8489,7 @@
         }
       },
       "fortschritt": {
-        "tag": 36,
+        "tag": 37,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -11212,7 +11212,7 @@
         }
       },
       "fortschritt": {
-        "tag": 33,
+        "tag": 34,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -13779,7 +13779,7 @@
         }
       },
       "fortschritt": {
-        "tag": 26,
+        "tag": 27,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -16154,7 +16154,7 @@
         }
       },
       "fortschritt": {
-        "tag": 26,
+        "tag": 27,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -18354,11 +18354,11 @@
   "status": {
     "ok": false,
     "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-    "letzter_lauf": "2026-12-25T22:39:24+01:00",
+    "letzter_lauf": "2026-12-26T00:29:03+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-25) kein Handelstag, letzter Handelstag 2026-12-23."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23."
       },
       "DE000BE4S0F9": {
         "ok": false,
@@ -18366,7 +18366,7 @@
       },
       "DE000UN3TQH3": {
         "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-25) kein Handelstag, letzter Handelstag 2026-12-23."
+        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23."
       },
       "DE000VY26180": {
         "ok": false,
