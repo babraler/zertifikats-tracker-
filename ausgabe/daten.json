@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-26T00:29:03+01:00",
+  "stand": "2026-12-27T18:04:18+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-26T00:29:03+01:00",
+      "stand": "2026-12-27T18:04:18+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 47,
+        "tag": 48,
         "tage_gesamt": 70,
         "woche": 7
       },
@@ -3234,8 +3234,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23.",
-        "letzter_lauf": "2026-12-26T00:29:03+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-27) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "letzter_lauf": "2026-12-27T18:04:18+01:00"
       }
     },
     {
@@ -3277,7 +3277,7 @@
         }
       },
       "fortschritt": {
-        "tag": 37,
+        "tag": 38,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -5766,7 +5766,7 @@
         }
       },
       "fortschritt": {
-        "tag": 37,
+        "tag": 38,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -8445,8 +8445,8 @@
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23.",
+        "ok": false,
+        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261223.16.30.mund.csv.gz ist (noch) nicht abrufbar.",
         "letzter_lauf": "2026-12-26T00:29:03+01:00"
       }
     },
@@ -8489,7 +8489,7 @@
         }
       },
       "fortschritt": {
-        "tag": 37,
+        "tag": 38,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -11212,7 +11212,7 @@
         }
       },
       "fortschritt": {
-        "tag": 34,
+        "tag": 35,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -13779,7 +13779,7 @@
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -16154,7 +16154,7 @@
         }
       },
       "fortschritt": {
-        "tag": 27,
+        "tag": 28,
         "tage_gesamt": 70,
         "woche": 4
       },
@@ -18353,20 +18353,20 @@
   ],
   "status": {
     "ok": false,
-    "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-    "letzter_lauf": "2026-12-26T00:29:03+01:00",
+    "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261223.16.30.mund.csv.gz ist (noch) nicht abrufbar. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
+    "letzter_lauf": "2026-12-27T18:04:18+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-27) kein Handelstag, letzter Handelstag 2026-12-23."
       },
       "DE000BE4S0F9": {
         "ok": false,
         "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000UN3TQH3": {
-        "ok": true,
-        "meldung": "Kurse von UniCredit, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2026-12-26) kein Handelstag, letzter Handelstag 2026-12-23."
+        "ok": false,
+        "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261223.16.30.mund.csv.gz ist (noch) nicht abrufbar."
       },
       "DE000VY26180": {
         "ok": false,
