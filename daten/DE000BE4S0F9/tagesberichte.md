@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 28.12.2026
+
+Zertifikat +0,96 % (+1,85 €), SAP-Aktie +0,83 %, DAX +0,52 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP ADR Aktie: Pigment-Übernahme soll rund 3 Mrd. Euro kosten“ (Goldesel.de, Übernahme/Beteiligung). Gesamtmarkt: „Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?“ (AktienCheck.de, Makro).
+
+**Schlagzeilen zu SAP**
+
+- [SAP ADR Aktie: Pigment-Übernahme soll rund 3 Mrd. Euro kosten](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcklFaGdtN2lrRkRhNjRSUEtyczVqZk9RNlFQRFFLTGxnN0RrYzBJX2RfRUg0VklPMlJpYS1wZWFBVFRMRXZiMGEzWEJVdGtMUHZpa1pKWnduLXpDbWFBV0hnZnU1NEM4dUNreUN2VU1kWC1yQzY4WmlNbjExUVJUdFlDU2o5OWRlT3dsVk16aHRTdEJkNXc?oc=5) (Goldesel.de, 28.12. 12:03, Übernahme/Beteiligung)
+- [SAP Aktie: Die Gewinnprognose für das Jahr steht](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DUFpIbE9iMXB1b3Y5MTY3NWZlOXpqSVNOa3U0NmNCWk1mdHlxVmhGeS1Gd1N4ZWV1OHZiVlhNVHNYY0Y1dTFhN2pTOVhjSUZwdHp3dm1UQ0htb2huSFloRjhpcGk0NnhOVlhuLU80Um1QMWlfalM4T2h5OW55UTQ?oc=5) (Finanztrends, 28.12. 09:43, Prognose)
+- [EQS-PVR: SAP SE: Veröffentlichung gemäß § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ1F4dlE4T2pteE9qV0FxMWFiZmFreFF5cVFZbmM2eWUzSWJnVG9tN0pBRTk5NV9HZ2J6SVBucHN3bGlRb0tTSlRKZk85UGRXUW1BQUZuczQ2V2t5V2tfMzlzNWRDUzJ5c0l0dFFORFA2elVFRHEybGRJTXRwZ1lKWENGVGpleG5yVlVRRXN1cEYzM18yN1lLT0JTa0V0bDg4UVZIYW1VZVBDTnpDTllXNHpBZlFTblhNRDI5YjQ5bUhhY0U0aWZEQkk5ZFo0bWZyRE9SQ1FfODUxQQ?oc=5) (Finanzen.net, 28.12. 17:32, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjd0cjdSMlQwVTFwVjNJQl9ZTXowUGNIYi1sMkZUaUVwWmg4N05iQTBFelhWUHBfUXV6YXVrTkZuV3RIbTZqemZlZ0RJOThKRENzLTdvM2JEaEJhcTVWM19iNHJtZjBINjVodkU2QjNCQmFEN3QtM21seDZjR3cxNEpFZWFzb2Vyelk3MEtzWmtLb3d0MkhR?oc=5) (AktienCheck.de, 28.12. 17:34, Makro)
+- [So verteilt sich die Rekord-Dividende 2027 auf deutsche Dax-Firmen](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmthQ3dzNk5XeGZpOXZkd3ZUcU9uU2hhbjNDV25RcEFqZTEzR0xrdmkyUHQxak1wSXhqQUdoUk43QVR2RHZ1N0tFQTVlUVZPa28tU0FXeXdqSkl5Z0tnZWlMcl96bVNnN0RDblpqLTJHSlE0QllObXN5azZTa01qZQ?oc=5) (das investment, 28.12. 13:30, Dividende/Rückkauf, eher positiv)
+- [WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV2szcW1PMjcwQV9WeXZlM3F1R2Zoa0lTTy1VUmhyVVIxUWFRU3U0U0xPVlFxckJTU0N1MS1YN25XMEp3WTNNNjYyd19lbWF4V2hWUmFsMUpOblRrN0ptaUlrb21tVFRHRjRFZFByQnVucy10UjE4TnpyS3lsS1VlcVFZT0ZvV2ZmMEYxSVIzdGlqOHVvN2tEOU1uQ25OV2ZaakRmVm0yQkhGc0RpVGJGVmlrQjBIODBYdTBSN2FGSzVJcVpKU2xZOWt2bHJqME5iN3FvOEhlaVZ0Y3hmbjNGcjZadlVNQkRDelR1a09jSTlhNTZ6?oc=5) (Comdirect, 28.12. 05:50, Prognose, eher positiv)
+
 ## Mittwoch, 23.12.2026
 
 Zertifikat +1,21 % (+2,29 €), SAP-Aktie +1,25 %, DAX +1,36 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu SAP: „SAP Aktie: Analyst Dickson rät Kunden zum Abwarten“ (Finanztrends, Analyst/Kursziel). Gesamtmarkt: „WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen“ (T-Online, Prognose, eher positiv, passt zur Bewegung des DAX).

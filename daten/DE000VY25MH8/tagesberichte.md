@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Montag, 28.12.2026
+
+Zertifikat +0,20 % (+0,14 €), Beiersdorf-Aktie +0,35 %, DAX +0,52 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Daimler Truck-Aktie zieht an, Beiersdorf rutscht ab: DAX-Ausblick“ (sharedeals.de, Prognose). Gesamtmarkt: „Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?“ (AktienCheck.de, Makro).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Daimler Truck-Aktie zieht an, Beiersdorf rutscht ab: DAX-Ausblick](https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1FIcEhrOGhncE1WTTZvMngtYkVhcThvZE5EZ1MxNFlMeUk2RUdSeXFCMEw4WmIwVnkwREVneFVwYV9iSF91dzFuZEZMY1ZpUzFRZEVQS3RLSnFyOFdTNWZ0VHFYR3NPMUpKUFp1QjNGd0hxbHdZTl94MC1tbGJwalE5ZXcwU3lERXNrZkJaUGtxYU5L?oc=5) (sharedeals.de, 28.12. 07:30, Prognose)
+- [Beiersdorf-Aktie: Was steckt hinter den jüngsten Schlagzeilen?](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnlNemsxZW53aVJrcVc2MHpkeFJXZlhld1AwSWNwQ0JzUFBXOUJLMi1SOF9KenVfRmRscnFpT194eXJGRjhmRkhFWllhNnlGZ0xEdzVmcWM0dDYyOE56NS1UREMtR3NuZlVqeTF2X1J5c2F6eDU4cE96RzU2d1l4MkhYb2ZaTm03bjBBdkFtdlI1S0lLTEJPcXN2TmNCaG41OW51N0JJV040R0tIOS1QZXVjeW4?oc=5) (wallstreetONLINE, 28.12. 11:30, Sonstiges)
+- [EQS-CMS: Beiersdorf Aktiengesellschaft: Bekanntmachung gemäß Art. 5 Abs. 1 lit. b) der Verordnung (EU) Nr. 596/2014 und Art. 2 Abs. 2 und 3 der Delegierten Verordnung (EU) Nr. 2016/1052](https://news.google.com/rss/articles/CBMivAJBVV95cUxOX1o2cnRPQXhzY1dvR0JNSkM5N25RWUktMmhtcmhZVDBJMnN0YUxZUmtXa3laYnl6cGVsTkI3WWYzeDA1TjhvdXNRMkNUclI2WDNlM2F6MTZ0d0FmMWVEUUlHRlAyRjMxYWRtMW12TVZPcmJ6Q2dOTnloTXVXU3NUZUVMZFVUQzRfSTVHaHA4ak5NOWlENFFSR0xKckN6OVpfQ2Vya0c3clZNeE0tV3lDczM1Wnl2Tm1Ud1AtM0RWRmVuYnMyUWx1dTRncGJZWTBuZTktV1BDTmRoNXZzZFJGSDFfMzVzNFdGZGhyMVNtSjB2MkgwT1VfRU1RUG9HZ0JtbHZKVnkwdTJ3TDZ6SndiLXUwRnlCTUJoRUN3YW9lMy1JcEdYc0JPZllubncxalVYWkpNZGJIWDQ5ZTdv0gHCAkFVX3lxTFB6SWtVMF84WUV2bXRpT3pSS2VzbnhYYlBydmNKU19jbjY2ekc3MTRjNU9BQUZFVFBXLWdZMlNFYTlYcDY1ZTk5bWxXSlNWM3RGU3hobDNrcXZpSHNfM1lpNVpta0ltbWd3Tm5qYW5ZOWU1cFdyekVmTmtvNzZkd2N2U2N3aHd3NDAzTTZOV0QxLTJOZWEwRU9Ka1ZkZUVjN3dabXZHbThnUGxtTTlBR2s2a1c0S21HT3hBV2FfR1Z5S3Y4TU9KWHFqSnhRc0Q0OEFzOUJZLTFhSGc4ZGZaS2J0azI2UC0zUEVsMUlfNkV2M2h3TWdib3JqUnc3bXVHOGtBa2NCY0FOTFNsWkpUYlBkelFFOXFheGdnM1VDOHJpUmJQVGRYeVpWY2NQT1dyRjlQOExva01PRWVGUDFmTWd1d2c?oc=5) (boerse.de, 28.12. 11:21, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjd0cjdSMlQwVTFwVjNJQl9ZTXowUGNIYi1sMkZUaUVwWmg4N05iQTBFelhWUHBfUXV6YXVrTkZuV3RIbTZqemZlZ0RJOThKRENzLTdvM2JEaEJhcTVWM19iNHJtZjBINjVodkU2QjNCQmFEN3QtM21seDZjR3cxNEpFZWFzb2Vyelk3MEtzWmtLb3d0MkhR?oc=5) (AktienCheck.de, 28.12. 17:34, Makro)
+- [So verteilt sich die Rekord-Dividende 2027 auf deutsche Dax-Firmen](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmthQ3dzNk5XeGZpOXZkd3ZUcU9uU2hhbjNDV25RcEFqZTEzR0xrdmkyUHQxak1wSXhqQUdoUk43QVR2RHZ1N0tFQTVlUVZPa28tU0FXeXdqSkl5Z0tnZWlMcl96bVNnN0RDblpqLTJHSlE0QllObXN5azZTa01qZQ?oc=5) (das investment, 28.12. 13:30, Dividende/Rückkauf, eher positiv)
+- [WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV2szcW1PMjcwQV9WeXZlM3F1R2Zoa0lTTy1VUmhyVVIxUWFRU3U0U0xPVlFxckJTU0N1MS1YN25XMEp3WTNNNjYyd19lbWF4V2hWUmFsMUpOblRrN0ptaUlrb21tVFRHRjRFZFByQnVucy10UjE4TnpyS3lsS1VlcVFZT0ZvV2ZmMEYxSVIzdGlqOHVvN2tEOU1uQ25OV2ZaakRmVm0yQkhGc0RpVGJGVmlrQjBIODBYdTBSN2FGSzVJcVpKU2xZOWt2bHJqME5iN3FvOEhlaVZ0Y3hmbjNGcjZadlVNQkRDelR1a09jSTlhNTZ6?oc=5) (Comdirect, 28.12. 05:50, Prognose, eher positiv)
+
 ## Mittwoch, 23.12.2026
 
 Zertifikat −0,01 % (−0,01 €), Beiersdorf-Aktie −0,13 %, DAX +1,36 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Marktbewegung. Zu Beiersdorf: „Beiersdorf Aktie DAX Verlierer: Schwacher Lauf geht weiter – Hält die 200-Tage-Linie?“ (AktienCheck.de, eher negativ, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „WOCHENAUSBLICK: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen“ (T-Online, Prognose, eher positiv, passt zur Bewegung des DAX).
