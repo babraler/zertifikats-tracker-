@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-  "letzter_lauf": "2026-12-27T18:04:18+01:00"
+  "ok": true,
+  "meldung": "Vor Xetra-Schluss: nur Schlusskurse der Vortage gespeichert, die Kurse von heute folgen am Abend.",
+  "letzter_lauf": "2026-12-28T13:29:19+01:00"
 }
