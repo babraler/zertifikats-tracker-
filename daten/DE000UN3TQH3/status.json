@@ -1,5 +1,5 @@
 {
   "ok": false,
   "meldung": "onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-28 keinen Quote in der 1 h vor 17:30.",
-  "letzter_lauf": "2026-12-29T03:32:01+01:00"
+  "letzter_lauf": "2026-12-29T04:13:17+01:00"
 }
