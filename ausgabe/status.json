@@ -1,15 +1,15 @@
 {
   "ok": false,
   "meldung": "DE000UN3TQH3: onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-28 keinen Quote in der 1 h vor 17:30.",
-  "letzter_lauf": "2026-12-28T19:57:02+01:00",
+  "letzter_lauf": "2026-12-29T01:48:31+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
-      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+      "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000BE4S0F9": {
       "ok": true,
-      "meldung": ""
+      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000UN3TQH3": {
       "ok": false,
@@ -17,19 +17,19 @@
     },
     "DE000VY26180": {
       "ok": true,
-      "meldung": ""
+      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VJ996M9": {
       "ok": true,
-      "meldung": ""
+      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VY25L94": {
       "ok": true,
-      "meldung": ""
+      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     },
     "DE000VY25MH8": {
       "ok": true,
-      "meldung": ""
+      "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-28) gespeichert, die Kurse von heute folgen am Abend."
     }
   }
 }
