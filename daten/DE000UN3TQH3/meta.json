@@ -12,14 +12,14 @@
     "basis_art": null
   },
   "kennzahlen": {
-    "max_ertrag_eur": 2.45,
-    "max_ertrag_pct": 1.5550618851158289,
-    "discount_pct": 16.995735270889277
+    "max_ertrag_eur": 1.92,
+    "max_ertrag_pct": 1.214574898785417,
+    "discount_pct": 18.12532366649404
   },
   "abruf": {
-    "datum": "2026-12-26",
-    "handelstag": "2026-12-23",
-    "zeit": "2026-12-26T00:29:03+01:00"
+    "datum": "2026-12-29",
+    "handelstag": "2026-12-29",
+    "zeit": "2026-12-29T23:27:32+01:00"
   },
-  "quelle": "unicredit"
+  "quelle": "gettex"
 }
