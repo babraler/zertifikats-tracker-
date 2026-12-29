@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 29.12.2026
+
+Zertifikat −0,38 % (−0,27 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Montag, 28.12.2026
 
 Zertifikat +0,20 % (+0,14 €), Beiersdorf-Aktie +0,35 %, DAX +0,52 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Daimler Truck-Aktie zieht an, Beiersdorf rutscht ab: DAX-Ausblick“ (sharedeals.de, Prognose). Gesamtmarkt: „Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?“ (AktienCheck.de, Makro).

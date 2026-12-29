@@ -2,6 +2,10 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 29.12.2026
+
+Zertifikat +0,12 % (+0,18 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+
 ## Montag, 28.12.2026
 
 Zertifikat +0,17 % (+0,25 €), SAP-Aktie +0,83 %, DAX +0,52 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP ADR Aktie: Pigment-Übernahme soll rund 3 Mrd. Euro kosten“ (Goldesel.de, Übernahme/Beteiligung). Gesamtmarkt: „Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?“ (AktienCheck.de, Makro).

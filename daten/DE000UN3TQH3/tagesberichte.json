@@ -2492,5 +2492,27 @@
   ],
   "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
+ },
+ "2026-12-29": {
+  "datum": "2026-12-29",
+  "phase": "lauf",
+  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "kurse": {
+   "z_geld": 158.08,
+   "basis": 193.1,
+   "dax": 26513.71,
+   "z_pct": null,
+   "basis_pct": null,
+   "dax_pct": null,
+   "dz": null,
+   "haupttreiber": null,
+   "verdikt": null,
+   "auffaellig": null
+  },
+  "spruenge": [],
+  "nachrichten_unternehmen": [],
+  "nachrichten_markt": [],
+  "nachrichten_gesamt": 0,
+  "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }

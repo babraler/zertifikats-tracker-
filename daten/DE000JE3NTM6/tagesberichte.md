@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Dienstag, 29.12.2026
+
+Zertifikat +0,09 % (+0,13 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen).
+
+**Schlagzeilen zu SAP**
+
+- [Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTRTdGVPQmFKSWpKaVF4T1BRbzl2Nk5CU28zLXNzcHhxaVh0enlLMjQwdDFMR2dsbjBvNm1nQ1U4c3BPWWlLWGZJelYyaG0zaTZIbE84NmJNbm5GUlpvejgwbkhCSGlzcHotelg4RDliUmw3NXNKVUNCRmdPMWNtLXBXck5PWnNISVdrMXRiTHJIRW5kTHhELUlLbm8tZFYweUE?oc=5) (AktienCheck.de, 29.12. 12:41, Sonstiges, eher positiv)
+- [SAP-Aktie legt dank Käuferunterstützung und starkem Intraday-Momentum zu](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWdPczZDdVdhZlAzbkVFOXNhT3RrTWFpVmgzNnd1Uk14eURTeTlkc2FTYzVjTlZvTFFRQk03WkRnVmF6eDJPblZCTWxvVGRhMEV6MFZldDdENXFUZkRrQzl0YUFrdmxoTlRWNDJkdEJha25RczY5VkVoUno0VXk2SjNFVnp2blBfOGxlaw?oc=5) (Traders Union, 29.12. 09:43, Sonstiges, eher positiv)
+- [SAP Aktie Prognose: Konsens-Kursziel 244 Euro bei 192 Euro Kurs, Gewinn 2027 auf 8,40 Euro geschätzt – was muss der 28. Januar liefern?](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2dzX2RLX0EwZkwzNnBLcWcxeWozZlBGWXJ3NWNXX3BxMjhvclVaUVpKZFhkWDBZZFJrMFBnc2VGalJaVWtZdVR0ejZXU04yM0VwcDlsNVF1bmdTOVpRU3NVdU1XRVB5NVNZTzBnb1AwamhfUTJIa29XWnQybjZwY0hNUmlBeUtxcWtCbi1Tc1h3UmZVVlZReWRDMWJOUDFkemltVUdTM2ZjczFua3c?oc=5) (AktienCheck.de, 28.12. 21:30, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXRXQ29BczBEOW1Bdnc4aFBVOUFGVkR4YVM4OFZnTTJ2d2NPcDVYdmVWRXBBbHR2M1R6YllLa2RqUXVQeUh1R2pXM0d2cm5DMXhzNHlERGs2cVp2MFZTXzlPUl9uc2gxYTNFbksyaGgycmpMNHVRQjJycWt5aVROc1JfQWJaUVdNMmc?oc=5) (AktienCheck.de, 29.12. 15:13, Quartalszahlen)
+- [Trotz Krise und Jobabbau: Dax-Konzerne schütten immer mehr Dividende aus](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdW1YZnRtSGc5bFdFR3pZeldIYWlaWXlFOHZVdFJrbUV4cnRwanphUm41MjNIOS1MUlM4UXhpNmVUWGhlME8zVFI0RlI4OGpEck9xcWRZdWlPbHBZQXhNX1F0akhZNGhoY0hLNU5iRjBMUnVzaWdGaHRhcWJkVWItLVA5TmtUSXhvQTFVUUtIS2dDS2g4aXMyVkdCSmJsc0FEdXQ5bUNTNERMc3VZLWttMkpwNmtQWmtxV3NXdA?oc=5) (Merkur.de, 29.12. 09:35, Dividende/Rückkauf)
+- [DAX Prognose 2027: Banken sehen 27.500 bis 28.800 Punkte – welche DAX-Aktien profitieren am meisten vom erwarteten Gewinnplus? Fünf Konzerne liefern die Hälfte](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWVhWDc3Wll0Ym5BRFVTNkNweU5KS0NBRTh6UjVneWFOVmV2VTZCRW1jNDB1TDg0V25SbXo2SWRMZ0syVUMxZ0R4X3BWZ2x3cEx5OVR6NXYxRDg2b0d1LWx6SG92Uy1GZmZTazNpYXpIQXBqYzRocE1oamRDTDlqUFdLWVBwczBsMEdYTTRB?oc=5) (AktienCheck.de, 29.12. 07:40, Prognose)
+
 ## Montag, 28.12.2026
 
 Zertifikat +0,19 % (+0,27 €), SAP-Aktie +0,83 %, DAX +0,52 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu SAP: „SAP ADR Aktie: Pigment-Übernahme soll rund 3 Mrd. Euro kosten“ (Goldesel.de, Übernahme/Beteiligung). Gesamtmarkt: „Inflation Dezember: Tankrabatt wirkt noch, der Sprung kommt erst danach – was die Daten vom 5. Januar für den DAX verraten?“ (AktienCheck.de, Makro).
