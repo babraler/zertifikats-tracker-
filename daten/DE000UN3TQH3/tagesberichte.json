@@ -2496,7 +2496,7 @@
  "2026-12-29": {
   "datum": "2026-12-29",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Für diesen Tag wurden keine Schlagzeilen abgerufen.",
+  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen).",
   "kurse": {
    "z_geld": 158.08,
    "basis": 193.1,
@@ -2510,9 +2510,65 @@
    "auffaellig": null
   },
   "spruenge": [],
-  "nachrichten_unternehmen": [],
-  "nachrichten_markt": [],
-  "nachrichten_gesamt": 0,
+  "nachrichten_unternehmen": [
+   {
+    "titel": "Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-29T12:41:46+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTRTdGVPQmFKSWpKaVF4T1BRbzl2Nk5CU28zLXNzcHhxaVh0enlLMjQwdDFMR2dsbjBvNm1nQ1U4c3BPWWlLWGZJelYyaG0zaTZIbE84NmJNbm5GUlpvejgwbkhCSGlzcHotelg4RDliUmw3NXNKVUNCRmdPMWNtLXBXck5PWnNISVdrMXRiTHJIRW5kTHhELUlLbm8tZFYweUE?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": null
+   },
+   {
+    "titel": "SAP Aktie: Absturz auf Rang 73 im EY-Börsenranking – fällt Europa im KI-Zeitalter zurück?",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-29T11:20:31+01:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjdkMGZReDdoM25CVThKT3JPaE1fcUdpdldGa3ladHQ0X3F5OWladExuQ2tLbTRRbmpsWmNLclE3X3Z1NEpCSG1BU3RSMEMwazhTcU80QnJtdUpEZDFmUi16bE9TcXlpakVoVjhjd19fMkl1cXBZY2trYWxRRTBhaHZVNk5rcV9VOXBNb1ltU19oUGF4UkVpTEdIQnJqUnpON3lzM1RMVExndVQ0ZU85WA?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "negativ",
+    "passt": null
+   },
+   {
+    "titel": "SAP-Aktie legt dank Käuferunterstützung und starkem Intraday-Momentum zu",
+    "quelle": "Traders Union",
+    "zeit": "2026-12-29T09:43:41+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWdPczZDdVdhZlAzbkVFOXNhT3RrTWFpVmgzNnd1Uk14eURTeTlkc2FTYzVjTlZvTFFRQk03WkRnVmF6eDJPblZCTWxvVGRhMEV6MFZldDdENXFUZkRrQzl0YUFrdmxoTlRWNDJkdEJha25RczY5VkVoUno0VXk2SjNFVnp2blBfOGxlaw?oc=5",
+    "kategorie": "Sonstiges",
+    "richtung": "positiv",
+    "passt": null
+   }
+  ],
+  "nachrichten_markt": [
+   {
+    "titel": "DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-29T15:13:19+01:00",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXRXQ29BczBEOW1Bdnc4aFBVOUFGVkR4YVM4OFZnTTJ2d2NPcDVYdmVWRXBBbHR2M1R6YllLa2RqUXVQeUh1R2pXM0d2cm5DMXhzNHlERGs2cVp2MFZTXzlPUl9uc2gxYTNFbksyaGgycmpMNHVRQjJycWt5aVROc1JfQWJaUVdNMmc?oc=5",
+    "kategorie": "Quartalszahlen",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "Trotz Krise und Jobabbau: Dax-Konzerne schütten immer mehr Dividende aus",
+    "quelle": "Merkur.de",
+    "zeit": "2026-12-29T09:35:00+01:00",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdW1YZnRtSGc5bFdFR3pZeldIYWlaWXlFOHZVdFJrbUV4cnRwanphUm41MjNIOS1MUlM4UXhpNmVUWGhlME8zVFI0RlI4OGpEck9xcWRZdWlPbHBZQXhNX1F0akhZNGhoY0hLNU5iRjBMUnVzaWdGaHRhcWJkVWItLVA5TmtUSXhvQTFVUUtIS2dDS2g4aXMyVkdCSmJsc0FEdXQ5bUNTNERMc3VZLWttMkpwNmtQWmtxV3NXdA?oc=5",
+    "kategorie": "Dividende/Rückkauf",
+    "richtung": "neutral",
+    "passt": null
+   },
+   {
+    "titel": "DAX Prognose 2027: Banken sehen 27.500 bis 28.800 Punkte – welche DAX-Aktien profitieren am meisten vom erwarteten Gewinnplus? Fünf Konzerne liefern die Hälfte",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-29T07:40:19+01:00",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWVhWDc3Wll0Ym5BRFVTNkNweU5KS0NBRTh6UjVneWFOVmV2VTZCRW1jNDB1TDg0V25SbXo2SWRMZ0syVUMxZ0R4X3BWZ2x3cEx5OVR6NXYxRDg2b0d1LWx6SG92Uy1GZmZTazNpYXpIQXBqYzRocE1oamRDTDlqUFdLWVBwczBsMEdYTTRB?oc=5",
+    "kategorie": "Prognose",
+    "richtung": "neutral",
+    "passt": null
+   }
+  ],
+  "nachrichten_gesamt": 30,
   "hinweis": "Zeitlicher Zusammenhang, kein Beweis."
  }
 }
