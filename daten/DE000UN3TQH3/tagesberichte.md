@@ -4,13 +4,13 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Mittwoch, 30.12.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).
+Zertifikat +0,06 % (+0,10 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche).
 
 **Schlagzeilen zu SAP**
 
-- [Celonis Börsengang: SAP-Prozess rückt auf September 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5) (AktienCheck.de, 30.12. 11:30, Recht/Regulierung)
 - [DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkFtREZJTWxINHlTNk13UFN5ZlE1QzV4STN0cHZZMUFnN0JpWEtfSkRMcW9WN0x6eGRVdlBvdGUyUnpZRlAzVFRtRVlYZk53UWp0ZVFRNHhROTZPTlRSbVcweDNPQ2w0THd5WVB1N01hOEV1OVpiLTVndWg4NlRxTDlHNVVVd2ZXRzNDdnNRNWNndk5kM1hEZU5NV0NHdnREb21XU1hMOGxZRXBhNHE3bDdjN0E0Sjh6VTlWWnVZVDRObFJUNTRJN0QzakdYdjhHTW9nM1ZIUQ?oc=5) (Der Aktionär, 30.12. 10:48, Sonstiges, eher positiv)
 - [SAP SE Aktie News: SAP SE steigt am Vormittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmtqTHY3cEg5TWxLVzhDNkdOb3BieHNGbm1COE9IaThHdjJ5UXRNN2ZrOXNCWnFkeUp5Zm90LTJlRUVNNUZpWC1ZVDRuVFZBYzE3X0xrR2g4UmN5SVllMHVrRjdzeGowY3haM0NwNHVneEFPbldubWczX2hqRWR3MkIxUmo1bkhZWnpUYmUxMWs?oc=5) (finanzen.ch, 30.12. 09:29, Sonstiges, eher positiv)
+- [Celonis Börsengang: SAP-Prozess rückt auf September 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5) (AktienCheck.de, 30.12. 11:30, Recht/Regulierung)
 
 **Schlagzeilen zum Markt**
 

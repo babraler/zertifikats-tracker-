@@ -2568,18 +2568,18 @@
  "2026-12-30": {
   "datum": "2026-12-30",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).",
+  "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
-   "z_geld": null,
-   "basis": null,
+   "z_geld": 76.26,
+   "basis": 75.88,
    "dax": 26632.55,
-   "z_pct": null,
-   "basis_pct": null,
-   "dax_pct": null,
-   "dz": null,
-   "haupttreiber": null,
-   "verdikt": null,
-   "auffaellig": null
+   "z_pct": 0.013115,
+   "basis_pct": 0.158395,
+   "dax_pct": 0.448221,
+   "dz": 0.01,
+   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
   },
   "spruenge": [],
   "nachrichten_unternehmen": [
@@ -2619,7 +2619,7 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZnYXZkYlJyTHJVUU9Ja0R0dEd1SnhYbi16VWgyTGx0X2JqWW14b2xoSnpXWWZLVHdETHF6SFNnVUN4OGdQaHczbGdXQ0tDaDlGTUtsNHhySkhvd3FnTG5fNmF2M0Q1VXNNN3lldWtZdkd3U1NMYnBGUGdCQWE1YTB3UmEtZUVfUnIyTVQ2cC1kY2F5MnBoNlQxVGtaV0RKWWZXMUVFTGJTTUZ3TzMtYQ?oc=5",
     "kategorie": "Makro",
     "richtung": "negativ",
-    "passt": null
+    "passt": false
    },
    {
     "titel": "Aufschläge in Frankfurt: LUS-DAX legt zu",
@@ -2628,7 +2628,7 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPandzSFZPY3dBZVNxaVhreVo1WnVKeS1uOXFHWWhvRjVnOVI3dHZVSTgzWktOSmNCOEp6RUloaml6aTJOVGgyTnJ0c0pTM0YyXzNQNENKVDd0a2EwaHhEaTZ4Rnh0aDJETEVLQU1kNjRKbTFXZmdDMlNwTkZHTEdJcHc1Q09zWU8tclEtcmk1Q19kY1BIRnc?oc=5",
     "kategorie": "Sonstiges",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    },
    {
     "titel": "Börsen Update Europa - 30.12. - DAX stark +0,29 %",
@@ -2637,7 +2637,7 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUtMOVRtRjRfN3hlVFE2NnV3U2RLSk9mQ094SWJpZGhfMFNxZmw5MER2dkxXSnBPaGtUeGtUTXAtZ3doOGY5Q052cUJueFR3dWhZQXlLOXB2ek1Ic1hjQWx3dm9nWXdaeEo4aF83Y0RnV1FxZzF5XzBvNWZLZHhjWVFDVlQyYzFXWXN0MmNnSG9RTzJiaDJNSm91dVZHYTNBTUNyeV9jY2FyVl9TZ2c?oc=5",
     "kategorie": "Sonstiges",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    }
   ],
   "nachrichten_gesamt": 30,
