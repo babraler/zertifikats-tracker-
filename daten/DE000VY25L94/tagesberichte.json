@@ -2577,17 +2577,17 @@
  "2026-12-30": {
   "datum": "2026-12-30",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
+  "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,03 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).",
   "kurse": {
    "z_geld": 73.81,
-   "basis": 75.88,
+   "basis": 75.78,
    "dax": 26632.55,
    "z_pct": 0.01355,
-   "basis_pct": 0.158395,
+   "basis_pct": 0.026399,
    "dax_pct": 0.448221,
    "dz": 0.01,
    "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
-   "verdikt": "Im normalen Rauschen",
+   "verdikt": "Marktbewegung",
    "auffaellig": false
   },
   "spruenge": [],

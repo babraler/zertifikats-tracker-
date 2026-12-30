@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-30T23:32:23+01:00",
+  "stand": "2026-12-31T00:29:59+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -24,23 +24,23 @@
       },
       "aktuell": {
         "z_geld": 140.92,
-        "z_brief": null,
+        "z_brief": 140.97,
         "max_ertrag_eur": 1.58,
         "max_ertrag_pct": 1.1212035197275139,
-        "delta": 0.0708675904364342,
+        "delta": 0.07074183769186959,
         "delta_berechnet": true,
-        "discount_pct": 27.91815856777494,
-        "cap_abstand_pct": 37.19298245614035,
+        "discount_pct": 27.93681627645436,
+        "cap_abstand_pct": 37.27719298245614,
         "seit_start": {
           "bezug_datum": "2026-11-09",
           "z_eur": 0.78,
           "z_pct": 0.556586,
-          "basis_pct": -7.621793,
+          "basis_pct": -7.56509,
           "dax_pct": 1.398387
         }
       },
       "fortschritt": {
-        "tag": 51,
+        "tag": 52,
         "tage_gesamt": 70,
         "woche": 8
       },
@@ -3240,24 +3240,24 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 140.92,
-          "z_brief": null,
+          "z_brief": 140.97,
           "z_quelle": "nachtrag",
-          "basis": 195.5,
+          "basis": 195.62,
           "dax": 26632.55,
           "z_pct": 0.078119,
-          "basis_pct": 1.242879,
+          "basis_pct": 1.305023,
           "dax_pct": 0.448221,
           "dz": 0.11,
-          "delta": 0.070868,
+          "delta": 0.070742,
           "beta": 0.981922,
-          "effekt_markt": 0.060228,
-          "effekt_aktie": 0.109854,
-          "effekt_zeit": 0.039111,
-          "effekt_rest": -0.099194,
+          "effekt_markt": 0.060121,
+          "effekt_aktie": 0.118148,
+          "effekt_zeit": 0.039135,
+          "effekt_rest": -0.107405,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
-          "z_score": 0.485464,
-          "text": "Das Zertifikat stieg von 140,81 € auf 140,92 € (+0,11 € oder +0,08 %). Die SAP-Aktie stieg um 1,24 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,44 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,07); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,11 €).",
+          "z_score": 0.523045,
+          "text": "Das Zertifikat stieg von 140,81 € auf 140,92 € (+0,11 € oder +0,08 %). Die SAP-Aktie stieg um 1,31 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,44 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,07); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,12 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -3288,16 +3288,16 @@
               "passt": true
             }
           ],
-          "effekt_basis": 0.170082,
-          "aktie_spez_pct": 0.802761,
-          "cap_abstand_pct": 37.192982,
+          "effekt_basis": 0.178269,
+          "aktie_spez_pct": 0.864905,
+          "cap_abstand_pct": 37.277193,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.03911140198223961,
-          "iv": 50.25708543759204,
+          "theta_tag": 0.039135403064989305,
+          "iv": 50.3260311549389,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,08 % (+0,11 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
+          "zusammenfassung": "Zertifikat +0,08 % (+0,11 €), SAP-Aktie +1,31 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
         }
       ],
       "wochen": [
@@ -3427,25 +3427,25 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 140.803333,
-          "basis_schnitt": 193.366667,
+          "basis_schnitt": 193.406667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.284894,
           "z_schluss": 140.92,
           "z_woche_pct": 0.363222,
-          "basis_schluss": 195.5,
-          "basis_woche_pct": 2.932659,
+          "basis_schluss": 195.62,
+          "basis_woche_pct": 2.995841,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     },
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -3472,18 +3472,18 @@
         "max_ertrag_pct": 11.116166211707618,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -1.3964194373401462,
-        "cap_abstand_pct": -11.059551430781129,
+        "discount_pct": -1.334219404968806,
+        "cap_abstand_pct": -11.004958828078793,
         "seit_start": {
           "bezug_datum": "2026-11-19",
           "z_eur": 7.89,
           "z_pct": 4.154162,
-          "basis_pct": 4.244428,
+          "basis_pct": 4.308414,
           "dax_pct": 4.433386
         }
       },
       "fortschritt": {
-        "tag": 41,
+        "tag": 42,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -5954,22 +5954,22 @@
           "z_geld": 197.82,
           "z_brief": 198.23,
           "z_quelle": "emittent",
-          "basis": 195.5,
+          "basis": 195.62,
           "dax": 26632.55,
           "z_pct": 1.098789,
-          "basis_pct": 1.242879,
+          "basis_pct": 1.305023,
           "dax_pct": 0.448221,
           "dz": 2.15,
           "delta": 1.0,
           "beta": 0.995523,
           "effekt_markt": 0.86164,
-          "effekt_aktie": 1.53836,
+          "effekt_aktie": 1.65836,
           "effekt_zeit": 0.0,
-          "effekt_rest": -0.25,
+          "effekt_rest": -0.37,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
-          "z_score": 0.611526,
-          "text": "Das Zertifikat stieg von 195,67 € auf 197,82 € (+2,15 € oder +1,10 %). Die SAP-Aktie stieg um 1,24 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,45 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +2,40 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (+1,54 €).",
+          "z_score": 0.659228,
+          "text": "Das Zertifikat stieg von 195,67 € auf 197,82 € (+2,15 € oder +1,10 %). Die SAP-Aktie stieg um 1,31 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,45 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 1,00 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +2,52 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (+1,66 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -6000,16 +6000,16 @@
               "passt": true
             }
           ],
-          "effekt_basis": 2.4,
-          "aktie_spez_pct": 0.796665,
-          "cap_abstand_pct": -11.059551,
+          "effekt_basis": 2.52,
+          "aktie_spez_pct": 0.858809,
+          "cap_abstand_pct": -11.004959,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
           "theta_tag": null,
           "iv": null,
           "kz_berechnet": false,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +1,10 % (+2,15 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
+          "zusammenfassung": "Zertifikat +1,10 % (+2,15 €), SAP-Aktie +1,31 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
         }
       ],
       "wochen": [
@@ -6122,21 +6122,21 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 195.84,
-          "basis_schnitt": 193.366667,
+          "basis_schnitt": 193.406667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 2.312622,
           "z_schluss": 197.82,
           "z_woche_pct": 2.934749,
-          "basis_schluss": 195.5,
-          "basis_woche_pct": 2.932659,
+          "basis_schluss": 195.62,
+          "basis_woche_pct": 2.995841,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     },
     {
@@ -6165,20 +6165,20 @@
         "z_brief": null,
         "max_ertrag_eur": 1.92,
         "max_ertrag_pct": 1.214574898785417,
-        "delta": 0.10519763077659472,
+        "delta": 0.10495381103279033,
         "delta_berechnet": true,
         "discount_pct": 18.12532366649404,
-        "cap_abstand_pct": 22.1875,
+        "cap_abstand_pct": 22.262500000000003,
         "seit_start": {
           "bezug_datum": "2026-11-19",
           "z_eur": 3.0101,
           "z_pct": 1.939874,
-          "basis_pct": 4.244428,
+          "basis_pct": 4.308414,
           "dax_pct": 4.433386
         }
       },
       "fortschritt": {
-        "tag": 41,
+        "tag": 42,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -8827,22 +8827,22 @@
           "z_geld": 158.18,
           "z_brief": null,
           "z_quelle": "nachtrag",
-          "basis": 195.5,
+          "basis": 195.62,
           "dax": 26632.55,
           "z_pct": 0.063259,
-          "basis_pct": 1.242879,
+          "basis_pct": 1.305023,
           "dax_pct": 0.448221,
           "dz": 0.1,
-          "delta": 0.105198,
+          "delta": 0.104954,
           "beta": 0.929932,
-          "effekt_markt": 0.08467,
-          "effekt_aktie": 0.167804,
-          "effekt_zeit": 0.05984,
-          "effekt_rest": -0.212314,
+          "effekt_markt": 0.084474,
+          "effekt_aktie": 0.180009,
+          "effekt_zeit": 0.059898,
+          "effekt_rest": -0.224382,
           "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
           "auffaellig": false,
-          "z_score": 0.49139,
-          "text": "Das Zertifikat stieg von 158,08 € auf 158,18 € (+0,10 € oder +0,06 %). Die SAP-Aktie stieg um 1,24 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,42 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,11); der Zeitwert trug +0,06 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,21 €).",
+          "z_score": 0.528356,
+          "text": "Das Zertifikat stieg von 158,08 € auf 158,18 € (+0,10 € oder +0,06 %). Die SAP-Aktie stieg um 1,31 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,42 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,10); der Zeitwert trug +0,06 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,22 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -8873,16 +8873,16 @@
               "passt": true
             }
           ],
-          "effekt_basis": 0.252474,
-          "aktie_spez_pct": 0.826064,
-          "cap_abstand_pct": 22.1875,
+          "effekt_basis": 0.264484,
+          "aktie_spez_pct": 0.888208,
+          "cap_abstand_pct": 22.2625,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.059839619507442876,
-          "iv": 45.952611921737244,
+          "theta_tag": 0.059898408461293684,
+          "iv": 46.04742299428183,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,06 % (+0,10 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
+          "zusammenfassung": "Zertifikat +0,06 % (+0,10 €), SAP-Aktie +1,31 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
         }
       ],
       "wochen": [
@@ -8995,13 +8995,13 @@
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 158.13,
-          "basis_schnitt": 193.366667,
+          "basis_schnitt": 193.406667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.442515,
           "z_schluss": 158.18,
           "z_woche_pct": 0.399873,
-          "basis_schluss": 195.5,
-          "basis_woche_pct": 2.932659,
+          "basis_schluss": 195.62,
+          "basis_woche_pct": 2.995841,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
@@ -9013,7 +9013,7 @@
       }
     },
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -9038,20 +9038,20 @@
         "z_brief": 147.99,
         "max_ertrag_eur": 2.03,
         "max_ertrag_pct": 1.371899709400555,
-        "delta": 0.09292818834119032,
+        "delta": 0.09274957410740092,
         "delta_berechnet": true,
-        "discount_pct": 24.301790281329914,
-        "cap_abstand_pct": 30.333333333333336,
+        "discount_pct": 24.348226152745113,
+        "cap_abstand_pct": 30.413333333333338,
         "seit_start": {
           "bezug_datum": "2026-11-19",
           "z_eur": 2.24,
           "z_pct": 1.537089,
-          "basis_pct": 4.244428,
+          "basis_pct": 4.308414,
           "dax_pct": 4.433386
         }
       },
       "fortschritt": {
-        "tag": 41,
+        "tag": 42,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -11756,22 +11756,22 @@
           "z_geld": 147.97,
           "z_brief": 147.99,
           "z_quelle": "emittent",
-          "basis": 195.5,
+          "basis": 195.62,
           "dax": 26632.55,
           "z_pct": 0.087933,
-          "basis_pct": 1.242879,
+          "basis_pct": 1.305023,
           "dax_pct": 0.448221,
           "dz": 0.13,
-          "delta": 0.092928,
+          "delta": 0.09275,
           "beta": 0.981922,
-          "effekt_markt": 0.078977,
-          "effekt_aktie": 0.144051,
-          "effekt_zeit": 0.044842,
-          "effekt_rest": -0.13787,
+          "effekt_markt": 0.078825,
+          "effekt_aktie": 0.154904,
+          "effekt_zeit": 0.044876,
+          "effekt_rest": -0.148605,
           "haupttreiber": "Aktie selbst",
           "auffaellig": false,
-          "z_score": 0.484575,
-          "text": "Das Zertifikat stieg von 147,84 € auf 147,97 € (+0,13 € oder +0,09 %). Die SAP-Aktie stieg um 1,24 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,44 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,09); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,14 €).",
+          "z_score": 0.522087,
+          "text": "Das Zertifikat stieg von 147,84 € auf 147,97 € (+0,13 € oder +0,09 %). Die SAP-Aktie stieg um 1,31 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,44 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,09); der Zeitwert trug +0,04 € bei. Haupttreiber des Tages: Aktie selbst (+0,15 €).",
           "verdikt": "Im normalen Rauschen",
           "nachrichten": [
             {
@@ -11802,16 +11802,16 @@
               "passt": true
             }
           ],
-          "effekt_basis": 0.223028,
-          "aktie_spez_pct": 0.802761,
-          "cap_abstand_pct": 30.333333,
+          "effekt_basis": 0.233729,
+          "aktie_spez_pct": 0.864905,
+          "cap_abstand_pct": 30.413333,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.0448419959009243,
-          "iv": 46.91441634929038,
+          "theta_tag": 0.0448758043717703,
+          "iv": 46.98810582302541,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,09 % (+0,13 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
+          "zusammenfassung": "Zertifikat +0,09 % (+0,13 €), SAP-Aktie +1,31 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche)."
         }
       ],
       "wochen": [
@@ -11924,25 +11924,25 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 147.823333,
-          "basis_schnitt": 193.366667,
+          "basis_schnitt": 193.406667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.350742,
           "z_schluss": 147.97,
           "z_woche_pct": 0.379893,
-          "basis_schluss": 195.5,
-          "basis_woche_pct": 2.932659,
+          "basis_schluss": 195.62,
+          "basis_woche_pct": 2.995841,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     },
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -11969,18 +11969,18 @@
         "max_ertrag_pct": 3.5929714135850963,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -0.7116499736425919,
-        "cap_abstand_pct": -3.9493670886076004,
+        "discount_pct": -0.8445500131960992,
+        "cap_abstand_pct": -4.075949367088606,
         "seit_start": {
           "bezug_datum": "2026-11-20",
           "z_eur": -0.2,
           "z_pct": -0.261575,
-          "basis_pct": -4.397127,
+          "basis_pct": -4.52312,
           "dax_pct": 7.228774
         }
       },
       "fortschritt": {
-        "tag": 38,
+        "tag": 39,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -14546,23 +14546,23 @@
           "z_geld": 76.26,
           "z_brief": 76.42,
           "z_quelle": "emittent",
-          "basis": 75.88,
+          "basis": 75.78,
           "dax": 26632.55,
           "z_pct": 0.013115,
-          "basis_pct": 0.158395,
+          "basis_pct": 0.026399,
           "dax_pct": 0.448221,
           "dz": 0.01,
           "delta": 0.933897,
           "beta": 0.06669,
           "effekt_markt": 0.021149,
-          "effekt_aktie": 0.090918,
+          "effekt_aktie": -0.002471,
           "effekt_zeit": 0.001282,
-          "effekt_rest": -0.103349,
-          "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+          "effekt_rest": -0.00996,
+          "haupttreiber": "DAX-Bewegung",
           "auffaellig": false,
-          "z_score": 0.091338,
-          "text": "Das Zertifikat stieg von 76,25 € auf 76,26 € (+0,01 € oder +0,01 %). Die Beiersdorf-Aktie stieg um 0,16 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,93 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,11 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,10 €).",
-          "verdikt": "Im normalen Rauschen",
+          "z_score": -0.002483,
+          "text": "Das Zertifikat stieg von 76,25 € auf 76,26 € (+0,01 € oder +0,01 %). Die Beiersdorf-Aktie stieg um 0,03 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,93 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,02 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: DAX-Bewegung (+0,02 €).",
+          "verdikt": "Marktbewegung",
           "nachrichten": [
             {
               "titel": "Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential",
@@ -14583,25 +14583,25 @@
               "passt": false
             },
             {
-              "titel": "Aufschläge in Frankfurt: LUS-DAX legt zu",
-              "quelle": "Finanzen.net",
-              "zeit": "2026-12-30T15:57:41+01:00",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPandzSFZPY3dBZVNxaVhreVo1WnVKeS1uOXFHWWhvRjVnOVI3dHZVSTgzWktOSmNCOEp6RUloaml6aTJOVGgyTnJ0c0pTM0YyXzNQNENKVDd0a2EwaHhEaTZ4Rnh0aDJETEVLQU1kNjRKbTFXZmdDMlNwTkZHTEdJcHc1Q09zWU8tclEtcmk1Q19kY1BIRnc?oc=5",
+              "titel": "Beiersdorf Aktie: Bernstein hält an 81 Euro fest",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-30T15:43:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTUwc1F2NzVJZmtPREF2ekk3LUswODg3YnYxRnNEdnZtR19zcVlHMTRVWlVWTENucUdyam00SjlPRE5UYm9BU1ROeW9IZTlYTHZIWjgtczZVekxGOXhRcnBYRFdiTENFNGdHQkZrclNKTTA2T0llcG9BdG1NS0NSZU5FRU1hQQ?oc=5",
               "kategorie": "Sonstiges",
-              "richtung": "positiv",
-              "passt": true
+              "richtung": "neutral",
+              "passt": null
             }
           ],
-          "effekt_basis": 0.112068,
-          "aktie_spez_pct": 0.128503,
-          "cap_abstand_pct": -3.949367,
+          "effekt_basis": 0.018678,
+          "aktie_spez_pct": -0.003493,
+          "cap_abstand_pct": -4.075949,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
           "theta_tag": null,
           "iv": null,
           "kz_berechnet": false,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+          "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,03 %, DAX +0,45 %. Haupttreiber beim Zertifikat: DAX-Bewegung; Einordnung: Marktbewegung. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -14697,25 +14697,25 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 76.336667,
-          "basis_schnitt": 76.04,
+          "basis_schnitt": 76.006667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.034945,
           "z_schluss": 76.26,
           "z_woche_pct": -0.078616,
-          "basis_schluss": 75.88,
-          "basis_woche_pct": -0.433014,
+          "basis_schluss": 75.78,
+          "basis_woche_pct": -0.56423,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     },
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -14740,20 +14740,20 @@
         "z_brief": 73.82,
         "max_ertrag_eur": 6.19,
         "max_ertrag_pct": 8.386397507112854,
-        "delta": 0.6457922942619418,
+        "delta": 0.65343878386373,
         "delta_berechnet": true,
-        "discount_pct": 2.7148128624143397,
-        "cap_abstand_pct": -5.150000000000006,
+        "discount_pct": 2.5864344154130525,
+        "cap_abstand_pct": -5.274999999999999,
         "seit_start": {
           "bezug_datum": "2026-11-27",
           "z_eur": -2.55,
           "z_pct": -3.339445,
-          "basis_pct": -8.057676,
+          "basis_pct": -8.178844,
           "dax_pct": 4.742456
         }
       },
       "fortschritt": {
-        "tag": 31,
+        "tag": 32,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -17144,23 +17144,23 @@
           "z_geld": 73.81,
           "z_brief": 73.82,
           "z_quelle": "emittent",
-          "basis": 75.88,
+          "basis": 75.78,
           "dax": 26632.55,
           "z_pct": 0.01355,
-          "basis_pct": 0.158395,
+          "basis_pct": 0.026399,
           "dax_pct": 0.448221,
           "dz": 0.01,
-          "delta": 0.645792,
+          "delta": 0.653439,
           "beta": 0.06669,
-          "effekt_markt": 0.014625,
-          "effekt_aktie": 0.06287,
-          "effekt_zeit": 0.021782,
-          "effekt_rest": -0.089277,
+          "effekt_markt": 0.014798,
+          "effekt_aktie": -0.001729,
+          "effekt_zeit": 0.02117,
+          "effekt_rest": -0.024239,
           "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
           "auffaellig": false,
-          "z_score": 0.09131,
-          "text": "Das Zertifikat stieg von 73,80 € auf 73,81 € (+0,01 € oder +0,01 %). Die Beiersdorf-Aktie stieg um 0,16 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,65 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,08 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,09 €).",
-          "verdikt": "Im normalen Rauschen",
+          "z_score": -0.002482,
+          "text": "Das Zertifikat stieg von 73,80 € auf 73,81 € (+0,01 € oder +0,01 %). Die Beiersdorf-Aktie stieg um 0,03 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,65 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,01 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,02 €).",
+          "verdikt": "Marktbewegung",
           "nachrichten": [
             {
               "titel": "Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential",
@@ -17181,25 +17181,25 @@
               "passt": false
             },
             {
-              "titel": "Aufschläge in Frankfurt: LUS-DAX legt zu",
-              "quelle": "Finanzen.net",
-              "zeit": "2026-12-30T15:57:41+01:00",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPandzSFZPY3dBZVNxaVhreVo1WnVKeS1uOXFHWWhvRjVnOVI3dHZVSTgzWktOSmNCOEp6RUloaml6aTJOVGgyTnJ0c0pTM0YyXzNQNENKVDd0a2EwaHhEaTZ4Rnh0aDJETEVLQU1kNjRKbTFXZmdDMlNwTkZHTEdJcHc1Q09zWU8tclEtcmk1Q19kY1BIRnc?oc=5",
+              "titel": "Beiersdorf Aktie: Bernstein hält an 81 Euro fest",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-30T15:43:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTUwc1F2NzVJZmtPREF2ekk3LUswODg3YnYxRnNEdnZtR19zcVlHMTRVWlVWTENucUdyam00SjlPRE5UYm9BU1ROeW9IZTlYTHZIWjgtczZVekxGOXhRcnBYRFdiTENFNGdHQkZrclNKTTA2T0llcG9BdG1NS0NSZU5FRU1hQQ?oc=5",
               "kategorie": "Sonstiges",
-              "richtung": "positiv",
-              "passt": true
+              "richtung": "neutral",
+              "passt": null
             }
           ],
-          "effekt_basis": 0.077495,
-          "aktie_spez_pct": 0.128503,
-          "cap_abstand_pct": -5.15,
+          "effekt_basis": 0.013069,
+          "aktie_spez_pct": -0.003493,
+          "cap_abstand_pct": -5.275,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.021781733992554564,
-          "iv": 26.13921678429495,
+          "theta_tag": 0.02116974237475233,
+          "iv": 25.642290871989626,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+          "zusammenfassung": "Zertifikat +0,01 % (+0,01 €), Beiersdorf-Aktie +0,03 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Marktbewegung. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -17278,25 +17278,25 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 73.95,
-          "basis_schnitt": 76.04,
+          "basis_schnitt": 76.006667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": -0.274207,
           "z_schluss": 73.81,
           "z_woche_pct": -0.337564,
-          "basis_schluss": 75.88,
-          "basis_woche_pct": -0.433014,
+          "basis_schluss": 75.78,
+          "basis_woche_pct": -0.56423,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     },
     {
-      "stand": "2026-12-30T23:32:23+01:00",
+      "stand": "2026-12-31T00:29:59+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -17321,20 +17321,20 @@
         "z_brief": 71.66,
         "max_ertrag_eur": 3.35,
         "max_ertrag_pct": 4.675505931611994,
-        "delta": 0.4381326005792989,
+        "delta": 0.44218255551553287,
         "delta_berechnet": true,
-        "discount_pct": 5.561412756984707,
-        "cap_abstand_pct": 1.1733333333333273,
+        "discount_pct": 5.436790709949857,
+        "cap_abstand_pct": 1.0400000000000016,
         "seit_start": {
           "bezug_datum": "2026-11-27",
           "z_eur": -1.21,
           "z_pct": -1.660719,
-          "basis_pct": -8.057676,
+          "basis_pct": -8.178844,
           "dax_pct": 4.742456
         }
       },
       "fortschritt": {
-        "tag": 31,
+        "tag": 32,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -19585,23 +19585,23 @@
           "z_geld": 71.65,
           "z_brief": 71.66,
           "z_quelle": "emittent",
-          "basis": 75.88,
+          "basis": 75.78,
           "dax": 26632.55,
           "z_pct": 0.027921,
-          "basis_pct": 0.158395,
+          "basis_pct": 0.026399,
           "dax_pct": 0.448221,
           "dz": 0.02,
-          "delta": 0.438133,
+          "delta": 0.442183,
           "beta": 0.06669,
-          "effekt_markt": 0.009922,
-          "effekt_aktie": 0.042654,
-          "effekt_zeit": 0.023825,
-          "effekt_rest": -0.056401,
-          "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+          "effekt_markt": 0.010014,
+          "effekt_aktie": -0.00117,
+          "effekt_zeit": 0.023551,
+          "effekt_rest": -0.012395,
+          "haupttreiber": "Zeitwert",
           "auffaellig": false,
-          "z_score": 0.091786,
-          "text": "Das Zertifikat stieg von 71,63 € auf 71,65 € (+0,02 € oder +0,03 %). Die Beiersdorf-Aktie stieg um 0,16 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,44 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,05 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Sonstiges (Spread, Vola, Zinsen) (−0,06 €).",
-          "verdikt": "Im normalen Rauschen",
+          "z_score": -0.002495,
+          "text": "Das Zertifikat stieg von 71,63 € auf 71,65 € (+0,02 € oder +0,03 %). Die Beiersdorf-Aktie stieg um 0,03 %, der DAX stieg um 0,45 %; davon entfallen rechnerisch etwa +0,03 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,44 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen +0,01 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Zeitwert (+0,02 €).",
+          "verdikt": "Marktbewegung",
           "nachrichten": [
             {
               "titel": "Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential",
@@ -19622,25 +19622,25 @@
               "passt": false
             },
             {
-              "titel": "Aufschläge in Frankfurt: LUS-DAX legt zu",
-              "quelle": "Finanzen.net",
-              "zeit": "2026-12-30T15:57:41+01:00",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPandzSFZPY3dBZVNxaVhreVo1WnVKeS1uOXFHWWhvRjVnOVI3dHZVSTgzWktOSmNCOEp6RUloaml6aTJOVGgyTnJ0c0pTM0YyXzNQNENKVDd0a2EwaHhEaTZ4Rnh0aDJETEVLQU1kNjRKbTFXZmdDMlNwTkZHTEdJcHc1Q09zWU8tclEtcmk1Q19kY1BIRnc?oc=5",
+              "titel": "Beiersdorf Aktie: Bernstein hält an 81 Euro fest",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-30T15:43:07+01:00",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTUwc1F2NzVJZmtPREF2ekk3LUswODg3YnYxRnNEdnZtR19zcVlHMTRVWlVWTENucUdyam00SjlPRE5UYm9BU1ROeW9IZTlYTHZIWjgtczZVekxGOXhRcnBYRFdiTENFNGdHQkZrclNKTTA2T0llcG9BdG1NS0NSZU5FRU1hQQ?oc=5",
               "kategorie": "Sonstiges",
-              "richtung": "positiv",
-              "passt": true
+              "richtung": "neutral",
+              "passt": null
             }
           ],
-          "effekt_basis": 0.052576,
-          "aktie_spez_pct": 0.128503,
-          "cap_abstand_pct": 1.173333,
+          "effekt_basis": 0.008844,
+          "aktie_spez_pct": -0.003493,
+          "cap_abstand_pct": 1.04,
           "delta_geschaetzt": false,
           "beta_geschaetzt": false,
-          "theta_tag": 0.023825022679886843,
-          "iv": 26.969700591283484,
+          "theta_tag": 0.023551068864279046,
+          "iv": 26.653394137430688,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,03 % (+0,02 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+          "zusammenfassung": "Zertifikat +0,03 % (+0,02 €), Beiersdorf-Aktie +0,03 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Zeitwert; Einordnung: Marktbewegung. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
         }
       ],
       "wochen": [
@@ -19719,36 +19719,36 @@
           "tage": 3,
           "unvollstaendig": true,
           "z_schnitt": 71.726667,
-          "basis_schnitt": 76.04,
+          "basis_schnitt": 76.006667,
           "dax_schnitt": 26533.36,
           "z_vorwoche_pct": -0.106773,
           "z_schluss": 71.65,
           "z_woche_pct": -0.153289,
-          "basis_schluss": 75.88,
-          "basis_woche_pct": -0.433014,
+          "basis_schluss": 75.78,
+          "basis_woche_pct": -0.56423,
           "dax_schluss": 26632.55,
           "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "",
-        "letzter_lauf": "2026-12-30T23:32:23+01:00"
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
+        "letzter_lauf": "2026-12-31T00:29:59+01:00"
       }
     }
   ],
   "status": {
     "ok": false,
     "meldung": "DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30.",
-    "letzter_lauf": "2026-12-30T23:32:23+01:00",
+    "letzter_lauf": "2026-12-31T00:29:59+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000BE4S0F9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000UN3TQH3": {
         "ok": false,
@@ -19756,19 +19756,19 @@
       },
       "DE000VY26180": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VJ996M9": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25L94": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       },
       "DE000VY25MH8": {
         "ok": true,
-        "meldung": ""
+        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend."
       }
     }
   },
