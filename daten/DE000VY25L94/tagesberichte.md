@@ -2,9 +2,37 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 30.12.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX282R0NfbXdqZThBcVAzN2RIelA2a1czby14c2lXRE1yYWUxVHpiUlVsa2cxM0JEV09paGdXQy04N0dMS2FUMmVGZkhURVhueUMwblVWMU9LWXVDbmJ2eEtEQi1BQzdJSVk1ZzBGUGpFME1JQWZ5N0JKWVdraHdZWUt0eU9Rb2lSdmdTLUhWekVCbUZob2hwWVE2Rk1tTmVvaDE5TVJ2aVJOQTVa?oc=5) (Broker-Test.de, 30.12. 10:05, Analyst/Kursziel)
+- [Beiersdorf Aktie: Bernstein hält an 81 Euro fest](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTUwc1F2NzVJZmtPREF2ekk3LUswODg3YnYxRnNEdnZtR19zcVlHMTRVWlVWTENucUdyam00SjlPRE5UYm9BU1ROeW9IZTlYTHZIWjgtczZVekxGOXhRcnBYRFdiTENFNGdHQkZrclNKTTA2T0llcG9BdG1NS0NSZU5FRU1hQQ?oc=5) (AktienCheck.de, 30.12. 15:43, Sonstiges)
+- [ANALYSE-FLASH: Bernstein belässt Beiersdorf auf 'Market-Perform' - Ziel 81 Euro](https://news.google.com/rss/articles/CBMixAFBVV95cUxNemlJbFpwVkNub2diX1Etby05RWNwaUc0S25QY3ZmMGdqVThZRlNEX0FBNUlrZGE1T0wtMFNOTEtLNEdLSXRQbl9lX3o3RkVaWlZyeVh3NlVTOGFONzNHa1VJRVRRT241UktnTF9KVi1CaktMd2NpRTBXQ3F1d3NveFVveXBNUDE1ZFJvM2ozY3lybWpPMU9NMlRFWGt0Nk9KMGdGbkpEc1IyUkxSM0tHYTJNWFNVMDVaTjNCV3JYSWhQaEda?oc=5) (Finanzen.net, 30.12. 13:35, Sonstiges)
+
+**Schlagzeilen zum Markt**
+
+- [Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZnYXZkYlJyTHJVUU9Ja0R0dEd1SnhYbi16VWgyTGx0X2JqWW14b2xoSnpXWWZLVHdETHF6SFNnVUN4OGdQaHczbGdXQ0tDaDlGTUtsNHhySkhvd3FnTG5fNmF2M0Q1VXNNN3lldWtZdkd3U1NMYnBGUGdCQWE1YTB3UmEtZUVfUnIyTVQ2cC1kY2F5MnBoNlQxVGtaV0RKWWZXMUVFTGJTTUZ3TzMtYQ?oc=5) (AktienCheck.de, 30.12. 16:42, Makro, eher negativ)
+- [Aufschläge in Frankfurt: LUS-DAX legt zu](https://news.google.com/rss/articles/CBMilgFBVV95cUxPandzSFZPY3dBZVNxaVhreVo1WnVKeS1uOXFHWWhvRjVnOVI3dHZVSTgzWktOSmNCOEp6RUloaml6aTJOVGgyTnJ0c0pTM0YyXzNQNENKVDd0a2EwaHhEaTZ4Rnh0aDJETEVLQU1kNjRKbTFXZmdDMlNwTkZHTEdJcHc1Q09zWU8tclEtcmk1Q19kY1BIRnc?oc=5) (Finanzen.net, 30.12. 15:57, Sonstiges, eher positiv)
+- [Börsen Update Europa - 30.12. - DAX stark +0,29 %](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUtMOVRtRjRfN3hlVFE2NnV3U2RLSk9mQ094SWJpZGhfMFNxZmw5MER2dkxXSnBPaGtUeGtUTXAtZ3doOGY5Q052cUJueFR3dWhZQXlLOXB2ek1Ic1hjQWx3dm9nWXdaeEo4aF83Y0RnV1FxZzF5XzBvNWZLZHhjWVFDVlQyYzFXWXN0MmNnSG9RTzJiaDJNSm91dVZHYTNBTUNyeV9jY2FyVl9TZ2c?oc=5) (wallstreetONLINE, 30.12. 14:00, Sonstiges, eher positiv)
+
 ## Dienstag, 29.12.2026
 
-Zertifikat −0,59 % (−0,44 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat −0,59 % (−0,44 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX am Dienstagnachmittag fester“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
+
+**Schlagzeilen zu Beiersdorf**
+
+- [Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?](https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1JWQmtXV284bFJ4TjhSMEZ4TzlvaGlNbGg0dm1WVFJ3MkFjeXAwNWU3R2FiaUFuakI5YXg2VEFXTk5BNi1TT2F3NEhOTGR3M0ppMUVndjNkOVk4aVJoRzFIT21vaWNzU2JNXzJ2M29GWi12UEFxWGphXzE1dmpvYm9mSHBvV25FZFA5TURBQWQ2dmc2dlNNWU1Fd2twRVMwdTVQZnB5cjkxOUtK?oc=5) (AktienCheck.de, 29.12. 17:14, Analyst/Kursziel)
+- [Beiersdorf-Aktie: Erste Rückkauftranche endet](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXNtdGlZcVF2ZzN5a2lYdC1LNU1TWnpXTG1XWlNyT2pKazU3WjEtWEc1MjI3MHZLOGlpMHF2R054Zm51Mk5MOWUycDFRc1dubnBTZWpMcEZJYVM0MTltRDdFY1VpZEJrdC1WZjFkekJQYWpvaVh6R3pxeC1GN2dHQ1ZMTHFWa25QV2lGa3FDekxxeXlQSS1ncklBVkNvSW0tVGhfUTJpWlFTVHZy?oc=5) (AD HOC NEWS, 29.12. 15:05, Übernahme/Beteiligung)
+- [Beiersdorf Aktie: Erste Rückkauf-Runde ist durch!](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV25uSVU3d1FydzVSTXdIYllUVVZ3MFZ3c19RSjFKYkZudTk5RjNxYXQtLXUzdTNsYUlia0pBZE9rbDV1bkJ4Tlh0cTJQX1pkbU5Ic1I5X2tFNFZJVDI4MjBGc3h3eFFGME9QejNRdllQemcyYlVxejMxQVVXS01XRWF1NjhxdnZXalc1V3g0RkdpY3NocGdWSmN0SHA0SDNlZnc?oc=5) (Börse Express, 29.12. 07:23, Dividende/Rückkauf)
+
+**Schlagzeilen zum Markt**
+
+- [Starker Wochentag in Frankfurt: DAX am Dienstagnachmittag fester](https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2dyNFFyek9zQkt3bFZzWF9kT3F2aVRKemE5OWZkZ2tra1cxb3BWYU1NdV9jdkVrMTk3eXllRFN3d0theHoxM0dMNmdWQ2U3WVBCQkl0Z0tya2FUVUFGMHBXNy1FMmhaUWpCNUdmRXh3UlNZT1hGbDI3RXA0VUhMeHM5ZzZXODF6SElJUzVjaWxsWGRoRzVlNGZldy00bXlrV3poMUlFTXN2QUx2WGI0YktsTlI?oc=5) (Finanzen.net, 29.12. 15:57, Sonstiges, eher positiv)
+- [Börsen Update Europa - 29.12. - AT 20 stark +0,79 %](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGpET195Qy1Ud0VBNHpOTTJUVWRydk14WjFVa3FyNk1wWDR2QVp4ZjZOaS1sV09HLU9EajNwOUs1ZEx3ODF3Szg0Z05JNUd1ekJ1RzFCRDN2WFMxTnFucl91akpaSDhXM2FLbEdmYkMtU2NQeDNCT19WVzcyb2pBY0U4UWxHMElXLUlUTnQ5eHZCSi1qeDZMcl9UVmUtakFyTDAybzl0Q3gwSGFEVUNTUQ?oc=5) (wallstreetONLINE, 29.12. 14:00, Sonstiges, eher positiv)
+- [Börsenstart Europa - 29.12. - FTSE Athex 20 stark +1,66 %](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLU8yRmppNk5OUFRKR1V1U1ZQRUJKU3BoczNSZTRQUDQ5WUJoV1BPbmEyTGF2Y1BFdC1EOS12TkdQM0p0aU1kNmxSQTZzcVc0R3c2ZmNuMG5Pa1V6MTdsZTNEcUpXVjVRZGJEdkxhMlRuUWdLTWh5RDhxaXlqSnpNU2tCU0kyWUFoQ21XRkYzNHBLc0NkRWJ0WXdFRUZBYms3N1lHbHBIQ2R0R2xzT0pibkVHZ3BOSmIwQ3VmaGxOdF8?oc=5) (wallstreetONLINE, 29.12. 10:00, Sonstiges, eher positiv)
 
 ## Montag, 28.12.2026
 

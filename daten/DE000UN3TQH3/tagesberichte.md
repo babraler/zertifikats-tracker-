@@ -2,6 +2,22 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 30.12.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).
+
+**Schlagzeilen zu SAP**
+
+- [Celonis Börsengang: SAP-Prozess rückt auf September 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5) (AktienCheck.de, 30.12. 11:30, Recht/Regulierung)
+- [DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkFtREZJTWxINHlTNk13UFN5ZlE1QzV4STN0cHZZMUFnN0JpWEtfSkRMcW9WN0x6eGRVdlBvdGUyUnpZRlAzVFRtRVlYZk53UWp0ZVFRNHhROTZPTlRSbVcweDNPQ2w0THd5WVB1N01hOEV1OVpiLTVndWg4NlRxTDlHNVVVd2ZXRzNDdnNRNWNndk5kM1hEZU5NV0NHdnREb21XU1hMOGxZRXBhNHE3bDdjN0E0Sjh6VTlWWnVZVDRObFJUNTRJN0QzakdYdjhHTW9nM1ZIUQ?oc=5) (Der Aktionär, 30.12. 10:48, Sonstiges, eher positiv)
+- [SAP SE Aktie News: SAP SE steigt am Vormittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmtqTHY3cEg5TWxLVzhDNkdOb3BieHNGbm1COE9IaThHdjJ5UXRNN2ZrOXNCWnFkeUp5Zm90LTJlRUVNNUZpWC1ZVDRuVFZBYzE3X0xrR2g4UmN5SVllMHVrRjdzeGowY3haM0NwNHVneEFPbldubWczX2hqRWR3MkIxUmo1bkhZWnpUYmUxMWs?oc=5) (finanzen.ch, 30.12. 09:29, Sonstiges, eher positiv)
+
+**Schlagzeilen zum Markt**
+
+- [Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZnYXZkYlJyTHJVUU9Ja0R0dEd1SnhYbi16VWgyTGx0X2JqWW14b2xoSnpXWWZLVHdETHF6SFNnVUN4OGdQaHczbGdXQ0tDaDlGTUtsNHhySkhvd3FnTG5fNmF2M0Q1VXNNN3lldWtZdkd3U1NMYnBGUGdCQWE1YTB3UmEtZUVfUnIyTVQ2cC1kY2F5MnBoNlQxVGtaV0RKWWZXMUVFTGJTTUZ3TzMtYQ?oc=5) (AktienCheck.de, 30.12. 16:42, Makro, eher negativ)
+- [Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHpMT0d5S3pybmVPS1ZEOWJJTHVkUkNENWE5QjFwRU9SWjkyV1VKajNCY0p1bWs5QlhwcGprcFdNdEpOS1o5WTd1bFRscWwtS0p0VHpfUFd5SW9vdmhFTjZYUXFGQzZVV2paQUEzbUV5NmE0dkg2ZkM0eTRPSVRVUFVPcjlxYXFLbWVuSXdBUzJQdjZKOEZHQ1VieUIwOW9zMjNEckNJYl9QNTgz?oc=5) (WirtschaftsWoche, 30.12. 15:36, Sonstiges)
+- [DAX Jahresschluss 2026: 26.585 Punkte nach acht Gewinntagen – trägt die Rally 2027?](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGNEeW5FRlAtQnBJV25fMzkwT1luLThZemd4WEt5VzdjVzZJeG1lU0pjbWNubUpZdDlGcU5NSXRzMHYwSEZEbE1WN2h5VmdIZnBuUU9jT3RzVlZ2RzlrX3hJNEtNelBGck9Zd2NsRzh6OWtRTXBpRlpyWXU2NlFVQktvTGstMWs0SjNyOVJ3Rld3NS1TZl9TNFZHVVA3WDFsRTlQV3RWMGVtWUs5UWIw?oc=5) (AktienCheck.de, 30.12. 15:24, Sonstiges)
+
 ## Dienstag, 29.12.2026
 
 Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen).
