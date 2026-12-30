@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-30T21:54:11+01:00",
+  "stand": "2026-12-30T23:32:23+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-30T21:54:11+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -3441,11 +3441,11 @@
       "status": {
         "ok": true,
         "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
-        "letzter_lauf": "2026-12-30T21:54:11+01:00"
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     },
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000BE4S0F9",
         "wkn": "BE4S0F",
@@ -3467,12 +3467,12 @@
       },
       "aktuell": {
         "z_geld": 197.82,
-        "z_brief": null,
-        "max_ertrag_eur": 24.14,
-        "max_ertrag_pct": 12.337098175499573,
+        "z_brief": 198.23,
+        "max_ertrag_eur": 21.99,
+        "max_ertrag_pct": 11.116166211707618,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -1.5380631796996447,
+        "discount_pct": -1.3964194373401462,
         "cap_abstand_pct": -11.059551430781129,
         "seit_start": {
           "bezug_datum": "2026-11-19",
@@ -5952,8 +5952,8 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 197.82,
-          "z_brief": null,
-          "z_quelle": "nachtrag",
+          "z_brief": 198.23,
+          "z_quelle": "emittent",
           "basis": 195.5,
           "dax": 26632.55,
           "z_pct": 1.098789,
@@ -6134,9 +6134,9 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "ok": true,
+        "meldung": "",
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     },
     {
@@ -9013,7 +9013,7 @@
       }
     },
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000VY26180",
         "wkn": "VY2618",
@@ -9035,12 +9035,12 @@
       },
       "aktuell": {
         "z_geld": 147.97,
-        "z_brief": null,
-        "max_ertrag_eur": 2.16,
-        "max_ertrag_pct": 1.4610389610389587,
+        "z_brief": 147.99,
+        "max_ertrag_eur": 2.03,
+        "max_ertrag_pct": 1.371899709400555,
         "delta": 0.09292818834119032,
         "delta_berechnet": true,
-        "discount_pct": 23.40756084930088,
+        "discount_pct": 24.301790281329914,
         "cap_abstand_pct": 30.333333333333336,
         "seit_start": {
           "bezug_datum": "2026-11-19",
@@ -11754,8 +11754,8 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 147.97,
-          "z_brief": null,
-          "z_quelle": "nachtrag",
+          "z_brief": 147.99,
+          "z_quelle": "emittent",
           "basis": 195.5,
           "dax": 26632.55,
           "z_pct": 0.087933,
@@ -11936,13 +11936,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "ok": true,
+        "meldung": "",
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     },
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000VJ996M9",
         "wkn": "VJ996M",
@@ -11964,12 +11964,12 @@
       },
       "aktuell": {
         "z_geld": 76.26,
-        "z_brief": null,
-        "max_ertrag_eur": 2.75,
-        "max_ertrag_pct": 3.606557377049181,
+        "z_brief": 76.42,
+        "max_ertrag_eur": 2.74,
+        "max_ertrag_pct": 3.5929714135850963,
         "delta": null,
         "delta_berechnet": false,
-        "discount_pct": -0.8579725448785602,
+        "discount_pct": -0.7116499736425919,
         "cap_abstand_pct": -3.9493670886076004,
         "seit_start": {
           "bezug_datum": "2026-11-20",
@@ -14544,8 +14544,8 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 76.26,
-          "z_brief": null,
-          "z_quelle": "nachtrag",
+          "z_brief": 76.42,
+          "z_quelle": "emittent",
           "basis": 75.88,
           "dax": 26632.55,
           "z_pct": 0.013115,
@@ -14709,13 +14709,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "ok": true,
+        "meldung": "",
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     },
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000VY25L94",
         "wkn": "VY25L9",
@@ -14737,12 +14737,12 @@
       },
       "aktuell": {
         "z_geld": 73.81,
-        "z_brief": null,
-        "max_ertrag_eur": 6.2,
-        "max_ertrag_pct": 8.401084010840112,
+        "z_brief": 73.82,
+        "max_ertrag_eur": 6.19,
+        "max_ertrag_pct": 8.386397507112854,
         "delta": 0.6457922942619418,
         "delta_berechnet": true,
-        "discount_pct": 2.5475184794086725,
+        "discount_pct": 2.7148128624143397,
         "cap_abstand_pct": -5.150000000000006,
         "seit_start": {
           "bezug_datum": "2026-11-27",
@@ -17142,8 +17142,8 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 73.81,
-          "z_brief": null,
-          "z_quelle": "nachtrag",
+          "z_brief": 73.82,
+          "z_quelle": "emittent",
           "basis": 75.88,
           "dax": 26632.55,
           "z_pct": 0.01355,
@@ -17290,13 +17290,13 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "ok": true,
+        "meldung": "",
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     },
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T23:32:23+01:00",
       "produkt": {
         "isin": "DE000VY25MH8",
         "wkn": "VY25MH",
@@ -17318,12 +17318,12 @@
       },
       "aktuell": {
         "z_geld": 71.65,
-        "z_brief": null,
-        "max_ertrag_eur": 3.37,
-        "max_ertrag_pct": 4.704732653915963,
+        "z_brief": 71.66,
+        "max_ertrag_eur": 3.35,
+        "max_ertrag_pct": 4.675505931611994,
         "delta": 0.4381326005792989,
         "delta_berechnet": true,
-        "discount_pct": 5.411826821541721,
+        "discount_pct": 5.561412756984707,
         "cap_abstand_pct": 1.1733333333333273,
         "seit_start": {
           "bezug_datum": "2026-11-27",
@@ -19583,8 +19583,8 @@
           "datum": "2026-12-30",
           "phase": "lauf",
           "z_geld": 71.65,
-          "z_brief": null,
-          "z_quelle": "nachtrag",
+          "z_brief": 71.66,
+          "z_quelle": "emittent",
           "basis": 75.88,
           "dax": 26632.55,
           "z_pct": 0.027921,
@@ -19731,44 +19731,44 @@
         }
       ],
       "status": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "ok": true,
+        "meldung": "",
+        "letzter_lauf": "2026-12-30T23:32:23+01:00"
       }
     }
   ],
   "status": {
     "ok": false,
-    "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-    "letzter_lauf": "2026-12-30T21:54:11+01:00",
+    "meldung": "DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30.",
+    "letzter_lauf": "2026-12-30T23:32:23+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
         "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
       },
       "DE000BE4S0F9": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
+        "ok": true,
+        "meldung": ""
       },
       "DE000UN3TQH3": {
         "ok": false,
         "meldung": "Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30."
       },
       "DE000VY26180": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
+        "ok": true,
+        "meldung": ""
       },
       "DE000VJ996M9": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
+        "ok": true,
+        "meldung": ""
       },
       "DE000VY25L94": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
+        "ok": true,
+        "meldung": ""
       },
       "DE000VY25MH8": {
-        "ok": false,
-        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
+        "ok": true,
+        "meldung": ""
       }
     }
   },
