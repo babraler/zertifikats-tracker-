@@ -2592,13 +2592,13 @@
  "2026-12-30": {
   "datum": "2026-12-30",
   "phase": "lauf",
-  "zusammenfassung": "Zertifikat +1,10 % (+2,15 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche).",
+  "zusammenfassung": "Zertifikat +1,10 % (+2,15 €), SAP-Aktie +1,31 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche).",
   "kurse": {
    "z_geld": 197.82,
-   "basis": 195.5,
+   "basis": 195.62,
    "dax": 26632.55,
    "z_pct": 1.098789,
-   "basis_pct": 1.242879,
+   "basis_pct": 1.305023,
    "dax_pct": 0.448221,
    "dz": 2.15,
    "haupttreiber": "Aktie selbst",
