@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-30T00:25:58+01:00",
+  "stand": "2026-12-30T21:50:03+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-30T00:25:58+01:00",
+      "stand": "2026-12-30T21:50:03+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -36,7 +36,7 @@
           "z_eur": 0.67,
           "z_pct": 0.478093,
           "basis_pct": -8.755847,
-          "dax_pct": 0.945926
+          "dax_pct": 1.398387
         }
       },
       "fortschritt": {
@@ -3235,6 +3235,41 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,09 % (+0,13 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -3360,25 +3395,25 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 140.745,
           "basis_schnitt": 192.3,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.243347,
           "z_schluss": 140.81,
           "z_woche_pct": 0.28488,
           "basis_schluss": 193.1,
           "basis_woche_pct": 1.669036,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-30T00:25:58+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.).",
+        "letzter_lauf": "2026-12-30T21:50:03+01:00"
       }
     },
     {
@@ -3416,7 +3451,7 @@
           "z_eur": 5.74,
           "z_pct": 3.022166,
           "basis_pct": 2.964701,
-          "dax_pct": 3.967383
+          "dax_pct": 4.433386
         }
       },
       "fortschritt": {
@@ -5884,6 +5919,41 @@
           "kz_berechnet": false,
           "spruenge": [],
           "zusammenfassung": "Zertifikat +0,85 % (+1,64 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -5992,24 +6062,24 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 194.85,
           "basis_schnitt": 192.3,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 1.795417,
           "z_schluss": 195.67,
           "z_woche_pct": 1.816006,
           "basis_schluss": 193.1,
           "basis_woche_pct": 1.669036,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     },
@@ -6048,7 +6118,7 @@
           "z_eur": 2.9101,
           "z_pct": 1.875428,
           "basis_pct": 2.964701,
-          "dax_pct": 3.967383
+          "dax_pct": 4.433386
         }
       },
       "fortschritt": {
@@ -8694,6 +8764,41 @@
           "kz_berechnet": true,
           "spruenge": [],
           "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv). Gesamtmarkt: „DAX-Jahresbilanz 2026: Zum Schluss drehen Verlierer auf“ (AktienCheck.de, Quartalszahlen)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -8802,24 +8907,24 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 1,
           "unvollstaendig": true,
           "z_schnitt": 158.08,
           "basis_schnitt": 192.3,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.410756,
           "z_schluss": 158.08,
           "z_woche_pct": 0.336401,
           "basis_schluss": 193.1,
           "basis_woche_pct": 1.669036,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
         "ok": false,
-        "meldung": "Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261229.16.00.mund.csv.gz ist (noch) nicht abrufbar.",
+        "meldung": "Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     },
@@ -8858,7 +8963,7 @@
           "z_eur": 2.11,
           "z_pct": 1.447883,
           "basis_pct": 2.964701,
-          "dax_pct": 3.967383
+          "dax_pct": 4.433386
         }
       },
       "fortschritt": {
@@ -11521,7 +11626,35 @@
           "z_score": 0.370014,
           "text": "Das Zertifikat stieg von 147,66 € auf 147,84 € (+0,18 € oder +0,12 %). Die SAP-Aktie stieg um 0,84 %, der DAX stieg um 0,23 %; davon entfallen rechnerisch etwa +0,22 Prozentpunkte auf die allgemeine Marktbewegung. Das Zertifikat liegt nahe seinem Höchstwert (Cap), deshalb kommen Aktienbewegungen kaum an (Delta 0,10); der Zeitwert trug +0,05 € bei. Haupttreiber des Tages: Aktie selbst (+0,12 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-29T12:41:46+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTRTdGVPQmFKSWpKaVF4T1BRbzl2Nk5CU28zLXNzcHhxaVh0enlLMjQwdDFMR2dsbjBvNm1nQ1U4c3BPWWlLWGZJelYyaG0zaTZIbE84NmJNbm5GUlpvejgwbkhCSGlzcHotelg4RDliUmw3NXNKVUNCRmdPMWNtLXBXck5PWnNISVdrMXRiTHJIRW5kTHhELUlLbm8tZFYweUE?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": true
+            },
+            {
+              "titel": "SAP-Aktie legt dank Käuferunterstützung und starkem Intraday-Momentum zu",
+              "quelle": "Traders Union",
+              "zeit": "2026-12-29T09:43:41+01:00",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWdPczZDdVdhZlAzbkVFOXNhT3RrTWFpVmgzNnd1Uk14eURTeTlkc2FTYzVjTlZvTFFRQk03WkRnVmF6eDJPblZCTWxvVGRhMEV6MFZldDdENXFUZkRrQzl0YUFrdmxoTlRWNDJkdEJha25RczY5VkVoUno0VXk2SjNFVnp2blBfOGxlaw?oc=5",
+              "kategorie": "Sonstiges",
+              "richtung": "positiv",
+              "passt": true
+            },
+            {
+              "titel": "SAP Aktie Prognose: Konsens-Kursziel 244 Euro bei 192 Euro Kurs, Gewinn 2027 auf 8,40 Euro geschätzt – was muss der 28. Januar liefern?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-28T21:30:38+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2dzX2RLX0EwZkwzNnBLcWcxeWozZlBGWXJ3NWNXX3BxMjhvclVaUVpKZFhkWDBZZFJrMFBnc2VGalJaVWtZdVR0ejZXU04yM0VwcDlsNVF1bmdTOVpRU3NVdU1XRVB5NVNZTzBnb1AwamhfUTJIa29XWnQybjZwY0hNUmlBeUtxcWtCbi1Tc1h3UmZVVlZReWRDMWJOUDFkemltVUdTM2ZjczFua3c?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
           "effekt_basis": 0.160086,
           "aktie_spez_pct": 0.620004,
           "cap_abstand_pct": 28.733333,
@@ -11531,7 +11664,42 @@
           "iv": 45.96764513136087,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat +0,12 % (+0,18 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat +0,12 % (+0,18 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX Prognose 2027: Banken sehen 27.500 bis 28.800 Punkte – welche DAX-Aktien profitieren am meisten vom erwarteten Gewinnplus? Fünf Konzerne liefern die Hälfte“ (AktienCheck.de, Prognose)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -11640,24 +11808,24 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 147.75,
           "basis_schnitt": 192.3,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.300959,
           "z_schluss": 147.84,
           "z_woche_pct": 0.291703,
           "basis_schluss": 193.1,
           "basis_woche_pct": 1.669036,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     },
@@ -11696,7 +11864,7 @@
           "z_eur": -0.21,
           "z_pct": -0.274653,
           "basis_pct": -4.548318,
-          "dax_pct": 6.750297
+          "dax_pct": 7.228774
         }
       },
       "fortschritt": {
@@ -14220,7 +14388,35 @@
           "z_score": -0.673431,
           "text": "Das Zertifikat fiel von 76,50 € auf 76,25 € (−0,25 € oder −0,33 %). Die Beiersdorf-Aktie fiel um 0,94 %, der DAX stieg um 0,23 %; davon entfallen rechnerisch etwa +0,01 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,93 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,67 € an, der Zeitwert trug 0,00 € bei. Haupttreiber des Tages: Aktie selbst (−0,68 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-29T17:14:57+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1JWQmtXV284bFJ4TjhSMEZ4TzlvaGlNbGg0dm1WVFJ3MkFjeXAwNWU3R2FiaUFuakI5YXg2VEFXTk5BNi1TT2F3NEhOTGR3M0ppMUVndjNkOVk4aVJoRzFIT21vaWNzU2JNXzJ2M29GWi12UEFxWGphXzE1dmpvYm9mSHBvV25FZFA5TURBQWQ2dmc2dlNNWU1Fd2twRVMwdTVQZnB5cjkxOUtK?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf-Aktie: Erste Rückkauftranche endet",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-29T15:05:30+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXNtdGlZcVF2ZzN5a2lYdC1LNU1TWnpXTG1XWlNyT2pKazU3WjEtWEc1MjI3MHZLOGlpMHF2R054Zm51Mk5MOWUycDFRc1dubnBTZWpMcEZJYVM0MTltRDdFY1VpZEJrdC1WZjFkekJQYWpvaVh6R3pxeC1GN2dHQ1ZMTHFWa25QV2lGa3FDekxxeXlQSS1ncklBVkNvSW0tVGhfUTJpWlFTVHZy?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Erste Rückkauf-Runde ist durch!",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-29T07:23:06+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV25uSVU3d1FydzVSTXdIYllUVVZ3MFZ3c19RSjFKYkZudTk5RjNxYXQtLXUzdTNsYUlia0pBZE9rbDV1bkJ4Tlh0cTJQX1pkbU5Ic1I5X2tFNFZJVDI4MjBGc3h3eFFGME9QejNRdllQemcyYlVxejMxQVVXS01XRWF1NjhxdnZXalc1V3g0RkdpY3NocGdWSmN0SHA0SDNlZnc?oc=5",
+              "kategorie": "Dividende/Rückkauf",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
           "effekt_basis": -0.672406,
           "aktie_spez_pct": -0.954492,
           "cap_abstand_pct": -4.101266,
@@ -14230,7 +14426,42 @@
           "iv": null,
           "kz_berechnet": false,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,33 % (−0,25 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat −0,33 % (−0,25 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX am Dienstagnachmittag fester“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -14322,24 +14553,24 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 76.375,
           "basis_schnitt": 76.12,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": 0.085179,
           "z_schluss": 76.25,
           "z_woche_pct": -0.091719,
           "basis_schluss": 75.76,
           "basis_woche_pct": -0.590474,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     },
@@ -14378,7 +14609,7 @@
           "z_eur": -2.56,
           "z_pct": -3.352541,
           "basis_pct": -8.203078,
-          "dax_pct": 4.275073
+          "dax_pct": 4.742456
         }
       },
       "fortschritt": {
@@ -16727,7 +16958,35 @@
           "z_score": -0.67315,
           "text": "Das Zertifikat fiel von 74,24 € auf 73,80 € (−0,44 € oder −0,59 %). Die Beiersdorf-Aktie fiel um 0,94 %, der DAX stieg um 0,23 %; davon entfallen rechnerisch etwa +0,01 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,65 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,47 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,48 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-29T17:14:57+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1JWQmtXV284bFJ4TjhSMEZ4TzlvaGlNbGg0dm1WVFJ3MkFjeXAwNWU3R2FiaUFuakI5YXg2VEFXTk5BNi1TT2F3NEhOTGR3M0ppMUVndjNkOVk4aVJoRzFIT21vaWNzU2JNXzJ2M29GWi12UEFxWGphXzE1dmpvYm9mSHBvV25FZFA5TURBQWQ2dmc2dlNNWU1Fd2twRVMwdTVQZnB5cjkxOUtK?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf-Aktie: Erste Rückkauftranche endet",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-29T15:05:30+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXNtdGlZcVF2ZzN5a2lYdC1LNU1TWnpXTG1XWlNyT2pKazU3WjEtWEc1MjI3MHZLOGlpMHF2R054Zm51Mk5MOWUycDFRc1dubnBTZWpMcEZJYVM0MTltRDdFY1VpZEJrdC1WZjFkekJQYWpvaVh6R3pxeC1GN2dHQ1ZMTHFWa25QV2lGa3FDekxxeXlQSS1ncklBVkNvSW0tVGhfUTJpWlFTVHZy?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Erste Rückkauf-Runde ist durch!",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-29T07:23:06+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV25uSVU3d1FydzVSTXdIYllUVVZ3MFZ3c19RSjFKYkZudTk5RjNxYXQtLXUzdTNsYUlia0pBZE9rbDV1bkJ4Tlh0cTJQX1pkbU5Ic1I5X2tFNFZJVDI4MjBGc3h3eFFGME9QejNRdllQemcyYlVxejMxQVVXS01XRWF1NjhxdnZXalc1V3g0RkdpY3NocGdWSmN0SHA0SDNlZnc?oc=5",
+              "kategorie": "Dividende/Rückkauf",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
           "effekt_basis": -0.47119,
           "aktie_spez_pct": -0.954492,
           "cap_abstand_pct": -5.3,
@@ -16737,7 +16996,42 @@
           "iv": 25.457993376639187,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,59 % (−0,44 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat −0,59 % (−0,44 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX am Dienstagnachmittag fester“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -16812,24 +17106,24 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 74.02,
           "basis_schnitt": 76.12,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": -0.179808,
           "z_schluss": 73.8,
           "z_woche_pct": -0.351067,
           "basis_schluss": 75.76,
           "basis_woche_pct": -0.590474,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     },
@@ -16868,7 +17162,7 @@
           "z_eur": -1.23,
           "z_pct": -1.688169,
           "basis_pct": -8.203078,
-          "dax_pct": 4.275073
+          "dax_pct": 4.742456
         }
       },
       "fortschritt": {
@@ -19077,7 +19371,35 @@
           "z_score": -0.676859,
           "text": "Das Zertifikat fiel von 71,90 € auf 71,63 € (−0,27 € oder −0,38 %). Die Beiersdorf-Aktie fiel um 0,94 %, der DAX stieg um 0,23 %; davon entfallen rechnerisch etwa +0,01 Prozentpunkte auf die allgemeine Marktbewegung. Das Delta von 0,44 sagt, welcher Anteil der Aktienbewegung beim Zertifikat ankommt; so kamen −0,32 € an, der Zeitwert trug +0,02 € bei. Haupttreiber des Tages: Aktie selbst (−0,32 €).",
           "verdikt": "Im normalen Rauschen",
-          "nachrichten": [],
+          "nachrichten": [
+            {
+              "titel": "Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?",
+              "quelle": "AktienCheck.de",
+              "zeit": "2026-12-29T17:14:57+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1JWQmtXV284bFJ4TjhSMEZ4TzlvaGlNbGg0dm1WVFJ3MkFjeXAwNWU3R2FiaUFuakI5YXg2VEFXTk5BNi1TT2F3NEhOTGR3M0ppMUVndjNkOVk4aVJoRzFIT21vaWNzU2JNXzJ2M29GWi12UEFxWGphXzE1dmpvYm9mSHBvV25FZFA5TURBQWQ2dmc2dlNNWU1Fd2twRVMwdTVQZnB5cjkxOUtK?oc=5",
+              "kategorie": "Analyst/Kursziel",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf-Aktie: Erste Rückkauftranche endet",
+              "quelle": "AD HOC NEWS",
+              "zeit": "2026-12-29T15:05:30+01:00",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXNtdGlZcVF2ZzN5a2lYdC1LNU1TWnpXTG1XWlNyT2pKazU3WjEtWEc1MjI3MHZLOGlpMHF2R054Zm51Mk5MOWUycDFRc1dubnBTZWpMcEZJYVM0MTltRDdFY1VpZEJrdC1WZjFkekJQYWpvaVh6R3pxeC1GN2dHQ1ZMTHFWa25QV2lGa3FDekxxeXlQSS1ncklBVkNvSW0tVGhfUTJpWlFTVHZy?oc=5",
+              "kategorie": "Übernahme/Beteiligung",
+              "richtung": "neutral",
+              "passt": null
+            },
+            {
+              "titel": "Beiersdorf Aktie: Erste Rückkauf-Runde ist durch!",
+              "quelle": "Börse Express",
+              "zeit": "2026-12-29T07:23:06+01:00",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV25uSVU3d1FydzVSTXdIYllUVVZ3MFZ3c19RSjFKYkZudTk5RjNxYXQtLXUzdTNsYUlia0pBZE9rbDV1bkJ4Tlh0cTJQX1pkbU5Ic1I5X2tFNFZJVDI4MjBGc3h3eFFGME9QejNRdllQemcyYlVxejMxQVVXS01XRWF1NjhxdnZXalc1V3g0RkdpY3NocGdWSmN0SHA0SDNlZnc?oc=5",
+              "kategorie": "Dividende/Rückkauf",
+              "richtung": "neutral",
+              "passt": null
+            }
+          ],
           "effekt_basis": -0.318993,
           "aktie_spez_pct": -0.954492,
           "cap_abstand_pct": 1.013333,
@@ -19087,7 +19409,42 @@
           "iv": 26.565884931267327,
           "kz_berechnet": true,
           "spruenge": [],
-          "zusammenfassung": "Zertifikat −0,38 % (−0,27 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen."
+          "zusammenfassung": "Zertifikat −0,38 % (−0,27 €), Beiersdorf-Aktie −0,94 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Beiersdorf Aktie Prognose: Zweite Rückkauftranche startet am 4. Januar, Konsens-Kursziel 77,58 Euro – reicht das Polster für die Trendwende?“ (AktienCheck.de, Analyst/Kursziel). Gesamtmarkt: „Starker Wochentag in Frankfurt: DAX am Dienstagnachmittag fester“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX)."
+        },
+        {
+          "datum": "2026-12-30",
+          "phase": "lauf",
+          "z_geld": null,
+          "z_brief": null,
+          "z_quelle": null,
+          "basis": null,
+          "dax": 26632.55,
+          "z_pct": null,
+          "basis_pct": null,
+          "dax_pct": null,
+          "dz": null,
+          "delta": null,
+          "beta": null,
+          "effekt_markt": null,
+          "effekt_aktie": null,
+          "effekt_zeit": null,
+          "effekt_rest": null,
+          "haupttreiber": null,
+          "auffaellig": null,
+          "z_score": null,
+          "text": "Für diesen Tag fehlen Kurse von ihm oder vom Vortag, daher keine Erklärung.",
+          "verdikt": null,
+          "nachrichten": [],
+          "effekt_basis": null,
+          "aktie_spez_pct": null,
+          "cap_abstand_pct": null,
+          "delta_geschaetzt": null,
+          "beta_geschaetzt": null,
+          "theta_tag": null,
+          "iv": null,
+          "kz_berechnet": false,
+          "spruenge": [],
+          "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ)."
         }
       ],
       "wochen": [
@@ -19162,60 +19519,60 @@
         {
           "woche": "2026-W53",
           "von": "2026-12-28",
-          "bis": "2026-12-29",
+          "bis": "2026-12-30",
           "tage": 2,
           "unvollstaendig": true,
           "z_schnitt": 71.765,
           "basis_schnitt": 76.12,
-          "dax_schnitt": 26483.765,
+          "dax_schnitt": 26533.36,
           "z_vorwoche_pct": -0.053387,
           "z_schluss": 71.63,
           "z_woche_pct": -0.181159,
           "basis_schluss": 75.76,
           "basis_woche_pct": -0.590474,
-          "dax_schluss": 26513.71,
-          "dax_woche_pct": 0.752364
+          "dax_schluss": 26632.55,
+          "dax_woche_pct": 1.203957
         }
       ],
       "status": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend.",
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
         "letzter_lauf": "2026-12-30T00:25:58+01:00"
       }
     }
   ],
   "status": {
     "ok": false,
-    "meldung": "DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261229.16.00.mund.csv.gz ist (noch) nicht abrufbar.",
-    "letzter_lauf": "2026-12-30T00:25:58+01:00",
+    "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
+    "letzter_lauf": "2026-12-30T21:50:03+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.)."
       },
       "DE000BE4S0F9": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000UN3TQH3": {
         "ok": false,
-        "meldung": "Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261229.16.00.mund.csv.gz ist (noch) nicht abrufbar."
+        "meldung": "Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30."
       },
       "DE000VY26180": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VJ996M9": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VY25L94": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       },
       "DE000VY25MH8": {
-        "ok": true,
-        "meldung": "Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-29) gespeichert, die Kurse von heute folgen am Abend."
+        "ok": false,
+        "meldung": "Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit."
       }
     }
   },

@@ -2,9 +2,37 @@
 
 Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
+## Mittwoch, 30.12.2026
+
+Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).
+
+**Schlagzeilen zu SAP**
+
+- [Celonis Börsengang: SAP-Prozess rückt auf September 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5) (AktienCheck.de, 30.12. 11:30, Recht/Regulierung)
+- [DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkFtREZJTWxINHlTNk13UFN5ZlE1QzV4STN0cHZZMUFnN0JpWEtfSkRMcW9WN0x6eGRVdlBvdGUyUnpZRlAzVFRtRVlYZk53UWp0ZVFRNHhROTZPTlRSbVcweDNPQ2w0THd5WVB1N01hOEV1OVpiLTVndWg4NlRxTDlHNVVVd2ZXRzNDdnNRNWNndk5kM1hEZU5NV0NHdnREb21XU1hMOGxZRXBhNHE3bDdjN0E0Sjh6VTlWWnVZVDRObFJUNTRJN0QzakdYdjhHTW9nM1ZIUQ?oc=5) (Der Aktionär, 30.12. 10:48, Sonstiges, eher positiv)
+- [SAP SE Aktie News: SAP SE steigt am Vormittag](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmtqTHY3cEg5TWxLVzhDNkdOb3BieHNGbm1COE9IaThHdjJ5UXRNN2ZrOXNCWnFkeUp5Zm90LTJlRUVNNUZpWC1ZVDRuVFZBYzE3X0xrR2g4UmN5SVllMHVrRjdzeGowY3haM0NwNHVneEFPbldubWczX2hqRWR3MkIxUmo1bkhZWnpUYmUxMWs?oc=5) (finanzen.ch, 30.12. 09:29, Sonstiges, eher positiv)
+
+**Schlagzeilen zum Markt**
+
+- [Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZnYXZkYlJyTHJVUU9Ja0R0dEd1SnhYbi16VWgyTGx0X2JqWW14b2xoSnpXWWZLVHdETHF6SFNnVUN4OGdQaHczbGdXQ0tDaDlGTUtsNHhySkhvd3FnTG5fNmF2M0Q1VXNNN3lldWtZdkd3U1NMYnBGUGdCQWE1YTB3UmEtZUVfUnIyTVQ2cC1kY2F5MnBoNlQxVGtaV0RKWWZXMUVFTGJTTUZ3TzMtYQ?oc=5) (AktienCheck.de, 30.12. 16:42, Makro, eher negativ)
+- [Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHpMT0d5S3pybmVPS1ZEOWJJTHVkUkNENWE5QjFwRU9SWjkyV1VKajNCY0p1bWs5QlhwcGprcFdNdEpOS1o5WTd1bFRscWwtS0p0VHpfUFd5SW9vdmhFTjZYUXFGQzZVV2paQUEzbUV5NmE0dkg2ZkM0eTRPSVRVUFVPcjlxYXFLbWVuSXdBUzJQdjZKOEZHQ1VieUIwOW9zMjNEckNJYl9QNTgz?oc=5) (WirtschaftsWoche, 30.12. 15:36, Sonstiges)
+- [DAX Jahresschluss 2026: 26.585 Punkte nach acht Gewinntagen – trägt die Rally 2027?](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGNEeW5FRlAtQnBJV25fMzkwT1luLThZemd4WEt5VzdjVzZJeG1lU0pjbWNubUpZdDlGcU5NSXRzMHYwSEZEbE1WN2h5VmdIZnBuUU9jT3RzVlZ2RzlrX3hJNEtNelBGck9Zd2NsRzh6OWtRTXBpRlpyWXU2NlFVQktvTGstMWs0SjNyOVJ3Rld3NS1TZl9TNFZHVVA3WDFsRTlQV3RWMGVtWUs5UWIw?oc=5) (AktienCheck.de, 30.12. 15:24, Sonstiges)
+
 ## Dienstag, 29.12.2026
 
-Zertifikat +0,12 % (+0,18 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Für diesen Tag wurden keine Schlagzeilen abgerufen.
+Zertifikat +0,12 % (+0,18 €), SAP-Aktie +0,84 %, DAX +0,23 %. Haupttreiber beim Zertifikat: Aktie selbst; Einordnung: Im normalen Rauschen. Zu SAP: „Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?“ (AktienCheck.de, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „DAX Prognose 2027: Banken sehen 27.500 bis 28.800 Punkte – welche DAX-Aktien profitieren am meisten vom erwarteten Gewinnplus? Fünf Konzerne liefern die Hälfte“ (AktienCheck.de, Prognose).
+
+**Schlagzeilen zu SAP**
+
+- [Dollar-Index nahe 106,5: Greenback auf 21-Monats-Hoch – Was heißt der starke Dollar für SAP Aktie, Siemens Aktie und den DAX?](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTRTdGVPQmFKSWpKaVF4T1BRbzl2Nk5CU28zLXNzcHhxaVh0enlLMjQwdDFMR2dsbjBvNm1nQ1U4c3BPWWlLWGZJelYyaG0zaTZIbE84NmJNbm5GUlpvejgwbkhCSGlzcHotelg4RDliUmw3NXNKVUNCRmdPMWNtLXBXck5PWnNISVdrMXRiTHJIRW5kTHhELUlLbm8tZFYweUE?oc=5) (AktienCheck.de, 29.12. 12:41, Sonstiges, eher positiv)
+- [SAP-Aktie legt dank Käuferunterstützung und starkem Intraday-Momentum zu](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWdPczZDdVdhZlAzbkVFOXNhT3RrTWFpVmgzNnd1Uk14eURTeTlkc2FTYzVjTlZvTFFRQk03WkRnVmF6eDJPblZCTWxvVGRhMEV6MFZldDdENXFUZkRrQzl0YUFrdmxoTlRWNDJkdEJha25RczY5VkVoUno0VXk2SjNFVnp2blBfOGxlaw?oc=5) (Traders Union, 29.12. 09:43, Sonstiges, eher positiv)
+- [SAP Aktie Prognose: Konsens-Kursziel 244 Euro bei 192 Euro Kurs, Gewinn 2027 auf 8,40 Euro geschätzt – was muss der 28. Januar liefern?](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2dzX2RLX0EwZkwzNnBLcWcxeWozZlBGWXJ3NWNXX3BxMjhvclVaUVpKZFhkWDBZZFJrMFBnc2VGalJaVWtZdVR0ejZXU04yM0VwcDlsNVF1bmdTOVpRU3NVdU1XRVB5NVNZTzBnb1AwamhfUTJIa29XWnQybjZwY0hNUmlBeUtxcWtCbi1Tc1h3UmZVVlZReWRDMWJOUDFkemltVUdTM2ZjczFua3c?oc=5) (AktienCheck.de, 28.12. 21:30, Analyst/Kursziel)
+
+**Schlagzeilen zum Markt**
+
+- [DAX Prognose 2027: Banken sehen 27.500 bis 28.800 Punkte – welche DAX-Aktien profitieren am meisten vom erwarteten Gewinnplus? Fünf Konzerne liefern die Hälfte](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWVhWDc3Wll0Ym5BRFVTNkNweU5KS0NBRTh6UjVneWFOVmV2VTZCRW1jNDB1TDg0V25SbXo2SWRMZ0syVUMxZ0R4X3BWZ2x3cEx5OVR6NXYxRDg2b0d1LWx6SG92Uy1GZmZTazNpYXpIQXBqYzRocE1oamRDTDlqUFdLWVBwczBsMEdYTTRB?oc=5) (AktienCheck.de, 29.12. 07:40, Prognose)
+- [Fed-Protokoll: Der DAX fiel am Tag danach meistens](https://news.google.com/rss/articles/CBMigAFBVV95cUxObk54VERZektaai1BMUpiV3M0UFRBYWFoZWFMbW1ZbFR0MVp4MXNqb2dFS00wbHEwbXF6X2ptUS1jeDFzZjBLbDdJWmhFRk1Od2pfbC1vQ3hhSUM3XzJ6SGYxRS1tZUs1TFlQMmFFNTJDOFRZaTh5c09VaXJNc2phTg?oc=5) (AktienCheck.de, 29.12. 06:36, Sonstiges)
+- [Dax-Prognose 2027: So viel könnten aus 10.000 Euro werden](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRWk0YW40T3dMRFQ5OUZhYTlJaUFpcVZWZWhBSjN2TExMa1hsUXllcWxhZHkzTHFKSzBDcnBldk1WWHF0Sjd3RHNrZ0NKaFNMZWJGUTR1ejdSMVVISl9iYy14bndOTDgzV3AyRU5kOEZqU2tEVFpCUWZKWjdBZVhDcWF5Zzg0VzJ2Zmp0YzkyQVg5dkwyTk9RbVpqRFBndGZUSkYyQjh0QWFSQWRXNF8tMlVZSkZrMkVVQ1dVYmxVTC1MckQ0OXkzT1JiUXlvcEV3Rm1ueg?oc=5) (BILD, 28.12. 19:34, Prognose)
 
 ## Montag, 28.12.2026
 
