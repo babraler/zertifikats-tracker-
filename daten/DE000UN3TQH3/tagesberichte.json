@@ -2574,30 +2574,21 @@
  "2026-12-30": {
   "datum": "2026-12-30",
   "phase": "lauf",
-  "zusammenfassung": "Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu SAP: „Celonis Börsengang: SAP-Prozess rückt auf September 2027“ (AktienCheck.de, Recht/Regulierung). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).",
+  "zusammenfassung": "Zertifikat +0,06 % (+0,10 €), SAP-Aktie +1,24 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu SAP: „DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln“ (Der Aktionär, eher positiv, passt zur Bewegung der Aktie ohne Markteinfluss). Gesamtmarkt: „Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment“ (WirtschaftsWoche).",
   "kurse": {
-   "z_geld": null,
-   "basis": null,
+   "z_geld": 158.18,
+   "basis": 195.5,
    "dax": 26632.55,
-   "z_pct": null,
-   "basis_pct": null,
-   "dax_pct": null,
-   "dz": null,
-   "haupttreiber": null,
-   "verdikt": null,
-   "auffaellig": null
+   "z_pct": 0.063259,
+   "basis_pct": 1.242879,
+   "dax_pct": 0.448221,
+   "dz": 0.1,
+   "haupttreiber": "Sonstiges (Spread, Vola, Zinsen)",
+   "verdikt": "Im normalen Rauschen",
+   "auffaellig": false
   },
   "spruenge": [],
   "nachrichten_unternehmen": [
-   {
-    "titel": "Celonis Börsengang: SAP-Prozess rückt auf September 2027",
-    "quelle": "AktienCheck.de",
-    "zeit": "2026-12-30T11:30:33+01:00",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5",
-    "kategorie": "Recht/Regulierung",
-    "richtung": "neutral",
-    "passt": null
-   },
    {
     "titel": "DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln",
     "quelle": "Der Aktionär",
@@ -2605,7 +2596,7 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkFtREZJTWxINHlTNk13UFN5ZlE1QzV4STN0cHZZMUFnN0JpWEtfSkRMcW9WN0x6eGRVdlBvdGUyUnpZRlAzVFRtRVlYZk53UWp0ZVFRNHhROTZPTlRSbVcweDNPQ2w0THd5WVB1N01hOEV1OVpiLTVndWg4NlRxTDlHNVVVd2ZXRzNDdnNRNWNndk5kM1hEZU5NV0NHdnREb21XU1hMOGxZRXBhNHE3bDdjN0E0Sjh6VTlWWnVZVDRObFJUNTRJN0QzakdYdjhHTW9nM1ZIUQ?oc=5",
     "kategorie": "Sonstiges",
     "richtung": "positiv",
-    "passt": null
+    "passt": true
    },
    {
     "titel": "SAP SE Aktie News: SAP SE steigt am Vormittag",
@@ -2614,6 +2605,15 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmtqTHY3cEg5TWxLVzhDNkdOb3BieHNGbm1COE9IaThHdjJ5UXRNN2ZrOXNCWnFkeUp5Zm90LTJlRUVNNUZpWC1ZVDRuVFZBYzE3X0xrR2g4UmN5SVllMHVrRjdzeGowY3haM0NwNHVneEFPbldubWczX2hqRWR3MkIxUmo1bkhZWnpUYmUxMWs?oc=5",
     "kategorie": "Sonstiges",
     "richtung": "positiv",
+    "passt": true
+   },
+   {
+    "titel": "Celonis Börsengang: SAP-Prozess rückt auf September 2027",
+    "quelle": "AktienCheck.de",
+    "zeit": "2026-12-30T11:30:33+01:00",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdHpjdkMtOHVBeFY1aVRIcVU3Mno4M1RaYW1hOGpxWlo3VmJTUGxudmtidXZfbWdSaXNoUXJRanBjaEhZQkV5amJKcFo4cnZ1MTc0WlM5b0xVNFVuZnhKV0VBb3ozQTY2UEJOX3l4WUlGTDkzLUE?oc=5",
+    "kategorie": "Recht/Regulierung",
+    "richtung": "neutral",
     "passt": null
    }
   ],
@@ -2625,7 +2625,7 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZnYXZkYlJyTHJVUU9Ja0R0dEd1SnhYbi16VWgyTGx0X2JqWW14b2xoSnpXWWZLVHdETHF6SFNnVUN4OGdQaHczbGdXQ0tDaDlGTUtsNHhySkhvd3FnTG5fNmF2M0Q1VXNNN3lldWtZdkd3U1NMYnBGUGdCQWE1YTB3UmEtZUVfUnIyTVQ2cC1kY2F5MnBoNlQxVGtaV0RKWWZXMUVFTGJTTUZ3TzMtYQ?oc=5",
     "kategorie": "Makro",
     "richtung": "negativ",
-    "passt": null
+    "passt": false
    },
    {
     "titel": "Dax-Aktien im Check: 12 Dax-Favoriten als Basis-Investment",

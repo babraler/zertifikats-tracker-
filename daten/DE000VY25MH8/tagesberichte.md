@@ -4,7 +4,7 @@ Automatisch erstellt, regelbasiert. Zeitlicher Zusammenhang, kein Beweis.
 
 ## Mittwoch, 30.12.2026
 
-Ohne Vortag oder mit unvollständigen Kursen lässt sich die Bewegung nicht vergleichen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Arbeitsmarkt: IAB-Barometer fällt auf 99,6 – wie lange trägt der DAX die Jobflaute?“ (AktienCheck.de, Makro, eher negativ).
+Zertifikat +0,03 % (+0,02 €), Beiersdorf-Aktie +0,16 %, DAX +0,45 %. Haupttreiber beim Zertifikat: Sonstiges (Spread, Vola, Zinsen); Einordnung: Im normalen Rauschen. Zu Beiersdorf: „Aktie im Fokus: Beiersdorf – Analysten von Bernstein sehen 5% Kurspotential“ (Broker-Test.de, Analyst/Kursziel). Gesamtmarkt: „Aufschläge in Frankfurt: LUS-DAX legt zu“ (Finanzen.net, eher positiv, passt zur Bewegung des DAX).
 
 **Schlagzeilen zu Beiersdorf**
 
