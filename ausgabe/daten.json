@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-31T00:29:59+01:00",
+  "stand": "2026-12-31T01:32:59+01:00",
   "zertifikate": [
     {
-      "stand": "2026-12-31T00:29:59+01:00",
+      "stand": "2026-12-31T01:32:59+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -3441,7 +3441,7 @@
       "status": {
         "ok": true,
         "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Vor Xetra-Schluss: Kurse bis zum letzten Handelstag (2026-12-30) gespeichert, die Kurse von heute folgen am Abend.",
-        "letzter_lauf": "2026-12-31T00:29:59+01:00"
+        "letzter_lauf": "2026-12-31T01:32:59+01:00"
       }
     },
     {
@@ -19740,7 +19740,7 @@
   "status": {
     "ok": false,
     "meldung": "DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex nennt für 2026-12-30 keinen Quote in der 1 h vor 17:30.",
-    "letzter_lauf": "2026-12-31T00:29:59+01:00",
+    "letzter_lauf": "2026-12-31T01:32:59+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
