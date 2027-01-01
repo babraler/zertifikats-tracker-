@@ -1,7 +1,7 @@
 {
   "ok": false,
   "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261230.16.30.mund.csv.gz ist (noch) nicht abrufbar. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-  "letzter_lauf": "2027-01-01T04:51:35+01:00",
+  "letzter_lauf": "2027-01-01T09:50:18+01:00",
   "je_zertifikat": {
     "DE000JE3NTM6": {
       "ok": true,
