@@ -1,8 +1,8 @@
 {
-  "stand": "2027-01-01T23:28:26+01:00",
+  "stand": "2027-01-02T00:28:28+01:00",
   "zertifikate": [
     {
-      "stand": "2027-01-01T23:28:26+01:00",
+      "stand": "2027-01-02T00:28:28+01:00",
       "produkt": {
         "isin": "DE000JE3NTM6",
         "wkn": "JE3NTM",
@@ -40,7 +40,7 @@
         }
       },
       "fortschritt": {
-        "tag": 53,
+        "tag": 54,
         "tage_gesamt": 70,
         "woche": 8
       },
@@ -3440,8 +3440,8 @@
       ],
       "status": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2027-01-01) kein Handelstag, letzter Handelstag 2026-12-30.",
-        "letzter_lauf": "2027-01-01T23:28:26+01:00"
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2027-01-02) kein Handelstag, letzter Handelstag 2026-12-30.",
+        "letzter_lauf": "2027-01-02T00:28:28+01:00"
       }
     },
     {
@@ -3483,7 +3483,7 @@
         }
       },
       "fortschritt": {
-        "tag": 43,
+        "tag": 44,
         "tage_gesamt": 70,
         "woche": 7
       },
@@ -6178,7 +6178,7 @@
         }
       },
       "fortschritt": {
-        "tag": 43,
+        "tag": 44,
         "tage_gesamt": 70,
         "woche": 7
       },
@@ -9051,7 +9051,7 @@
         }
       },
       "fortschritt": {
-        "tag": 43,
+        "tag": 44,
         "tage_gesamt": 70,
         "woche": 7
       },
@@ -11980,7 +11980,7 @@
         }
       },
       "fortschritt": {
-        "tag": 40,
+        "tag": 41,
         "tage_gesamt": 70,
         "woche": 6
       },
@@ -14753,7 +14753,7 @@
         }
       },
       "fortschritt": {
-        "tag": 33,
+        "tag": 34,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -17334,7 +17334,7 @@
         }
       },
       "fortschritt": {
-        "tag": 33,
+        "tag": 34,
         "tage_gesamt": 70,
         "woche": 5
       },
@@ -19740,11 +19740,11 @@
   "status": {
     "ok": false,
     "meldung": "DE000BE4S0F9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000UN3TQH3: Es fehlen Kurse: 28.12. Geldkurs. Jeder Lauf versucht es weiter (stündlich), die geplante Prüfung sucht sie zusätzlich von Hand.; onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.; UniCredit: Der Dienst hat den Abruf abgelehnt (HTTP 403). Kein Umgehen, der nächste Lauf fragt wieder.; gettex: gettex-Datei pretrade.20261230.16.30.mund.csv.gz ist (noch) nicht abrufbar. | DE000VY26180: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VJ996M9: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25L94: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit. | DE000VY25MH8: Vontobel: Vontobel-Preis ohne Geldkurs oder Zeit.",
-    "letzter_lauf": "2027-01-01T23:28:26+01:00",
+    "letzter_lauf": "2027-01-02T00:28:28+01:00",
     "je_zertifikat": {
       "DE000JE3NTM6": {
         "ok": true,
-        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2027-01-01) kein Handelstag, letzter Handelstag 2026-12-30."
+        "meldung": "Kurse von J.P. Morgan, weil onvista nicht lieferte (onvista (Zertifikate): Der Dienst hat den Abruf abgelehnt (HTTP 429). Kein Umgehen, der nächste Lauf fragt wieder.). Heute (2027-01-02) kein Handelstag, letzter Handelstag 2026-12-30."
       },
       "DE000BE4S0F9": {
         "ok": false,
